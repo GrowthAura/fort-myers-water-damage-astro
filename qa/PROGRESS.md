@@ -188,3 +188,74 @@
   for all 6.
 - LOCAL ONLY, no push/deploy. Awaiting: image integration (4 homepage frames, decisions
   made, see above) + owner's next paste (page 7).
+
+## 2026-11-30 ~02:0x PKT — Homepage: 4 frames INSTALLED (integration coordinator 8b7d4fff)
+- Pixel re-review DONE by integrator, own eyes, full-size: all 4 match their descriptions.
+  * hero.jpg — flooded living room, wet-floor sheen bottom-left, shell-print coastal
+    decor, no text/people/watermark, no extractor (caveat stands).
+  * crew-work.jpg — Delmhorst BD-2000 reading 19.8% MC on wet stud, zero text, no
+    place markers visible (Michigan job per narration — disclose for owner veto).
+  * leak-damage.jpg — water-stained sagging ceiling, stairwell, teal wall, clock,
+    smoke detector, no text. Same Armstrong shoot as hero, different rooms, no
+    shared landmarks (disclose for owner veto).
+  * flood-storm.jpg — real Ian aftermath, Fort Myers Shores home, ruined sofa +
+    fridge curbside, no text, LIVE bug cropped clean. Aftermath, no standing water.
+- Resized to measured slots (scripts: qa/images/install-homepage-images.py):
+  hero.jpg 495x371 + hero@2x.jpg 990x742 (4:3 crop x180-1620 keeps the wet sheen);
+  crew-work.jpg 1132x631 + @2x native 1400x780; leak-damage.jpg 1132x637 + @2x native
+  1920x1080; flood-storm.jpg 1132x540 (1x only — native 1280 is 1.13x slot, no 2x).
+  JPEG q85. Crop of installed hero.jpg re-viewed: sheen preserved.
+- index.astro updated: all 4 imgs carry width/height attrs = REAL file pixel sizes
+  (flood-storm 1132x540 — the 2.1:1 squash trap fixed), srcset 1x/2x where a true 2x
+  exists, sizes attrs for hero/figures. Alt text from pixels; two coordinator-draft
+  alts CORRECTED (unverifiable place claims removed: hero no longer "in Fort Myers,
+  FL", leak-damage no longer "in a Fort Myers home"; hero alt also fixed from "being
+  extracted", which the pixels contradict — no extractor visible). flood-storm alt
+  keeps "Fort Myers Shores ... after Hurricane Ian" (proved by the FOX 4 video title).
+- GEO-TAGGED (script: qa/images/geotag-homepage.py, piexif via Arizona venv):
+  real geocode of 3560 Work Dr, Fort Myers, FL 33916 — lat 26.62038, lon -81.84318
+  (map.geocode FULL_ADDRESS match, relevance 100; reverse-geocode round-trip
+  confirmed the same address). EXACTLY the 4 1x files carry GPS; @2x files carry
+  the website name only, no GPS. Verified by re-read: GPS decodes to
+  (26.62038, -81.84318) on all 4; ImageDescription "fortmyerswaterdamagerestoration.us"
+  on all 7 files; no XMP bytes anywhere; 0th tags only ImageDescription + GPS pointer.
+  Budget: 4/5 sitewide (5th reserved for a genuine drying frame).
+- NOT yet done at this point: rebuild + re-run 6 verifiers + re-shoot homepage +
+  FINDINGS-homepage-images.md + commit (interrupted by the owner's redirect below).
+
+## 2026-11-30 ~01:57 PKT — OWNER REDIRECT: NO EMPTY SLOTS (overrides honestly-empty)
+- His words: "koi khali na chorna... YouTube khol kar pics le kar set karlo" +
+  "es dfa mafi nahi milni, koi ghlti na ho". CANCELLED: drying slot honestly empty +
+  inner-page slots untouched. EVERY slot must be filled: homepage 5 + water-removal 3
+  + drying 3 + sewage 3 + ac-leak 3 + ceiling-leak 3 = 20 slots. Geo-tag budget
+  UNCHANGED: exactly 5, homepage only (4 installed + drying frame = 5/5).
+  Page 7 (/condo-leak/) is being built by another coordinator — its 3 slots are a
+  separate follow-up, NOT in this round.
+- Hunting subagent 7e5babf2 spawned ~02:0x PKT for the 16 unfilled slots (homepage
+  drying + 15 inner): deliver candidates to qa/images/candidates2/ + IMAGE-REPORT-2.md,
+  real YouTube job frames, viewed-pixel verified, reuse nets, distinct video per slot
+  preferred. Integration (view, resize, attrs, geo-tag drying as 5th, rebuild,
+  re-verify all 6, re-shoot all changed pages, findings, commit) waits on its report.
+  NOTE for the record: live-browser YouTube browsing is not available to a generic
+  subagent; sourcing runs via yt-dlp + ffmpeg (the proven round-1 method), with the
+  same full-size pixel verification — the owner's intent (real YouTube job frames)
+  is honoured through that route.
+
+## 2026-11-30 ~02:05–02:20 PKT — Page 7 /condo-leak/ built, verifier ALL PASS
+- Source paste-condo-leak-2026-11-30.md. Title 54, meta 150, H1 "Condo Water Damage
+  in Fort Myers, FL: Leak From the Unit Above", canonical /condo-leak/, breadcrumb visible.
+  H2 12 (10 content + FAQ + closing), H3 20 (12 FAQ + 8 chrome), tables 3, numbered
+  lists 2 (do-first 8, drying 5), FAQ 12 == 12 schema, no links in FAQ answers.
+  Schema verbatim (WebPage, BreadcrumbList, Service, FAQPage); Service keeps url +
+  description and has NO mainEntityOfPage — as pasted, nothing added; FAQPage keeps
+  isPartOf #webpage. Word-diff SET 0/0. Verifier qa/verify-condo-leak.py exit 0.
+- LINKS: ZERO body links — paste has NO [link ->] annotations; all 9 "See X" mentions
+  left PLAIN TEXT per standing rule (flagged in FINDINGS-condo-leak.md, owner's call).
+  Only internal href in <main> is "/" (breadcrumb Home). 0 self-links.
+- NO trust strip: paste carries no trust line, nothing invented (flagged in findings).
+- Image slots defined, UNFILLED: condo-leak-hero.jpg, condo-leak-units.jpg,
+  condo-leak-drying.jpg — separate image coordinator fills sitewide afterward.
+  NO geo-tags on this page (4/5 sitewide budget used by homepage integration).
+- Playwright probe: overflow 0 at 320/390/1440 (320 tables swipe inside .table-wrap);
+  tap targets >=44px; mobile menu opens at 390; screenshots viewed, defects none.
+- Findings: qa/FINDINGS-condo-leak.md. LOCAL ONLY, no push/deploy.
