@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/",
+      "name": "Water Damage Restoration on Fort Myers Beach, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Damage Restoration on Fort Myers Beach, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#service",
+      "name": "Water Damage Restoration on Fort Myers Beach, FL",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Fort Myers Beach",
+        "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there 24-hour water damage help on Fort Myers Beach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere on Fort Myers Beach and San Carlos Island."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does flood insurance cover the enclosure under my elevated home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only partly. For an elevated, newer home in a high-risk flood zone, federal flood coverage below the lowest elevated floor is limited to a short list of items such as the foundation, attached stairs, central AC, water heaters, washers, dryers and food freezers. Finished walls, flooring and most stored belongings are not covered there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 50% rule on Fort Myers Beach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If repairs to a damaged building in a flood zone reach half or more of its market value, it usually has to meet current flood rules, often meaning elevation. The Town makes that decision on Estero Island and asks for a repair or improvement form on jobs above a set value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is San Carlos Island part of the Town of Fort Myers Beach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. San Carlos Island uses a Fort Myers Beach address, but it is in unincorporated Lee County, so permits and flood decisions go through Lee County, not the Town."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles a sewer backup on Fort Myers Beach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lee County runs the public sewer, so a backup in the main line goes to Lee County Utilities. Drain lines inside your home are yours. Either way, sewage inside is Category 3 and needs cleanup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My rental guests found water in the unit. What now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shut off the water, move guests if the unit is not safe or usable, photograph everything and call. Let your manager and your insurer know."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I go back to the island right after a hurricane?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after officials allow re-entry. Keep the power off until an electrician checks it, and wear protective gear around floodwater."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also cover Estero and Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Estero, Fort Myers, Bonita Springs, Cape Coral and Lehigh Acres. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
