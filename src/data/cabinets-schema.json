@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/cabinets/",
+      "name": "Water Damaged Cabinets in Fort Myers, FL | Save or Replace?",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damaged Cabinets in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/cabinets/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#service",
+      "name": "Water Damaged Cabinet Drying and Restoration in Fort Myers, FL",
+      "serviceType": "Water damaged cabinet drying and restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/cabinets/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cabinets/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can water damaged cabinets be saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. Cabinets that got clean water, were caught quickly and have solid wood or plywood boxes can usually be dried in place. Boxes made of particleboard or MDF that stood in water often swell for good and are replaced, while the doors, drawers and face frames may be kept."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can cabinets be dried without taking them out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often. The toe-kick comes off, small access holes are made in a hidden spot, and dry air is pushed into the cavity while readings are tracked. Leaving the cabinets attached also keeps the countertop from being disturbed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if only the bottom of the cabinet got wet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The bottom is the part that matters most, because the base, toe-kick and lower sides sit in the water and hold it. Upper cabinets are frequently fine and can be left alone, unless the water came from above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the cabinet doors and drawers have to be replaced too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Doors, drawer fronts and face frames are often in better shape than the boxes behind them and can sometimes be reused on new boxes. Readings and a close look decide, not the finish alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry water damaged cabinets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the cabinet material, how long it was wet and how much air can reach the inside of the box. Surfaces dry before the box does, so readings inside the box decide when drying is done."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can swollen particleboard cabinets be repaired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rarely. Once particleboard has swollen and the layers have separated, it does not go back to its original shape. A box that only got damp and has not swollen yet is a better candidate for drying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is mold likely inside wet cabinets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be. Health agencies advise that materials which stay wet for more than 24 to 48 hours should be assumed to grow mold, and the dark, closed space inside and behind a cabinet box holds moisture. A musty smell usually means growth has already started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my homeowners policy pay to match cabinets that were not damaged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your policy wording and the facts of the loss. Florida law addresses matching of undamaged items in adjoining areas for homeowners policies, but insurers and policyholders often disagree about how far it goes. Ask your adjuster for the scope in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I pull the cabinets out myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Removing base cabinets can crack the countertop and disturb plumbing and wiring behind the box. Empty the contents, take photos, pop open the doors for air, and let the drying plan decide what comes out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who dries water damaged cabinets in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, to have water damaged cabinets dried or removed in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
