@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/",
+      "name": "Water Heater Leak Cleanup in Fort Myers, FL | 24/7 Drying",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Heater Leak Cleanup in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#service",
+      "name": "Water Heater Leak Cleanup and Drying in Fort Myers, FL",
+      "serviceType": "Water heater leak water extraction, drying and restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first if my water heater is leaking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off the power or gas to the unit, then close the cold water valve on the pipe feeding the top of the tank. If there is no valve, use the main water shut-off. Photograph the area and call a plumber."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep using a leaking water heater?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Turn it off and leave it off until a plumber has checked it. A leaking tank can empty onto the floor and the unit can also be a safety risk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a leak from the top or the bottom more serious?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The bottom. Leaks at the top are often loose connections or the relief valve, which can be repaired. A leak from the bottom of the tank usually means the tank itself has failed and needs replacing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my water heater's relief pipe dripping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The relief valve opens when pressure or temperature in the tank climbs too high. A valve that keeps dripping may be faulty or may be reacting to pressure in the plumbing, so have a plumber check both."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is condensation the same as a leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Gas heaters can sweat when cold water enters the tank or the burner fires after sitting idle, and that clears up. A puddle that keeps growing or reappears with nothing running is a leak."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far can water from a water heater spread?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Further than the puddle suggests. It travels along the slab, under baseboards and into walls and cabinets, and an attic unit sends it down through the ceiling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will drywall behind the water heater need to come out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes. Drywall that is only damp at the bottom can be dried, but swollen, soft or stained drywall is cut out and replaced after the wall dries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry after a water heater leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how much water, how long it sat and what it soaked into. Moisture readings, not the calendar, decide when it is dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover a water heater leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often the resulting damage is covered when the leak was sudden, while the heater itself may not be. Slow leaks can be excluded. Read your policy and ask your adjuster in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles water heater leak cleanup in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, for water heater leak cleanup and drying in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
