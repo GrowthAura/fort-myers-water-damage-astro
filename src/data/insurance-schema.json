@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/insurance/",
+      "name": "Water Damage Insurance Claim in Fort Myers, FL | 24/7 Help",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damage Insurance Claim in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/insurance/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#service",
+      "name": "Water Damage Insurance Claim in Fort Myers, FL",
+      "serviceType": "Water damage insurance claim support and restoration documentation",
+      "url": "https://fortmyerswaterdamagerestoration.us/insurance/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/insurance/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does homeowners insurance cover water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, when the water was sudden and accidental, such as a burst pipe or a failed appliance. Gradual leaks, wear and flood water are usually excluded or handled by a separate policy. Your declarations page and endorsements show any limit on water losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I file a claim for a small leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is a decision between you and your agent. Either way, photograph the damage, keep a dated log and dry the area, because hidden damage can show up later and the records are what a supplemental claim would rest on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I start drying before the adjuster arrives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Policies expect you to protect the property, and Florida's claims guidance tells homeowners to make and document emergency repairs, keep receipts and photograph before and after. Waiting for a visit lets wet materials get worse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my insurer pay for the restoration work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the loss is covered, the policy generally pays for reasonable emergency measures and covered repairs, minus your deductible and subject to any water limit. Ask your insurer in writing what applies before work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a limited water damage endorsement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is an add-on, common on older Florida homes, that sets a fixed limit on non-weather water losses. Some versions do not include opening walls or floors to reach the leak. Find it on your declarations page before a loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my insurer takes too long to respond?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Florida expects an acknowledgment within 7 days of your report and a decision to pay, pay the undisputed part or deny within 60 days of notice. Late payment can carry interest. Put follow-ups in writing and keep copies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the restoration company deal with my insurer for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. For property policies issued or renewed on or after January 1, 2023, Florida bars assigning post-loss benefits to a contractor. The state advises policyholders to make first contact with their insurer themselves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if hidden damage shows up after repairs start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell your insurer promptly and file a supplemental claim. Florida allows 18 months from the date of loss for it. Readings and photos taken before walls are opened make the connection to the original loss easier to show."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover water damage after a hurricane?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how the water got in. Wind-driven rain through a storm-damaged roof can fall under the windstorm coverage, often with a separate hurricane deductible. Rising water and storm surge are flood, which standard homeowners policies generally exclude."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to file a water damage claim in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Florida law gives one year from the date of loss to give notice of a new or reopened claim, and 18 months for a supplemental one, but your policy may ask for prompt notice. Call 239-356-3708, answered 24/7, in Fort Myers, North Fort Myers, Lehigh Acres, Estero or Bonita Springs and we will start the drying and the records."
+          }
+        }
+      ]
+    }
+  ]
+}
