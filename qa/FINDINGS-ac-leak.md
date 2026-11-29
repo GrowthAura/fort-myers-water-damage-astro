@@ -1,0 +1,57 @@
+# FINDINGS — /ac-leak/ (Page 5) — Fort Myers Astro rebuild
+
+Date: 2026-11-30 ~01:47–02:00 PKT. Local only. No push/deploy.
+
+## Source
+`paste-ac-leak-2026-11-30.md` (FINAL paste, read fully). The file was already staged in commit dceaa3c.
+
+## SEO
+- Title: "AC Leak Water Damage in Fort Myers, FL | 24/7 Drying" (52 chars)
+- Meta: 141 chars, as given.
+- H1: "AC Leak Water Damage in Fort Myers, FL" (1 per page).
+- Canonical: https://fortmyerswaterdamagerestoration.us/ac-leak/
+- Breadcrumb: Home > AC Leak Water Damage, rendered visibly; current page plain text, not a link.
+- Trust strip: "Answered 24/7 · Moisture readings logged · Thermal camera mapping · Photos for your claim".
+- Final CTA: "AC leaking in your Fort Myers home right now? Turn the system off, catch the water and call 239-356-3708, answered 24/7, including holidays and the days after a storm. The sooner the ceiling and walls are measured, the less has to be cut out." (closing CTA band with Call button).
+
+## Content
+- 13 content H2s + FAQ H2 + closing H2 = 15 H2s; H3 21 (13 FAQ + 8 chrome).
+- Tables: 2 — what-you-see 3-col × 7 rows; where-water-goes 3-col × 4 rows.
+- Numbered lists: 2 — do-this-first 6, condo steps 5 (both ol.steps numbered cards).
+- Annotated links: 7 — /first-hour-checklist/ ("the first-hour water damage checklist"), /ceiling-leak/ ("ceiling leak water damage"), /drying/ ("Structural drying"), /floors/ ("Water-damaged floors"), /condo-leak/ ("Condo water damage"), /insurance/ ("How insurance handles water damage in Florida"), /vacant-home/ ("Water damage in vacant homes").
+- Schema: pasted @graph VERBATIM (WebPage, BreadcrumbList, Service 7 cities + mainEntityOfPage, FAQPage). Service name is "AC Leak Water Damage Restoration in Fort Myers, FL" (with "Restoration"; the H1 does not have it) — verbatim, not a mismatch.
+- Numbered labels "4. Page copy, part 2" / "5. FAQ and final CTA" are paste-structure markers, NOT visible copy.
+- The paste has a bare line "Call 239-356-3708" after the lede (button-label line, no "Buttons:" prefix) — the verifier strips lines matching `^Call 239-356-3708$` from expected words.
+
+## Rules honoured
+- FAQs ALWAYS OPEN: 13 visible == 13 schema, visible text == schema text 13/13; no `<details>`; no links inside FAQ answers.
+- GEO-TAG: NONE on this page (sitewide rule: only 5 total, all on homepage).
+- No byline words anywhere. No address in schema (address lives on homepage #org only). Footer address exactly once.
+
+## Verifier — ALL PASS first run
+`qa/verify-ac-leak.py` exit 0 (2026-11-30 ~01:47 PKT): page words 2761 vs paste words 2710; word-diff SET 0/0, MULTISET removed 0; multiset inserted = repeats of paste words only; 0 em/en dashes; no "sheza"; H1=1, H2=15, H3=21; title 52; meta present; canonical /ac-leak/; FAQ 13 visible == 13 schema, visible text == schema text 13/13; no `<details>`; no links in FAQ answers; tables==2; numbered lists==2; breadcrumb visible, current not a link; no address in schema; footer address exactly once; closing CTA H2 present; exactly 1 JSON-LD block; schema == paste verbatim (values); BreadcrumbList item on both; references #org/#website; areaServed 7 cities incl. Fort Myers Beach; all internal hrefs in known set; 0 self-links in `<main>`; all 7 annotated slugs linked; contrast all pairs ≥4.5:1.
+
+## Playwright probe — ALL PASS (2026-11-30 ~01:47 PKT)
+- 1440: scrollW 1440, wide [], small [], heroBox [495, 371], H1 581px/60px.
+- 390: scrollW 390, heroBox [342, 257]. 320: scrollW 320, heroBox [272, 204].
+- Mobile menu opens: True.
+
+## Screenshots — viewed with own eyes (2026-11-30 ~02:00 PKT)
+- `ac-1440-top.png`: header one line, breadcrumb, eyebrow, H1 3 lines balanced ("in" + "Fort Myers, FL" mint), lede readable, phone intact, Call button, "Answered 24/7." line, hero empty-state + badge, floating pill bottom-right, wavy divider. Clean.
+- `ac-1440-full.png` (16130px, sliced into 4, all viewed): trust strip 4 columns; H2s deep green; steps 01–06 horizontal cards; what-you-see table 7 rows; where-water-goes table 4 rows; causes bullets; backup-drain bullets; signs bullets; AC repair vs restoration bullets; drying bullets; condensate section; condo steps 01–05; insurance bullets; prevention bullets; FAQ 13 all open with terracotta H3 questions; closing CTA band; footer 4 columns (brand + address once, Services, Company + Areas, Emergency line). Clean — the 640px brace fix holds (footer 4 cols at 1440).
+- `ac-390-top.png`: brand wraps 2 lines, tagline hidden, toggle 48px, no overflow, H1 3 lines, lede clean, Call button. Floating pill overlaps the "Answered 24/7." line — same fixed-element behaviour as sewage @390, expected, not a defect.
+- `ac-320-top.png`: brand wraps "Fort Myers Water / Damage", tagline hidden, toggle 48px, no overflow, H1 readable, phone intact.
+- `ac-390-menu.png`: menu opens, Services list clean.
+- **Defects found: NONE.**
+
+## Image slots (conditional, files do not exist yet)
+- `public/images/ac-leak-hero.jpg` (hero)
+- `public/images/ac-leak-mapping.jpg` ("AC repair versus restoration" section)
+- `public/images/ac-leak-ceiling.jpg` ("How AC leak damage is dried" section)
+- Alt texts provisional until pixel review. No agent briefed for these yet.
+
+## Files
+- `src/pages/ac-leak.astro`
+- `src/data/ac-leak-schema.json` (FAQ 13; areaServed 7 cities incl. Fort Myers Beach)
+- `qa/verify-ac-leak.py`
+- `qa/FINDINGS-ac-leak.md` (this file)

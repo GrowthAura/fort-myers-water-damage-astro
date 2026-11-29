@@ -1,0 +1,196 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/ac-leak/",
+      "name": "AC Leak Water Damage in Fort Myers, FL | 24/7 Drying",
+      "description": "Ceiling dripping or water around your AC? Call 239-356-3708, answered 24/7. Moisture mapping, drying and photos for your claim in Fort Myers.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AC Leak Water Damage",
+          "item": "https://fortmyerswaterdamagerestoration.us/ac-leak/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#service",
+      "name": "AC Leak Water Damage Restoration in Fort Myers, FL",
+      "serviceType": "AC leak water damage drying and restoration",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ac-leak/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my AC leaking water inside?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most often because the condensate drain line is clogged, so water backs up and overflows the drain pan. Other causes include a cracked pan, a failed float switch, a frozen coil or a disconnected drain line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep running my AC if it's leaking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Turn it off until the cause is fixed. Running it keeps producing water that ends up in your ceiling or walls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is water dripping from a pipe over my window?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That pipe is usually the end of your AC's backup drain line. Water there means the main drain line is clogged and the backup is doing its job. Call the HVAC company before the backup clogs too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My AC shut off by itself and the pan is full. What happened?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The float switch tripped, which means it worked. The drain line is still clogged, so leave the AC off until it is cleared, then check the ceiling and floor near the unit for water that got out before the switch tripped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a small ceiling stain from the AC an emergency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always, but it means water has already soaked through insulation and drywall. Have it checked within a day or two, because mold can start to grow in damp materials in that time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the HVAC company fix my ceiling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. HVAC companies fix the air conditioner. Drying and repairing the ceiling, walls and floor is water damage restoration work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry after an AC leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A clean-water leak caught early often dries in a few days with dehumidifiers and air movers. Longer leaks and wet slabs take more time, and daily moisture readings show when the materials are dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AC condensate water clean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually it is treated as clean water, Category 1, when caught quickly. The pan and line can hold algae and bacteria, and water that sits for a day or two can become Category 2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should the AC drain line be cleaned in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Have it cleared at every AC service. Advice in Florida runs from every few months to monthly in peak season, because the system runs most of the year, so ask your HVAC company what suits your system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my AC closet smell musty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A musty smell usually means water has been sitting in the pan, the closet floor or the wall behind the unit. Check for a wet pan or rust, and have the area measured for hidden moisture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays when my condo AC leaks into the unit below?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your condo documents and where the leak started. In most condos the AC serving only your unit is the owner's responsibility, so the claim often starts with your HO-6 policy. Tell building management and your insurer right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an AC leak covered by homeowners insurance in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, if it was a sudden overflow, such as a clogged line spilling or a pan cracking. Damage from a leak that ran for weeks is often excluded, and repairing the AC unit itself usually is not covered. Policies differ, so check yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who fixes AC water damage in Cape Coral or Lehigh Acres?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After the HVAC technician fixes the unit, call 239-356-3708 to dry the ceiling, walls and floor. AC leak drying covers Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs, answered 24/7."
+          }
+        }
+      ]
+    }
+  ]
+}
