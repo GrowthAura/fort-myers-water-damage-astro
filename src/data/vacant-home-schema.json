@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Vacant Home Water Damage in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/vacant-home/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#service",
+      "name": "Vacant and Seasonal Home Water Damage Restoration in Fort Myers, FL",
+      "serviceType": "Water damage restoration for vacant and seasonal homes",
+      "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "I came back to a wet floor. Can I just dry it with fans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if it's a small, recent spill on a hard floor. If water sat for days or reached under flooring, cabinets or walls, it needs moisture mapping and commercial drying, or it will keep feeding mold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will insurance cover water damage if my house was empty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your policy's vacancy or unoccupancy wording and whether the leak was sudden or gradual. Read the policy and document everything before cleanup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The AC was off when I got back and there's mold. What now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Don't run the AC hard until it's checked, keep windows closed and photograph the mold. Bring in a qualified Florida mold remediation company for removal. Drying and humidity control stop it from getting worse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my house smell like sewer after months away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually the water in the drain traps has dried up and sewer gas is coming through. Run water in every sink, tub, shower and floor drain and flush each toilet. If the smell stays, have a plumber check the line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does drying take after a long leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Longer than after a recent spill. Long-running leaks usually need tear-out first, concrete slabs dry slowest, and daily moisture readings decide when drying is done."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can home watch prevent this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can't stop a pipe from failing, but regular visits catch leaks early, and documented visits help with insurance questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a hurricane hits while I'm away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Have someone check the house as soon as it's safe and again a few days later, confirm the AC restarted after the power came back, and report any damage to your insurer right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the first thing to check when I get back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Smell the air, then check the AC closet, under the kitchen sink, around toilets and at the water heater. That is where most leaks in empty homes start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there help for snowbirds returning to Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for homes found wet or musty after time away in Fort Myers, Estero, Bonita Springs, Fort Myers Beach and the rest of Lee County."
+          }
+        }
+      ]
+    }
+  ]
+}
