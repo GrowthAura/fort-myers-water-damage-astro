@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
+      "name": "Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Burst Pipe Water Damage in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#service",
+      "name": "Burst Pipe Water Damage Cleanup in Fort Myers, FL",
+      "serviceType": "Burst pipe water damage cleanup and drying",
+      "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do I do first when a pipe bursts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Close the fixture valve or the main shut-off, cut power to wet rooms at the breaker, open a low faucet to drain the pressure and photograph everything. Then call a plumber and start drying the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do pipes burst in Florida if it doesn't freeze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most bursts here come from aging supply lines and hoses, pinholed copper, brittle attic fittings, high water pressure or failing polybutylene, not freezing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can drywall be saved after a burst pipe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, if the water was clean and drying starts within a day or two. Drywall that stayed wet longer, swelled or grew mold is usually cut out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry after a burst pipe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A few days for clean water caught early, with daily moisture readings deciding when it is done. Wet concrete, hardwood and long leaks take longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does homeowners insurance pay for the plumber?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Policies usually address the resulting water damage. Repairing the pipe itself may not be covered, though some policies pay to open walls or floors to reach it. Check your policy for a limited water damage endorsement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I turn off the water heater after shutting off the main?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the water will be off for a while. Turn off its breaker, or set a gas heater to pilot or vacation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My pipe burst while I was at work. Is it too late?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, but act now. Shut off the water, photograph everything and start extraction and drying today. The hours since the break matter more than the amount of water you can see."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a burst pipe in the attic damage my ceiling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A split attic line soaks insulation and ceiling drywall, which can sag or fall. Turn off power to that room and stay out from under a bulging ceiling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I replace polybutylene pipe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most plumbers recommend it, because the pipe and its fittings can fail without warning. Many Florida insurers also ask about polybutylene and may decline or limit coverage for homes that still have it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles burst pipe cleanup at night in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708. The line is answered 24/7 for burst pipes in Fort Myers, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
