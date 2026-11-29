@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#org",
+      "name": "Fort Myers Water Damage Restoration Pros",
+      "url": "https://fortmyerswaterdamagerestoration.us/",
+      "telephone": "+1-239-356-3708",
+      "address": {"@type": "PostalAddress", "streetAddress": "3560 Work Dr", "addressLocality": "Fort Myers", "addressRegion": "FL", "postalCode": "33916", "addressCountry": "US"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#website",
+      "url": "https://fortmyerswaterdamagerestoration.us/",
+      "name": "Fort Myers Water Damage Restoration Pros",
+      "publisher": { "@id": "https://fortmyerswaterdamagerestoration.us/#org" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/",
+      "name": "Water Damage Restoration & Repair in Fort Myers, FL | 24/7",
+      "description": "Water in your home? Call 239-356-3708, answered 24/7. Water removal, drying, flood and sewage cleanup in Fort Myers. Moisture readings, written scope.",
+      "isPartOf": { "@id": "https://fortmyerswaterdamagerestoration.us/#website" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#service",
+      "name": "Water Damage Restoration in Fort Myers, FL",
+      "serviceType": "Water damage restoration",
+      "provider": { "@id": "https://fortmyerswaterdamagerestoration.us/#org" },
+      "areaServed": [
+        { "@type": "City", "name": "Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida" },
+        { "@type": "City", "name": "Cape Coral", "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida" },
+        { "@type": "City", "name": "Lehigh Acres", "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida" },
+        { "@type": "City", "name": "North Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida" },
+        { "@type": "City", "name": "Fort Myers Beach", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida" },
+        { "@type": "City", "name": "Estero", "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida" },
+        { "@type": "City", "name": "Bonita Springs", "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida" }
+      ],
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Who do I call first when water is coming into my house?", "acceptedAnswer": { "@type": "Answer", "text": "Stop the water at the fixture or main shut-off first. Then call 239-356-3708 to remove the water and dry the structure, a plumber to repair the pipe or fixture, and your insurer or agent to report the damage." } },
+        { "@type": "Question", "name": "What is the difference between water damage restoration and water damage repair?", "acceptedAnswer": { "@type": "Answer", "text": "Restoration, also called mitigation, stops the damage from spreading: removing water, drying the structure and taking out what cannot be saved. Repair rebuilds afterward: drywall, paint, baseboards, flooring and cabinets. They are separate jobs, and you choose who does the repair." } },
+        { "@type": "Question", "name": "How long does it take to dry out a house after a leak?", "acceptedAnswer": { "@type": "Answer", "text": "Most clean-water jobs take about 3 to 5 days with dehumidifiers and air movers running around the clock. Concrete slabs, hardwood and sewage jobs take longer. A house is dry when moisture readings are back to normal, not when surfaces feel dry." } },
+        { "@type": "Question", "name": "How can I tell if my walls are still wet inside?", "acceptedAnswer": { "@type": "Answer", "text": "You often can't by touch alone. Drywall can feel dry on the surface while the bottom few inches and the framing behind it are still wet. A moisture meter or a thermal camera is the reliable way to check." } },
+        { "@type": "Question", "name": "Should I turn off my AC after a leak?", "acceptedAnswer": { "@type": "Answer", "text": "If the AC itself is leaking, yes, turn it off at the thermostat until the drain line is cleared. If the leak came from somewhere else and the water is clean, running the AC helps pull moisture out of the air. After sewage or floodwater, keep it off so contaminated air is not spread through the ducts." } },
+        { "@type": "Question", "name": "Is flood damage the same as water damage for insurance?", "acceptedAnswer": { "@type": "Answer", "text": "No. Most homeowners policies cover sudden, accidental water damage such as a burst supply line or an AC overflow. Rising water and storm surge are generally covered only by a separate flood policy, either NFIP or private. Read your policy and ask your agent." } },
+        { "@type": "Question", "name": "Do I have to use the company my insurer recommends?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not. You can generally choose your own restoration company unless your policy includes a managed repair program you agreed to. Check your policy before you sign anything." } },
+        { "@type": "Question", "name": "Is there 24-hour water damage help near me in Fort Myers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. 239-356-3708 is answered 24/7, including nights, weekends and holidays, for Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs. Arrival depends on where you are, the time of day and how many calls are coming in, which climbs after a big storm. You are told the timing before anyone heads out." } }
+      ]
+    }
+  ]
+}

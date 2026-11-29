@@ -1,0 +1,204 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/",
+      "name": "Sewage Backup Cleanup in Fort Myers, FL | 24/7 Emergency",
+      "description": "Sewage backing up in your Fort Myers home? Call 239-356-3708, answered 24/7. Containment, black water removal, disinfection and drying.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sewage Backup Cleanup",
+          "item": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#service",
+      "name": "Sewage Backup Cleanup in Fort Myers, FL",
+      "serviceType": "Sewage backup cleanup and black water removal",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is sewage backup cleanup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the removal of black water from a home: containment, extraction, removal of contaminated porous materials, cleaning and disinfection of hard surfaces, and drying of the structure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I clean up sewage myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small clean-bowl overflow on tile can be cleaned with gloves and disinfectant. Real sewage on carpet, drywall or more than one room should be handled by a professional crew, because contaminated porous materials must be removed, not wiped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a toilet overflow without waste still sewage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not quite. A clean-bowl overflow is usually Category 2. It still needs pad and some drywall removed and an antimicrobial applied, but it is not handled like a sewage backup unless it sat for a day or more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just use bleach on it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bleach can help on hard, already-cleaned surfaces, but it can't make soaked carpet, pad, drywall or insulation safe. Those have to come out. Never mix bleach with ammonia or other cleaners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does sewage come up in my shower when I flush?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main drain line is usually blocked. Water from the toilet can't get past the blockage, so it rises at the lowest drain, often the shower or tub. Stop using water and call a plumber."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does sewage cleanup take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Removal and disinfection often take one to two days for a bathroom or one room. Drying the slab and framing takes several more days before rebuilding starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to stay home after a sewage backup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always, but keep the affected area sealed off and stay out of it. If the only bathroom is affected, or someone in the home is vulnerable, staying elsewhere is safer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I run the AC after a sewage backup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep it off until the affected area is closed off, so contaminated air isn't pulled through the system. If it ran during the backup, have the air handler and nearby ducts checked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the smell go away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, once contaminated materials are removed and surfaces are disinfected and dried. A smell that lingers usually means something contaminated is still in place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When can I use the toilet again?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after a plumber has cleared the line and confirmed it drains properly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays for a sewage backup in a condo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on where the blockage was and your condo documents. A shared line is often the association's responsibility; a line serving only your unit is often yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover sewage backup in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often not, unless the policy has a water backup endorsement. A sudden pipe break inside the home is often covered for the resulting damage, and flood or storm surge needs a separate flood policy. Check your declarations page, since policies differ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My home is on septic. Is the cleanup different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The cleanup inside the house is the same: Category 3 rules apply. The difference is the cause. A septic company has to pump and inspect the tank and drain field before you use water again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who does emergency sewage cleanup in Fort Myers at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708. The line is answered 24/7 for sewage backups in Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}

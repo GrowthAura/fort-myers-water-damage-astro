@@ -1,0 +1,79 @@
+# FINDINGS — /drying/ (page 3) — 2026-11-30 ~01:40 PKT
+
+## Verdict: READY (static + visual gates ALL PASS)
+- Verifier `qa/verify-drying.py` exit 0, ALL PASS (first run, no fixes needed).
+- Verifiers for homepage + water-removal re-run exit 0 after the CSS changes below.
+- Playwright: overflow 0 at 320/360/390/1440; tap targets >=44px; mobile menu opens.
+- Screenshots viewed with own eyes: desktop top + full page, 390 top, 320 top.
+
+## Page facts
+- URL /drying/ — title "Water Mitigation & Structural Drying in Fort Myers | 24/7" (57),
+  meta 139 chars, H1 "Water Mitigation and Structural Drying in Fort Myers, FL",
+  canonical /drying/, breadcrumb Home > Water Mitigation and Structural Drying.
+- H2 13 (11 content + FAQ + closing), H3 18 (10 FAQ + 8 chrome), tables 3
+  (equipment 6 rows, dry-standard 5 rows, classes 4 rows), numbered lists 2
+  (6-step process + 6-item rebuild checklist, both rendered as numbered cards).
+- FAQ 10 visible == 10 schema, visible text == schema text 10/10, no links in answers,
+  no `<details>` anywhere (always open).
+- Schema @graph VERBATIM (WebPage, BreadcrumbList with item on both, Service,
+  FAQPage 10) — references homepage #org/#website; NO address node here.
+- Links: all 11 paste-annotated slugs linked in `<main>`
+  (/water-removal/, /slab-leak/, /vacant-home/, /sewage-cleanup/, /floors/, /cabinets/,
+  /ceiling-leak/, /ac-leak/, /condo-leak/, /mobile-home/, /insurance/); 0 self-links.
+- Word-diff vs paste: SET inserted 0, SET removed 0, MULTISET removed 0;
+  multiset inserted = repeats of paste words only (eyebrow, breadcrumb current page,
+  trust-strip sub-lines, hero badge, buttons). 0 em/en dashes in dist.
+- Contrast: same pairs as homepage, all >=4.5:1 (worst H2 8.36:1, H3 6.85:1).
+
+## FLAG (verbatim, owner's call — do NOT fix silently)
+- **This page's schema areaServed lists only 6 cities — Fort Myers Beach is NOT in it.**
+  Homepage + water-removal have 7. Kept exactly as pasted; verifier asserts 6 + no FMB.
+
+## Paste-structure markers (NOT rendered, by rule)
+- "4. Page copy, part 2" / "5. FAQ and final CTA" / "6. JSON-LD and link map",
+  "## FAQ" / "## Final CTA" headings, "Buttons:" line, and the builder note
+  "The FAQ text below is the exact text used in the FAQPage schema in section 6."
+  are paste structure, not visible copy. Em dashes found in the paste file live ONLY
+  in its header comments / schema heading, never in page content.
+
+## Image slots (conditional render, files do not exist yet — honestly empty)
+- `public/images/drying-hero.jpg` (hero, slot 495x371 desktop / 342x257 @390 / 272x204 @320)
+- `public/images/drying-equipment.jpg` (equipment section, slot 1132 wide desktop)
+- `public/images/drying-moisture.jpg` ("What dry means" section, slot 1132 wide desktop)
+- GEO-TAG: NONE on this page (sitewide rule: exactly 5 overall, all on homepage).
+  Alt texts are provisional slot-intent descriptions — rewrite from pixels at integration.
+
+## CSS fixes made during this round (shared stylesheet, all 3 pages re-verified)
+1. **Header brand/nav overlap (real defect, caught by eye at 1440):** after the nowrap
+   fix the brand text painted over "Services" — cause was `.brand { min-width: 0 }`
+   letting the brand shrink below its nowrap content. Fixed: brand back to
+   `flex-shrink: 0`, brand-name 17px, nav links 16px / padding 8px, header gap 20px,
+   call pill 16px, and the desktop-nav breakpoint raised 1024px -> 1199px so the
+   header never crowds between 1024-1199px. Header now 81px at 1440 and 1100.
+2. **320px overflow on ALL pages (real defect, caught by probe on drying):**
+   scrollW 353 at 320 — the menu-toggle's right edge; the unshrinkable brand +
+   48px toggle + padding exceeded 320px. Fixed with a <=400px rule: brand may shrink,
+   name wraps to two lines, tagline hides. Now scrollW == viewport at 320/360/390
+   on all 3 pages. (The 320 numbers for home/water-removal in the earlier probe
+   predated the flex-shrink:0 change and were stale.)
+3. tel: links never break mid-number (`a[href^="tel:"] { white-space: nowrap }`);
+   map-wrap dark background so a failed map load shows dark, not white.
+
+## Standing rules recorded here (sitewide)
+- GEO-TAG: EXACTLY 5 geo-tagged images OVERALL for the whole site, all 5 on the
+  homepage (hero + 4 most prominent). ZERO geo-tags on inner pages. No exceptions
+  unless the owner says otherwise. (Owner confirmed 2026-11-30 ~01:29 PKT.)
+- FAQs ALWAYS OPEN, never collapsed/accordion (owner's standing rule).
+- Paste link annotations are the ONLY authority for links; a page never links to
+  itself from its own body; paste-structure markers are never rendered as copy.
+
+## Files
+- `src/pages/drying.astro`, `src/data/drying-schema.json`, `qa/verify-drying.py`
+- Screenshots: `qa/shots/drying-1440-top.png`, `drying-1440-full.png`,
+  `drying-390-top.png`, `drying-390-full.png`, `drying-320-top.png`, `drying-390-menu.png`
+
+## Open
+- Images: homepage 5 + water-removal 3 + drying 3 frames still pending from the
+  image subagent (spawned 2026-11-30 ~01:19 PKT). Integration = view pixels, resize
+  to measured slots, geo-tag EXACTLY the 5 homepage files, real alt text, re-verify.
+- The drying paste's 6-city areaServed flag above awaits the owner's call.

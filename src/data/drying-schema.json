@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/drying/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/drying/",
+      "name": "Water Mitigation & Structural Drying in Fort Myers | 24/7",
+      "description": "Water mitigation and structural drying in Fort Myers: dehumidifiers, air movers, daily moisture readings. Call 239-356-3708, answered 24/7.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/drying/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/drying/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Mitigation and Structural Drying",
+          "item": "https://fortmyerswaterdamagerestoration.us/drying/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/drying/#service",
+      "name": "Water Mitigation and Structural Drying in Fort Myers, FL",
+      "serviceType": "Structural drying",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/drying/#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/drying/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is structural drying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Structural drying is removing moisture from the building materials themselves, such as drywall, framing, slab, subfloor and cabinets, after the standing water is gone. It uses dehumidifiers and air movers and is tracked with daily moisture readings until the materials reach the drying goal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does structural drying take in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the readings, not the calendar. A small clean-water leak caught early can be dry in a few days. Larger losses, older leaks, thick materials and slabs take longer, and Fort Myers humidity adds to that. The daily log shows how far along the job is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you know when the house is dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wet materials are compared with the dry standard, which is taken from unaffected areas of the same house, and the drying goal has to be met on consecutive daily readings. Indoor humidity should also be back in the normal range. A slab is tested again before new flooring goes down."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is structural drying the same as water removal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Water removal pulls standing water out of the home. Structural drying removes the moisture that soaked into walls, floors and cabinets afterward. Both are part of water mitigation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just use box fans and a dehumidifier from the store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They can help with a small surface spill, but they can't push air inside walls, under tile or behind cabinets, and they give no readings. Without readings there is no way to tell if a wall or slab is dry, and moving damp air in Florida humidity can carry moisture into dry rooms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I open the windows to help the house dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Outdoor air in Fort Myers often holds more moisture than the dehumidifiers are removing, so windows and exterior doors stay closed while equipment runs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my house so warm and loud during drying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dehumidifiers give off heat and air movers run nonstop, so rooms get warmer and noisier than usual. Keep the AC on at a normal setting, leave the equipment where it is, and call if a breaker trips."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to tear out drywall to dry a wall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Clean-water drywall that is firm and not stained can often be dried in place through small holes behind the baseboards. Drywall that is sagging, crumbling or has been wet for a long time comes out, and so does anything touched by sewage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an antimicrobial treatment replace drying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An antimicrobial treatment does not take water out of materials. Mold needs moisture, so the fix is getting materials to the drying goal, with a treatment added only where the situation calls for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What drying records should I keep for my insurance claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the daily moisture readings with dates, the humidity logs, photos of wet areas and removed materials, and the equipment record showing what ran and for how long."
+          }
+        }
+      ]
+    }
+  ]
+}

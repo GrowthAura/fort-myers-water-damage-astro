@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-removal/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/water-removal/",
+      "name": "Emergency Water Removal & Extraction in Fort Myers | 24/7",
+      "description": "Standing water in your Fort Myers home? Call 239-356-3708, answered 24/7. Water extraction, moisture readings, drying setup and photos for your claim.",
+      "isPartOf": { "@id": "https://fortmyerswaterdamagerestoration.us/#website" },
+      "breadcrumb": { "@id": "https://fortmyerswaterdamagerestoration.us/water-removal/#breadcrumb" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-removal/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fortmyerswaterdamagerestoration.us/" },
+        { "@type": "ListItem", "position": 2, "name": "Emergency Water Removal in Fort Myers, FL", "item": "https://fortmyerswaterdamagerestoration.us/water-removal/" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-removal/#service",
+      "name": "Emergency Water Removal in Fort Myers, FL",
+      "serviceType": "Emergency water removal and water extraction",
+      "provider": { "@id": "https://fortmyerswaterdamagerestoration.us/#org" },
+      "areaServed": [
+        { "@type": "City", "name": "Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida" },
+        { "@type": "City", "name": "Cape Coral", "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida" },
+        { "@type": "City", "name": "Lehigh Acres", "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida" },
+        { "@type": "City", "name": "North Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida" },
+        { "@type": "City", "name": "Fort Myers Beach", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida" },
+        { "@type": "City", "name": "Estero", "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida" },
+        { "@type": "City", "name": "Bonita Springs", "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-removal/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is emergency water removal?", "acceptedAnswer": { "@type": "Answer", "text": "It is the first stage of water damage restoration: standing water is extracted, soaked materials that can't be saved are removed, moisture is mapped and drying equipment is set so the structure can dry." } },
+        { "@type": "Question", "name": "How long does water extraction take?", "acceptedAnswer": { "@type": "Answer", "text": "Extraction for one or two rooms usually takes a few hours. Drying the structure afterward usually takes about 3 to 5 days for clean water, longer for slabs, hardwood and contaminated water." } },
+        { "@type": "Question", "name": "Is water removal the same as water mitigation?", "acceptedAnswer": { "@type": "Answer", "text": "Water removal is the first part of mitigation. Mitigation is the whole job of stopping further damage: extracting water, removing what can't be saved and drying the structure." } },
+        { "@type": "Question", "name": "Can water removal start before the plumber fixes the leak?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as long as the water is shut off. Close the valve at the fixture or the main, and extraction can start while you wait for the plumber to repair the pipe." } },
+        { "@type": "Question", "name": "Does water removal get the water inside the walls?", "acceptedAnswer": { "@type": "Answer", "text": "Not by itself. Extraction pulls liquid water off floors and out of carpet. Water already inside drywall, behind baseboards and in the slab comes out during structural drying, sometimes with small openings at the bottom of the wall so air can reach it." } },
+        { "@type": "Question", "name": "Can I remove the water myself with a shop vac?", "acceptedAnswer": { "@type": "Answer", "text": "Sometimes. A wet vac and towels can handle a small clean-water spill on tile that you caught right away. It usually isn't enough when the water sat for hours, reached more than one room, ran under flooring or cabinets, or came from a toilet, a drain or floodwater." } },
+        { "@type": "Question", "name": "Can you remove water from a garage or lanai?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Garage slabs often sit lower than the house, so water from a water heater, washer or storm runoff tends to pool there first. Standing water is extracted, stored boxes are lifted, and the drywall on the wall shared with the house is read with a moisture meter. On a screened lanai, water is pushed off the slab away from the house so it doesn't run back under the sliding doors." } },
+        { "@type": "Question", "name": "Will my carpet be saved?", "acceptedAnswer": { "@type": "Answer", "text": "Carpet soaked by clean water and extracted quickly can often be dried in place, but the pad is usually replaced. Carpet touched by sewage or floodwater has to be removed." } },
+        { "@type": "Question", "name": "Do I need to leave the house during water extraction?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not for a clean-water leak. Extraction is loud for a few hours and the drying equipment runs day and night after that, but most families stay. Leave the affected rooms if the water is sewage or floodwater, or if a ceiling is sagging." } },
+        { "@type": "Question", "name": "Is storm surge water harder to clean up than pipe water?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Surge is Category 3 and usually salt or brackish, so porous materials it touched are removed, surfaces are washed to take off salt and silt, and electrical parts are checked before the power returns." } },
+        { "@type": "Question", "name": "Is there emergency water extraction near me in Cape Coral or Lehigh Acres?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Emergency water removal covers Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs. Call 239-356-3708, answered 24/7." } }
+      ]
+    }
+  ]
+}
