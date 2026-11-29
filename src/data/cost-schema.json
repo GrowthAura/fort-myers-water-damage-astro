@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cost/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/cost/",
+      "name": "Water Damage Restoration Estimate in Fort Myers, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cost/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cost/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damage Restoration Estimate in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/cost/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cost/#service",
+      "name": "Water Damage Restoration Estimate in Fort Myers, FL",
+      "serviceType": "Water damage restoration estimate and scope",
+      "url": "https://fortmyerswaterdamagerestoration.us/cost/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cost/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cost/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is a water damage restoration estimate calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is built from the type of water, how much of the building is wet, which materials can be dried and which must come out, how many pieces of drying equipment are needed and for how long, and what has to be rebuilt afterward. Moisture readings and room measurements are what support each line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do two estimates for the same house look so different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually the scope differs, not the rate. One company may plan to dry in place where another removes materials, or set a different amount of equipment. Compare the line items and the reasons behind them, not the totals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the estimate final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Water often turns out to have traveled into walls, under flooring or above ceilings, and that can change the plan. A good estimate states its assumptions, and any change in scope should be explained and agreed to in writing before the extra work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between mitigation and reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mitigation is the emergency work that stops further damage: extraction, drying, monitoring and removal of materials that cannot be dried. Reconstruction is the rebuilding afterward, such as drywall, flooring, cabinets and paint. They are usually estimated separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are moisture readings taken every day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They show whether the drying is working, justify the equipment that is running, and prove when the materials reached a dry standard. Without them, neither you nor your insurer can tell what was needed or when the job was finished."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I get more than one estimate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you can do it without delaying the drying, yes, and compare scope rather than totals. If water is still spreading or materials are already wet, do not let comparison shopping hold up extraction; a first visit and a plan can usually be had the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a restoration company bill my insurance company directly in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For property policies issued or renewed on or after January 1, 2023, Florida bars assigning post-loss benefits to a contractor, so the company cannot take over your claim. A direction to pay does not transfer your rights, and you remain responsible if the insurer denies or underpays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I call my insurance company myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Florida Chief Financial Officer advises policyholders to make the first contact with their insurer themselves, as soon as possible, and not to let a contractor do it for them. Photos, readings and a written timeline from the start will support the claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should be in writing before work starts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The scope of work, the equipment to be used, who is authorizing the work, how changes will be handled, what is not included, and how payment will work. Read anything you sign, and ask your insurer what it requires before you agree to a repair contract."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover water damage restoration in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, when the water was sudden and accidental, such as a burst pipe or a failed appliance, subject to your policy, deductible and exclusions. Standard homeowners policies generally do not cover flood water, which needs a separate flood policy. Call 239-356-3708, answered 24/7, in Fort Myers, North Fort Myers, Lehigh Acres, Estero or Bonita Springs and we will explain what the drying involves."
+          }
+        }
+      ]
+    }
+  ]
+}

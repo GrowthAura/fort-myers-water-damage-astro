@@ -1,0 +1,290 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/cost-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+const title = 'Water Damage Restoration Estimate in Fort Myers, FL | 24/7';
+const description = 'Water damage restoration estimate in Fort Myers: what goes into it, what to ask a restoration company, and how insurance fits. Call 239-356-3708, 24/7.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/cost/';
+
+// Image slots render only when the real frame file exists; otherwise honestly empty.
+// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
+// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
+// NOTE: this paste carries NO trust line at all, so this page has NO trust strip
+// section - nothing invented (same as commercial/cabinets/floors). It also has
+// NO "At a glance" table - nothing invented.
+// NOTE (ONE intro paragraph, not two): the single intro paragraph goes in the
+// HERO as the lede, with the hero-cta Call button directly after it - the same
+// as pages 1-6. That satisfies the owner's Call-button-after-intro rule (the
+// button directly follows the intro); there is NO separate intro section and
+// NO second intro-cta button on this page.
+// NOTE ("Call-to-Action" heading - NOT rendered): the paste's closing heading
+// is a structure label, not content, per the owner's standing rule (2026-11-30
+// ~03:13 PKT: paste-structure labels are NEVER rendered). The closing CTA is
+// JUST the paragraph with the phone inside, in the closing band with a Call
+// button - NO heading above it, and NO separate "Call 239-356-3708 · Answered
+// 24/7..." closing line. The word-diff excludes the label (documented in the
+// verifier, same kind as the "Intro" label exclusion on page 19).
+// NOTE (comparison table): the "Same Leak, Two Outcomes" table has an EMPTY
+// first header cell - rendered blank as pasted, no label invented for it.
+// FLAG: ZERO internal body links - this paste carries NO [link → ...] annotations;
+// all "see X" / "the ... page" mentions stay PLAIN TEXT per the standing rule.
+// BREADCRUMB WORD-DIFF NOTE: this paste body contains NO standalone word "home"
+// (only "house", "homeowners") - verified programmatically on the content
+// tokens (count 0) - so the breadcrumb "Home" nav label is excluded from the
+// word-diff input ONLY (documented exclusion, same as page 14
+// /water-heater-leak/); the breadcrumb is still verified visible with its
+// current item as paste words.
+const hasHero = existsSync('public/images/cost-hero.jpg');
+const hasSizes = existsSync('public/images/cost-sizes.jpg');
+const hasQuestions = existsSync('public/images/cost-questions.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
+  <section class="hero hero--inner-page">
+    <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
+      <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="190" stroke="#45E08A" stroke-opacity="0.16" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="260" stroke="#45E08A" stroke-opacity="0.09" stroke-width="1.5"/>
+    </svg>
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration Estimate in Fort Myers, FL</span></p>
+        <p class="eyebrow">Water damage restoration estimate in Fort Myers</p>
+        <h1>Water Damage Restoration Estimate <span class="accent">in Fort Myers, FL</span>: What Goes Into It and What to Ask</h1>
+        <p class="lede">Every water damage job is estimated from your building, not from a menu. Here is what the estimate is made of and what to ask before you say yes. For an exact scope on your property, call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Call 239-356-3708
+          </a>
+          <p class="hero-note">Answered 24/7.</p>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero ? (
+          <img src="/images/cost-hero.jpg" alt="Water damage restoration estimate in Fort Myers - moisture readings being taken in a wet room before the estimate is written" width="880" height="660" fetchpriority="high" />
+        ) : (
+          <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
+        )}
+        <div class="hero-badge">
+          <span class="badge-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0A1D15" stroke-width="2"/><path d="M12 6v6l4 2" stroke="#0A1D15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Answered 24/7</strong><span>Call 239-356-3708</span></span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
+  </div>
+
+  <!-- ============ WHAT GOES INTO A WATER DAMAGE RESTORATION ESTIMATE IN FORT MYERS? ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>What Goes Into a Water Damage Restoration Estimate in Fort Myers?</h2>
+      </div>
+      <p>Four things: what kind of water it was, how much of the building is wet, how long the drying equipment has to run, and what has to be rebuilt afterward.</p>
+      <ul>
+        <li><strong>Type of water.</strong> Clean supply-line water is the simplest. Storm water and sewage mean contaminated materials come out instead of drying.</li>
+        <li><strong>How far it spread.</strong> One room, or walls, ceilings and the slab under several rooms.</li>
+        <li><strong>Equipment and time.</strong> Air movers and dehumidifiers run until readings say the materials are dry, so the more material that is wet, the more equipment and monitoring the job needs.</li>
+        <li><strong>Rebuild.</strong> Drywall, flooring, cabinets and paint are estimated separately from the emergency work.</li>
+      </ul>
+      <p>Locally, slab floors and humid air push the second and third items up. Water settles under cabinets and baseboards and has nowhere to drain, and wet materials do not dry on their own in damp air.</p>
+    </div>
+  </section>
+
+  <!-- ============ THREE TYPICAL SIZES OF JOB ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Three Typical Sizes of Job</h2>
+      </div>
+      {hasSizes && (
+        <figure class="figure">
+          <img src="/images/cost-sizes.jpg" alt="Three typical sizes of water damage job in Fort Myers - a contained one-room job, a spread multi-room job, and a major storm-water job" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Size</th><th scope="col">Typical situation</th><th scope="col">What the estimate usually includes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Contained</td><td>One room, clean water, caught within hours</td><td>Extraction, moisture check, a small equipment set, drying in place, few or no materials removed</td></tr>
+            <tr><td>Spread</td><td>Several rooms, or water in walls and under flooring</td><td>Baseboards and some wet drywall removed, more equipment, daily readings, a flooring decision</td></tr>
+            <tr><td>Major</td><td>Storm water or sewage, a whole floor, or water that sat overnight</td><td>Contaminated materials removed, containment, extended drying, and a separate rebuild scope</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The exact amount depends on the readings in your building, which is why a phone number cannot give you a reliable figure and a visit can. Call and we will tell you which row you are in.</p>
+    </div>
+  </section>
+
+  <!-- ============ SAME LEAK, TWO OUTCOMES ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Same Leak, Two Outcomes</h2>
+      </div>
+      <p>Take a dishwasher line that lets go in a kitchen. The estimate depends almost entirely on when anyone found it. See appliance leaks for how these start.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Found within the hour</th><th scope="col">Found the next morning</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>What got wet</td><td>Tile floor and the baseboards nearest the dishwasher</td><td>Under the cabinets, into the toe-kick, the slab and the wall behind</td></tr>
+            <tr><td>What happens</td><td>Extraction, a moisture check, drying in place</td><td>Extraction, cabinet and wall access, possible removal of boxes or drywall, longer drying</td></tr>
+            <tr><td>What the estimate lists</td><td>A short list: response, extraction, readings, equipment</td><td>Response, extraction, readings, access holes or removals, more equipment, a rebuild scope</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Nothing about the rate changed between the two columns. The amount of wet building did.</p>
+    </div>
+  </section>
+
+  <!-- ============ LINE ITEMS YOU SHOULD SEE, AND WHY ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Line Items You Should See, and Why</h2>
+      </div>
+      <p>A line with a reason attached is an estimate. A line with no reason is a question to ask.</p>
+      <ul>
+        <li><strong>Emergency response and extraction.</strong> The first visit and the removal of standing water, as described in water removal.</li>
+        <li><strong>Moisture inspection and mapping.</strong> Meters and a thermal camera find the wet materials, and daily readings track them.</li>
+        <li><strong>Drying equipment.</strong> Air movers and dehumidifiers, with the quantity based on the size of the wet area and the materials in it, and the time they run supported by the daily log. This is the method behind structural drying.</li>
+        <li><strong>Removal of materials.</strong> Each item that comes out should have a reason, such as contamination, swelling or readings that will not come down.</li>
+        <li><strong>Containment.</strong> Barriers where removal, odor or mold risk calls for them.</li>
+        <li><strong>Cleaning and antimicrobial treatment.</strong> Applied after drying is confirmed.</li>
+        <li><strong>Rebuild.</strong> A separate estimate for the repair, kept apart from the emergency work.</li>
+      </ul>
+      <p>Insurers tend to question lines they cannot verify, which is why readings, photos and a drying log belong with every estimate.</p>
+    </div>
+  </section>
+
+  <!-- ============ QUESTIONS TO ASK ANY RESTORATION COMPANY BEFORE YOU SAY YES ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Questions to Ask Any Restoration Company Before You Say Yes</h2>
+      </div>
+      {hasQuestions && (
+        <figure class="figure">
+          <img src="/images/cost-questions.jpg" alt="Questions to ask a Fort Myers restoration company before saying yes - drying goal, daily readings, equipment and scope in writing" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <ol class="steps">
+        <li><strong>What is the drying goal, and how will you prove it was reached?</strong></li>
+        <li><strong>Will you take readings every day and share them with me?</strong></li>
+        <li><strong>Why is each material coming out, and what do the readings say about it?</strong></li>
+        <li><strong>How much equipment are you setting, and why that amount?</strong></li>
+        <li><strong>Are the emergency work and the rebuild estimated separately?</strong></li>
+        <li><strong>What am I signing, and does it do anything beyond authorizing the work?</strong></li>
+        <li><strong>Who will speak to my insurance company? (It should be you, first.)</strong></li>
+        <li><strong>How will you tell me if the scope changes, and will it be in writing before extra work starts?</strong></li>
+      </ol>
+      <p>Watch for pressure to sign on the spot, a document that signs over your insurance benefits, no moisture readings, or a vague &ldquo;we&rsquo;ll see when we get in there.&rdquo;</p>
+    </div>
+  </section>
+
+  <!-- ============ WHY AN ESTIMATE CAN CHANGE MID-JOB ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Why an Estimate Can Change Mid-Job</h2>
+      </div>
+      <p>Water is rarely only where it shows. Once walls are metered and flooring is lifted, the readings sometimes find wet insulation, a wet wall base or water under a floor that looked fine. Materials can also fail to dry when they were expected to. A sound estimate states what it assumes, and any change should be explained and agreed in writing before the extra work starts, not after.</p>
+    </div>
+  </section>
+
+  <!-- ============ FLORIDA INSURANCE: WHAT CHANGED FOR RESTORATION COMPANIES ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Florida Insurance: What Changed for Restoration Companies</h2>
+      </div>
+      <p>For property policies issued or renewed on or after January 1, 2023, Florida bars policyholders from assigning post-loss benefits to a contractor. In plain terms, a restoration company can no longer take over your claim and collect from your insurer. A &ldquo;direction to pay&rdquo; is sometimes offered as a substitute, but it does not transfer your policy rights and does not relieve you if the insurer denies or underpays.</p>
+      <p><strong>What that means in practice:</strong></p>
+      <ul>
+        <li>You are the one who contracts for the work, so read what you sign.</li>
+        <li>You make the first call to your insurer, as soon as you can. Florida&rsquo;s Chief Financial Officer advises against letting a contractor do it for you.</li>
+        <li>Photos, daily readings and a written timeline are what carry the claim, and we keep the drying side of that record as the job goes.</li>
+        <li>Check your policy for its deductible, and for any separate deductible that applies to storm losses.</li>
+        <li>Standard homeowners policies generally do not cover flood water. See flood cleanup for how storm water is handled, and insurance and water damage claims for the rest of the claim process.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FAQ - ALWAYS OPEN, never collapsed ============ -->
+  <section class="section section--paper" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How is a water damage restoration estimate calculated?</h3>
+          <p>It is built from the type of water, how much of the building is wet, which materials can be dried and which must come out, how many pieces of drying equipment are needed and for how long, and what has to be rebuilt afterward. Moisture readings and room measurements are what support each line.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why do two estimates for the same house look so different?</h3>
+          <p>Usually the scope differs, not the rate. One company may plan to dry in place where another removes materials, or set a different amount of equipment. Compare the line items and the reasons behind them, not the totals.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is the estimate final?</h3>
+          <p>Not always. Water often turns out to have traveled into walls, under flooring or above ceilings, and that can change the plan. A good estimate states its assumptions, and any change in scope should be explained and agreed to in writing before the extra work starts.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is the difference between mitigation and reconstruction?</h3>
+          <p>Mitigation is the emergency work that stops further damage: extraction, drying, monitoring and removal of materials that cannot be dried. Reconstruction is the rebuilding afterward, such as drywall, flooring, cabinets and paint. They are usually estimated separately.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why are moisture readings taken every day?</h3>
+          <p>They show whether the drying is working, justify the equipment that is running, and prove when the materials reached a dry standard. Without them, neither you nor your insurer can tell what was needed or when the job was finished.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I get more than one estimate?</h3>
+          <p>If you can do it without delaying the drying, yes, and compare scope rather than totals. If water is still spreading or materials are already wet, do not let comparison shopping hold up extraction; a first visit and a plan can usually be had the same day.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can a restoration company bill my insurance company directly in Florida?</h3>
+          <p>For property policies issued or renewed on or after January 1, 2023, Florida bars assigning post-loss benefits to a contractor, so the company cannot take over your claim. A direction to pay does not transfer your rights, and you remain responsible if the insurer denies or underpays.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I call my insurance company myself?</h3>
+          <p>Yes. The Florida Chief Financial Officer advises policyholders to make the first contact with their insurer themselves, as soon as possible, and not to let a contractor do it for them. Photos, readings and a written timeline from the start will support the claim.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What should be in writing before work starts?</h3>
+          <p>The scope of work, the equipment to be used, who is authorizing the work, how changes will be handled, what is not included, and how payment will work. Read anything you sign, and ask your insurer what it requires before you agree to a repair contract.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does insurance cover water damage restoration in Fort Myers?</h3>
+          <p>Often, when the water was sudden and accidental, such as a burst pipe or a failed appliance, subject to your policy, deductible and exclusions. Standard homeowners policies generally do not cover flood water, which needs a separate flood policy. Call 239-356-3708, answered 24/7, in Fort Myers, North Fort Myers, Lehigh Acres, Estero or Bonita Springs and we will explain what the drying involves.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CTA (no heading - "Call-to-Action" is a paste-structure label, never rendered) ============ -->
+  <section class="section section--dark closing">
+    <div class="container">
+      <p>Want the scope for your building, not an average? Call 239-356-3708, answered 24/7. We&rsquo;ll read the building, tell you which size of job it is, and put the reasons next to every line.</p>
+      <a class="btn-call" href="tel:+12393563708">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Call 239-356-3708
+      </a>
+    </div>
+  </section>
+</Layout>
