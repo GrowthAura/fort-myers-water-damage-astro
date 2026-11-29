@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/contact/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/contact/",
+      "name": "Contact Fort Myers Water Damage Restoration Pros | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/contact/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/contact/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact Fort Myers Water Damage Restoration Pros",
+          "item": "https://fortmyerswaterdamagerestoration.us/contact/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/contact/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/contact/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you tell me the total over the phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not an exact total. It depends on how far water spread inside walls and under flooring, which has to be measured on site. You get the scope in writing before any work beyond emergency water removal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you cover my city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs are covered. If you are nearby and not sure, call and ask."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I call my insurer first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stop the water and make it safe first, then report the loss to your insurer as soon as you can."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I call for a home I am not at right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Owners, landlords, property managers and family members call for homes all the time. Have someone ready to open the door, and the gate or building access details on hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I rent my home. Should I call you or my landlord?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell your landlord or property manager right away, because Florida law generally makes the landlord responsible for keeping the plumbing in working order and repairs are usually theirs to arrange. Your renters policy covers your belongings."
+          }
+        }
+      ]
+    }
+  ]
+}
