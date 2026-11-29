@@ -15,7 +15,7 @@ eyes, all 15 clean. Mobile 390/320 tops + 390 menu viewed, all clean.
 |---|---|
 | Word-diff vs paste | SET inserted 0, SET removed 0, MULTISET removed 0; inserted are repeats of paste words only (eyebrow, breadcrumb current, hero badge/note, call buttons) |
 | H1 | 1 — "Appliance Leak Water Damage in Fort Myers, FL" (581×202 at 1440, 3 lines) |
-| H2 | 10 (8 content + FAQ + closing "Call-to-Action") |
+| H2 | 9 (8 content + FAQ, no closing heading) |
 | H3 | 18 (10 FAQ + 8 chrome) |
 | Title | 60 chars — "Appliance Leak Water Damage in Fort Myers, FL \| 24/7 Dry-Out" |
 | Meta | 146 chars |
@@ -57,8 +57,9 @@ eyes, all 15 clean. Mobile 390/320 tops + 390 menu viewed, all clean.
 - Intro is TWO lede paragraphs: paragraph 1 is the hero lede, paragraph 2
   ("Appliance leak cleanup in Fort Myers means finding the real path...") is the
   intro section, with the phone tel-linked.
-- Closing CTA heading is literally "Call-to-Action" — rendered as pasted, NOT
-  renamed to a question. The CTA is ONE paragraph with the phone inside
+- NO "Call-to-Action" heading — the heading line in the paste is a structure label, not
+  visible copy; removed per the owner's 2026-11-30 order. The CTA is ONE paragraph with
+  the phone inside
   ("Appliance leaked and the floor, cabinet or wall is still wet? Call
   239-356-3708, answered 24/7. We'll find where the water went, dry it to
   readings, and tell you what can stay.") plus the Call button. There is NO

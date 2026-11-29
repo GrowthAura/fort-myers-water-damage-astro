@@ -40,6 +40,7 @@ content = paste.split('## H1:', 1)[1].split('## JSON-LD schema', 1)[0]
 content = content.split('## Keyword Plan', 1)[0]
 content = content.replace('## H1:', '')
 content = re.sub(r'(?m)^## H2: ', ' ', content)
+content = re.sub(r'(?m)^\s*Call-to-Action\s*$', ' ', content)  # paste-structure label, NOT visible copy (owner order 2026-11-30): the "Call-to-Action" heading is never rendered
 content = re.sub(r'(?m)^## (FAQ|Final CTA)$', ' ', content)  # paste-structure markers, not copy
 content = content.replace('|', ' ').replace('\u2022', ' ')
 content = re.sub(r'(?m)^\s*\d+\.\s*', ' ', content)
@@ -94,7 +95,7 @@ check('Keyword Plan NOT rendered (metadata only)', 'Keyword Plan' not in raw and
 
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
-check('H2 == 10 (8 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 10, f"found {len(re.findall(r'<h2[ >]', raw))}")
+check('H2 == 9 (8 content + FAQ, no closing heading)', len(re.findall(r'<h2[ >]', raw)) == 9, f"found {len(re.findall(r'<h2[ >]', raw))}")
 check('H3 == 18 (10 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 18, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 60 chars', '<title>Appliance Leak Water Damage in Fort Myers, FL | 24/7 Dry-Out</title>' in raw
       and len('Appliance Leak Water Damage in Fort Myers, FL | 24/7 Dry-Out') == 60)
@@ -112,7 +113,7 @@ check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in
 check('breadcrumb current NOT a link', 'href="/appliance-leak/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
 check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
-check('closing CTA H2 is literally "Call-to-Action" as pasted (NOT renamed)', '<h2>Call-to-Action</h2>' in raw)
+check('NO "Call-to-Action" heading (structure label removed per owner order 2026-11-30)', '<h2>Call-to-Action</h2>' not in raw)
 check('closing CTA paragraph present verbatim (phone inside, one paragraph)',
       'Appliance leaked and the floor, cabinet or wall is still wet? Call 239-356-3708, answered 24/7. We&rsquo;ll find where the water went, dry it to readings, and tell you what can stay.' in raw)
 check('NO separate "Call 239-356-3708 \u00b7 Answered 24/7..." closing line (none in paste)',
