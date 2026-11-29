@@ -1,0 +1,190 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/",
+      "name": "Cast Iron Pipe Water Damage in Fort Myers, FL | Cleanup",
+      "description": "Cast iron drain pipe leaking in Fort Myers? Call 239-356-3708, 24/7. Category 3 cleanup of slab, flooring and drywall, coordinated with your plumber.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cast Iron Pipe Water Damage in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#service",
+      "name": "Cast Iron Pipe Water Damage Cleanup in Fort Myers, FL",
+      "serviceType": "Cast iron drain leak cleanup, disinfection and drying",
+      "url": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/",
+      "description": "Category 3 cleanup for leaking cast iron drain lines under slabs and in walls: containment, removal of contaminated flooring and drywall, disinfection and slab drying, coordinated with the plumber's repair, in Fort Myers and Lee County, Florida.",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What year did Florida stop using cast iron pipes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There was no single cutoff. Cast iron was common in homes built before about 1975, and some later homes have it too. Check the year built and ask a plumber to confirm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do cast iron pipes last in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estimates range from decades to about a century, and some Florida pipes have failed in about 25 years. Corrosion, soil and use all play a part, so only a camera inspection shows the condition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my bathroom smell like sewer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be a dry trap, a failed toilet wax ring, a vent problem or a cracked drain line under the floor. If the smell keeps coming back with slow drains or damp tile, have the drain camera-inspected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water from a cast iron leak dangerous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is wastewater, classed as Category 3. Keep children, pets and anyone with health issues away, and don't clean it with household tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a cast iron leak damage the soil under my slab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. Over time, leaking drain water can wash soil out from under the slab. If floors crack, settle or sound hollow over a wide area, mention it to the plumber, who may suggest having it checked further."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to tear up my floors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often part of the floor has to come up, both to repair the pipe and to remove contaminated flooring. Pipe lining can reduce how much floor is opened if the line qualifies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does pipe lining work on Florida cast iron?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, but not always. Lines with heavy channeling, missing sections or a deep sag may need those sections replaced before lining, or a full replacement instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I get a sewer camera inspection before buying an older home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, especially for a home built before about 1975. A standard home inspection usually doesn't look inside the drain line, and the camera video shows its condition before you buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will insurance pay to replace my cast iron pipes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not for the pipe itself, which policies often treat as wear and tear. Some policies pay for tear-out to reach the pipe and for resulting damage, depending on the wording."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a permit to repair a cast iron drain line?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes. Lee County requires a building permit to repair or replace a plumbing system under the Florida Building Code, and some cities run their own building departments. Ask your plumber who pulls it and when the inspection happens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I live in the house during cast iron repairs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, if at least one bathroom works and the contaminated area is sealed off. Large trenching jobs through the kitchen or main bath may make staying elsewhere easier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who cleans up after a cast iron pipe leak in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A plumber repairs the drain line; restoration removes contaminated materials and dries the slab and walls. Call 239-356-3708, answered 24/7, for Fort Myers, Lehigh Acres, North Fort Myers, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
