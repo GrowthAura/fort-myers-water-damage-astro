@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/",
+      "name": "What to Do After Water Damage in Fort Myers, FL | First Hour",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What to Do After Water Damage in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#service",
+      "name": "What to Do After Water Damage in Fort Myers, FL",
+      "serviceType": "Water damage first-hour response",
+      "url": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Get everyone out of the wet area, stay away from electricity near the water, stop the source, take photos and video before anything is moved, and call for help. Drying has to start quickly, because materials that stay wet for more than a day or two are a mold risk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I turn off the power after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you can reach the panel without standing in water or touching anything wet. If water is near outlets, cords or the panel, stay out and call an electrician or your electric utility. Never use electric tools or appliances while standing in water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the main water shut-off in a slab house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check near the water heater first, whether it sits in a closet or the garage. Next try the garage wall facing the street, then the meter box near the curb. The valve at the meter often needs a meter key, and the utility's own side of the meter is not yours to operate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I call my insurance company or a restoration company first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call both right away. You do not need to wait for an adjuster to start extracting water and drying, and reasonable steps to stop further damage are generally expected under a policy. Keep photos, notes and receipts from the first hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I clean up the water myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small spill of clean water from a supply line can often be mopped and dried by you. A larger or hidden leak, water that came from a storm, flood or drain, or anything soaked into walls, ceilings or flooring calls for professional extraction and moisture readings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast does mold grow after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Health agencies advise that if a home or its contents cannot be dried within 24 to 48 hours, you should assume mold is growing. Warm, humid conditions make that clock more urgent, especially when the power is out and the air conditioning is off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I open the windows to dry the house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the weather. Outdoor air in Southwest Florida is often as damp as the air inside, so open windows rarely do much for long. Once the water is removed, drying equipment and dehumidification do the real work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I photograph after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take wide shots of each room from the doorway, close-ups of the damage, the source of the water, damaged belongings and the inside of cabinets and closets. Do it before anything is moved, add a short narrated video, and keep a few small samples of damaged carpet or drywall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to stay in the house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Leave if water is near live electrical, if a ceiling is bulging or sagging, if the water may contain sewage or floodwater, or if there is a strong musty smell. If you lose power, never run a generator inside the house or garage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who do I call for water damage in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, for water damage in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}

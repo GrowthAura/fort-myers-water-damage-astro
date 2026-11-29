@@ -222,7 +222,7 @@ strong { color: #111827; }
   border-radius: var(--radius); padding: 28px 28px 28px 108px; position: relative; margin: 0;
 }
 .steps li::before {
-  content: "0" counter(step);
+  content: counter(step, decimal-leading-zero); /* 01-09, then 10 (not "010") — first-hour page has 10 steps */
   position: absolute; left: 28px; top: 24px;
   font-size: 44px; font-weight: 800; line-height: 1; color: #5f7f6e; /* muted green, 3:1+ on white for large text */
 }
