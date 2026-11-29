@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/bonita-springs/",
+      "name": "Water Damage Restoration in Bonita Springs, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Damage Restoration in Bonita Springs, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/bonita-springs/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#service",
+      "name": "Water Damage Restoration in Bonita Springs, FL",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/bonita-springs/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Bonita Springs",
+        "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/bonita-springs/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there 24-hour water damage help in Bonita Springs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in Bonita Springs, including nights, weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Imperial River flood homes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can, especially in low-lying neighborhoods near the river and its creeks after heavy rain or a hurricane. Check your flood zone and flood coverage before storm season."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the Imperial River keep rising after the rain stops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The river carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Imperial River flooding covered by homeowners insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rising river water is flood damage, which a flood policy covers and a standard homeowners policy generally does not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I wait for the river to go down before cleanup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wait until the water has receded and officials say it is safe. Then photograph everything and start removing wet materials right away, because mold can start within 24 to 48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who supplies water and sewer in Bonita Springs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bonita Springs Utilities, a member-owned cooperative. Call them about a leak at the meter or a backup in the public sewer line; pipes inside the home are yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can check my Bonita Springs home after a storm while I am away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A neighbor, home watch service or property manager. Ask them to photograph each room, check ceilings and floors, and call 239-356-3708 if they find water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also cover Estero and Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Estero, Fort Myers, Cape Coral, Lehigh Acres and Fort Myers Beach. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
