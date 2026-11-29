@@ -56,3 +56,7 @@ Date: 2026-11-30 ~02:15–02:30 PKT. Local only. No push/deploy.
 - `src/pages/vacant-home.astro`, `src/data/vacant-home-schema.json`, `qa/verify-vacant-home.py`, `qa/FINDINGS-vacant-home.md`
 - Evidence: `qa/shots/vacant-home/` (vh-1440-full.png + 11 slices, vh-1440-top.png, vh-390-top.png, vh-320-top.png, vh-390-menu.png)
 - NOTE: `qa/PROGRESS.md` was updated in the working tree but NOT committed with this page — it carries the image integrator's in-flight edits, same as the page-8 precedent. The page-9 entry must be folded into the commit after the integrator lands.
+
+## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
+- Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the "At a glance" facts table (the intro's last element) and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
+- Verified: rebuild + qa/verify-vacant-home.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), overflow 0 at 1440/390/320. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing below the table, no overflow.
