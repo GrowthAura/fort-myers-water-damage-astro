@@ -1,0 +1,255 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { existsSync } from 'node:fs';
+
+// LEGAL PAGE - /terms/ - differs from all 31 built pages:
+// - NO JSON-LD AT ALL: the paste ends "Schema (JSON-LD)" + "No schema on this
+//   page (noindex page, by design)" - those two lines are paste-structure
+//   markers, NOT rendered, excluded from the word-diff (documented in
+//   qa/verify-terms.py). There is NO src/data/terms-schema.json file.
+// - <meta name="robots" content="noindex, follow"> via the Layout robots prop
+//   (already supported by Layout, renders only when passed - no other page
+//   is affected).
+// - NO sitemap entry: astro.config.mjs has NO sitemap integration, so there
+//   is currently no sitemap to exclude this page from - recorded in
+//   qa/FINDINGS-terms.md. No sitemap is created.
+// - NO field table in this paste (no title/meta counts), NO keyword plan,
+//   NO FAQ. Title and meta below are DERIVED CHROME (not paste words):
+//   title "Terms of Use | Fort Myers Water Damage Restoration Pros" (55
+//   chars, measured); meta is a verbatim prefix of the first paragraph,
+//   cut at a word boundary, 151 chars. Neither is in the word-diff.
+// - H1 = the title line ("Terms of Use"), exactly 1.
+// - "Answered 24/7" renders visibly as the hero-note (paste content, in the
+//   word-diff). "Last updated: November 19, 2026" renders visibly as a
+//   second hero-note line (paste content, in the word-diff).
+// - First paragraph in the HERO as the lede, hero-cta Call button directly
+//   after it - the standing call-button-after-intro rule, hero-lede pattern.
+//   NO separate intro section, NO second intro-cta button.
+// - NO closing CTA band: this paste has NO closing CTA paragraph (it ends
+//   with the "Contact us" section + the "Related pages" line) - no closing
+//   band added, no extra Call button beyond hero-cta. The contact section
+//   closes the page as pasted.
+// - "Related pages:" line renders as PLAIN TEXT (paste carries NO link
+//   annotations - never infer links). Its page names plus the other
+//   site-page mentions in the body are counted FROM THIS PASTE ONLY and
+//   flagged in qa/FINDINGS-terms.md for the owner's pending links decision.
+//   External names (FEMA, FloodSmart, Lee County pages) stay plain text
+//   too - no hrefs; the paste carries no URLs.
+// - NO trust strip (none in paste, none invented). No "Call-to-Action"
+//   heading (none in paste).
+// - BREADCRUMB: the paste body has standalone "home" 0x (verified
+//   programmatically) - the breadcrumb paragraph is excluded from the
+//   word-diff input ONLY (navigation chrome, established pattern from
+//   pages 14/20/24); breadcrumb still gated visible (Home link, current
+//   plain). The header HTML-comment block in the paste file is NOT paste
+//   content - excluded from the word-diff input (documented).
+// - Structure counted PROGRAMMATICALLY from the paste: H2 13, bullet lists
+//   1 (Acceptable use, 5 items), tables 0, numbered lists 0.
+// - Image slots (standard inner-page pattern, UNFILLED - the image
+//   coordinator fills them): terms-hero.jpg 880x660, terms-use.jpg
+//   1120x640, terms-contact.jpg 1120x640. Alt texts hyphen-only, ZERO
+//   em/en dashes. NO geo-tags on this page.
+const title = 'Terms of Use | Fort Myers Water Damage Restoration Pros';
+const description = 'These Terms of Use ("Terms") apply to your use of fortmyerswaterdamagerestoration.us (the "Site"), operated by Fort Myers Water Damage Restoration Pros';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/terms/';
+const robots = 'noindex, follow';
+const hasHero = existsSync('public/images/terms-hero.jpg');
+const hasUse = existsSync('public/images/terms-use.jpg');
+const hasContact = existsSync('public/images/terms-contact.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical} robots={robots}>
+
+  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
+  <section class="hero hero--inner-page">
+    <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
+      <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="190" stroke="#45E08A" stroke-opacity="0.16" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="260" stroke="#45E08A" stroke-opacity="0.09" stroke-width="1.5"/>
+    </svg>
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Terms of Use</span></p>
+        <p class="eyebrow">Terms of Use</p>
+        <h1>Terms of Use</h1>
+        <p class="lede">These Terms of Use ("Terms") apply to your use of fortmyerswaterdamagerestoration.us (the "Site"), operated by Fort Myers Water Damage Restoration Pros ("we", "us", "our"). By using the Site, you agree to these Terms. If you do not agree, please do not use the Site.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Call 239-356-3708
+          </a>
+          <p class="hero-note">Answered 24/7</p>
+          <p class="hero-note">Last updated: November 19, 2026</p>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero ? (
+          <img src="/images/terms-hero.jpg" alt="Terms of Use, Fort Myers Water Damage Restoration Pros, water damage help in Fort Myers and Lee County" width="880" height="660" fetchpriority="high" />
+        ) : (
+          <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
+        )}
+        <div class="hero-badge">
+          <span class="badge-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0A1D15" stroke-width="2"/><path d="M12 6v6l4 2" stroke="#0A1D15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Answered 24/7</strong><span>Call 239-356-3708</span></span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
+  </div>
+
+  <!-- ============ WHAT THE SITE IS FOR ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>What the Site is for</h2>
+      </div>
+      <p>The Site gives general information about water damage, drying, cleanup and insurance topics for property owners in Fort Myers and Lee County, Florida, and a way to contact us by calling 239-356-3708. Reading the Site does not create a contract for services.</p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ARE AGREED SEPARATELY ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Services are agreed separately</h2>
+      </div>
+      <p>Any restoration work is agreed separately, in writing, between you and the company or crew carrying out the work. That written agreement, not these Terms or the Site's general content, sets out the scope, schedule, payment terms and any warranty. Read it before you sign, and ask questions about anything that is unclear.</p>
+    </div>
+  </section>
+
+  <!-- ============ INFORMATION ON THE SITE ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Information on the Site</h2>
+      </div>
+      <p>We try to keep the Site accurate and current, but the content is general and may not fit your property, policy or situation. Building conditions, insurance policies and Florida law vary and change. See our Disclaimer for more.</p>
+      <p>Any cost ranges on the Cost Guide are general figures to give a rough idea only. They are not an estimate, quote or offer. The actual cost of any job can only be set after the property is inspected.</p>
+    </div>
+  </section>
+
+  <!-- ============ ACCEPTABLE USE ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Acceptable use</h2>
+      </div>
+      {hasUse && (
+        <figure class="figure">
+          <img src="/images/terms-use.jpg" alt="Acceptable use of the site, general information about water damage in Fort Myers and Lee County" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <p>When using the Site, you agree not to:</p>
+      <ul>
+        <li>Submit false information or requests on behalf of someone else without their permission.</li>
+        <li>Try to gain unauthorized access to the Site, its servers or any connected system.</li>
+        <li>Use bots, scrapers or other automated tools to copy large parts of the Site.</li>
+        <li>Upload or send anything harmful, such as malware.</li>
+        <li>Use the Site for any unlawful purpose.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PHONE CALLS AND MESSAGES ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Phone calls and messages</h2>
+      </div>
+      <p>By calling 239-356-3708 or sending us your details, you agree that we, or the company handling your request, may contact you by phone, text or email about that request. Message and data rates may apply. You can reply STOP to stop texts at any time. How we handle your information is explained in our Privacy Policy.</p>
+    </div>
+  </section>
+
+  <!-- ============ INTELLECTUAL PROPERTY ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Intellectual property</h2>
+      </div>
+      <p>The text, layout, graphics and photos on the Site belong to Fort Myers Water Damage Restoration Pros or are used with permission. You may view and print pages for your own personal, non-commercial use. You may not copy, republish or sell Site content without written permission.</p>
+    </div>
+  </section>
+
+  <!-- ============ LINKS TO OTHER WEBSITES ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Links to other websites</h2>
+      </div>
+      <p>The Site links to outside websites such as FEMA, FloodSmart and Lee County government pages for your convenience. We do not control those websites and are not responsible for their content, accuracy or availability.</p>
+    </div>
+  </section>
+
+  <!-- ============ NO WARRANTIES ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>No warranties</h2>
+      </div>
+      <p>The Site is provided "as is" and "as available". To the fullest extent allowed by law, we make no warranties, express or implied, about the Site's content, accuracy, completeness or availability, or that it will be free of errors or viruses.</p>
+    </div>
+  </section>
+
+  <!-- ============ LIMITATION OF LIABILITY ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Limitation of liability</h2>
+      </div>
+      <p>To the fullest extent allowed by law, Fort Myers Water Damage Restoration Pros is not liable for any indirect, incidental or consequential damages arising from your use of, or reliance on, the Site's general content. Nothing in these Terms limits any rights you have under Florida law that cannot be limited by agreement.</p>
+    </div>
+  </section>
+
+  <!-- ============ INDEMNITY ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Indemnity</h2>
+      </div>
+      <p>You agree to hold us harmless from claims arising out of your misuse of the Site or your breach of these Terms.</p>
+    </div>
+  </section>
+
+  <!-- ============ GOVERNING LAW ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Governing law</h2>
+      </div>
+      <p>These Terms are governed by the laws of the State of Florida. Any dispute about the Site will be handled in the courts located in Lee County, Florida, unless the law requires otherwise.</p>
+    </div>
+  </section>
+
+  <!-- ============ CHANGES TO THESE TERMS ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Changes to these Terms</h2>
+      </div>
+      <p>We may update these Terms from time to time. The "Last updated" date at the top shows when they last changed. Continued use of the Site after a change means you accept the updated Terms.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT US (closes the page as pasted - NO closing CTA band) ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact us</h2>
+      </div>
+      {hasContact && (
+        <figure class="figure">
+          <img src="/images/terms-contact.jpg" alt="Contact us, Fort Myers Water Damage Restoration Pros, call 239-356-3708 answered 24/7" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <p>Fort Myers Water Damage Restoration Pros</p>
+      <p>Service area: Fort Myers and Lee County, Florida</p>
+      <p>Phone: <a href="tel:+12393563708">239-356-3708</a> (answered 24/7)</p>
+      <p>Related pages: Privacy Policy · Disclaimer · Contact</p>
+    </div>
+  </section>
+</Layout>
