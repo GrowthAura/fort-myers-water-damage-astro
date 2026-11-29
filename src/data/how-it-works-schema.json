@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/how-it-works/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/how-it-works/",
+      "name": "Water Damage Restoration Process in Fort Myers, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/how-it-works/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/how-it-works/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damage Restoration Process in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/how-it-works/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/how-it-works/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/how-it-works/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens when I call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You describe the water, and you are asked what it is, where it came from and which rooms are wet. You are walked through making the area safe, and timing is confirmed with you on the call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you know when a home is dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By moisture readings. Wet areas are mapped with moisture meters and a thermal camera, and drying ends when readings match the dry reference for the same material, not when a surface feels dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will drying take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on what got wet, how long it stayed wet and the readings taken each day. There is no fixed number of days; the readings decide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I get the plan in writing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You get the scope in writing before any work beyond emergency water removal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What gets thrown out and what gets dried in place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Materials wet by clean water can often be dried in place. Porous materials soaked by sewage or floodwater, such as carpet pad, insulation and drywall, usually come out. The water source and the readings decide each item."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to sign over my insurance benefits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Nobody asks you to. For Florida residential policies issued or renewed on or after January 1, 2023, post-loss assignment of benefits is not allowed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do while I wait for the crew?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shut off the water at the fixture or the main, cut power to wet rooms if you can reach the panel without standing in water, photograph everything and move small valuables out of the water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also work outside Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
