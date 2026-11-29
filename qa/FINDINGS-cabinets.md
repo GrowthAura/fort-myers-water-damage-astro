@@ -11,8 +11,8 @@ Myers, FL: Dry Them or Replace Them", canonical /cabinets/, breadcrumb visible (
 not a link).
 
 ## Content
-- TWO lede paragraphs (para 1 = hero lede, para 2 = intro section) + 10 content H2s + FAQ H2 +
-  closing H2 = **12 H2s**; H3 **18** (10 FAQ + 8 chrome); tables **2** (box-materials 3×6,
+- TWO lede paragraphs (para 1 = hero lede, para 2 = intro section) + 10 content H2s + FAQ H2
+  = **11 H2s** (10 content + FAQ, no closing heading); H3 **18** (10 FAQ + 8 chrome); tables **2** (box-materials 3×6,
   water-source 3×4); numbered lists **1** (drying-in-place 7 steps — counted from the paste);
   bullet list **1** (signs, 6).
 - Schema: pasted @graph extracted **PROGRAMMATICALLY** from the paste file (json.loads →
@@ -46,8 +46,8 @@ button + "Answered 24/7." note, intro paragraph 2 + intro Call button (mint pill
 the intro), box-materials table (all 6 rows), water-source table (all 4 rows), signs bullets
 (all 6), drying steps 01–07, countertops paragraphs, mold paragraphs, floodwater paragraph,
 insurance paragraphs, before-the-next-leak paragraph, FAQ 10 all open ("Frequently Asked
-Questions", H3 in the distinct color), closing CTA ("Call-to-Action" heading as pasted +
-verbatim CTA paragraph + Call button), footer 4 cols (address once), bottom copyright line.
+Questions", H3 in the distinct color), closing CTA (verbatim CTA paragraph + Call button,
+no heading), footer 4 cols (address once), bottom copyright line.
 **Defects: NONE.** (390/320px floating-pill overlap of body text while scrolling is the known
 fixed-element behaviour, same as every other page.)
 
@@ -66,9 +66,11 @@ fixed-element behaviour, same as every other page.)
    section was invented (same as floors/appliance-leak/water-heater-leak). Hero still carries
    the Call button + "Answered 24/7." note + badge.
 3. **NO "At a glance" table** — none in the paste, none invented.
-4. **Closing CTA heading is literally "Call-to-Action"** — rendered as pasted, NOT renamed
-   to a question; the CTA is one paragraph with the phone inside, and there is NO separate
-   "Call 239-356-3708 · Answered 24/7..." closing line on this page — none added.
+4. **NO "Call-to-Action" heading** — the heading line in the paste is a structure label, not
+   visible copy; removed per the owner's 2026-11-30 order (paste-structure labels are never
+   rendered, keep it simple). The closing band holds only the verbatim CTA paragraph (phone
+   inside) + Call button. There is NO separate "Call 239-356-3708 · Answered 24/7..."
+   closing line on this page — none added.
 5. **CALL-BUTTON-AFTER-INTRO RULE (owner's standing order 2026-11-30 ~02:54 PKT, "har intro
    kye baad call button lazmi"):** built in from the start on /cabinets/: the hero already has
    one (H1 + lede para 1), and the INTRO section (lede para 2) carries a second `btn-call`
