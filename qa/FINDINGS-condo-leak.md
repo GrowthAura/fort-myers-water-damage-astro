@@ -58,3 +58,7 @@ Date: 2026-11-30 ~02:05–02:20 PKT. Local only. No push/deploy.
 ## Files
 - `src/pages/condo-leak.astro`, `src/data/condo-leak-schema.json`, `qa/verify-condo-leak.py`, `qa/FINDINGS-condo-leak.md`
 - Evidence: `qa/shots/condo-leak/` (desktop-full.png + 6 slices, desktop-top.png, mobile-390-top.png, mobile-320-top.png, mobile-390-menu.png)
+
+## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
+- Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the 6-bullet facts list (the intro's last element) and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
+- Verified: rebuild + qa/verify-condo-leak.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), scrollW 1440/390/320. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing below the bullets, no overflow.
