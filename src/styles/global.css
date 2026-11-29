@@ -48,7 +48,7 @@ h1, h2, h3 { line-height: 1.12; margin: 0 0 20px; font-weight: 800; text-wrap: b
 h1 { font-size: 60px; color: #fff; max-width: 1180px; }
 h2 { font-size: 40px; color: var(--h2); }
 h3 { font-size: 22px; font-weight: 700; color: var(--h3); }
-p { margin: 0 0 20px; }
+p { margin: 0 0 20px; overflow-wrap: break-word; } /* break long unbreakable words (e.g. the domain in the disclaimer lede) instead of clipping them at 320px - no effect on normal text */
 ul, ol { margin: 0 0 24px; padding-left: 28px; }
 li { margin-bottom: 10px; }
 li::marker { color: var(--h2); font-weight: 700; }
@@ -155,6 +155,10 @@ strong { color: #111827; }
   display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 56px; align-items: center;
   padding: 88px 24px 96px;
 }
+/* grid children must be allowed to shrink below min-content, or a long
+   unbreakable word (e.g. the domain in the disclaimer lede) forces the text
+   track wider than the viewport and .hero overflow:hidden clips it at 320px */
+.hero-inner > * { min-width: 0; }
 .eyebrow {
   font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--mint-soft); margin: 0 0 18px; display: flex; align-items: center; gap: 10px;
