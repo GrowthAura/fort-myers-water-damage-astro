@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/",
+      "name": "Water Damage Restoration in North Fort Myers, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Damage Restoration in North Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#service",
+      "name": "Water Damage Restoration in North Fort Myers, FL",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "North Fort Myers",
+        "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there 24-hour water damage help in North Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in North Fort Myers, ZIP codes 33903 and 33917."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my manufactured home floor soft after a leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The decking is often particle board or similar sheet material, which swells and softens when it stays wet, and the insulation and belly wrap beneath can hold water against it. Stay off soft spots and have the floor system checked the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who fixes a leak at my lot's water connection in a land-lease community?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually the park owner, if the connection is one the park is responsible for under its prospectus; Florida's mobile home park law requires park owners to keep those connections working. Leaks inside the home are usually yours. Tell the office and photograph where the water is coming from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work in manufactured-home and 55+ communities?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Let your community office know about the work if they require it, and have your lot number ready when you call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Caloosahatchee or creek flooding covered by homeowners insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rising water from the river, a creek or storm surge is flood damage, which a flood policy covers and a standard homeowners policy generally does not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my home on county water or a well?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check your water bill: Lee County Utilities or FGUA means a public system. No water bill usually means a private well, and often a septic tank too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles permits for water damage repairs here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lee County's building department, because North Fort Myers is unincorporated. It also decides whether the 50% rule applies to a home in a flood zone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also cover Cape Coral and Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Cape Coral, Fort Myers, Lehigh Acres, Estero and Bonita Springs. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
