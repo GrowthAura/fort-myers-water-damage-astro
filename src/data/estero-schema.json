@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/estero/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/estero/",
+      "name": "Water Damage Restoration in Estero, FL | 24/7 Help",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/estero/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/estero/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Damage Restoration in Estero, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/estero/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/estero/#service",
+      "name": "Water Damage Restoration in Estero, FL",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/estero/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Estero",
+        "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/estero/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/estero/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there 24-hour water damage help in Estero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in Estero, including nights, weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can someone get into my gated community?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with access arranged by you or your community. Have your gate information ready when you call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my condo association handle the drying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes the association handles common elements, but your unit's interior often falls to you and your own unit policy. Ask management right away who handles what, and start drying while that is sorted out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my coach home a condo or an HOA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how your community was set up, not on how the homes look. Your declaration or management can tell you, and the answer decides whether Florida's condo insurance statute applies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 50% rule apply if the damage was not from a flood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. The Village counts flood, wind, fire and other damage when deciding whether a home in a flood zone is substantially damaged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Estero River flooding covered by my homeowners policy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Rising water from the river or heavy rain is flood damage, which a flood policy covers and a standard homeowners policy generally does not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who supplies water and sewer in Estero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the neighborhood: Lee County Utilities or Bonita Springs Utilities, and some older areas near the river are still on septic. Your bill tells you who to call about a leak at the meter or a backup in the public line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also cover Bonita Springs and Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Bonita Springs, Fort Myers, Cape Coral, Lehigh Acres and Fort Myers Beach. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
