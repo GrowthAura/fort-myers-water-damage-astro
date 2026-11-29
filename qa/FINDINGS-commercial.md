@@ -11,8 +11,8 @@ Restoration in Fort Myers, FL: Dry the Building, Protect the Business", canonica
 breadcrumb visible (current plain, not a link).
 
 ## Content
-- TWO lede paragraphs (para 1 = hero lede, para 2 = intro section) + 11 content H2s + FAQ H2 +
-  closing H2 = **13 H2s**; H3 **18** (10 FAQ + 8 chrome); tables **2** (responsibility 3×5,
+- TWO lede paragraphs (para 1 = hero lede, para 2 = intro section) + 11 content H2s + FAQ H2
+  = **12 H2s** (11 content + FAQ, no closing heading); H3 **18** (10 FAQ + 8 chrome); tables **2** (responsibility 3×5,
   building-type 3×6); numbered lists **2** (first-hour 6 steps, after-arrival 8 steps — counted
   from the paste); bullet lists **2** (leaks-hide 5, records 8).
 - Schema: pasted @graph extracted **PROGRAMMATICALLY** from the paste file (json.loads →
@@ -52,8 +52,8 @@ the intro), responsibility table (all 5 rows), building-type table (all 6 rows),
 steps 01–06, leaks-hide bullets (all 5), arrival steps 01–08, working-around paragraph,
 records bullets (all 8), business-interruption paragraphs, restaurants paragraph, storm-water
 paragraph, prevention paragraph, FAQ 10 all open ("Frequently Asked Questions", H3 in the
-distinct color), closing CTA ("Call-to-Action" heading as pasted + verbatim CTA paragraph +
-Call button), footer 4 cols (address once), bottom copyright line. **Defects: NONE.**
+distinct color), closing CTA (verbatim CTA paragraph + Call button, no heading), footer 4 cols
+(address once), bottom copyright line. **Defects: NONE.**
 (390/320px floating-pill overlap of body text while scrolling is the known fixed-element
 behaviour, same as every other page.)
 
@@ -72,9 +72,11 @@ behaviour, same as every other page.)
    section was invented (same as cabinets/floors/appliance-leak). Hero still carries the Call
    button + "Answered 24/7." note + badge.
 3. **NO "At a glance" table** — none in the paste, none invented.
-4. **Closing CTA heading is literally "Call-to-Action"** — rendered as pasted, NOT renamed
-   to a question; the CTA is one paragraph with the phone inside, and there is NO separate
-   "Call 239-356-3708 · Answered 24/7..." closing line on this page — none added.
+4. **NO "Call-to-Action" heading** — the heading line in the paste is a structure label, not
+   visible copy; removed per the owner's 2026-11-30 order (paste-structure labels are never
+   rendered, keep it simple). The closing band holds only the verbatim CTA paragraph (phone
+   inside) + Call button. There is NO separate "Call 239-356-3708 · Answered 24/7..."
+   closing line on this page — none added.
 5. **CALL-BUTTON-AFTER-INTRO RULE (owner's standing order 2026-11-30 ~02:54 PKT, "har intro
    kye baad call button lazmi"):** built in from the start on /commercial/: the hero already has
    one (H1 + lede para 1), and the INTRO section (lede para 2) carries a second `btn-call`
