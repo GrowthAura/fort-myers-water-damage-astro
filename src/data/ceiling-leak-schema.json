@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/",
+      "name": "Water Leaking Through Ceiling in Fort Myers, FL | 24/7",
+      "description": "Water dripping or sagging ceiling in Fort Myers? Call 239-356-3708, answered 24/7. Moisture mapping, wet insulation removal, drying and repair plan.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Leaking Through the Ceiling",
+          "item": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#service",
+      "name": "Ceiling Leak Water Damage Restoration in Fort Myers, FL",
+      "serviceType": "Ceiling leak water damage drying and repair",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do if water is leaking through my ceiling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep people out from under it, turn off power to wet fixtures at the breaker, stop the source if you can, catch the water and photograph everything. Then have the ceiling measured for moisture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I poke a hole in a ceiling bubble?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if one bubble keeps growing and the rest of the ceiling is firm: stand to the side, make one small hole at the lowest point, away from light fixtures and framing, and drain it into a bucket. If the ceiling is sagging across a wide area or water is at a light, keep everyone out of the room instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water dripping from a light fixture dangerous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Turn off that circuit at the breaker, don't touch the switch and keep clear. Have an electrician check the fixture and box before you turn the power back on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if water dripped from a smoke detector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off that circuit and have the detector checked or replaced. Don't count on a smoke detector that got wet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my ceiling leak only when rain comes from one direction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wind-driven rain is getting past flashing, a soffit, a vent or a window on that side of the house. Tell the roofer which direction the storm came from; it narrows the search."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my tile roof leak if no tiles are broken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On a tile roof the underlayment beneath the tiles keeps the water out. When it wears out, rain gets through even with every tile in place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just paint over a ceiling water stain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after the leak is fixed and the drywall and insulation are confirmed dry with a moisture meter. Paint over wet drywall traps moisture, and the stain usually comes back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a wet ceiling take to dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small clean-water area often dries in a few days with drying equipment. If insulation or a large section of drywall has to come out, repairs add time after drying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who fixes the ceiling after the leak is repaired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The plumber, roofer or HVAC company fixes the source. Drying the ceiling, removing wet insulation and replacing drywall is water damage restoration work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a ceiling leak cause mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wet insulation and the back of the drywall can start to grow mold within a day or two in humid conditions, often before anything shows on the painted side."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a ceiling leak covered by homeowners insurance in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, if it was sudden, such as a burst line or an AC overflow, or if wind damaged the roof. Leaks from roof wear or from slow seepage are often excluded, and hurricane claims usually carry a separate deductible. Policies differ, so check yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can help with a leaking ceiling tonight in Fort Myers or Cape Coral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708. The line is answered 24/7 for ceiling leaks in Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}

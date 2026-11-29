@@ -119,13 +119,72 @@
   + Reuters/CBS Ian surge videos) — retries across 4 rounds + alternate clients all
   failed. A later retry or --cookies-from-browser (NOT used — no authorisation to touch
   the user's logged-in browser session) may unlock them.
-- Coordinator integration next: view every candidate's pixels myself, decide each slot,
-  resize to measured slots, geo-tag EXACTLY the installed homepage files with real
-  3560 Work Dr coordinates (geocode first), write alt text from pixels, rebuild,
-  re-verify all 5 pages, re-shoot homepage, record in findings, commit.
+- COORDINATOR pixel review DONE 2026-11-30 ~02:0x PKT (all 9 candidates viewed full-size
+  by coordinator, own eyes). DECISIONS — install 4, drying honestly empty:
+  * HERO hero.jpg — INSTALL. Real flooded living room, wet-floor sheen visible
+    bottom-left, shell-print coastal decor, no text/watermark/people. Caveat: no
+    extractor visible (slot asked for extraction; flooded interior is unmistakable).
+  * CREW-WORK crew-work.jpg — INSTALL. Delmhorst BD-2000 reading 19.8% MC on a wet
+    stud, gutted basement, zero text. Caveat: Michigan job per video narration; NO
+    place markers visible in the pixels (generic US job shot). Disclose for owner veto.
+  * DRYING — HONESTLY EMPTY. Both 640px fallbacks rejected by coordinator: single air
+    mover, no dehumidifier, below the 1120px slot width; alt is a dark crawlspace,
+    not a room, no dehumidifier. Slot stays empty.
+  * LEAK-DAMAGE leak-damage.jpg — INSTALL. Water-stained sagging ceiling, stairwell,
+    teal wall, clock, smoke detector, no text. Caveat: same Armstrong video walkthrough
+    as HERO, different rooms, NO shared landmarks (living room vs stairwell) — a
+    visitor cannot connect them. Disclose for owner veto.
+  * FLOOD-STORM flood-storm.jpg — INSTALL. Real Ian aftermath, Fort Myers Shores home,
+    ruined sofa + fridge curbside, no text, LIVE bug cropped off clean. Caveat:
+    aftermath, no standing water.
+  * Alts (hero-alt, crew-work-alt, flood-storm-alt) are same-shoot alternates — NOT
+    installed, evidence only in candidates/.
+- INTEGRATION STILL PENDING (queued behind page 6): geocode 3560 Work Dr for real
+  coordinates (do not invent); resize to measured slots (hero 495x371 desktop, section
+  figures 1132 wide; srcset 1x/2x per the earlier plan); geo-tag EXACTLY the 4
+  installed homepage files (5th geo-tag slot reserved for the drying frame when a
+  genuine one is sourced — 4/5 geo-tagged, within the EXACTLY-5 budget, NOT over);
+  write alt text from pixels (drafts in the coordinator's notes: hero "Standing water
+  on the wood floor of a flooded living room in Fort Myers, FL"; crew-work "Technician's
+  gloved hand pressing a Delmhorst moisture meter against a wet wood stud, reading
+  19.8 percent moisture"; leak-damage "Water-stained and sagging ceiling drywall above
+  a stairwell in a Fort Myers home"; flood-storm "Flood-ruined sofa and refrigerator
+  piled on the front lawn of a Fort Myers Shores home after Hurricane Ian"); install
+  to public/images/; rebuild; re-run all verifiers; re-shoot homepage; record in
+  findings; commit.
+- INTEGRATION TRAP (found while reading index.astro for slot names): homepage imgs
+  carry width/height ATTRIBUTES (hero 880x660; section figures 1120x640). Per the
+  AGENTS.md aspect-ratio trap, attributed width/height counts as a specified height
+  and defeats aspect-ratio rules — and for .figure img (width:100%, height:auto) the
+  attributes set the intrinsic ratio, so a file whose real ratio differs from the
+  attributes (flood-storm 1280x610 = 2.1:1 vs attrs 1.75:1) would render SQUASHED.
+  At install time, UPDATE each img's width/height attributes to the installed file's
+  REAL pixel size (hero 4:3-cropped file; crew-work 1400x780; leak-damage 1920x1080;
+  flood-storm 1280x610), or drop the attributes and let height:auto use the file's
+  natural ratio. Verify by measuring rendered box height, never width alone.
 
-## Build state 2026-11-30 ~02:00 PKT
-- 5 pages built: / (home), /water-removal/, /drying/, /sewage-cleanup/, /ac-leak/.
-  All 5 static verifiers exit 0. Playwright: overflow 0 at 320/390/1440 (all pages),
-  tap targets >=44px, mobile menu opens (all pages). Screenshots viewed for all 5.
-- LOCAL ONLY, no push/deploy. Awaiting: image integration + owner's next paste (page 6).
+## 2026-11-30 ~02:00–02:15 PKT — Page 6 /ceiling-leak/ built, verifier ALL PASS, screenshots viewed
+- Source paste-ceiling-leak-2026-11-30.md. Title 54, meta 148, H1 "Water Leaking
+  Through the Ceiling in Fort Myers, FL", canonical /ceiling-leak/, breadcrumb visible.
+  H2 16, H3 20 (12 FAQ + 8 chrome), tables 3 (where-water 4-col 7 rows, roof type
+  3-col 4 rows, insulation 3-col 3 rows), numbered lists 3 (do-first 6, how-dried 6,
+  condo 4), FAQ 12 == 12 schema, no links in FAQ answers. Schema verbatim values
+  (WebPage, BreadcrumbList, Service 7 cities incl. Fort Myers Beach + mainEntityOfPage,
+  FAQPage 12); NO address node. Links: all 6 annotated slugs in <main>; 0 self-links.
+  Word-diff SET 0/0. Paste em dashes exist ONLY in header comments + JSON-LD heading,
+  never in content. Insurance bullet 1 rendered PLAIN (not a bold lead) — the paste
+  bullet is one plain sentence; fixed during build, before verification.
+- Image slots: ceiling-leak-hero.jpg, ceiling-leak-sagging.jpg, ceiling-leak-drying.jpg.
+  NO geo-tags. No agent briefed for these yet.
+- Playwright: overflow 0 at 320/390/1440; heroBox 495x371 / 342x257 / 272x204; menu
+  opens. Screenshots viewed (1440 top + full in 4 slices, 390 top, 320 top, 390 menu):
+  DEFECTS NONE. Footer 4 columns at 1440; mobile menu lists "Ceiling leak water damage".
+- Findings: qa/FINDINGS-ceiling-leak.md.
+
+## Build state 2026-11-30 ~02:15 PKT
+- 6 pages built: / (home), /water-removal/, /drying/, /sewage-cleanup/, /ac-leak/,
+  /ceiling-leak/. All 6 static verifiers exit 0. Playwright: overflow 0 at 320/390/1440
+  (all pages), tap targets >=44px, mobile menu opens (all pages). Screenshots viewed
+  for all 6.
+- LOCAL ONLY, no push/deploy. Awaiting: image integration (4 homepage frames, decisions
+  made, see above) + owner's next paste (page 7).
