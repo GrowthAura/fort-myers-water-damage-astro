@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/about/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/about/",
+      "name": "About Fort Myers Water Damage Restoration Pros | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/about/#breadcrumb"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/about/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Fort Myers Water Damage Restoration Pros",
+          "item": "https://fortmyerswaterdamagerestoration.us/about/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/about/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/about/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you fix the leak itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The source is fixed by a plumber, roofer or HVAC technician. The work here is getting the water out, drying the structure and documenting it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you remove mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not mold that has already grown. A qualified Florida mold remediation company should remove it. Drying quickly is how water damage jobs try to keep it from starting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the information on this site advice about my insurance policy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is general information about how Florida water damage claims usually work. Your policy, your insurer and, if you need one, a professional you hire are the places to get advice about your claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I report something out of date on this site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708 and say which page and what has changed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you cover my city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs are covered. If you are nearby and not sure, call and ask."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I contact you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708 or see the contact page."
+          }
+        }
+      ]
+    }
+  ]
+}
