@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/appliance-leak/",
+      "name": "Appliance Leak Water Damage in Fort Myers, FL | 24/7 Dry-Out",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Appliance Leak Water Damage in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/appliance-leak/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#service",
+      "name": "Appliance Leak Cleanup and Drying in Fort Myers, FL",
+      "serviceType": "Appliance leak water extraction, drying and restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/appliance-leak/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/appliance-leak/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I do first if an appliance is leaking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unplug it if you can do so from a dry spot, then shut off the water to that appliance at its supply valve. If you cannot find the valve, close the home's main. Photograph the leak path before drying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which appliance causes the most water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Washing machine supply hoses are among the most common causes of serious damage, along with water heaters, dishwashers and refrigerator ice-maker lines. A washer hose that bursts can run until someone shuts the valves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should washing machine hoses be replaced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many manufacturers and insurers say every three to five years. Braided stainless steel hoses are generally recommended, but the rubber inside still ages, so inspect them and replace them if they bulge, crack or corrode."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if my dishwasher is leaking under the cabinet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for a swollen or stained toe kick, a soft or lifting floor near the dishwasher, a musty smell in the cabinet, or water on the floor after a cycle. A moisture meter can confirm what is hidden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a refrigerator ice-maker line leak for weeks without being noticed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The line is thin and often hidden behind or beneath the fridge, so a slow drip can soak flooring and the wall behind before it shows. Warped flooring near the fridge is a common clue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water from a washing machine or dishwasher clean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Supply water starts clean, but drain water can carry detergent and soil, and clean water that sits for days degrades. That changes what is dried and what is discarded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my cabinets need to be replaced after an appliance leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Solid wood bases can often be dried, while particle board that has swollen is usually replaced. Toe kicks come off so the floor edge can dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry after an appliance leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how much water, how long it sat and what it soaked into. Moisture readings, not the calendar, decide when it is dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does insurance cover appliance leak damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often the resulting damage is covered when the leak was sudden and accidental, while the appliance itself and slow, long-running leaks may not be. Read your policy and ask your adjuster in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles appliance leak water damage in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, for appliance leak cleanup and drying in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
