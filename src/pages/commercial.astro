@@ -1,0 +1,343 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/commercial-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+const title = 'Commercial Water Damage Restoration in Fort Myers, FL | 24/7';
+const description = 'Commercial water damage restoration in Fort Myers? Call 239-356-3708, 24/7. Offices, shops, restaurants and multi-tenant buildings dried and documented.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/commercial/';
+
+// Image slots render only when the real frame file exists; otherwise honestly empty.
+// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
+// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
+// NOTE: this paste carries NO trust line at all, so this page has NO trust strip
+// section — nothing invented (same as cabinets/floors/appliance-leak). It also
+// has NO "At a glance" table — nothing invented. The intro is TWO lede
+// paragraphs. The closing CTA heading is literally "Call-to-Action" (as pasted,
+// NOT renamed to a question) and the CTA is ONE paragraph with the phone inside
+// — there is NO separate "Call 239-356-3708 · Answered 24/7..." closing line.
+// The FAQ heading is "Frequently Asked Questions" (as pasted, not "Common
+// Questions About ...").
+// FLAG: ZERO internal body links — this paste carries NO [link → ...] annotations;
+// all "see X" / "the ... page" mentions stay PLAIN TEXT per the standing rule.
+// CALL-BUTTON-AFTER-INTRO RULE (owner's standing order 2026-11-30 ~02:54 PKT, "har intro
+// kye baad call button lazmi"): after EVERY page's intro a real Call button must appear.
+// The hero already has one (H1 + lede para 1); the INTRO section (lede para 2) gets a
+// btn-call right after its paragraph, before the first content H2 — same hero markup,
+// button text repeats paste words only, so the word-diff still passes.
+// WORD-DIFF NOTE: no breadcrumb exclusion needed on this page (unlike page 14): the
+// paste body DOES contain standalone "home" ("a home job", "a vacant home"), so the
+// breadcrumb's "Home" nav label is a paste word, not an inserted word.
+const hasHero = existsSync('public/images/commercial-hero.jpg');
+const hasBuildings = existsSync('public/images/commercial-buildings.jpg');
+const hasArrival = existsSync('public/images/commercial-arrival.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
+  <section class="hero hero--inner-page">
+    <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
+      <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="190" stroke="#45E08A" stroke-opacity="0.16" stroke-width="1.5"/>
+      <circle cx="280" cy="280" r="260" stroke="#45E08A" stroke-opacity="0.09" stroke-width="1.5"/>
+    </svg>
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Commercial Water Damage Restoration in Fort Myers, FL</span></p>
+        <p class="eyebrow">Commercial water damage restoration in Fort Myers</p>
+        <h1>Commercial Water Damage Restoration <span class="accent">in Fort Myers, FL</span>: Dry the Building, Protect the Business</h1>
+        <p class="lede">A wet floor in a shop or a stained ceiling tile in an office is not only a repair. It is lost days, a nervous landlord and tenants asking questions. If your building has water in it, call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7. We stop the spread, remove the water, map the moisture through the ceiling, walls and floor, dry to readings, and keep the records your landlord and adjuster will ask for, while working around the people who still have to use the space.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Call 239-356-3708
+          </a>
+          <p class="hero-note">Answered 24/7.</p>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero ? (
+          <img src="/images/commercial-hero.jpg" alt="Commercial water damage in Fort Myers — a wet shop floor and stained office ceiling tiles after a leak" width="880" height="660" fetchpriority="high" />
+        ) : (
+          <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
+        )}
+        <div class="hero-badge">
+          <span class="badge-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#0A1D15" stroke-width="2"/><path d="M12 6v6l4 2" stroke="#0A1D15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Answered 24/7</strong><span>Call 239-356-3708</span></span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
+  </div>
+
+  <!-- ============ INTRO (paste lede paragraph 2 — no trust strip, no "At a glance" table) ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <p>Business water damage cleanup in Fort Myers usually comes from a short list: a sprinkler head, an air handler dripping condensate above the ceiling grid, a roof that gave up in a summer storm, a restroom supply line, or a backed-up drain. In a strip plaza or an office building the water rarely stays in one suite. It follows the plenum, the wall cavity and the slab into the unit next door, which is why a commercial job is scoped by the building, not by the room.</p>
+      <div class="hero-cta intro-cta">
+        <a class="btn-call" href="tel:+12393563708">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Call 239-356-3708
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMMERCIAL WATER DAMAGE RESPONSIBILITY IN FORT MYERS: LANDLORD, TENANT OR BOTH? ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Commercial Water Damage Responsibility in Fort Myers: Landlord, Tenant or Both?</h2>
+      </div>
+      <p>The lease answers it, and the answer matters less on day one than people think. Drying cannot wait for a verdict on who pays. Wet drywall, ceiling tiles and insulation get worse by the hour, and both leases and policies generally expect reasonable steps to limit further damage. The practical order is: stop the water, get the person who controls the space to authorize drying, notify the other party in writing, and document everything while the argument, if there is one, plays out.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Where the water came from</th><th scope="col">Usually handled by</th><th scope="col">Check the lease for</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Roof, exterior walls, structure</td><td>Landlord or owner</td><td>Whether the tenant must report within a set time</td></tr>
+            <tr><td>Common areas, shared plumbing, main building systems</td><td>Landlord or owner</td><td>Maintenance duties and who may hire a contractor</td></tr>
+            <tr><td>Tenant&rsquo;s own fixtures, finishes, inventory and equipment</td><td>Tenant, through its own policy</td><td>What the tenant must insure and whom it must name</td></tr>
+            <tr><td>Air handler condensate above the ceiling</td><td>Depends on the lease</td><td>Whether the tenant or the landlord maintains the unit serving the suite</td></tr>
+            <tr><td>Storm water or sewage backup</td><td>Depends on cause and policies</td><td>Both parties&rsquo; policy terms before anyone assumes coverage</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In a triple-net lease the tenant often carries more of the interior upkeep, and a gross lease usually leaves more with the landlord. Read yours before you call anyone. If the building has a property manager, call them at the same time you call us.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE BUILDING TYPE CHANGES THE PLAN ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>The Building Type Changes the Plan</h2>
+      </div>
+      {hasBuildings && (
+        <figure class="figure">
+          <img src="/images/commercial-buildings.jpg" alt="Commercial building types in Fort Myers — office suite, retail shop, restaurant and warehouse, each with different water damage patterns" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Building</th><th scope="col">What the water does there</th><th scope="col">What we watch</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Office suite</td><td>Runs through drop ceilings into carpet tile and low-voltage rooms</td><td>Ceiling grid and tile collapse, wet insulation, IT and phone equipment on the floor</td></tr>
+            <tr><td>Retail shop</td><td>Soaks inventory stored low and glued-down flooring</td><td>Stock to lift and photograph first, subfloor under tile and vinyl</td></tr>
+            <tr><td>Restaurant or food service</td><td>Reaches kitchen floors, coolers, drains and walk-ins</td><td>Food contact rules, sanitizing, and inspector sign-off before reopening</td></tr>
+            <tr><td>Strip plaza or multi-tenant building</td><td>Travels along shared walls, plenum space and utility chases</td><td>Neighboring suites, shared air handling, written notice to each tenant</td></tr>
+            <tr><td>Warehouse or storage unit</td><td>Pools on the slab and wicks into racking and pallets</td><td>Cardboard stock, stored goods, the slab and wall bases</td></tr>
+            <tr><td>Closed or seasonal unit</td><td>Goes unnoticed for days because nobody is there</td><td>Mold and humidity in a shut-up space, and what the unit has been through since the last visit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The last row is more Southwest Florida than it looks. Seasonal businesses and empty suites are common here, and a vacant space is where a small leak has the longest head start.</p>
+    </div>
+  </section>
+
+  <!-- ============ THE FIRST HOUR IN A BUSINESS ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>The First Hour in a Business</h2>
+      </div>
+      <ol class="steps">
+        <li><strong>Clear people from anything unsafe.</strong> Standing water near live electrical, sagging ceiling tiles and slick floors come first.</li>
+        <li><strong>Stop the source.</strong> Close the zone or main valve for a plumbing or sprinkler leak, and shut the air handler off if it is the one dripping and it is safe to reach. The steps in the burst pipe guide apply to a building as much as a home.</li>
+        <li><strong>Lift what can be lifted.</strong> Move inventory, paper files and electronics off the floor and cover what cannot move. Do not stack wet items on dry ones.</li>
+        <li><strong>Photograph before anything is moved.</strong> Wide shots, close shots and the source, with the time on them.</li>
+        <li><strong>Call the property manager or landlord, then your agent.</strong> Write down who you spoke to and when.</li>
+        <li><strong>Stay off wet ceiling tiles and wet carpet.</strong> Wet tiles lose strength, and walking a wet floor spreads water into dry areas.</li>
+      </ol>
+      <p>The general steps for the first hours are in the first-hour checklist. Call us in the middle of it, not after.</p>
+    </div>
+  </section>
+
+  <!-- ============ WHERE COMMERCIAL LEAKS HIDE ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Where Commercial Leaks Hide</h2>
+      </div>
+      <ul>
+        <li><strong>Air handlers:</strong> condensate pans and drain lines overflow quietly above a drop ceiling. By the time a tile stains, insulation and drywall can already be wet. See AC leaks for how that water is traced.</li>
+        <li><strong>Fire sprinklers:</strong> a damaged head or a failed joint can release a lot of water quickly, and sprinkler malfunctions are among the larger sources of commercial water losses according to insurer data.</li>
+        <li><strong>Roof and ceilings:</strong> after a summer storm the water often shows up some distance from the actual opening. See ceiling leaks.</li>
+        <li><strong>Restrooms and break rooms:</strong> supply lines, toilets and drains in a suite above or beside yours.</li>
+        <li><strong>Empty units:</strong> nobody is there to see it, so vacant space accounts for a real share of commercial water losses.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ WHAT HAPPENS AFTER WE ARRIVE ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>What Happens After We Arrive</h2>
+      </div>
+      {hasArrival && (
+        <figure class="figure">
+          <img src="/images/commercial-arrival.jpg" alt="Commercial water damage drying in Fort Myers — standing water extracted, moisture mapped through ceilings and walls, drying to readings" width="1120" height="640" loading="lazy" />
+        </figure>
+      )}
+      <ol class="steps">
+        <li><strong>Make the space safe.</strong> Power to wet areas is isolated, and the water source is confirmed shut.</li>
+        <li><strong>Remove standing water.</strong> Heavy extraction first, as described in water removal.</li>
+        <li><strong>Map the moisture.</strong> Meters and a thermal camera follow the water through ceilings, wall cavities, floors and the space above the grid, and into adjoining suites.</li>
+        <li><strong>Contain.</strong> Barriers go up where demolition or mold risk calls for them, and shared air handling is kept from moving moisture or odor to dry suites.</li>
+        <li><strong>Take out what cannot dry.</strong> Wet ceiling tiles, insulation and drywall that stayed wet, and carpet where it applies, are removed and bagged.</li>
+        <li><strong>Dry to readings.</strong> Air movers and dehumidifiers run, and readings are logged every day until the materials match a dry standard, the same method used in structural drying.</li>
+        <li><strong>Treat surfaces after drying is confirmed.</strong> Antimicrobial treatment goes on once the materials are dry, not before.</li>
+        <li><strong>Hand over the records.</strong> Photos, readings, a dated work log and a list of removed materials go to whoever is handling the claim and the repair.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ WORKING AROUND TENANTS AND BUSINESS HOURS ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Working Around Tenants and Business Hours</h2>
+      </div>
+      <p>A commercial job is rarely done with the building empty. Work is planned in sections so one part of the space can keep operating while another is dried. Loud equipment is scheduled with the neighboring suites in mind, shared air handling is isolated, and tenants get dated written notices of what is happening and what to expect. If the electrical, the air or the floor is not safe for customers, we say so plainly rather than let it slide to protect the schedule.</p>
+    </div>
+  </section>
+
+  <!-- ============ RECORDS YOUR ADJUSTER AND LANDLORD WILL ASK FOR ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Records Your Adjuster and Landlord Will Ask For</h2>
+      </div>
+      <ul>
+        <li><strong>When the water was discovered and by whom</strong></li>
+        <li><strong>When the manager, landlord and agent were told</strong></li>
+        <li><strong>Photos and video of every affected area before anything was moved</strong></li>
+        <li><strong>A timed log of what was done and by whom</strong></li>
+        <li><strong>Moisture readings and daily drying logs</strong></li>
+        <li><strong>Names and contact details of every vendor, with work orders and invoices</strong></li>
+        <li><strong>Dated written notices sent to tenants</strong></li>
+        <li><strong>A list of damaged inventory, equipment and improvements</strong></li>
+      </ul>
+      <p>We keep the drying side of that list as the job goes, so you are not rebuilding it from memory a month later.</p>
+    </div>
+  </section>
+
+  <!-- ============ BUSINESS INTERRUPTION AND INSURANCE ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Business Interruption and Insurance</h2>
+      </div>
+      <p>Business interruption coverage usually needs direct physical damage from a covered cause, and many commercial policies apply a waiting period, commonly 72 hours, before lost income is covered. Extra expense coverage, the money spent to keep operating, often starts right away. Policies differ, so confirm the terms with your agent before the clock matters.</p>
+      <p>Also, do not assume that the matching rules people cite for houses carry over. Florida&rsquo;s matching statute is written for homeowners policies, and courts have treated commercial policies differently, so a commercial loss follows the policy wording. For the claim side of water damage in general, see insurance and water damage claims.</p>
+    </div>
+  </section>
+
+  <!-- ============ RESTAURANTS AND FOOD SERVICE REOPENING ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Restaurants and Food Service Reopening</h2>
+      </div>
+      <p>Food, packaging and single-use items that touched water are thrown out. Floors, walls, drains and equipment are cleaned and sanitized, and refrigeration is checked inside the insulation as well as on the surface. Federal food safety guidance treats structural parts of the building touched by floodwater as something to clean, repair and disinfect, and in Florida the state Division of Hotels and Restaurants can require a follow-up inspection after flooding or a sewage backup. Ask them what they need from you before you plan a reopening date.</p>
+    </div>
+  </section>
+
+  <!-- ============ WHEN IT IS STORM WATER OR SEWAGE ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>When It Is Storm Water or Sewage</h2>
+      </div>
+      <p>Water from a storm surge or a backed-up drain is not a clean-water job, and porous materials that soaked it up are generally removed rather than dried. See flood cleanup for how storm water is handled and sewage cleanup for backups.</p>
+    </div>
+  </section>
+
+  <!-- ============ PREVENTION FOR MANAGERS ============ -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Prevention for Managers</h2>
+      </div>
+      <p>Before the summer storm season, clear roof drains and check the condensate lines on every air handler. Keep sprinkler heads clear of paint and stock, put battery leak sensors where an overflow would hurt most (server closets, under sinks, beside water heaters), and post the location of every zone and main shut-off where staff can find it. Walk empty or seasonal units on a schedule, much as you would a vacant home, because a leak with nobody around has the longest head start.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ — ALWAYS OPEN, never collapsed ============ -->
+  <section class="section section--paper" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>What is commercial water damage restoration?</h3>
+          <p>It is the removal of water, the mapping and drying of wet walls, ceilings and floors, the removal of materials that cannot be dried, and the records that support the repair and the claim. It differs from a home job because the areas are larger, building systems are shared, and tenants and operating hours have to be worked around.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who is responsible for water damage in a commercial building?</h3>
+          <p>The lease decides. In many leases the landlord handles the structure, roof, common areas and main building systems, while the tenant handles its own space, improvements and contents. Read the lease, and report the damage to the landlord or manager in writing right away.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I wait for the landlord or the insurance company before drying starts?</h3>
+          <p>No. Leases and policies generally expect reasonable steps to stop further damage, and wet materials get worse by the hour. Drying can start while the question of who pays is still being sorted out, as long as the person who controls the space authorizes it and everything is documented.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can my business stay open while the building is dried?</h3>
+          <p>Sometimes. It depends on how far the water spread, whether electrical and air handling are safe, and how much noise and equipment the work needs. Work is often done in sections, and some businesses, such as restaurants, need an inspector's approval before they reopen.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How long will my business be affected?</h3>
+          <p>It depends on how much of the building got wet, which materials are involved and whether walls or ceilings have to be opened. Readings, not a calendar date, decide when drying is finished, and the plan is shared with you as it develops.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does business interruption insurance cover the time I am closed?</h3>
+          <p>Often, but only if your policy has it and the loss is a covered one. Many commercial policies require direct physical damage and apply a waiting period, commonly 72 hours, before lost income is covered, while extra expenses may start right away. Check the exact terms with your agent.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do wet ceiling tiles and insulation have to be replaced?</h3>
+          <p>Usually. Fiberboard ceiling tiles lose strength when wet and can fall, and wet insulation holds water against the structure. The space above the ceiling is checked and dried, and mold risk rises if materials stay wet for more than a day or two.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What happens when water spreads to neighboring suites?</h3>
+          <p>Water can travel through ceilings, wall cavities and utility chases before it shows. The work includes checking adjoining spaces, keeping shared air handling from carrying moisture or odor to unaffected suites, and keeping the property manager and tenants informed in writing.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can a restaurant reopen right after water damage?</h3>
+          <p>Not automatically. Food and packaging that touched water are discarded, floors, walls and equipment are cleaned and sanitized, and in Florida an inspector may need to clear the kitchen after flooding or a sewage backup. Confirm the requirements with the state Division of Hotels and Restaurants.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who handles commercial water damage restoration in Fort Myers?</h3>
+          <p>Call 239-356-3708, answered 24/7, for commercial water damage restoration in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CTA (heading is literally "Call-to-Action" as pasted) ============ -->
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <h2>Call-to-Action</h2>
+      </div>
+      <p>Water in your shop, office or building? Call 239-356-3708, answered 24/7. We&rsquo;ll stop the spread, dry the building to readings, and hand you the records for your landlord and adjuster.</p>
+      <a class="btn-call" href="tel:+12393563708">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Call 239-356-3708
+      </a>
+    </div>
+  </section>
+</Layout>

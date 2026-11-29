@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
+      "name": "Commercial Water Damage Restoration in Fort Myers, FL | 24/7",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Commercial Water Damage Restoration in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/commercial/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#service",
+      "name": "Commercial Water Damage Restoration in Fort Myers, FL",
+      "serviceType": "Commercial water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is commercial water damage restoration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the removal of water, the mapping and drying of wet walls, ceilings and floors, the removal of materials that cannot be dried, and the records that support the repair and the claim. It differs from a home job because the areas are larger, building systems are shared, and tenants and operating hours have to be worked around."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is responsible for water damage in a commercial building?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lease decides. In many leases the landlord handles the structure, roof, common areas and main building systems, while the tenant handles its own space, improvements and contents. Read the lease, and report the damage to the landlord or manager in writing right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I wait for the landlord or the insurance company before drying starts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Leases and policies generally expect reasonable steps to stop further damage, and wet materials get worse by the hour. Drying can start while the question of who pays is still being sorted out, as long as the person who controls the space authorizes it and everything is documented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my business stay open while the building is dried?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes. It depends on how far the water spread, whether electrical and air handling are safe, and how much noise and equipment the work needs. Work is often done in sections, and some businesses, such as restaurants, need an inspector's approval before they reopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will my business be affected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how much of the building got wet, which materials are involved and whether walls or ceilings have to be opened. Readings, not a calendar date, decide when drying is finished, and the plan is shared with you as it develops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does business interruption insurance cover the time I am closed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, but only if your policy has it and the loss is a covered one. Many commercial policies require direct physical damage and apply a waiting period, commonly 72 hours, before lost income is covered, while extra expenses may start right away. Check the exact terms with your agent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do wet ceiling tiles and insulation have to be replaced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually. Fiberboard ceiling tiles lose strength when wet and can fall, and wet insulation holds water against the structure. The space above the ceiling is checked and dried, and mold risk rises if materials stay wet for more than a day or two."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when water spreads to neighboring suites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Water can travel through ceilings, wall cavities and utility chases before it shows. The work includes checking adjoining spaces, keeping shared air handling from carrying moisture or odor to unaffected suites, and keeping the property manager and tenants informed in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a restaurant reopen right after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not automatically. Food and packaging that touched water are discarded, floors, walls and equipment are cleaned and sanitized, and in Florida an inspector may need to clear the kitchen after flooding or a sewage backup. Confirm the requirements with the state Division of Hotels and Restaurants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles commercial water damage restoration in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, for commercial water damage restoration in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
