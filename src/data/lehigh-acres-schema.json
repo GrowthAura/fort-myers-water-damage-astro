@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/",
+      "name": "Water Damage Restoration in Lehigh Acres, FL | 24/7 Help",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Damage Restoration in Lehigh Acres, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#service",
+      "name": "Water Damage Restoration in Lehigh Acres, FL",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Lehigh Acres",
+        "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there 24-hour water damage help in Lehigh Acres?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in Lehigh Acres, including nights, weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My home is on a well. How do I shut the water off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off the well pump at its breaker and close the main valve near the pressure tank. That stops the pump from pushing more water into a broken line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My well pressure tank is leaking into the garage. What do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off the pump at its breaker, close the valve near the tank and photograph the leak. Have a well service company repair the tank, then have the garage floor and nearby walls checked for moisture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My septic is backing up after heavy rain. What now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stop using water, keep people and pets away from the overflow and photograph it. Do not have the tank pumped while the ground is still flooded. Call a septic company, and treat anything the backup touched as sewage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Street flooding got into my garage. Is that covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Water rising from outside is flood damage, which a flood policy covers and a standard homeowners policy generally does not. Photograph the water line and everything affected before cleanup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who do I call about flooded canals or street drainage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Canal and stormwater drainage in Lehigh Acres is handled by the Lehigh Acres Municipal Services Improvement District (LAMSID)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I rent my Lehigh Acres home. Who deals with water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The landlord usually handles the building and its repairs, and renters insurance usually covers your belongings. Tell your landlord right away, photograph everything and keep your messages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also cover Fort Myers, Cape Coral and Gateway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Help is available across Lee County, including Fort Myers, Cape Coral, Gateway, North Fort Myers, Estero and Bonita Springs. Call 239-356-3708."
+          }
+        }
+      ]
+    }
+  ]
+}
