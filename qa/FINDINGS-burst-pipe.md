@@ -121,3 +121,7 @@ author Noorullahmian <noorullahchhachher3@gmail.com>. Shared preview :8901 serve
 | /cast-iron-pipe/ | 55 | 149 | 1 | 12==12 | 0/0 | 3 | 3 | 0 | exit 0 |
 | /vacant-home/ | 59 | 141 | 1 | 9==9 | 0/0 | 3 | 3 | 0 | exit 0 |
 | **/burst-pipe/** | **56** | **141** | **1** | **10==10** | **0/0** | **4** | **2** | **0** | **exit 0** |
+
+## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
+- Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the 4 intro bullets (the intro's last element, below the "At a glance" table) and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
+- Verified: rebuild + qa/verify-burst-pipe.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), scrollW 1440/390/320. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing below the bullets, no overflow.
