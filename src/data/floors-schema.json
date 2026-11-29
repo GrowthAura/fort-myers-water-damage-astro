@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/floors/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/floors/",
+      "name": "Water Damaged Floors in Fort Myers, FL | Dry or Replace?",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/floors/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/floors/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damaged Floors in Fort Myers, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/floors/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/floors/#service",
+      "name": "Water Damaged Floor Drying and Restoration in Fort Myers, FL",
+      "serviceType": "Water damaged flooring drying and restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/floors/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/floors/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/floors/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can water damaged tile be saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, if it is still firmly bonded. The grout and slab are dried in place. Tile that is loose, hollow or cracked is replaced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is vinyl plank flooring waterproof?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The plank surface resists water, but water can run underneath it and be trapped against the slab. A click-together vinyl floor is often lifted so the slab and underlayment can dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can laminate flooring be saved after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Laminate swells and lifts at the edges, and it cannot be dried back flat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can water damaged hardwood be saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes. Solid hardwood over a wood subfloor can recover if it is dried slowly and not sanded until it is confirmed dry. Engineered wood and hardwood over concrete are more often replaced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if the floor is wet underneath?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for peaked or gapped planks, a spongy or hollow feel, rocking tile, dark grout and a musty smell near baseboards. A moisture meter and thermal camera show the wet area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do baseboards have to come off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often. Baseboards swell and hold water against the bottom of the drywall, so they are pulled and the wall base is dried."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to dry water damaged flooring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the floor, how long it was wet and what is underneath. Slabs dry slowly. Readings, not the calendar, decide when it is dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When can I install new flooring after water damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after the slab and any wood are confirmed dry. Flooring makers usually require a moisture test of the slab before installation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my new floor match the old floor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always, especially with tile and vinyl plank that run through several rooms. Ask your adjuster how your policy handles matching before the repair is planned."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles water damaged floors in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call 239-356-3708, answered 24/7, to dry water damaged floors in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+          }
+        }
+      ]
+    }
+  ]
+}
