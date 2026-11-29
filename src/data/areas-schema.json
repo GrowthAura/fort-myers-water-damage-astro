@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/areas/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/areas/",
+      "name": "Water Damage Help Across Lee County, FL | 24/7 Service Areas",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/areas/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fortmyerswaterdamagerestoration.us/areas/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Damage Help Across Lee County, FL",
+          "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fortmyerswaterdamagerestoration.us/areas/#service",
+      "name": "Water Damage Help Across Lee County, FL",
+      "serviceType": "Water damage restoration service areas",
+      "url": "https://fortmyerswaterdamagerestoration.us/areas/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Sanibel",
+          "sameAs": "https://en.wikipedia.org/wiki/Sanibel,_Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "Pine Island"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Lee County, Florida"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/areas/#faq",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/areas/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you cover my area of Lee County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Sanibel, Captiva, Pine Island, Estero, Bonita Springs, San Carlos Park, Gateway and Iona are covered. If you are nearby and not sure, call and ask."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water damage help available at night and on weekends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call 239-356-3708. It is answered 24/7, including nights, weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you help after hurricanes on the islands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, once officials allow access. After a major storm, call early and photograph everything while you wait."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water damage different on the coast than inland?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The drying process is the same, but the causes differ: surge and condos on the coast, wells, septic and street flooding inland, cast iron and slab leaks in older neighborhoods."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can someone come out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on where you are, the time of day and how many calls are coming in. After a hurricane or major flood, waits across Lee County can be longer, so call early and start the first-hour steps while you wait."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which parts of Lee County have the highest flood risk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Barrier islands such as Fort Myers Beach, Sanibel, Captiva and Pine Island face the most storm surge, followed by canal-front homes in Cape Coral, Iona and areas along the Caloosahatchee and Imperial rivers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My address says Fort Myers. Which building department handles my repairs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on whether the home is inside the City of Fort Myers limits or in unincorporated Lee County. Check your property tax bill or the Lee County Property Appraiser's record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you serve Collier or Charlotte County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This service focuses on Lee County. If you are just outside it, call and ask."
+          }
+        }
+      ]
+    }
+  ]
+}
