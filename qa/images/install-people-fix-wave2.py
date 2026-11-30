@@ -70,7 +70,11 @@ def main(manifest_path):
     for job in jobs:
         name = job["file"]
         tw, th = job["dims"]
-        staged = os.path.join(STAGE, job["staged"])
+        staged = job["staged"]
+        if not staged.startswith("qa/images/stage-people-fix-wave2/"):
+            staged = os.path.join(STAGE, staged)
+        else:
+            staged = os.path.join(ROOT, staged)
         assert os.path.exists(staged), f"missing staged file: {staged}"
         im = Image.open(staged).convert("RGB")
         assert im.size == (tw, th), f"{name}: staged {im.size} != exact dims {(tw, th)}"
