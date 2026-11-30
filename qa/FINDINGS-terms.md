@@ -159,3 +159,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | terms-contact.jpg | 640x224 | 0INQhLXmkCs @ f002 (t≈5) | Wet wood floors with black underlayment exposed and a section of planks removed | INSTALL as-is |
 | terms-hero.jpg | 480x360 | ANsiGdDGyT8 @ f001 (t≈0) | A red building standing in floodwater in Fort Myers | INSTALL as-is |
 | terms-use.jpg | 640x360 | DZI6TnF-fK4 @ f003 (t≈20) | A man standing in a doorway holding a tool with a blue pump at his feet and water on the floor | INSTALL, alt corrected: report description was copied from another moment; alt matches the delivered pixels (see INSTALL-VERDICTS.md) |
+
+## Images (full-res batch 2) — contact figure installed, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`terms-contact.jpg` replaced 640x224 with a 1170x410 full-res frame
+(0INQhLXmkCs @ 0:05, 1080p, cloud-browser batch 2). The browser rejected
+this video (burned-in phone + logo throughout); the measured crop proves
+otherwise: phone "866-869-4167" glyphs end y~74, FLOOD DAMAGE PRO logo
+bottom y~101; crop (0,110,1170,520) starts below both (9px margin). Cursor
+x~1230 excluded by the right edge (1170). Crop viewed at 100%: wet wood
+floors + black underlayment + planks removed, no phone, no logo, no cursor.
+Alt unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.

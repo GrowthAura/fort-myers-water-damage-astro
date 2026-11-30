@@ -240,3 +240,20 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | contact-areas.jpg | 480x273 | x2cECG1pOBg @ f006 (t≈25) | A flooded deck and lounge chair at a home in North Fort Myers | INSTALL as-is |
 | contact-hero.jpg | 480x360 | ANsiGdDGyT8 @ f007 (t≈30) | A SERVPRO technician holding a tablet beside a Sunbelt Rentals truck and a SERVPRO wrapped truck at a Fort Myers home | INSTALL as-is |
 | contact-ready.jpg | 640x360 | GUecuymrTVM @ f009 (t≈80) | An empty apartment being dried with a technician, dehumidifiers and air movers | INSTALL as-is |
+
+## Images (full-res batch 2) — areas figure HELD, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`contact-areas.jpg` (480x273) HELD — the new cloud-browser frame
+(x2cECG1pOBg @ 0:25, 360p max) is the WRONG scene: a flooded street
+between mobile homes, no deck and no lounge chair, so it cannot match the
+alt ("A flooded deck and lounge chair at a home in North Fort Myers"). The
+installed 480x273 IS the correct scene (flooded deck + lounge chair, white
+frame, floral cushion, wooden table) and is already watermark-free — the
+round-2 crop excluded the FOX 4 bug (verified by viewing the installed file
+at 100%). NO illustration installed: the slot already holds a correct real
+photo (the owner's illustration order covers slots with NO good real frame;
+pilot precedent — areas-hero standby not installed for the same reason).
+FLAGGED for the parent: if a sharper deck/chair frame is ever wanted, it
+needs a different moment/video — or the parent's explicit call to illustrate
+over a correct real photo. The installed file stays. Verifier re-run exit 0.
+Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.

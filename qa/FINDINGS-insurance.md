@@ -144,3 +144,19 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | insurance-adjuster.jpg | 640x331 | uSr-cdld2Sc @ f011 (t≈100) | A hand holding an analog moisture meter against a wall, the meter held horizontal | INSTALL as-is |
 | insurance-coverage.jpg | 640x360 | A5ADFInxg4s @ t=115 (corrected from t=30, a blurry out of focus wet ceiling) | The inside of an opened ceiling with a black pipe, white PVC pipe and standing brown water below | INSTALL as-is |
 | insurance-hero.jpg | 441x331 | uSr-cdld2Sc @ t=90 | A hand holding a black analog moisture meter against a wall with a needle gauge visible | INSTALL as-is |
+
+## Images (full-res batch 2) — hero installed, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`insurance-hero.jpg` replaced 441x331 with a 933x700 full-res frame
+(uSr-cdld2Sc @ 0:90, 1080p, cloud-browser batch 2). Hand holding a black
+analog Tramex moisture meter against a wall, needle gauge clearly visible;
+sharp, well-lit, clean — no watermark, no cursor, no banner. Crop
+(100,0,1033,700); the meter's dark pixels sit x567-953, the dark block
+x>1219 + cursor x1219-1226 (shot B) are excluded by the right edge.
+Disclosure: "TRAMEX Moisture Encounter Plus" is legible on the meter — a
+real equipment label, same class as the DRI-EAZ branding caveat on
+burst-pipe-drying. Alt unchanged. The same file is also the figure in the
+"What to Hand the Adjuster" section (by design); it renders sharp in both
+places. `width`/`height` on the img tag set from the real size. Crop viewed
+at 100%. Verifier exit 0. Full batch-2 report:
+`qa/FINDINGS-fullres-batch2.md`.

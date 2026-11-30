@@ -135,3 +135,19 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | burst-pipe-drying.jpg | 640x360 | 7sjMewv3wJg @ t=20 | A man laying out black floor drying mats with a yellow hose in a kitchen | INSTALL as-is |
 | burst-pipe-hero.jpg | 480x360 | OP30okjpCko @ f009 (t≈80) | A person bent over under a bathroom sink cabinet with water spraying out | INSTALL as-is |
 | burst-pipe-pipes.jpg | 640x360 | A5ADFInxg4s @ t=120 | White PVC drain pipes with red PEX pipe behind them in an opened ceiling | INSTALL as-is |
+
+## Images (full-res batch 2) — hero HELD, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`burst-pipe-hero.jpg` (480x360) HELD — the new cloud-browser frame
+(OP30okjpCko @ 0:85, 1080p) is NOT genuinely better at display size.
+Side-by-side at display size (495px wide, `qa/images/stage-batch2/
+compare-burst.png`): the new @85s frame is the same dark/hazy/shaky scene
+family as the installed @80s frame — a person bent over under a bathroom
+sink cabinet, water spraying — with a looser framing (toilet visible at
+left, door frame intruding at right). The installed 480x360 is the tighter
+composition, and the hero displays at 495x371, so the installed file is
+already ~native (1.03x) — there is NO display-size gain. The installed
+file stays; no illustration (the slot already holds a real photo of the
+right scene). A genuinely better hero needs a different video (this source
+is blurry/shaky/dark throughout 80-85s). Verifier re-run exit 0. Full
+batch-2 report: `qa/FINDINGS-fullres-batch2.md`.

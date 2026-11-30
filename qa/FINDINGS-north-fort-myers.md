@@ -160,3 +160,17 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | north-fort-myers-floor.jpg | 640x360 | iCNdHRoCags @ f010 (t≈90) | An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted | INSTALL as-is |
 | north-fort-myers-hero.jpg | 480x360 | iCNdHRoCags @ f002 (t≈10) | A man kneeling beside an opened rotten floor section in a manufactured home | INSTALL as-is |
 | north-fort-myers-river.jpg | 480x273 | x2cECG1pOBg @ f004 (t≈15) | A man wading knee deep in floodwater on a street between mobile homes in North Fort Myers | INSTALL as-is |
+
+## Images (full-res batch 2) — river figure installed, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`north-fort-myers-river.jpg` replaced 480x273 with a 1180x671 frame
+(x2cECG1pOBg @ 0:20, 360p max, cloud-browser batch 2). Same scene as the
+installed frame (man wading knee-deep between mobile homes). FOX 4 bug:
+strong-red pixels x942-1156, y700-849; crop (0,0,1180,671) ends 18px above
+the bug's top row (y=689). Side-by-side at display size confirmed the new
+crop is genuinely better in the 1132px-wide figure slot — the installed
+480x273 upscales 2.36x there, the new file displays near-native. Honest
+caveat: the source is 360p, so the gain is display-size matching, NOT true
+resolution. Alt unchanged. `width`/`height` on the img tag set from the real
+size. Crop viewed at 100%. Verifier exit 0. Full batch-2 report:
+`qa/FINDINGS-fullres-batch2.md`.

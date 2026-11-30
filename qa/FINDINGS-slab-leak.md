@@ -145,3 +145,19 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | slab-leak-drying.jpg | 640x299 | 0INQhLXmkCs @ f004 (t≈15) | A flood cut wall with exposed studs and insulation and a blue dehumidifier drying a tile floor | INSTALL as-is |
 | slab-leak-hero.jpg | 480x360 | NJWss4WGBHA @ f018 (t≈170) | A hole cut in a concrete slab with muddy water at the bottom and a pipe fitting visible | INSTALL as-is |
 | slab-leak-signs.jpg | 588x283 | 6r1Rs6TcLAQ @ t=5 | A gloved hand holding an infrared thermometer against a tile floor at the baseboard | INSTALL, extra crop at install: bottom +4% to clear caption-bar strip; re-viewed clean (see INSTALL-VERDICTS.md) |
+
+## Images (full-res batch 2) — signs figure installed (alt corrected), 2026-11-30 <!-- images-fullres-batch2 -->
+
+`slab-leak-signs.jpg` replaced 588x283 with a 1100x529 full-res frame
+(6r1Rs6TcLAQ @ 0:05, 1080p, cloud-browser batch 2). The browser reported a
+mismatch — confirmed by viewed pixels: the device is a DIGITAL moisture
+meter reading "006%", NOT an infrared thermometer. **Alt CORRECTED** from
+"A gloved hand holding an infrared thermometer against a tile floor at the
+baseboard" to "A gloved hand holding a digital moisture meter against a tile
+floor at the baseboard". The browser also rejected the video (banner +
+HOUSTON logo). Measured rows: banner white-text rows y~620-640, logo
+white-box x=1221-1300; crop (0,0,1100,529) clears both (91px / 121px
+margins). Cursor at (30,725) is below the crop. Crop viewed at 100%:
+gloved hand + digital meter at the baseboard, no banner, no logo, no
+cursor. `width`/`height` on the img tag set from the real size. Verifier
+exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.

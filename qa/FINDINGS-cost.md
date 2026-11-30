@@ -61,3 +61,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | cost-hero.jpg | 480x360 | jg45cIRuBHM @ t=5 | Three blue air movers and a blue dehumidifier on a tile floor in an office with black floor drying mats | INSTALL as-is |
 | cost-questions.jpg | 640x360 | HE9aVU_9D-A @ f010 (t≈90) | A man adjusting a yellow air mover on a hardwood floor with a blue dehumidifier behind him | INSTALL as-is |
 | cost-sizes.jpg | 576x280 | 6r1Rs6TcLAQ @ t=30 | Two blue air movers and a blue dehumidifier on a tile floor with plastic sheeting on furniture | INSTALL as-is |
+
+## Images (full-res batch 2) — sizes figure installed, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`cost-sizes.jpg` replaced 576x280 with a 1100x535 full-res frame
+(6r1Rs6TcLAQ @ 0:30, 1080p, cloud-browser batch 2). The browser rejected
+this video (banner + HOUSTON logo throughout). Measured rows: banner
+white-text rows y~620-650 (banner box top ~600), logo white-box x=1244-1274
+(y30-110); crop (0,0,1100,535) clears both (85px / 144px margins). Cursor
+x~1210 excluded. Crop viewed at 100%: two blue air movers + blue
+dehumidifier on tile floor + plastic sheeting, no banner, no logo, no
+cursor. Alt unchanged. `width`/`height` on the img tag set from the real
+size. Verifier exit 0. Full batch-2 report:
+`qa/FINDINGS-fullres-batch2.md`.

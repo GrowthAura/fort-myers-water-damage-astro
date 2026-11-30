@@ -206,3 +206,21 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — ILLUSTRATION installed 2026-11-30, local only <!-- images-fullres-pilot -->
 
 This slot now holds an ILLUSTRATION, not a photo — per the owner's order (2026-11-30 ~05:37 PKT: "jo nahi mili waha koi esi bana kr laga do like 3d type"). The round-2 photo fallback (480x360, h-YUmmO8ZFs @ 0:10) was HELD, not installed as a full-res frame: the cloud-browser capture at 0:10 is 360p, blurry and washed out, with AP watermarks burned in top-right (large) and bottom-right (small), both legible — verified by viewed pixels; no sharper frame exists in that scene. The illustration (flat-3D / colouring-book style, generated 1920x1280, centre-cropped to 4:3 and resized to 960x720) shows the same scene: a Florida-style white home with boarded windows, floodwater reaching the walls, palm trees. Viewed at 100%: clean, no text anywhere. Metadata: the generated source carried no EXIF at all; the installed file has ImageDescription "fortmyerswaterdamagerestoration.us" only, no GPS, no XMP (asserted). Alt unchanged (it describes the depicted scene); img tag width/height set from the real file size (960x720). Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 960). Install script: `qa/images/install-illustrations.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 2) — services figure installed (crop B), 2026-11-30 <!-- images-fullres-batch2 -->
+
+`bonita-springs-services.jpg` replaced 550x282 with a 917x470 full-res frame
+(22nuvW5z1tQ @ 0:30, 1080p, cloud-browser batch 2). The browser rejected
+this video (blue banner + BROOKLYN logo throughout). Measured rows: banner
+top row y=597, logo bottom y~110-114; clean band y=115..596. Two clean
+crops were staged and both viewed at 100%: A (left side, no worker, a sliver
+of the worker's arm at the right edge) and B (288,120,1205,590) — **B
+installed**: the worker fully in frame, crouching over the blue air mover,
++ window + bucket + sheeted furniture. Cursor (1214,458)-(1221,469) excluded
+by B's right edge (1205, 9px margin). The stained ceiling is above y=120,
+out of frame, so the alt is CORRECTED to "A living room being dried with a
+worker and a blue air mover, furniture in plastic sheeting" (ceiling clause
+dropped). Place caveat stands: this is the same Brooklyn video as the
+round-2 file; the banner is gone, the place is still Brooklyn, not Bonita
+Springs. `width`/`height` on the img tag set from the real size. Verifier
+exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.

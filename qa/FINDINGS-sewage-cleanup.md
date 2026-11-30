@@ -89,3 +89,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | sewage-cleanup-containment.jpg | 640x360 | BA4J1O0wsA8 @ t=28 | A technician in a protective suit taping clear plastic sheeting over a doorway | INSTALL as-is |
 | sewage-cleanup-hero.jpg | 480x360 | BA4J1O0wsA8 @ t=35 | Two technicians in white protective suits and respirators removing sewage water from a flooded basement | INSTALL as-is |
 | sewage-cleanup-safety.jpg | 640x259 | MgHNyl5Emjo @ t=55 | A technician in a white protective suit and respirator behind yellow caution tape in a room with mold stained walls | INSTALL as-is |
+
+## Images (full-res batch 2) — safety figure installed, 2026-11-30 <!-- images-fullres-batch2 -->
+
+`sewage-cleanup-safety.jpg` replaced 640x259 with a 1200x486 full-res frame
+(MgHNyl5Emjo @ 0:55, 1080p, cloud-browser batch 2). The browser rejected
+this video (subtitle text across the lower third throughout 50-60s).
+Measured rows: subtitle white-text rows y~575-700 (3 lines); crop
+(0,0,1200,486) ends 89px above the subtitle top. Cursor x~1225 excluded by
+the right edge (1200, 25px margin). Crop viewed at 100%: technician in
+white suit + respirator (mask strap visible) behind yellow CAUTION tape,
+mold-stained walls, window — no subtitle, no cursor. Alt unchanged.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
