@@ -140,9 +140,18 @@ check('no src/data/terms-schema.json file exists',
       not __import__('os').path.exists(f'{ROOT}/src/data/terms-schema.json'))
 check('astro.config.mjs has NO sitemap integration (nothing to exclude this page from)',
       'sitemap' not in open(f'{ROOT}/astro.config.mjs', encoding='utf-8').read())
-check('noindex page NOT in any sitemap (no sitemap exists in this project)',
-      not __import__('os').path.exists(f'{ROOT}/public/sitemap.xml')
-      and not __import__('os').path.exists(f'{ROOT}/dist/sitemap.xml'))
+# A-to-Z fix 2026-11-30 (m5): the owner ordered a section-split sitemapindex
+# (public/sitemap*.xml, static files — NOT an Astro integration). The gate's
+# intent is unchanged — this noindex page must appear in NONE of the sitemap
+# files — but the old "no sitemap exists" assertion is superseded by the
+# owner's order. Same pattern as verify-privacy-policy.py; now it actually
+# checks the real files instead of asserting their absence.
+_sitemap_files = (__import__('glob').glob(f'{ROOT}/public/sitemap*.xml')
+                  + __import__('glob').glob(f'{ROOT}/dist/sitemap*.xml'))
+check('noindex page NOT in any sitemap file (index + 4 children checked)',
+      len(_sitemap_files) > 0
+      and all('/terms/' not in open(f, encoding='utf-8').read() for f in _sitemap_files),
+      f'{len(_sitemap_files)} sitemap files checked')
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H1 is exactly "Terms of Use"', '<h1>Terms of Use</h1>' in raw)
 check('H2 == 13 (content sections; NO closing H2, NO FAQ H2 on this page)',

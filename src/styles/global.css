@@ -124,7 +124,13 @@ strong { color: #111827; }
   background: none; border: 1px solid var(--line); border-radius: 10px; cursor: pointer;
   align-items: center; justify-content: center; flex-direction: column; gap: 5px;
 }
-.menu-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); }
+.menu-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); transition: transform .2s ease, opacity .2s ease; }
+/* A-to-Z fix 2026-11-30 (m6): the toggle becomes an X while the menu is open.
+   Spans are 2px tall with 5px gaps, so their centres are 7px apart: the outer
+   spans translate 7px to the centre and rotate 45 degrees; the middle fades. */
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .mobile-menu {
   display: none; background: #fff; border-top: 1px solid var(--line);
   padding: 12px 24px 24px; max-height: calc(100vh - 80px); overflow-y: auto;
@@ -293,8 +299,12 @@ td:first-child { font-weight: 600; color: #111827; }
 .areas-grid li strong { color: #111827; }
 .map-wrap { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--ink); }
 .map-wrap iframe { display: block; width: 100%; height: 420px; border: 0; }
-.map-link { display: block; padding: 14px 20px; font-size: 17px; border-top: 1px solid var(--line); text-decoration: none; }
-.map-link:hover { background: var(--paper); }
+.map-link { display: block; padding: 14px 20px; font-size: 17px; border-top: 1px solid var(--line); text-decoration: none; color: var(--mint-soft); }
+/* A-to-Z fix 2026-11-30 (m2): the link sits on the dark .map-wrap background
+   (var(--ink)); the inherited green #14532d measured 1.92:1. Mint-soft on ink
+   measures 11.67:1. Hover flips to a light background, so the colour flips
+   to the dark green (8.36:1 on paper) at the same time. */
+.map-link:hover { background: var(--paper); color: var(--h2); }
 
 /* FAQ - ALWAYS OPEN, never collapsed */
 .faq-list { display: grid; gap: 20px; }
@@ -356,6 +366,12 @@ td:first-child { font-weight: 600; color: #111827; }
    "Answered 24/7" badge at narrow viewports (live-check defect ~06:02 PKT).
    No-JS default is visible (class only added by JS). */
 .float-call--hidden { display: none; }
+/* A-to-Z fix 2026-11-30 (M1): hidden while the mobile menu is open. A separate
+   class from --hidden so it never fights the hero IntersectionObserver, which
+   owns --hidden. Toggled by the menu script in Layout.astro (open / link tap /
+   Escape). Without this the fixed pill floated over the open menu and hid the
+   "How It Works" Resources link at 390px. */
+.float-call--menu-open { display: none; }
 .float-call .pill-247 {
   background: var(--ink); color: var(--mint-soft); font-size: 13px; font-weight: 700;
   padding: 3px 8px; border-radius: 999px; letter-spacing: 0.04em;

@@ -191,12 +191,17 @@ check('ZERO JSON-LD blocks on this page (legal page, noindex by design)',
       len(re.findall(r'application/ld\+json', raw)) == 0, f"found {len(re.findall(r'application/ld\\+json', raw))}")
 check('NO schema data file for this page', not os.path.exists(f'{ROOT}/src/data/privacy-policy-schema.json'))
 check('NO "ld+json" string anywhere on the page', 'ld+json' not in raw)
-# Sitemap: astro.config.mjs has NO sitemap integration, so there is currently
-# no sitemap to exclude this page from. If a sitemap file ever appears, this
-# page must NOT be in it.
-_sitemap = f'{ROOT}/dist/sitemap.xml'
-check('no sitemap.xml in dist (no sitemap integration) - or privacy-policy absent from it',
-      (not os.path.exists(_sitemap)) or ('privacy-policy' not in open(_sitemap, encoding='utf-8').read()))
+# Sitemap: astro.config.mjs has NO sitemap integration; the sitemaps are
+# static files in public/ (A-to-Z fix 2026-11-30, m5 — owner-ordered
+# section-split sitemapindex). This noindex page must appear in NONE of them.
+# (The old check only read the index, which lists child sitemaps, not pages —
+# so it was vacuous for the child files. This checks all 5 files.)
+import glob as _glob
+_privacy_sitemaps = _glob.glob(f'{ROOT}/public/sitemap*.xml') + _glob.glob(f'{ROOT}/dist/sitemap*.xml')
+check('noindex page NOT in any sitemap file (index + 4 children checked)',
+      len(_privacy_sitemaps) > 0
+      and all('/privacy-policy/' not in open(f, encoding='utf-8').read() for f in _privacy_sitemaps),
+      f'{len(_privacy_sitemaps)} sitemap files checked')
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)

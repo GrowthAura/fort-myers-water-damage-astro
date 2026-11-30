@@ -124,6 +124,15 @@ check('meta description present (DERIVED chrome, 140 chars, from first paragraph
 check('canonical /disclaimer/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/disclaimer/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
 check('robots noindex, follow present', '<meta name="robots" content="noindex, follow">' in raw)
+# A-to-Z fix 2026-11-30 (m5): owner ordered a section-split sitemapindex
+# (public/sitemap*.xml, static files). This noindex page must appear in NONE
+# of the sitemap files. Same gate as verify-terms.py / verify-privacy-policy.py.
+_disclaimer_sitemaps = (__import__('glob').glob(f'{ROOT}/public/sitemap*.xml')
+                        + __import__('glob').glob(f'{ROOT}/dist/sitemap*.xml'))
+check('noindex page NOT in any sitemap file (index + 4 children checked)',
+      len(_disclaimer_sitemaps) > 0
+      and all('/disclaimer/' not in open(f, encoding='utf-8').read() for f in _disclaimer_sitemaps),
+      f'{len(_disclaimer_sitemaps)} sitemap files checked')
 check('NO JSON-LD script block on this page (0 application/ld+json)', len(re.findall(r'application/ld\+json', raw)) == 0)
 check('no schema file referenced', 'disclaimer-schema' not in raw)
 check('tables == 0 (none in paste - verified, not assumed)', len(re.findall(r'<table>', raw)) == 0, f"found {len(re.findall(r'<table>', raw))}")
