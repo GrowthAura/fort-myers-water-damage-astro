@@ -87,3 +87,16 @@ for the installed file too, and the installed file carried a tiny CALIBER
 house-logo sliver at its bottom-right corner, which the new crop removes.
 `width`/`height` on the img tag set from the real size. Verifier exit 0.
 Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (full-res batch 6) — ceiling figure installed, 2026-11-30 <!-- images-fullres-batch6 -->
+
+`ac-leak-ceiling.jpg` replaced 640x360 with a 1458x820 full-res frame
+(qAxJb0J1HH0 @ 9s, 1080p, cloud-browser batch 6). Long T-shaped water
+stain streak on a white ceiling; faint in reality but clearly visible,
+and crisper than the installed file at display size (side-by-side proves
+it). The 12s burned-in text 'Water stains on your ceiling' was avoided.
+The small SIC (Silver Cymbal) watermark the browser reported in the full
+frame is NOT in the player crop: 0 red pixels in the bottom-right corner
+by PIL scan. Alt unchanged. `width`/`height` on the img tag set from the
+real size. Verifier exit 0. Full batch-6 report:
+`qa/FINDINGS-fullres-batch6.md`.

@@ -182,3 +182,15 @@ upscale of the 480p source, so there is no honest resolution gain either. The
 installed file stays; a better frame needs a different video or a still moment
 from this one. Verifier exit 0 (unchanged). Full batch-1 report:
 `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 6) — guides figure installed, 2026-11-30 <!-- images-fullres-batch6 -->
+
+`about-guides.jpg` replaced 640x360 with a 1458x820 full-res frame
+(GUecuymrTVM @ 143s, 2160p 4K, cloud-browser batch 6). Technician in a
+yellow shirt holding a phone showing a photo of a moisture meter reading,
+the meter beside the phone; phone screen sharp. The burned-in 'Cat1
+water...' overlay at 140-141s was avoided by using 143s. Background dark
+but phone screen sharp; no banner/watermark. Staged crop viewed at 100%
+before install. Alt unchanged. `width`/`height` on the img tag set from
+the real size. Verifier exit 0. Full batch-6 report:
+`qa/FINDINGS-fullres-batch6.md`.

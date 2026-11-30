@@ -163,3 +163,17 @@ with a rusty brown puddle spreading across the concrete floor around the tank
 base in a utility room; exact match, sharp, well-lit, no caveat. Alt
 unchanged. `width`/`height` on the img tag set from the real size. Verifier
 exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 6) — drying figure installed (watermark removed), 2026-11-30 <!-- images-fullres-batch6 -->
+
+`water-heater-leak-drying.jpg` replaced 640x331 with a 1372x710 full-res
+frame (uSr-cdld2Sc @ 142s, 1080p, cloud-browser batch 6). White home
+dehumidifier on a carpeted bedroom floor, outlet + plug + cord visible at
+right, "50" reading on the control panel; much sharper than the installed
+file. The channel watermark box at the bottom-right is excluded by the
+crop (0,0,1372,710); the installed file carried the same sliver.
+Trade-off: the crop cuts the unit's base at the bottom edge; plug, cord
+and outlet stay fully visible. Display-size side-by-side proves it
+(`qa/images/stage-batch6/water-heater-leak-drying-side-by-side.jpg`). Alt
+unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.

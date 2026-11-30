@@ -158,3 +158,24 @@ corrected to "An office with plastic containment taped over a doorway".
 `width`/`height` on the img tag set from the real size. Crop viewed at 100%:
 no banner pixels. Verifier exit 0. Full batch-1 report:
 `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 6) — arrival + buildings figures installed, 2026-11-30 <!-- images-fullres-batch6 -->
+
+`commercial-arrival.jpg` replaced 638x360 with a 1453x820 full-res frame
+(CtNsrCV_R3k @ 28s exact, 2160p 4K, cloud-browser batch 6). Crew member
+pulling drywall in an office hallway, plastic containment at right,
+grey/black air mover in the foreground bottom; sharp, well-lit (GoPro
+wide-angle, slight hand motion); no banner/watermark visible in the crop.
+`commercial-buildings.jpg` replaced 638x360 with a 1453x820 full-res
+frame (CtNsrCV_R3k @ 5s exact, 4K). Office room with plastic containment
+taped over a doorway at left, dark carpet floor, debris at the
+bottom-left corner; much sharper than the installed file. The FIRST
+capture (shot 035041) carried the YouTube progress-bar line + play pill
+at the bottom-right — the 035050 retake is clean (grey-row scan finds no
+progress bar), and it is the shot installed. The burned-in banners at ~2s
+and ~6-16s were avoided by using exact 5s. Display-size side-by-side for
+the buildings figure proves it
+(`qa/images/stage-batch6/commercial-buildings-side-by-side.jpg`). Both
+staged crops viewed at 100% before install. Alts unchanged.
+`width`/`height` on both img tags set from the real sizes. Verifier exit
+0. Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.

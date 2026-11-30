@@ -84,3 +84,22 @@ right=installed). 4K of a soft source adds no detail; the DIY ELIE
 watermark (bottom-right) was excludable by crop, but sharpness is the
 blocker, not the watermark. A better hero needs a different video. Full
 batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 6) — drying figure installed (watermark removed), 2026-11-30 <!-- images-fullres-batch6 -->
+
+`condo-leak-drying.jpg` replaced 640x331 with a 1372x710 full-res frame
+(uSr-cdld2Sc @ 127s, 1080p, cloud-browser batch 6). Blue Dri-Eaz Evolution
+LGR dehumidifier in a bathroom, toilet at left, bathtub behind; exact
+match, sharp. The channel watermark box (white rectangle, purple
+circle-slash icon, black top edge; x~1326-1476, y~715-830, located by
+viewing the bottom-right corner at 100% + PIL near-white scan) is excluded
+by the crop (0,0,1372,710): 0 near-white pixels in the staged crop's
+bottom-right 200x120, and the corner viewed at 100% shows only the door
+handle + wallpaper. The INSTALLED 640x331 file itself carried a watermark
+sliver at its bottom-right corner — the new crop removes it. Trade-off: the
+crop cuts the dehumidifier's base at the bottom edge; the unit, toilet and
+tub stay fully legible. Display-size side-by-side proves the gain
+(`qa/images/stage-batch6/condo-leak-drying-side-by-side.jpg`, 1132x586).
+'Evolution LGR' branding on the unit is in-scene equipment branding.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.

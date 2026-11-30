@@ -160,3 +160,17 @@ burst-pipe-drying. Alt unchanged. The same file is also the figure in the
 places. `width`/`height` on the img tag set from the real size. Crop viewed
 at 100%. Verifier exit 0. Full batch-2 report:
 `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 6) — adjuster figure installed (watermark removed), 2026-11-30 <!-- images-fullres-batch6 -->
+
+`insurance-adjuster.jpg` replaced 640x331 with a 1372x710 full-res frame
+(uSr-cdld2Sc @ 103s, 1080p, cloud-browser batch 6). Hand holding a TRAMEX
+Moisture Encounter Plus analog meter horizontal against a wall; the gauge
+dial, needle and brand are crisp and legible in the new crop (illegible in
+the installed file). The channel watermark box at the bottom-right is
+excluded by the crop (0,0,1372,710); the installed file carried the same
+bottom-right sliver. Display-size side-by-side proves it
+(`qa/images/stage-batch6/insurance-adjuster-side-by-side.jpg`). TRAMEX
+brand legible — equipment label, disclosed. Alt unchanged.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.

@@ -161,3 +161,23 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — ILLUSTRATION installed 2026-11-30, local only <!-- images-fullres-pilot -->
 
 This slot now holds an ILLUSTRATION, not a photo — per the owner's order (2026-11-30 ~05:37 PKT: "jo nahi mili waha koi esi bana kr laga do like 3d type"). The round-2 photo fallback (432x324, hAdoGHGpYjY @ 1:55) was HELD, not installed as a full-res frame: the cloud-browser capture at 1:55 is 480p max, blurry, carries a burned-in 2008 date stamp, and has a washed-out smear down the right side — verified by viewed pixels; no sharper frame exists in that scene. The illustration (flat-3D / colouring-book style, generated 1920x1280, centre-cropped to 4:3 and resized to 960x720) shows the same scene: white washing machine, green tub of murky water, black hose, puddles on a concrete floor. Viewed at 100%: clean, no text anywhere. Metadata: the generated source carried no EXIF at all; the installed file has ImageDescription "fortmyerswaterdamagerestoration.us" only, no GPS, no XMP (asserted). Alt unchanged (it describes the depicted scene); img tag width/height set from the real file size (960x720). Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 960). Install script: `qa/images/install-illustrations.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 6) — shutoff figure installed, drying figure HELD, 2026-11-30 <!-- images-fullres-batch6 -->
+
+`appliance-leak-shutoff.jpg` replaced 640x360 with a 1458x820 full-res
+frame (B1qNLj2Ovbk @ 25s exact, 1080p, cloud-browser batch 6). Washer
+supply valve box with red and blue valves, black hoses, white drain pan
+below; sharp, well-lit. 'Sd' labels on the valve bodies are in-scene
+product labels, disclosed. No banner/watermark. Staged crop viewed at
+100% before install. Alt unchanged.
+`appliance-leak-drying.jpg` HELD: the new frame (zpZH6OFPBFA @ 272s,
+1080p) shows the fan from the BACK at a steep angle, cut off at the bottom
+edge — the grille is not visible at all. The INSTALLED 640x360 file shows
+the fan from the FRONT (grille fully visible, hand on the top handle) —
+the better photo. Display-size side-by-side
+(`qa/images/stage-batch6/appliance-leak-drying-side-by-side.jpg`,
+1132x637) proves it. Sharper but worse-composed is not genuinely better.
+Installed file stays; no re-capture needed (the installed photo is the
+good front view). `width`/`height` on the shutoff img tag set from the
+real size. Verifier exit 0. Full batch-6 report:
+`qa/FINDINGS-fullres-batch6.md`.
