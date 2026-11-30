@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "file": "about-work.jpg",
+      "staged": "about-work.jpg",
+      "dims": [
+        1200,
+        650
+      ],
+      "old_alt": "Two workers in a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards",
+      "new_alt": "A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards",
+      "source": "ILLUSTRATION, generated 1920x1280, centre-cropped to 1200:650, LANCZOS resized"
+    },
+    {
+      "file": "about-guides.jpg",
+      "staged": "about-guides.jpg",
+      "dims": [
+        1458,
+        820
+      ],
+      "old_alt": "A technician holding a phone showing a photo of a moisture meter reading",
+      "new_alt": "A digital moisture meter showing a reading against a damp wall with a blue air mover nearby",
+      "source": "ILLUSTRATION, generated 1920x1280, centre-cropped to 1458:820, LANCZOS resized"
+    }
+  ]
+}

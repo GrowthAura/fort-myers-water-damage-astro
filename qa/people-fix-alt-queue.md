@@ -16,3 +16,13 @@ runs the page verifiers, and commits them.
 | contact-ready.jpg | An empty apartment being dried with a technician, dehumidifiers and air movers | Empty apartment being dried with dehumidifiers and blue air movers by large windows |
 | disclaimer-questions.jpg | A man on the phone at a desk and a woman on the phone with a tablet | Office desk with a phone and a tablet beside a notebook and pen |
 | disclaimer-safety.jpg | A technician in a white protective suit, a respirator and yellow gloves working on a wall in a basement | Basement wall cut open to the studs with mold staining, a respirator and yellow gloves hanging on hooks and a work light and bucket nearby |
+
+## Applied in wave 1 — about.astro (2026-11-30 ~13:2x PKT)
+
+about.astro was freed by the design round (commit 3828c36), so these
+two alts were applied NOW, not queued for wave 2. Do NOT re-apply.
+
+| file | old alt | new alt |
+|---|---|---|
+| about-work.jpg | Two workers in a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards | A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards |
+| about-guides.jpg | A technician holding a phone showing a photo of a moisture meter reading | A digital moisture meter showing a reading against a damp wall with a blue air mover nearby |
