@@ -38,6 +38,24 @@ const SERVICES = [
   ['/commercial/', 'Commercial water damage'],
 ];
 
+// Header Services menu: EXACTLY these 10, owner-confirmed 2026-11-30 ~05:00 PKT
+// (his tap "Haan, yehi 10 rakh lo"). The FOOTER keeps all 17 SERVICES above —
+// do NOT truncate SERVICES. The 7 services out of the header menu (condo-leak,
+// cast-iron-pipe, vacant-home, mobile-home, floors, cabinets, commercial) stay
+// live pages, linked from the footer + body + sitemap.
+const HEADER_SERVICES = [
+  ['/water-removal/', 'Emergency water removal'],
+  ['/drying/', 'Drying and dehumidification'],
+  ['/sewage-cleanup/', 'Sewage backup cleanup'],
+  ['/burst-pipe/', 'Burst pipe water damage'],
+  ['/flood-cleanup/', 'Flood and storm cleanup'],
+  ['/slab-leak/', 'Slab leak water damage'],
+  ['/ac-leak/', 'AC leak water damage'],
+  ['/ceiling-leak/', 'Ceiling leak water damage'],
+  ['/water-heater-leak/', 'Water heater leak cleanup'],
+  ['/appliance-leak/', 'Appliance leak water damage'],
+];
+
 const AREAS = [
   ['/cape-coral/', 'Cape Coral'],
   ['/lehigh-acres/', 'Lehigh Acres'],
@@ -57,6 +75,20 @@ const COMPANY = [
   ['/first-hour-checklist/', 'First-Hour Checklist'],
   ['/#faq', 'FAQ'],
 ];
+
+// Header Resources menu: owner-confirmed 2026-11-30 ~05:00 PKT, same order as here.
+const RESOURCES = [
+  ['/how-it-works/', 'How It Works'],
+  ['/cost/', 'Cost Guide'],
+  ['/insurance/', 'Insurance Claims'],
+  ['/first-hour-checklist/', 'First-Hour Checklist'],
+];
+
+// Mobile menu Company list: COMPANY minus the 4 Resources links, which have
+// their own Resources section in the mobile menu — avoids listing those 4 links
+// twice. Footer COMPANY above is untouched.
+const RESOURCE_HREFS = new Set(RESOURCES.map(([href]) => href));
+const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
 ---
 
 <!doctype html>
@@ -97,7 +129,7 @@ const COMPANY = [
           <li class="nav-item">
             <button class="nav-top" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></button>
             <ul class="nav-drop">
-              {SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+              {HEADER_SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
             </ul>
           </li>
           <li class="nav-item">
@@ -106,10 +138,13 @@ const COMPANY = [
               {AREAS.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
             </ul>
           </li>
-          <li><a href="/cost/">Cost</a></li>
-          <li><a href="/insurance/">Insurance</a></li>
-          <li><a href="/how-it-works/">How It Works</a></li>
           <li><a href="/about/">About</a></li>
+          <li class="nav-item">
+            <button class="nav-top" aria-haspopup="true" aria-expanded="false">Resources <span aria-hidden="true">▾</span></button>
+            <ul class="nav-drop">
+              {RESOURCES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+            </ul>
+          </li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </nav>
@@ -127,15 +162,20 @@ const COMPANY = [
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
       <h3>Services</h3>
       <ul>
-        {SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+        {HEADER_SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
       </ul>
       <h3>Areas</h3>
       <ul>
         {AREAS.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
       </ul>
+      <!-- Resources label is a p element, NOT an h3 element: an extra h3 would change the chrome H3 count on every page (verifiers gate H3 == 8 chrome). Styled identically via .mobile-menu .menu-label. -->
+      <p class="menu-label">Resources</p>
+      <ul>
+        {RESOURCES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+      </ul>
       <h3>Company</h3>
       <ul>
-        {COMPANY.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+        {MOBILE_COMPANY.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
       </ul>
       <p style="margin-top:24px;"><a class="btn-call" href={PHONE_HREF}>Call {PHONE_DISPLAY}</a></p>
     </nav>

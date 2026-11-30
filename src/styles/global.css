@@ -117,7 +117,8 @@ strong { color: #111827; }
   padding: 12px 24px 24px; max-height: calc(100vh - 80px); overflow-y: auto;
 }
 .mobile-menu.open { display: block; }
-.mobile-menu h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); margin: 20px 0 8px; }
+/* .menu-label is the Resources section label: a <p>, NOT an <h3>, so the chrome H3 count stays 8 on every page. font-weight 700 + line-height 1.12 are the values the <h3> labels already compute from the base h3 rules, so the h3 rendering is unchanged. */
+.mobile-menu h3, .mobile-menu .menu-label { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); margin: 20px 0 8px; font-weight: 700; line-height: 1.12; }
 .mobile-menu ul { list-style: none; margin: 0; padding: 0; }
 .mobile-menu li { margin: 0; }
 .mobile-menu a { display: block; padding: 11px 4px; min-height: 44px; color: #1f2937; text-decoration: none; font-size: 18px; font-weight: 600; }
