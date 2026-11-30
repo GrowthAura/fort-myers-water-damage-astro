@@ -183,3 +183,23 @@ y638-651). The first crop (515,68,1355,698) caught the cursor and was rejected
 unchanged. The pilot's standby illustration remains uninstalled.
 `width`/`height` on the img tag set from the real size. Verifier exit 0. Full
 batch-1 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 7) — 1 installed, 1 held, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`areas-areas.jpg` replaced 640x360 with a 1470x827 full-res frame (jr-2j699XF8
+@ 53s, 1080p, cloud-browser batch 7). Woman standing on a flooded porch,
+floodwater at right, damaged palms/house behind her in Lee County, Florida;
+excellent, sharp, well-lit; same scene as the installed file, much sharper.
+The small Reuters watermark is in the player black bar, outside the crop
+(verified by viewing the full frame at 100%). Alt unchanged. Reuse net: 0
+exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 21.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+
+`areas-permits.jpg` HELD: the new cloud-browser frame (ANsiGdDGyT8 @ 30s,
+1080p) shows the SERVPRO truck on a DRY street (not flooded) AND carries a
+legible third-party phone number "480-503-2090" (SERVPRO of Phoenix) on the
+truck door, proven by viewing the door region at 100% (see
+`qa/images/stage-batch7/areas-permits-phone-zoom.png`). No 16:9 crop can
+exclude it. The installed 640x360 file (the mid-dissolve ghosted frame,
+round-2's weakest) stays; this slot needs a different video. Full batch-7
+report: `qa/FINDINGS-fullres-batch7.md`.

@@ -195,3 +195,14 @@ subscribe mark at the extreme bottom-right edge is excluded by ending the
 crop at y=737 (crop (0,0,1474,737)). `width`/`height` on the img tag set from
 the real size. Verifier exit 0. Full batch-5 report:
 `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (full-res batch 7) — 1 installed, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`cape-coral-zip.jpg` replaced 640x360 with a 1470x827 full-res frame
+(MJW2b4WY6Bo @ 50s exact, 1440p, cloud-browser batch 7). Cape Coral canal
+with slab homes, screened lanais at left, docks and a boat on a lift at
+right; excellent, sharp, well-lit. No banner or watermark in the crop. Alt
+unchanged. Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads),
+nearest aHash dist 15. `width`/`height` on the img tag set from the real
+size. Verifier exit 0. Full batch-7 report:
+`qa/FINDINGS-fullres-batch7.md`.

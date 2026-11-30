@@ -141,3 +141,32 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
 
 Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video 3GpzCWyD4Yw at 0:06 (1080p60), player frame cropped to 4:3 (437,300,965,696). Old 202x151 → new 528x396 (2.61x linear). QA by viewed pixels at 100%: sharp, scene matches the alt (white cabinet, swollen brown MDF core at the door's bottom edge), no captions, no overlays, no player chrome in the crop. Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 20. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 528). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 7) — 2 installed, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`cabinets-box.jpg` replaced 640x360 with a 1475x830 full-res frame
+(-epwO5ZawjM @ 18s, 1080p, cloud-browser batch 7). Swollen brown
+particleboard edge clearly visible under a vanity countertop, white cabinet
+door below; sharp. Alt CORRECTED to "A swollen brown particleboard edge
+under a vanity countertop above a white cabinet door" — water droplets are
+NOT visible in this 18s frame (the 10s close-up showed them; 8-13s is a
+ghosted transition). Display-size side-by-side
+(`qa/images/stage-batch7/cabinets-box-side-by-side.jpg`, 1132x637) proves
+the new frame reads clearly better than the installed close-up. Reuse net:
+0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 14.
+
+`cabinets-drying.jpg` replaced 640x360 with an 832x468 full-res frame
+(vZlz3D_gt3Y @ 27s, 1080p, cloud-browser batch 7). Bathroom vanity with open
+lower shelves, toilet, tub, and a black air mover on the floor in front at
+right. The source is a vertical handheld video (832x828 frame); the 16:9
+band (0,360,832,828) keeps the vanity + air mover and drops the mirror. The
+installed file's black pillarbox bars are gone entirely. Trade-off: the air
+mover is partially cut at the bottom edge (inherent to the source).
+Display-size side-by-side
+(`qa/images/stage-batch7/cabinets-drying-side-by-side.jpg`, 1132x637) proves
+it. Reuse net: 0 exact md5; 1 close aHash flag (vs hero-sewage-cleanup.jpg,
+dist 9) adjudicated NOT a reuse by full-size viewed pixels — the PHP photo
+is a hazmat-suited technician vacuuming black sewage, a completely different
+photo. Alt unchanged. `width`/`height` on both img tags set from the real
+sizes. Verifier exit 0. Full batch-7 report:
+`qa/FINDINGS-fullres-batch7.md`.

@@ -103,3 +103,13 @@ tub stay fully legible. Display-size side-by-side proves the gain
 'Evolution LGR' branding on the unit is in-scene equipment branding.
 `width`/`height` on the img tag set from the real size. Verifier exit 0.
 Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.
+
+## Images (full-res batch 7) — 1 installed, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`condo-leak-units.jpg` replaced 640x360 with a 1475x830 full-res frame
+(kMcbTJaVPuU @ 209s, 1080p, cloud-browser batch 7). Opened wall cavity with
+a black cast-iron drain pipe and metal clamp, wet stained studs; excellent,
+sharp, well-lit. No banner or watermark in the crop. Alt unchanged. Reuse
+net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash
+dist 20. `width`/`height` on the img tag set from the real size. Verifier
+exit 0. Full batch-7 report: `qa/FINDINGS-fullres-batch7.md`.

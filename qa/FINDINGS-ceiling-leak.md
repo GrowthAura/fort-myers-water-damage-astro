@@ -87,3 +87,18 @@ large brown water stain, worker in mask/ear protection bottom-right not
 obscuring the panel; slight softness; no banner/watermark. Crop
 (110,0,1361,828). `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (full-res batch 7) — 1 installed, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`ceiling-leak-drying.jpg` replaced 640x360 with a 1475x830 full-res frame
+(jg45cIRuBHM @ 26s, 1080p, cloud-browser batch 7). Blue air mover on a tile
+floor against a wall; the black floor drying mat is mostly obscured behind
+the air mover (only a dark edge at top). Alt CORRECTED to "A blue air mover
+on a tile floor against a wall" — the mat clause is dropped. Display-size
+side-by-side (`qa/images/stage-batch7/ceiling-leak-drying-side-by-side.jpg`,
+1132x637) proves the new frame reads clearly better than the installed file
+(the mover's details legible, the installed file mushy). Source is
+soft/shaky handheld; the new frame is still much sharper. Reuse net: 0
+exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 16.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-7 report: `qa/FINDINGS-fullres-batch7.md`.

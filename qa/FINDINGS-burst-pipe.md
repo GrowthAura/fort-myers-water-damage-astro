@@ -151,3 +151,28 @@ file stays; no illustration (the slot already holds a real photo of the
 right scene). A genuinely better hero needs a different video (this source
 is blurry/shaky/dark throughout 80-85s). Verifier re-run exit 0. Full
 batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 7) — 2 installed, 2026-11-30 <!-- images-fullres-batch7 -->
+
+`burst-pipe-drying.jpg` replaced 640x360 with an 1156x650 full-res frame
+(7sjMewv3wJg @ 25s, 1080p, cloud-browser batch 7). Man kneeling laying out
+floor drying mats in a kitchen, two blue air movers, DRI-EAZ bag behind him;
+sharp. Alt CORRECTED to "A man laying out clear floor drying mats in a
+kitchen with blue air movers" — the mats are clear/translucent, not black,
+and no yellow hose is visible in this frame. The video carries a faint
+full-width ghost watermark across the bottom ("Pla..." / "...ema..." /
+"...dicul..." / "...ols", text top y~655): two tighter crops still caught
+it; the final crop (0,0,1156,650) ends above it and is verified clean at
+100%. Trade-off: the bottom mats' bottom edges are cut. DRI-EAZ branding on
+the bag is in-scene equipment branding (already disclosed in round 2).
+Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest
+aHash dist 16.
+
+`burst-pipe-pipes.jpg` replaced 640x360 with a 1470x827 full-res frame
+(A5ADFInxg4s @ 121s, 2160p 4K, cloud-browser batch 7). White PVC drain pipes
+in an opened ceiling with red PEX pipe behind/below them; excellent, sharp,
+well-lit. The small DIY ELIE watermark is in the player black bar, outside
+the crop (verified by viewing the full frame at 100%). Alt unchanged. Reuse
+net: 0 exact md5, nearest aHash dist 17. `width`/`height` on both img tags
+set from the real sizes. Verifier exit 0. Full batch-7 report:
+`qa/FINDINGS-fullres-batch7.md`.
