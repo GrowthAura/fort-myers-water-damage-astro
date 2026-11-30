@@ -221,3 +221,13 @@ no genuine gain; the installed framing (man's face more toward camera) is as
 good or better. This slot needs a different (higher-res) video, not another
 capture from h-YUmmO8ZFs. Full batch-5 report:
 `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (full-res batch 10) — sharing held (no usable frame), 2026-11-30 <!-- images-fullres-batch10 -->
+
+`privacy-policy-sharing.jpg` HELD (640x360 stays). The browser checked
+~52s, 60-62s, 120s and 300s of GUecuymrTVM: at 60s the frame is damaged
+drywall / two men moisture-mapping an apartment, at 120s a man in a
+hallway, at 300s drying equipment. NO frame near 60s shows two
+technicians at an electrical panel. The round-2 ledger timestamp was
+WRONG - do NOT re-capture at t=60; this slot needs a DIFFERENT video.
+Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.

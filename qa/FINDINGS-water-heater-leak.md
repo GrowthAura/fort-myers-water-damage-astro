@@ -177,3 +177,17 @@ and outlet stay fully visible. Display-size side-by-side proves it
 (`qa/images/stage-batch6/water-heater-leak-drying-side-by-side.jpg`). Alt
 unchanged. `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.
+
+## Images (full-res batch 10) — locations installed, 2026-11-30 <!-- images-fullres-batch10 -->
+
+`water-heater-leak-locations.jpg` replaced 640x360 with a 1476x830
+full-res frame (wxrlIFlKaIk @ 9s, 1080p, cloud-browser batch 10).
+Laundry/utility sink left, water heater centre, furnace right; sharp,
+well-lit. The exact 18s frame is a blurry close-up of the heater pan
+with no sink/furnace visible, so the 9s wide utility-room frame in the
+same room was used instead. Same moment/room as the installed file,
+wider and sharper; the furnace is fully visible. The furnace's 'American
+Standard' label and the heater's yellow spec label are in-scene equipment
+labeling. Bottom-right corner viewed at 100%: no watermark. Alt
+unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.

@@ -113,3 +113,13 @@ not burned into the frame; no banner in frame. Display-size side-by-side
 proves genuinely better — sharper, both techs fully visible, no work-light
 glare. Alt unchanged. `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 10) — containment held (no usable frame), 2026-11-30 <!-- images-fullres-batch10 -->
+
+`sewage-cleanup-containment.jpg` HELD (640x360 stays). The browser
+checked 10s, 28-38s and 45s of BA4J1O0wsA8 (a 60s video): two technicians
+in suits vacuuming sewage, sewage on the floor, and people talking. NO
+technician taping clear plastic sheeting over a doorway was found. The
+round-2 ledger timestamp was WRONG (or the moment is not in this video)
+- do NOT re-capture at t=28; this slot needs a DIFFERENT video.
+Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.

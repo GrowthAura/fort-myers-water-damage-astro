@@ -160,3 +160,16 @@ in the crop (corner viewed at 100%). Alt unchanged. `width`/`height` on
 the img tag set from the real size. Display-size side-by-side proves it
 (`qa/images/stage-batch9/mobile-home-drying-side-by-side.jpg`). Verifier
 exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.
+
+## Images (full-res batch 10) — layers installed, 2026-11-30 <!-- images-fullres-batch10 -->
+
+`mobile-home-layers.jpg` replaced 640x360 with a 1476x830 full-res frame
+(GfT_viEHN7M @ 100s exact, 1080p60, cloud-browser batch 10). Floor joists
+and pink insulation with decking removed under a manufactured home floor;
+sharp, well-lit. The burned-in 'Most of the blocking is finished' banner
+at ~1:44 was avoided by using 1:40. Slight fisheye/warm tone, as in the
+source. The installed file was a different moment (a foot in a shoe and a
+plaid shirt intrude on the joists); the new frame is the cleaner view of
+the same subject. Bottom-right corner viewed at 100%: no watermark. Alt
+unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.

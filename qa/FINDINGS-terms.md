@@ -180,3 +180,17 @@ mountain valley with pines, unambiguously not Fort Myers. The installed
 480x360 frame is a maroon street building standing in floodwater — a better
 place fit. A genuinely Fort Myers flood shot needs a different video.
 Verifier re-run exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 10) — use installed, 2026-11-30 <!-- images-fullres-batch10 -->
+
+`terms-use.jpg` replaced 640x360 with a 1476x830 full-res frame
+(DZI6TnF-fK4 @ 22s, 1080p, cloud-browser batch 10). Man standing in a
+doorway holding a pole/tool, blue pump at his feet in the crawlspace
+opening; same moment as the installed file, much sharper. The burned-in
+'REMOVE WATER FROM CRAWLSPACE' banner at ~27s was avoided at 22s
+(verified by viewing the staged crop at 100%). The top of the frame is
+slightly overexposed (a plain white wall, same in the installed file)
+and does not hurt the photo at display size. Bottom-right corner viewed
+at 100%: no watermark. Alt unchanged. `width`/`height` on the img tag
+set from the real size. Verifier exit 0. Full batch-10 report:
+`qa/FINDINGS-fullres-batch10.md`.

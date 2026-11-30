@@ -205,3 +205,18 @@ bag and stilt post are fully in. Alt unchanged. `width`/`height` on the
 img tag set from the real size. Display-size side-by-side proves it
 (`qa/images/stage-batch9/fort-myers-beach-enclosures-side-by-side.jpg`).
 Verifier exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.
+
+## Images (full-res batch 10) — reentry held, 2026-11-30 <!-- images-fullres-batch10 -->
+
+`fort-myers-beach-reentry.jpg` HELD (640x360 stays). The new
+cloud-browser frame @ 47s (COvfTSpnWrU, 1080p) is a DIFFERENT scene: a
+man in a white protective SUIT removing drywall in a gutted interior,
+small and door-framed. It does NOT show the alt's white shirt or outdoor
+storm debris (the exact 60s frame is a debris truck with no such man).
+The installed file matches its alt exactly (man in a white shirt, a
+respirator and red ear protection with storm debris and a damaged home
+behind him) and carries the reentry/storm context the slot is about.
+Display-size side-by-side proves it
+(`qa/images/stage-batch10/fort-myers-beach-reentry-side-by-side.jpg`).
+Installed file stays; no re-capture needed. Verifier exit 0. Full
+batch-10 report: `qa/FINDINGS-fullres-batch10.md`.

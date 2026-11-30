@@ -31,3 +31,21 @@ video's own framing, not a crop artifact; no crop of this moment can include
 his head. `width`/`height` on the img tag set from the real size. Crop viewed
 at 100%: no logo, no progress bar, no controls. Verifier exit 0. Full batch-1
 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 10) — equipment + surge held (no usable frame), 2026-11-30 <!-- images-fullres-batch10 -->
+
+`water-removal-equipment.jpg` HELD (640x360 stays). The browser found
+the scene at 150-161s of OP30okjpCko (a portable carpet extractor on a
+flooded red carpet in a hallway) but NO GOOD FRAME: every frame in the
+segment is dark, shaky and motion-blurred (old low-light phone video).
+No sharp, well-lit frame exists near 150s - do NOT re-capture at t=150;
+this slot needs a DIFFERENT video.
+
+`water-removal-surge.jpg` HELD (640x360 stays). The browser checked 10s,
+30s and 65-79s of jr-2j699XF8 (a 98s Reuters clip): Sanibel aerial, Lee
+County Sheriff aerial, and storm debris/damaged homes with people on dry
+ground. NO two people wading knee-deep in brown floodwater on a flooded
+street. The round-2 ledger timestamp was WRONG - do NOT re-capture at
+t=65; this slot needs a DIFFERENT video.
+
+Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.
