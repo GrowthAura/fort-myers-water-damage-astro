@@ -188,9 +188,12 @@ check('outside-links paragraph present',
 check('images paragraph present',
       'Some images on the Site are illustrations and may not show work done by our team.' in raw)
 check('questions paragraph present',
-      'If you have questions about anything on the Site, call 239-356-3708 (answered 24/7) or see our Contact page.' in raw)
-check('related-pages line present as PLAIN TEXT (no links)',
-      'Related pages: Privacy Policy \u00b7 Terms of Use \u00b7 About' in raw)
+      'If you have questions about anything on the Site, call 239-356-3708 (answered 24/7) or see our Contact page.' in re.sub(r'<[^>]+>', '', raw))  # tag-tolerant: 'Contact page' now carries a link
+# owner order 2026-11-30 ~13:02 PKT: the Related pages line now carries the intended Privacy Policy link.
+check('related-pages line has the intended Privacy Policy link',
+      '<a href="/privacy-policy/">Privacy Policy</a>' in raw
+      and 'Related pages: Privacy Policy \u00b7 Terms of Use \u00b7 About' in re.sub(r'<[^>]+>', '', raw)
+      and 'href="/terms/"' not in main_html and 'href="/about/"' not in main_html)
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
@@ -200,13 +203,14 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
  '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
  '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/disclaimer/', '/#faq',
+ '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/disclaimer/', '/privacy-policy/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/disclaimer/")', 'href="/disclaimer/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/contact/', '/privacy-policy/'], str(main_internal))
 check('ZERO external hrefs in <main> (paste carries no URLs - outside names stay plain text)',
       not re.findall(r'href="https?://', main_html))
 # The 5 mentions are PLAIN TEXT per the standing rule - counted FROM THIS paste
@@ -215,12 +219,12 @@ check('ZERO external hrefs in <main> (paste carries no URLs - outside names stay
 # our Contact page". External names (FEMA, Florida Department of Financial
 # Services, Florida Office of Insurance Regulation, government websites) stay
 # plain text too - covered by the 0-links gates, not double-counted.
+# owner order 2026-11-30 ~13:02 PKT: /contact/, /privacy-policy/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('privacy policy', None),
     ('terms of use', None),
     ('about', None),
     ('cost guide', '/cost/'),
-    ('contact page', '/contact/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -229,7 +233,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 5 mentions present as plain text, none linked', plain_ok)
+check('all 4 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet - same pairs as homepage) ----------
 def lum(hexs):

@@ -111,7 +111,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 12', len(re.findall(r'class="faq-item"', raw)) == 12)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 12 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 12 and faq_answer_links == ['/lehigh-acres/', '/north-fort-myers/'], str(faq_answer_links))
 _faq_section = raw.split('id="faq"', 1)[1].split('</section>', 1)[0]
 check('FAQ section has NO H2 (FLAG 2 — none invented)', '<h2' not in _faq_section)
 check('tables == 3', len(re.findall(r'<table>', raw)) == 3, f"found {len(re.findall(r'<table>', raw))}")
@@ -178,7 +179,8 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/cast-iron-pipe/")', 'href="/cast-iron-pipe/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/lehigh-acres/', '/north-fort-myers/'], str(main_internal))
 # The 7 "see X" / "the ... page" mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 see_mentions = [
     ('the first-hour water damage checklist', '/first-hour-checklist/'),

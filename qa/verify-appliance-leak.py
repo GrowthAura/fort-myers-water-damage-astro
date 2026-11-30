@@ -125,7 +125,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 10', len(re.findall(r'class="faq-item"', raw)) == 10)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 10 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 10 and faq_answer_links == ['/north-fort-myers/'], str(faq_answer_links))
 check('tables == 3 (shut-off 3x5 + most-damage 3x5 + saved 2x7)', len(re.findall(r'<table>', raw)) == 3, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 2 (valve steps 5 + drying 7)', len(re.findall(r'<ol class="steps">', raw)) == 2, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
 check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in raw and 'Appliance Leak Water Damage in Fort Myers, FL</span>' in raw)
@@ -202,8 +203,10 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/appliance-leak/")', 'href="/appliance-leak/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/cabinets/', '/north-fort-myers/'], str(main_internal))
 # The 10 "See X" / "see ..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
+# owner order 2026-11-30 ~13:02 PKT: /cabinets/, /north-fort-myers/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('the first-hour water damage checklist', '/first-hour-checklist/'),
     ('See ceiling leak water damage.', '/ceiling-leak/'),
@@ -212,7 +215,6 @@ see_mentions = [
     ('See emergency water removal.', '/water-removal/'),
     ('See structural drying.', '/drying/'),
     ('water damaged floors', '/floors/'),
-    ('water damaged kitchen cabinets', '/cabinets/'),
     ('see vacant home water damage', '/vacant-home/'),
     ('water damage insurance in Florida', '/insurance/'),
 ]
@@ -223,7 +225,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 10 "See X" mentions present as plain text, none linked', plain_ok)
+check('all 9 "See X" mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

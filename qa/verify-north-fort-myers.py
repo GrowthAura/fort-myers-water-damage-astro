@@ -143,7 +143,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 8', len(re.findall(r'class="faq-item"', raw)) == 8)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 8 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 8 and faq_answer_links == ['/mobile-home/'], str(faq_answer_links))
 check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
 check('tables == 1 (land-lease 3x3)', len(re.findall(r'<table>', raw)) == 1, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 1 (what gets wet, 4 steps)', len(re.findall(r'<ol class="steps">', raw)) == 1, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -193,8 +194,9 @@ check('ZIP paragraph present (NOT a table — 33903 and 33917 plus neighborhoods
 check('river flooding paragraph present', 'North Fort Myers sits on the river&rsquo;s north bank. In hurricanes, surge and high water push up the river and into creeks such as Hancock Creek and Daughtrey&rsquo;s Creek and reach low-lying streets.' in raw)
 check('county water paragraph present', 'Lee County Utilities serves many unincorporated neighborhoods, and FGUA runs the former North Fort Myers Utility system, which provides sewer and, in some areas, water.' in raw)
 check('summer/permits paragraph present', 'North Fort Myers is unincorporated, so permits and the 50% rule for flood-zone homes go through Lee County&rsquo;s building department; keep photos and invoices for every repair.' in raw)
+# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
 check('first-hour bullets present (4)',
-      all(x in raw for x in ['Shut off the water at the fixture or the main; in a manufactured home, check under the home near where the supply line comes in, and on a well switch off the pump at its breaker.', 'Cut power at the breaker to wet rooms, and turn off a leaking water heater at its breaker or gas control.', 'Stay off soft spots and photograph everything, including under the home if it is safe.', 'In a land-lease community, tell the office if the leak is at the lot&rsquo;s connection. The full order is on the first-hour checklist.']))
+      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the fixture or the main; in a manufactured home, check under the home near where the supply line comes in, and on a well switch off the pump at its breaker.', 'Cut power at the breaker to wet rooms, and turn off a leaking water heater at its breaker or gas control.', 'Stay off soft spots and photograph everything, including under the home if it is safe.', 'In a land-lease community, tell the office if the leak is at the lot&rsquo;s connection. The full order is on the first-hour checklist.']))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -252,10 +254,11 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/north-fort-myers/")', 'href="/north-fort-myers/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/first-hour-checklist/', '/mobile-home/'], str(main_internal))
 # The 13 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
+# owner order 2026-11-30 ~13:02 PKT: /first-hour-checklist/, /mobile-home/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
-    ('mobile home water damage in north fort myers', '/mobile-home/'),
     ('water heater leak cleanup in north fort myers', '/water-heater-leak/'),
     ('emergency water removal in north fort myers', '/water-removal/'),
     ('structural drying in north fort myers', '/drying/'),
@@ -267,7 +270,6 @@ see_mentions = [
     ('cast iron drain water damage in north fort myers', '/cast-iron-pipe/'),
     ('seasonal home water damage in north fort myers', '/vacant-home/'),
     ('the insurance page', '/insurance/'),
-    ('the first-hour checklist', '/first-hour-checklist/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -276,7 +278,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 13 mentions present as plain text, none linked', plain_ok)
+check('all 11 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

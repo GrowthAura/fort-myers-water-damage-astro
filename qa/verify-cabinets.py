@@ -119,7 +119,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 10', len(re.findall(r'class="faq-item"', raw)) == 10)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 10 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 10 and faq_answer_links == ['/north-fort-myers/'], str(faq_answer_links))
 check('FAQ H2 is literally "Frequently Asked Questions" as pasted', '<h2>Frequently Asked Questions</h2>' in raw)
 check('tables == 2 (box-materials 3x6 + water-source 3x4)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 1 (drying-in-place 7 steps)', len(re.findall(r'<ol class="steps">', raw)) == 1, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -212,8 +213,10 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/cabinets/")', 'href="/cabinets/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/burst-pipe/', '/north-fort-myers/'], str(main_internal))
 # The 11 "See X" / "see ..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
+# owner order 2026-11-30 ~13:02 PKT: /burst-pipe/, /north-fort-myers/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('see appliance leaks', '/appliance-leak/'),
     ('see ceiling leaks', '/ceiling-leak/'),
@@ -225,7 +228,6 @@ see_mentions = [
     ('See flood cleanup', '/flood-cleanup/'),
     ('sewage cleanup if the water came up from a drain', '/sewage-cleanup/'),
     ('insurance and water damage claims', '/insurance/'),
-    ('the steps for a burst pipe', '/burst-pipe/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html)
@@ -234,7 +236,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 11 "See X" mentions present as plain text, none linked', plain_ok)
+check('all 10 "See X" mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

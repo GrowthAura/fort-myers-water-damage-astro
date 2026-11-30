@@ -178,7 +178,7 @@ check('crew-ends paragraph present', 'A restoration crew dries the building and 
 check('denied-claim steps present (5)',
       all(x in raw for x in ['Ask for the reason in writing, with the policy section the insurer is relying on.', 'Ask for the adjuster&rsquo;s detailed estimate and lay it next to your crew&rsquo;s scope and readings.', 'File a supplemental claim if more damage turns up while repairs are open, inside the 18-month window.', 'Use the state&rsquo;s mediation program for disputed residential claims, run by the Department of Financial Services, Division of Consumer Services.', 'Get outside advice before signing anything that takes a percentage of your settlement.']))
 check('matching-rule paragraph present', 'If repairs leave new flooring or cabinets that do not match what survived, Florida&rsquo;s matching rule for homeowners policies may apply; the floors page shows where that comes up most.' in raw)
-check('condos paragraph present', 'In a condo, the association&rsquo;s policy and your own unit policy split the loss in ways set by the governing documents, so a condo leak needs both on the phone early.' in raw)
+check('condos paragraph present', 'In a condo, the association&rsquo;s policy and your own unit policy split the loss in ways set by the governing documents, so a condo leak needs both on the phone early.' in re.sub(r'<[^>]+>', '', raw))  # tag-tolerant: 'condo leak' now carries a link
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -232,16 +232,16 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/insurance/")', 'href="/insurance/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/condo-leak/', '/vacant-home/'], str(main_internal))
 # The 7 "see ..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
+# owner order 2026-11-30 ~13:02 PKT: /condo-leak/, /vacant-home/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('the first-hour checklist covers the order', '/first-hour-checklist/'),
     ('water removal', '/water-removal/'),
     ('structural drying', '/drying/'),
     ('covered on the estimate page', '/cost/'),
     ('the floors page', '/floors/'),
-    ('a condo leak', '/condo-leak/'),
-    ('a vacant home loss', '/vacant-home/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -250,7 +250,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 7 "see ..." mentions present as plain text, none linked', plain_ok)
+check('all 5 "see ..." mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):
