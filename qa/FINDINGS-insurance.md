@@ -174,3 +174,17 @@ bottom-right sliver. Display-size side-by-side proves it
 brand legible — equipment label, disclosed. Alt unchanged.
 `width`/`height` on the img tag set from the real size. Verifier exit 0.
 Full batch-6 report: `qa/FINDINGS-fullres-batch6.md`.
+
+## Images (full-res batch 9) — coverage held, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`insurance-coverage.jpg` HELD: new cloud-browser frame A5ADFInxg4s @ 121s
+(2160p 4K) is a sharp white-PVC joint close-up, but it does NOT show the
+alt's other two claims — the black pipe is not identifiable (the bottom is
+a dark void) and the standing water reads as darkness, not brown water.
+The installed 640x360 file shows the black pipe (top-left, with coupling)
+AND the standing brown water (large reflective brown surface) clearly.
+Display-size side-by-side
+(`qa/images/stage-batch9/insurance-coverage-side-by-side.jpg`) proves the
+installed file matches the alt better. Sharper but worse-matching is not
+genuinely better. Installed file stays; no re-capture needed. Verifier
+exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.

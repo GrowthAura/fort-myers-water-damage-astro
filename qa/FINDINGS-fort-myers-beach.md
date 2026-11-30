@@ -189,3 +189,19 @@ small channel watermark bottom-right — none exists in the pixels at 100%.
 ALT CORRECTED: the worker is in the yard BESIDE the stairs, not on them.
 `width`/`height` on the img tag set from the real size. Verifier exit 0.
 Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 9) — enclosures installed, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`fort-myers-beach-enclosures.jpg` replaced 640x360 with a 950x534
+full-res frame (COvfTSpnWrU @ 254s, 1080p, cloud-browser batch 9). Man
+sweeping the concrete slab of the ground-level enclosure under an elevated
+home, broom and black bag beside him, stilt post left, white chairs
+behind. The delivered screenshot is the RIGHT PORTION of the player frame
+(950x760), excluding the YouTube end-screen overlays on the left (DIY
+facecam circle + 'Installing a Subpanel' card); the install crop
+(0,100,950,634) contains NO overlay, verified by viewing the staged crop
+at 100%. Trade-off: the 16:9 band cuts the chairs' tops; the man, broom,
+bag and stilt post are fully in. Alt unchanged. `width`/`height` on the
+img tag set from the real size. Display-size side-by-side proves it
+(`qa/images/stage-batch9/fort-myers-beach-enclosures-side-by-side.jpg`).
+Verifier exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.

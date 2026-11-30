@@ -171,3 +171,23 @@ tiny channel watermark (bottom-right) are excluded by the right edge. Alt
 unchanged. `width`/`height` on the img tag set from the real size. Crop
 viewed at 100%. Verifier exit 0. Full batch-3 report:
 `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 9) — both slots held, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`first-hour-checklist-checklist.jpg` HELD: new cloud-browser frame
+jg45cIRuBHM @ 30s exact (1080p) is visibly motion-blurred — the blue
+dehumidifier (the subject) is smeared diagonally and the whole frame is
+soft (shaky walkthrough). The installed 640x360 file is a different,
+static moment of the same dehumidifier in the same office — sharp, the
+Dri-Eaz label legible. Display-size side-by-side
+(`qa/images/stage-batch9/first-hour-checklist-checklist-side-by-side.jpg`)
+proves the installed file is better. No re-capture needed (the installed
+photo is the good sharp view). `first-hour-checklist-shutoff.jpg` HELD:
+new frame 7-cCcYviJqQ @ 70s (1080p) shows two hands COVERING the brass
+drain-valve cap — the valve itself is not visible. The installed 640x360
+file shows two hands working on the brass valve AND the brass valve
+clearly visible (gold, centre) with the blue PEX pipe right. Display-size
+side-by-side
+(`qa/images/stage-batch9/first-hour-checklist-shutoff-side-by-side.jpg`)
+proves it. No re-capture needed. Verifier exit 0. Full batch-9 report:
+`qa/FINDINGS-fullres-batch9.md`.

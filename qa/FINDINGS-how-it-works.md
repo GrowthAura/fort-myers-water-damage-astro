@@ -85,3 +85,21 @@ dehumidifier at the right. Disclosure: RCR branding on the cap + dehumidifier
 (same class as the TRAMEX/Dri-Eaz equipment labels). `width`/`height` on the
 img tag set from the real size. Verifier exit 0. Full batch-4 report:
 `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 9) — readings + steps installed, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`how-it-works-readings.jpg` replaced 640x360 with a 1351x760 full-res
+frame (XEG6wl3htec @ 65s, 720p max, cloud-browser batch 9). Hand holding
+a yellow/black General pin moisture meter against a wall at the baseboard,
+screen reading 8.0% (at exact 1:00 it read 33.0%); man's head blurred in
+the right background. The HouseCalls watermark bottom-right in the full
+frame is NOT in the crop (corner viewed at 100%). "GENERAL" on the meter
+is in-scene equipment branding. `how-it-works-steps.jpg` replaced 640x360
+with a 1351x760 full-res frame (ANsiGdDGyT8 @ 47s, 1080p). Teal
+injection-drying machine, yellow hoses to three clear floor-drying mats,
+wet grey floor, man's legs left; the installed file is hazy/washed-out by
+comparison. Both alts unchanged. `width`/`height` on the img tags set from
+the real sizes. Display-size side-by-sides prove both
+(`qa/images/stage-batch9/how-it-works-readings-side-by-side.jpg`,
+`qa/images/stage-batch9/how-it-works-steps-side-by-side.jpg`). Verifier
+exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.

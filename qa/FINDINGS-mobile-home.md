@@ -146,3 +146,17 @@ channel watermark bottom-right — none exists in the pixels at 100%.
 Display-size side-by-side proves genuinely better than the installed 480x360.
 Alt unchanged. `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 9) — drying installed, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`mobile-home-drying.jpg` replaced 640x360 with a 1351x760 full-res frame
+(lu1JR4I_9xg @ 121s, 1080p, cloud-browser batch 9). Underbelly of a
+manufactured home: black/silver vapor barrier on the ground, white drain
+pipe with elbow middle-right, concrete pier block left, insulation above;
+flashlight glare centre and dark edges, but sharp and recognisable. The
+rusty steel beam across the top is real underbelly structure, not a
+defect. The Drew's Roofing watermark bottom-right in the full frame is NOT
+in the crop (corner viewed at 100%). Alt unchanged. `width`/`height` on
+the img tag set from the real size. Display-size side-by-side proves it
+(`qa/images/stage-batch9/mobile-home-drying-side-by-side.jpg`). Verifier
+exit 0. Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.

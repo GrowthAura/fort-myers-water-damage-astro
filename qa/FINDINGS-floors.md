@@ -142,3 +142,21 @@ lifted plank; exact match, sharp, well-lit. Crop (160,0,1100,705): the
 mouse cursor (x~1255) is excluded by the right edge. Alt unchanged.
 `width`/`height` on the img tag set from the real size. Crop viewed at
 100%. Verifier exit 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 9) — drying + types installed, 2026-11-30 <!-- images-fullres-batch9 -->
+
+`floors-drying.jpg` replaced 640x360 with a 1351x760 full-res frame
+(HE9aVU_9D-A @ 84s, 1080p, cloud-browser batch 9). Man kneeling beside a
+yellow air mover on a hardwood floor, blue dehumidifier behind him; same
+moment as the installed file, visibly crisper (air-mover grille, man's
+face). "Timberland" on his sleeve is in-scene clothing branding.
+`floors-types.jpg` replaced 640x360 with a 1351x760 full-res frame
+(zpZH6OFPBFA @ 95s, 1080p). Water pooling at vinyl-plank seams, shoe
+right; same moment, sharper. The ~1:31 frame's burned-in 'Free guide +
+project resources at DIYBandit.com' banner and HOME EMERGENCY card were
+avoided by using 1:35; the DIY Bandit watermark bottom-right in the full
+frame is NOT in the crop (corner viewed at 100%). Both alts unchanged.
+`width`/`height` on the img tags set from the real sizes. Display-size
+side-by-sides prove both (`qa/images/stage-batch9/floors-drying-side-by-side.jpg`,
+`qa/images/stage-batch9/floors-types-side-by-side.jpg`). Verifier exit 0.
+Full batch-9 report: `qa/FINDINGS-fullres-batch9.md`.
