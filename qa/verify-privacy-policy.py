@@ -41,6 +41,14 @@ paste = open(PASTE, encoding='utf-8').read()
 content = re.sub(r'<!--.*?-->', ' ', paste, flags=re.S)
 content = content.split('Schema (JSON-LD)', 1)[0]
 expected = Counter(tokens(content))
+# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
+# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
+# line was removed from every hero. Its words are paste words, so subtract
+# the eyebrow's tokens from expected once — the rendered page no longer
+# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
+# as the breadcrumb exclusions).
+EYEBROW_TOKENS = Counter(tokens("Privacy Policy"))
+
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
@@ -71,6 +79,17 @@ class MainText(HTMLParser):
 
 p = MainText(); p.feed(raw_nobc)
 page = Counter(tokens(' '.join(p.out)))
+# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
+# eyebrow's tokens, but never drop a word to zero while the rendered page
+# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
+# report it as inserted. (First version subtracted outright and zeroed
+# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
+for _w, _c in EYEBROW_TOKENS.items():
+    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
+        expected[_w] = 1
+    else:
+        expected -= Counter({_w: _c})
+
 
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))

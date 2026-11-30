@@ -64,6 +64,14 @@ content = content.replace('|', ' ').replace('\u2022', ' ')
 # real paste words ("1".."9") from expected and fake a SET insertion. The digits
 # stay in expected and in the page's table cells.
 expected = Counter(tokens(content))
+# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
+# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
+# line was removed from every hero. Its words are paste words, so subtract
+# the eyebrow's tokens from expected once — the rendered page no longer
+# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
+# as the breadcrumb exclusions).
+EYEBROW_TOKENS = Counter(tokens("Water damage restoration in Fort Myers"))
+
 
 # STRAY "I" LINE — paste artifact: the paste as received had a lone "I" on its own
 # line between the keyword plan and the intro (a clipped "Intro" label, compare
@@ -102,6 +110,17 @@ class MainText(HTMLParser):
 
 p = MainText(); p.feed(raw)
 page = Counter(tokens(' '.join(p.out)))
+# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
+# eyebrow's tokens, but never drop a word to zero while the rendered page
+# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
+# report it as inserted. (First version subtracted outright and zeroed
+# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
+for _w, _c in EYEBROW_TOKENS.items():
+    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
+        expected[_w] = 1
+    else:
+        expected -= Counter({_w: _c})
+
 
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))

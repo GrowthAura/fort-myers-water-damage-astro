@@ -82,7 +82,6 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
     <div class="container hero-inner">
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">About Fort Myers Water Damage Restoration Pros</span></p>
-        <p class="eyebrow">About Fort Myers Water Damage Restoration Pros</p>
         <h1>About Fort Myers Water Damage Restoration Pros: <span class="accent">Who Answers the Phone</span></h1>
         <p class="lede">Fort Myers water damage restoration pros, answered 24/7 across Lee County: getting the water out, drying to readings and explaining what can be saved. Call <a href="tel:+12393563708">239-356-3708</a>.</p>
         <div class="hero-cta">
@@ -126,15 +125,34 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
         </figure>
       )}
       <p><strong>What we do</strong></p>
-      <ul>
-        <li>Emergency water removal</li>
-        <li>Water mitigation and structural drying</li>
-        <li>Sewage backup cleanup</li>
-        <li>Flood and storm cleanup</li>
-        <li>Leak damage from AC units, burst pipes, water heaters, appliances and slab leaks</li>
-        <li>Wet floors and cabinets</li>
-        <li>Homes, condos, mobile homes, vacation rentals and businesses</li>
-      </ul>
+      <!-- "What we do" service cards (owner order 2026-11-30 ~12:55 PKT: link the
+           services properly, make a good card): the 7 paste bullets VERBATIM as
+           cards in the site's .group-grid/.group-card pattern, each service name
+           linked to its page. "Homes" and "vacation rentals" have no page, so
+           those words stay plain inside their card. -->
+      <div class="group-grid">
+        <div class="group-card">
+          <p><a href="/water-removal/">Emergency water removal</a></p>
+        </div>
+        <div class="group-card">
+          <p><a href="/drying/">Water mitigation and structural drying</a></p>
+        </div>
+        <div class="group-card">
+          <p><a href="/sewage-cleanup/">Sewage backup cleanup</a></p>
+        </div>
+        <div class="group-card">
+          <p><a href="/flood-cleanup/">Flood and storm cleanup</a></p>
+        </div>
+        <div class="group-card">
+          <p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, <a href="/water-heater-leak/">water heaters</a>, <a href="/appliance-leak/">appliances</a> and <a href="/slab-leak/">slab leaks</a></p>
+        </div>
+        <div class="group-card">
+          <p>Wet <a href="/floors/">floors</a> and <a href="/cabinets/">cabinets</a></p>
+        </div>
+        <div class="group-card">
+          <p>Homes, <a href="/condo-leak/">condos</a>, <a href="/mobile-home/">mobile homes</a>, vacation rentals and <a href="/commercial/">businesses</a></p>
+        </div>
+      </div>
       <p><strong>What we leave to other trades</strong></p>
       <div class="table-wrap">
         <table>
@@ -201,16 +219,16 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th scope="col">Area</th><th scope="col">Local page</th></tr>
+            <tr><th scope="col">Area</th></tr>
           </thead>
           <tbody>
-            <tr><td>Fort Myers</td><td>Water damage restoration, home page</td></tr>
-            <tr><td>Cape Coral</td><td>Cape Coral</td></tr>
-            <tr><td>Lehigh Acres</td><td>Lehigh Acres</td></tr>
-            <tr><td>North Fort Myers</td><td>North Fort Myers</td></tr>
-            <tr><td>Fort Myers Beach</td><td>Fort Myers Beach</td></tr>
-            <tr><td>Estero</td><td>Estero</td></tr>
-            <tr><td>Bonita Springs</td><td>Bonita Springs</td></tr>
+            <tr><td>Fort Myers</td></tr>
+            <tr><td>Cape Coral</td></tr>
+            <tr><td>Lehigh Acres</td></tr>
+            <tr><td>North Fort Myers</td></tr>
+            <tr><td>Fort Myers Beach</td></tr>
+            <tr><td>Estero</td></tr>
+            <tr><td>Bonita Springs</td></tr>
           </tbody>
         </table>
       </div>

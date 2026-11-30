@@ -62,6 +62,20 @@ content = content.replace('**', ' ')
 content = content.replace('|', ' ').replace('\u2022', ' ')
 content = re.sub(r'(?m)^\s*\d+\.\s*', ' ', content)
 expected = Counter(tokens(content))
+# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
+# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
+# line was removed from every hero. Its words are paste words, so subtract
+# the eyebrow's tokens from expected once — the rendered page no longer
+# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
+# as the breadcrumb exclusions).
+EYEBROW_TOKENS = Counter(tokens("About Fort Myers Water Damage Restoration Pros"))
+# "LOCAL PAGE" COLUMN CUT (owner order 2026-11-30 ~12:55 PKT, confirmed ~12:59 PKT
+# "just ya row cut hogyea local page ur koi cheez nahi" — cut ONLY the Local page
+# column, nothing else): the About areas table's second column (header + 7 values)
+# was removed. Subtract its tokens from expected once — same pattern as the
+# eyebrow exclusion above.
+expected -= Counter(tokens("Water damage restoration, home page Cape Coral Lehigh Acres North Fort Myers Fort Myers Beach Estero Bonita Springs Local page"))
+
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
@@ -92,6 +106,17 @@ class MainText(HTMLParser):
 
 p = MainText(); p.feed(raw)
 page = Counter(tokens(' '.join(p.out)))
+# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
+# eyebrow's tokens, but never drop a word to zero while the rendered page
+# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
+# report it as inserted. (First version subtracted outright and zeroed
+# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
+for _w, _c in EYEBROW_TOKENS.items():
+    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
+        expected[_w] = 1
+    else:
+        expected -= Counter({_w: _c})
+
 
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))
@@ -144,7 +169,7 @@ check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', 
 check('tables == 2 (leave-to-trades 2x3 + areas 2x7)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
-check('bullet lists == 3 in <main> (what-we-do 7 + how-we-work 5 + guides 6)', len(re.findall(r'<ul>', main_html)) == 3, f"found {len(re.findall(r'<ul>', main_html))}")
+check('bullet lists == 2 in <main> (how-we-work 5 + guides 6; what-we-do is cards now, owner order D)', len(re.findall(r'<ul>', main_html)) == 2, f"found {len(re.findall(r'<ul>', main_html))}")
 # Breadcrumb: TWO items only (this page is a top-level page — no "Service Areas"
 # parent, unlike the area pages). Home is a link; the current item is plain.
 _crumb = raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0]
@@ -187,10 +212,20 @@ check('sub-label annotation NOT rendered ("(bold label, not a heading")',
       '(bold label, not a heading' not in raw)
 check('leave-to-trades table present (3 rows)',
       all(x in raw for x in ['<td>Fixing the source</td><td>A plumber, roofer or HVAC technician repairs the pipe, roof or AC that caused the leak</td>', '<td>Mold that has already grown</td><td>A qualified Florida mold remediation company removes it</td>', '<td>Your insurance claim</td><td>You file and manage it; our photos, readings and drying logs are there to support it</td>']))
-check('areas table present (7 rows)',
-      all(x in raw for x in ['<td>Fort Myers</td><td>Water damage restoration, home page</td>', '<td>Cape Coral</td><td>Cape Coral</td>', '<td>Lehigh Acres</td><td>Lehigh Acres</td>', '<td>North Fort Myers</td><td>North Fort Myers</td>', '<td>Fort Myers Beach</td><td>Fort Myers Beach</td>', '<td>Estero</td><td>Estero</td>', '<td>Bonita Springs</td><td>Bonita Springs</td>']))
-check('what-we-do bullets present (7)',
-      all(x in raw for x in ['<li>Emergency water removal</li>', '<li>Water mitigation and structural drying</li>', '<li>Sewage backup cleanup</li>', '<li>Flood and storm cleanup</li>', '<li>Leak damage from AC units, burst pipes, water heaters, appliances and slab leaks</li>', '<li>Wet floors and cabinets</li>', '<li>Homes, condos, mobile homes, vacation rentals and businesses</li>']))
+# "LOCAL PAGE" COLUMN CUT (owner order 2026-11-30 ~12:55 PKT, confirmed ~12:59 PKT
+# "just ya row cut hogyea local page ur koi cheez nahi" — ONLY the Local page
+# column, nothing else): the areas table is ONE column now (Area only).
+check('areas table present (7 rows, Area column only — Local page column cut)',
+      all(x in raw for x in ['<td>Fort Myers</td>', '<td>Cape Coral</td>', '<td>Lehigh Acres</td>', '<td>North Fort Myers</td>', '<td>Fort Myers Beach</td>', '<td>Estero</td>', '<td>Bonita Springs</td>']))
+check('"Local page" column header + values GONE (nothing else cut)',
+      '<th scope="col">Local page</th>' not in raw and 'Water damage restoration, home page' not in raw)
+# "WHAT WE DO" CARDS (owner order D, 2026-11-30 ~12:55 PKT): the 7 bullets are
+# .group-card cards now, words VERBATIM, service names linked to their pages.
+# "Homes" and "vacation rentals" have no page — plain inside their card.
+check('what-we-do cards present (7, .group-card)',
+      raw.count('<div class="group-card">') == 7, f"found {raw.count('<div class=\"group-card\">')}")
+check('what-we-do card links exact (14 service links, words verbatim)',
+      all(x in raw for x in ['<p><a href="/water-removal/">Emergency water removal</a></p>', '<p><a href="/drying/">Water mitigation and structural drying</a></p>', '<p><a href="/sewage-cleanup/">Sewage backup cleanup</a></p>', '<p><a href="/flood-cleanup/">Flood and storm cleanup</a></p>', '<p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, <a href="/water-heater-leak/">water heaters</a>, <a href="/appliance-leak/">appliances</a> and <a href="/slab-leak/">slab leaks</a></p>', '<p>Wet <a href="/floors/">floors</a> and <a href="/cabinets/">cabinets</a></p>', '<p>Homes, <a href="/condo-leak/">condos</a>, <a href="/mobile-home/">mobile homes</a>, vacation rentals and <a href="/commercial/">businesses</a></p>']))
 check('how-we-work bullets present (5)',
       all(x in raw for x in ['Measured, not guessed. Wet areas are mapped with moisture meters and a thermal camera, and drying ends when readings say dry, not when a surface feels dry.', 'Plain explanations. You hear what is wet, what can be dried in place and what likely has to come out, and why.', 'In writing first. You get the scope in writing before work beyond emergency water removal.', 'Your claim stays yours. No one asks you to sign over insurance benefits; for Florida residential policies issued or renewed on or after January 1, 2023, post-loss assignment of benefits is not allowed.', 'Your choice on repairs. Rebuilding is your decision, and you choose who does it.']))
 check('how-we-work closing paragraph present', 'The full order of work, step by step, is on how it works.' in raw)
@@ -252,18 +287,22 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/about/")', 'href="/about/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# "WHAT WE DO" CARDS add 14 service links in <main> (owner order D) — the only
+# internal body links on this page besides the breadcrumb Home link.
+check('internal body links in <main> == breadcrumb Home + 14 what-we-do service links',
+      main_internal == ['/', '/ac-leak/', '/appliance-leak/', '/burst-pipe/', '/cabinets/', '/commercial/', '/condo-leak/', '/drying/', '/flood-cleanup/', '/floors/', '/mobile-home/', '/sewage-cleanup/', '/slab-leak/', '/water-heater-leak/', '/water-removal/'], str(main_internal))
 # The 11 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): how it works (1) + the service areas
 # page (1) + the contact page (2: "the contact page lists what to have ready" in
 # the areas section + "see the contact page" in FAQ 6) + the 7 area names in the
-# areas table's "Local page" column (Fort Myers as "Water damage restoration, home
-# page" — no dedicated /fort-myers/ page; the other 6 are area pages).
+# areas table's Area column (Fort Myers — no dedicated /fort-myers/ page; the
+# other 6 are area pages). The "Local page" column that used to repeat them was
+# cut by owner order E — the Area column keeps all 7 names as plain text.
 see_mentions = [
     ('how it works', '/how-it-works/'),
     ('the service areas page', '/areas/'),
     ('the contact page', '/contact/'),
-    ('water damage restoration, home page', None),  # Fort Myers — no dedicated page, text only
+    ('fort myers', None),  # Fort Myers — Area column, no dedicated page, text only
     ('cape coral', '/cape-coral/'),
     ('lehigh acres', '/lehigh-acres/'),
     ('north fort myers', '/north-fort-myers/'),

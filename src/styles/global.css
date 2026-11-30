@@ -110,6 +110,15 @@ strong { color: #111827; }
 .header-call {
   flex-shrink: 0; margin-left: 8px;
 }
+/* Mobile header Call button (owner order 2026-11-30 ~12:56 PKT): small call
+   button beside the hamburger at <=1199px, number embedded, digits only (no
+   icon — the number must fit at 320px). Hidden at desktop; shown in the 1199
+   media query below. High-specificity selector so the 14px sizing beats
+   .btn-call--sm (same specificity, later in the file). */
+.btn-call.header-call--mobile {
+  display: none; font-size: 14px; padding: 10px 12px; min-height: 44px;
+  white-space: nowrap; flex-shrink: 0;
+}
 .menu-toggle {
   display: none; margin-left: auto; width: 48px; height: 48px; flex-shrink: 0;
   background: none; border: 1px solid var(--line); border-radius: 10px; cursor: pointer;
@@ -127,6 +136,11 @@ strong { color: #111827; }
 .mobile-menu li { margin: 0; }
 .mobile-menu a { display: block; padding: 11px 4px; min-height: 44px; color: #1f2937; text-decoration: none; font-size: 18px; font-weight: 600; }
 .mobile-menu a:hover { color: var(--h2); }
+/* The mobile "Areas" heading IS the link to /areas/ (owner order 2026-11-30
+   ~13:01 PKT) — keep it reading as a section label (15px uppercase mint) like
+   Services/Company, while the .mobile-menu a rules above still give it a 44px
+   tap target. */
+.mobile-menu h3 a { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); font-weight: 700; line-height: 1.12; }
 
 /* ---------- buttons / CTAs ---------- */
 .btn-call {
@@ -157,7 +171,7 @@ strong { color: #111827; }
 .hero-rings { position: absolute; right: -140px; top: -80px; opacity: 0.5; pointer-events: none; }
 .hero-inner {
   position: relative;
-  display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 56px; align-items: center;
+  display: grid; grid-template-columns: 1.32fr 0.68fr; gap: 64px; align-items: center;
   padding: 88px 24px 96px;
 }
 /* grid children must be allowed to shrink below min-content, or a long
@@ -178,7 +192,7 @@ strong { color: #111827; }
 .hero .lede a { color: #fff; }
 .hero-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 .hero-note { font-size: 16px; color: var(--muted-on-dark); margin: 0; }
-.hero-photo { position: relative; margin: 0; }
+.hero-photo { position: relative; margin: 0; max-width: 400px; }
 .hero-photo img {
   width: 100%; border-radius: 20px; aspect-ratio: 4 / 3; object-fit: cover;
   border: 1px solid rgb(255 255 255 / 0.14);
@@ -260,11 +274,12 @@ td:first-child { font-weight: 600; color: #111827; }
 .group-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 8px; }
 .group-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .group-card h3 { margin-bottom: 14px; }
+.group-card p { margin-bottom: 0; }
 .group-card ul { margin: 0; }
 .group-card li { margin-bottom: 8px; }
 
 /* figure images in sections */
-.figure { margin: 0 0 32px; }
+.figure { max-width: 760px; margin: 0 auto 32px; }
 .figure img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); }
 .figure figcaption { font-size: 16px; color: #4b5563; margin-top: 10px; }
 .figure--side { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
@@ -296,24 +311,31 @@ td:first-child { font-weight: 600; color: #111827; }
 /* ---------- footer ---------- */
 .site-footer { background: var(--ink); color: var(--muted-on-dark); }
 .footer-inner {
-  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 48px;
-  padding: 56px 24px 32px;
+  display: grid; grid-template-columns: 1.35fr 1.55fr 0.95fr 1.15fr; gap: 48px;
+  padding: 48px 24px 28px;
 }
 /* Services column (2nd) runs 17 links in two columns — the single column was
    1078px tall and made the whole footer 1319px (owner order 2026-11-30 ~06:03
    PKT: footer too big, services in 2 columns). CSS-only: the footer HTML stays
    byte-identical (the header verifier gates its sha256). */
-.footer-inner > div:nth-child(2) ul { column-count: 2; column-gap: 32px; }
+.footer-inner > div:nth-child(2) ul { column-count: 2; column-gap: 36px; }
 .footer-inner > div:nth-child(2) li { break-inside: avoid; }
 .site-footer h3 { color: #fff; font-size: 15px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px; }
+/* First heading of each column gets a two-line min-height: the brand heading
+   wraps to two lines, so without this the brand paragraph starts 17px lower
+   than the Services list (live-measured defect 2026-11-30). */
+.footer-inner > div > h3:first-child { min-height: 34px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
-.site-footer li { margin-bottom: 8px; }
-.site-footer a { color: #e5e7eb; text-decoration: none; font-size: 17px; }
+.site-footer li { margin-bottom: 8px; font-size: 16px; line-height: 1.45; }
+.site-footer a { color: #e5e7eb; text-decoration: none; font-size: 16px; line-height: 1.5; }
 .site-footer a:hover { color: var(--mint-soft); text-decoration: underline; }
 .footer-brand p { font-size: 17px; }
 .footer-address { color: #fff; font-size: 17px; }
 .footer-phone { font-size: 24px; font-weight: 800; color: #fff; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; margin: 8px 0; }
 .footer-phone:hover { color: var(--mint-soft); }
+/* Footer Call button is smaller than the hero one so it sits inside its
+   column with room (219px wide at 20px against a 226px column). */
+.site-footer .btn-call { font-size: 19px; padding: 14px 22px; min-height: 52px; }
 .footer-bottom {
   border-top: 1px solid rgb(255 255 255 / 0.14);
   padding: 24px; text-align: center; font-size: 16px; color: #9ca3af;
@@ -342,8 +364,15 @@ td:first-child { font-weight: 600; color: #111827; }
 /* ---------- responsive ---------- */
 @media (max-width: 1199px) {
   .main-nav, .header-call { display: none; }
-  .menu-toggle { display: inline-flex; }
+  /* Mobile header Call button: shown beside the hamburger, pushed right by its
+     own auto margin; the toggle's base margin-left:auto is neutralised so the
+     button + toggle sit grouped at the right. */
+  .btn-call.header-call--mobile { display: inline-flex; margin-left: auto; }
+  .menu-toggle { display: inline-flex; margin-left: 0; }
   .hero-inner { grid-template-columns: 1fr; gap: 64px; padding: 64px 24px 88px; }
+  /* Stacked hero image is capped and centred so it never runs full-width
+     on tablets (was 720px+ wide at 768px). */
+  .hero-photo { max-width: 560px; margin-inline: auto; }
   .trust-strip .container { grid-template-columns: 1fr 1fr; gap: 20px 0; }
   .trust-item:nth-child(3) { border-left: 0; padding-left: 0; }
   .group-grid, .areas-grid, .figure--side { grid-template-columns: 1fr; }
@@ -354,10 +383,20 @@ td:first-child { font-weight: 600; color: #111827; }
   h1 { font-size: 40px; }
   h2 { font-size: 32px; }
   .header-inner { gap: 12px; padding: 0 16px; }
-  .brand-name { font-size: 17px; }
-  .brand-sub { font-size: 13px; }
+  .brand-name { font-size: 17px; white-space: normal; }
+  /* Compact mobile brand (fits the header Call button beside the hamburger):
+     the logo mark + tagline hide at <=640px so the two-line wordmark, the call
+     button and the hamburger fit in one row without overflow. The <br> between
+     name and tagline hides too — with the tagline display:none it left a 34px
+     phantom line box (the parent span inherits the body's 1.7 line-height). */
+  .brand-mark { display: none; }
+  .brand br { display: none; }
+  .brand-sub { display: none; }
   .section { padding: 64px 0; }
   .hero-inner { padding: 48px 24px 72px; }
+  /* Stacked hero image is capped smaller still and centred: the H1 + lede +
+     Call button dominate the first screen, the photo supports. */
+  .hero-photo { max-width: 300px; }
   .hero-badge { left: 12px; bottom: -18px; padding: 12px 14px; }
   .trust-strip .container { grid-template-columns: 1fr; }
   .trust-item { border-left: 0; padding-left: 0; border-top: 1px solid rgb(255 255 255 / 0.22); padding-top: 18px; }
@@ -379,8 +418,20 @@ td:first-child { font-weight: 600; color: #111827; }
 @media (max-width: 400px) {
   .brand { flex-shrink: 1; min-width: 0; }
   .brand > span:last-child { min-width: 0; }
-  .brand-name { white-space: normal; }
+  .brand-name { white-space: normal; font-size: 15px; }
   .brand-sub { display: none; }
+  /* Tightest widths: narrower header padding/gap so the wordmark + call button
+     + hamburger still fit in one row at 320px. */
+  .header-inner { padding: 0 12px; gap: 8px; }
+}
+/* Below 360px the stacked hero photo is capped smaller still, so the H1 +
+   Call button keep dominating the first screen. */
+@media (max-width: 360px) {
+  .hero-photo { max-width: 240px; }
+  /* Tightest widths: smaller call button (13px, tighter padding) so the
+     wordmark keeps 2 lines instead of stacking to 3 at 320px. Tap target
+     stays 44px tall. */
+  .btn-call.header-call--mobile { font-size: 13px; padding: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
