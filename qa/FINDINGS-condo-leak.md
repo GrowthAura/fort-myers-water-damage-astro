@@ -113,3 +113,6 @@ sharp, well-lit. No banner or watermark in the crop. Alt unchanged. Reuse
 net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash
 dist 20. `width`/`height` on the img tag set from the real size. Verifier
 exit 0. Full batch-7 report: `qa/FINDINGS-fullres-batch7.md`.
+
+## Images (hunt round 1) — 2026-11-30
+- condo-leak-hero (480x360 stays) — HELD. New video y3_ijbovMwo @ 0:00 (720p MAX) DOES show a wet ceiling bulge with 3 droplets forming/falling — but the entire video is an ANIMATION/CARTOON (flat beige room, blue stain blob, cartoon droplets, hard black outlines), not a real photograph. An animated frame must NOT be installed as a real-photo hero. Alternate ymIVPknM_A0 (2160p) was studio talking-head, no ceiling bulge. Installed file stays — it IS a real photo of a wet ceiling bulge with a droplet trail running down (viewed at 100%), soft/low-contrast but real. This slot is now an ILLUSTRATION candidate (3D illustration, honestly labelled).

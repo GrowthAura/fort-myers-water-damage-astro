@@ -194,3 +194,6 @@ and does not hurt the photo at display size. Bottom-right corner viewed
 at 100%: no watermark. Alt unchanged. `width`/`height` on the img tag
 set from the real size. Verifier exit 0. Full batch-10 report:
 `qa/FINDINGS-fullres-batch10.md`.
+
+## Images (hunt round 1) — 2026-11-30
+- terms-hero (480x360 stays) — HELD. New video Wt9_L-6OxMc @ 50s (720p60 MAX, whole 1:03 clip checked): buildings standing in floodwater on a flat Florida street with palm trees, verified Fort Myers Ian footage. BUT the main building is BLUE with a white roof; the second building at right has an orange-red roof with beige walls — the alt's red building is only partially present as a roof. The frame is a hazy/foggy aerial/elevated view, not ground street level, 720p max. The delivered crop excludes the burned-in news banners (top/bottom strips viewed at 100%: no legible text). Display-size side-by-side (qa/images/stage-hunt1/terms-hero-side-by-side.jpg, 495x371) proves the installed file is the better hero: a sharp ground-level maroon street building standing in floodwater, exactly the alt. Alternate fieq9XD0CnI: dry post-storm aerials + a POST-STORM polaroid card with a small blurry red building — no clean floodwater street-building frame. Installed file stays; no re-capture needed.

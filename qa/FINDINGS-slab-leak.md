@@ -190,3 +190,6 @@ centre; display-size side-by-side
 it. The installed 480x360 hero (hole + fitting + muddy water + white slab
 edge, clean, no people) stays. Needs a different video. Full batch-5 report:
 `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (hunt round 1) — 2026-11-30
+- slab-leak-hero (480x360 stays) — HELD. New video n9OeKQFLGsk @ 60s (2160p 4K): open muddy trench/hole with two white pipe fittings/caps visible, workers backfilling/shovelling and hose spraying, sharp and well-lit, no banner or phone number in the crop (bottom-right corner viewed at 100%: no watermark; the small mouse cursor at the shot's right edge is outside the 4:3 crop). BUT it is an OUTDOOR garden trench/backfill scene — NO concrete slab anywhere, so it fails the alt's slab claim. Display-size side-by-side (qa/images/stage-hunt1/slab-leak-hero-side-by-side.jpg, 495x371) proves the installed file is the better photo: a close-up of the hole with the fitting + muddy water + white slab edge, exactly the alt. Primary z1gHGeuXrfY was vertical phone video, talking-head + distant blurry time-lapse. Installed file stays; no re-capture needed. A further hunt for a real slab-hole close-up could still beat it one day — this candidate does not.

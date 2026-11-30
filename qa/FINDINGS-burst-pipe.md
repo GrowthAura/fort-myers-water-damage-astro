@@ -176,3 +176,6 @@ the crop (verified by viewing the full frame at 100%). Alt unchanged. Reuse
 net: 0 exact md5, nearest aHash dist 17. `width`/`height` on both img tags
 set from the real sizes. Verifier exit 0. Full batch-7 report:
 `qa/FINDINGS-fullres-batch7.md`.
+
+## Images (hunt round 1) — 2026-11-30
+- burst-pipe-hero (480x360 stays) — HELD. New videos checked by the cloud browser, no frame captured: primary hCyPFPdnlF0 (1080p, 0-60s checked: all crawlspace/under-house footage, dark/blurry; at ~10s water streams in crawlspace dirt, but no person bent over under a bathroom sink cabinet with spraying water); alternate VVYvJrCDUd8 (2160p, 0-60s: studio talking-head holding a pipe, no spraying sink scene). Still needs a different video, or an illustration if no real frame is found in a further hunt.
