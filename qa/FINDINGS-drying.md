@@ -77,3 +77,13 @@
   image subagent (spawned 2026-11-30 ~01:19 PKT). Integration = view pixels, resize
   to measured slots, geo-tag EXACTLY the 5 homepage files, real alt text, re-verify.
 - The drying paste's 6-city areaServed flag above awaits the owner's call.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| drying-equipment.jpg | 640x360 | 9kcCq0y3evw @ t=40 | A dehumidifier and a yellow hose beside a flood cut wall in a room being dried | INSTALL as-is |
+| drying-hero.jpg | 480x360 | 8R7hLGBumgU @ t=35 | A blue air mover and a blue dehumidifier drying a room with flood cut walls | INSTALL as-is |
+| drying-moisture.jpg | 640x360 | HE9aVU_9D-A @ f020 (t≈190) | A hand holding a moisture meter against a wall at the baseboard | INSTALL as-is |

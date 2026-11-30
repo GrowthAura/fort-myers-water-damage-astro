@@ -128,3 +128,13 @@ page-13 entry is left for the parent to fold in after the integrator lands.
 ## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
 - Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the lede paragraph 2 and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
 - Verified: rebuild + qa/verify-flood-cleanup.py exit 0; retrofit probe (qa/probe-cta.py, corrected gate) PASS - intro button 277x56 at 1440 (tap target >=44px), scrollW 1440/390/320; the 390 "wide" flags are the pre-existing three-ways table (406px) inside its `.table-wrap` swipe container, documented in this file already - page scrollWidth stays 390, not a defect. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing, no overflow.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| flood-cleanup-drying.jpg | 480x260 | 5Vl67YD38fQ @ t=80 | Two workers in a flood cut room with a hose, a wet vacuum and a dehumidifier | INSTALL as-is |
+| flood-cleanup-hero.jpg | 345x259 | DZI6TnF-fK4 @ f004 (t≈30) | A blue submersible pump being lowered into a hole in a wood floor | INSTALL as-is |
+| flood-cleanup-reentry.jpg | 360x202 | U6lEVpn-SzQ @ f002 (t≈10) | A man in a blue protective suit and a full face respirator entering a home | INSTALL, extra crop at install: 16:9 box crop y=140-342 of the vertical frame; respirator + eyes preserved, top of head slightly clipped, disclosed (see INSTALL-VERDICTS.md) |

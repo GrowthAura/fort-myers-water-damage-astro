@@ -149,3 +149,13 @@ homepage).
    plain-text names are the link targets.
 3. **No FAQ, no trust strip, no closing CTA band** — none in the paste,
    none invented. If he wants any of those here, wording must come from him.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| terms-contact.jpg | 640x224 | 0INQhLXmkCs @ f002 (t≈5) | Wet wood floors with black underlayment exposed and a section of planks removed | INSTALL as-is |
+| terms-hero.jpg | 480x360 | ANsiGdDGyT8 @ f001 (t≈0) | A red building standing in floodwater in Fort Myers | INSTALL as-is |
+| terms-use.jpg | 640x360 | DZI6TnF-fK4 @ f003 (t≈20) | A man standing in a doorway holding a tool with a blue pump at his feet and water on the floor | INSTALL, alt corrected: report description was copied from another moment; alt matches the delivered pixels (see INSTALL-VERDICTS.md) |

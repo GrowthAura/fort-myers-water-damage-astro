@@ -102,7 +102,7 @@ check('word-diff SET removed = 0', not set_removed, str(set_removed))
 check('word-diff MULTISET removed = 0', not multi_removed, str(multi_removed))
 check('word-diff MULTISET inserted are repeats only', all(w in expected for w in multi_inserted), str(multi_inserted))
 check('breadcrumb "Home" is a paste word ("home" in expected tokens)', expected.get('home', 0) >= 1, f"count {expected.get('home', 0)}")
-check('breadcrumb middle crumb "areas" excluded from page words (data-chrome span)', 'areas' not in page)
+check('breadcrumb middle crumb "areas" excluded from page words (data-chrome anchor)', 'areas' not in page)
 check('"Call-to-Action" label NOT rendered as a heading', '<h2>Call-to-Action</h2>' not in raw)
 check('keyword plan NOT rendered (no "Primary keyword" / "Secondary keyword" / "Tertiary keyword" labels)',
       'Primary keyword' not in raw and 'Secondary keyword' not in raw and 'Tertiary keyword' not in raw)
@@ -130,11 +130,11 @@ check('tables == 1 (what-leaked 3x5)', len(re.findall(r'<table>', raw)) == 1, f"
 check('numbered lists == 1 (three questions, 3 steps)', len(re.findall(r'<ol class="steps">', raw)) == 1, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
 check('bullet lists == 2 in <main> (services 11 + first-hour 5; the other <ul> in raw are Layout header/footer nav chrome)',
       len(re.findall(r'<ul>', raw.split('<main', 1)[1].split('</main>', 1)[0])) == 2, f"found {len(re.findall(r'<ul>', raw.split('<main', 1)[1].split('</main>', 1)[0]))} in <main>")
-check('breadcrumb visible (Home link, Service Areas plain, current plain)',
-      '<a href="/">Home</a>' in raw and '<span data-chrome="true">Service Areas</span>' in raw
+check('breadcrumb visible (Home link, Service Areas linked, current plain)',
+      '<a href="/">Home</a>' in raw and '<a href="/areas/" data-chrome="true">Service Areas</a>' in raw
       and 'Water Damage Restoration in Lehigh Acres, FL</span>' in raw)
 _breadcrumb = raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0]
-check('breadcrumb Service Areas NOT a link (no /areas/ page yet)', 'href="/areas/"' not in _breadcrumb)
+check('breadcrumb Service Areas IS a link to /areas/ (retrofit 2026-11-30)', 'href="/areas/"' in _breadcrumb)
 check('breadcrumb current NOT a link', 'href="/lehigh-acres/"' not in _breadcrumb)
 check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
@@ -231,7 +231,7 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/lehigh-acres/")', 'href="/lehigh-acres/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
 # The 14 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # "Septic backup cleanup" names a service with NO page on this site: it stays plain
 # like every other mention; there is no slug to check for it.

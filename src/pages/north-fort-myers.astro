@@ -31,14 +31,13 @@ const canonical = 'https://fortmyerswaterdamagerestoration.us/north-fort-myers/'
 // page; H2 count is 9 (8 content + FAQ).
 // NOTE (FAQ heading): the FAQ heading is the single word "FAQ" as pasted - NOT
 // "Frequently Asked Questions". Render it as pasted.
-// NOTE (BREADCRUMB - 3 levels, special handling): the schema BreadcrumbList is
-// Home (/) > Service Areas (/areas/) > North Fort Myers (/north-fort-myers/). All
-// three items render visibly, BUT the /areas/ page is NOT built yet in this rebuild,
-// so the "Service Areas" breadcrumb item stays PLAIN TEXT (not a link) until that
-// page is built - a target with no page yet stays plain (recorded as a pending link
-// in qa/FINDINGS-north-fort-myers.md, same as Cape Coral and Lehigh Acres). The
-// schema breadcrumb stays VERBATIM (it is schema, not a visible link). The current
-// item is plain as usual.
+// NOTE (BREADCRUMB - 3 levels): the schema BreadcrumbList is
+// Home (/) > Service Areas (/areas/) > North Fort Myers (/north-fort-myers/). All three items
+// render visibly. The /areas/ page IS built, so the "Service Areas" breadcrumb item
+// is a LINK to /areas/ (retrofit 2026-11-30, owner's order "breadcrumb toota howa
+// na ho" - the pending link recorded in qa/FINDINGS-north-fort-myers.md is now CONNECTED).
+// The schema breadcrumb stays VERBATIM (it is schema, not a visible link).
+// The current item is plain as usual.
 // FLAG: ZERO internal body links - this paste carries NO [link → ...] annotations;
 // all mentions stay PLAIN TEXT per the standing rule.
 // WORD-DIFF NOTE: no breadcrumb "Home" exclusion needed on this page (unlike pages
@@ -71,7 +70,7 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
     </svg>
     <div class="container hero-inner">
       <div>
-        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span>Service Areas</span><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in North Fort Myers, FL</span></p>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/areas/">Service Areas</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in North Fort Myers, FL</span></p>
         <p class="eyebrow">Water damage restoration in North Fort Myers</p>
         <h1>Water Damage Restoration <span class="accent">in North Fort Myers, FL</span>: Manufactured Homes and River Flooding</h1>
         <p class="lede">Water damage restoration in North Fort Myers usually means drying what sits under the floor, where manufactured homes hide soaked decking and insulation. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7, and we start with moisture readings, not guesses.</p>
@@ -85,7 +84,7 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
       </div>
       <figure class="hero-photo">
         {hasHero ? (
-          <img src="/images/north-fort-myers-hero.jpg" alt="Water damage restoration in North Fort Myers, a manufactured home floor with moisture meter readings in a real job" width="880" height="660" fetchpriority="high" />
+          <img src="/images/north-fort-myers-hero.jpg" alt="A man kneeling beside an opened rotten floor section in a manufactured home" width="480" height="360" fetchpriority="high" />
         ) : (
           <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
         )}
@@ -112,7 +111,7 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
       <p>Water in a manufactured home does not stay on top. From the surface down, it travels like this:</p>
       {hasFloor && (
         <figure class="figure">
-          <img src="/images/north-fort-myers-floor.jpg" alt="What gets wet under a manufactured home floor, soaked decking and insulation under a floor in a real job" width="1120" height="640" loading="lazy" />
+          <img src="/images/north-fort-myers-floor.jpg" alt="An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted" width="640" height="360" loading="lazy" />
         </figure>
       )}
       <ol class="steps">
@@ -188,7 +187,7 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
       <p>North Fort Myers sits on the river&rsquo;s north bank. In hurricanes, surge and high water push up the river and into creeks such as Hancock Creek and Daughtrey&rsquo;s Creek and reach low-lying streets. Rising water is Category 3 even when it looks clear, so wet drywall, insulation, carpet and particle board usually come out before drying. In a manufactured home, floodwater also fills the belly and soaks the floor system from below. It is a flood-policy matter, not a standard homeowners one, and new flood policies usually have a waiting period. On a well, have the water tested before drinking it after a flood. The insurance page covers the claim clock.</p>
       {hasRiver && (
         <figure class="figure">
-          <img src="/images/north-fort-myers-river.jpg" alt="River and creek flooding on the Caloosahatchee side, high water reaching low streets in a real job" width="1120" height="640" loading="lazy" />
+          <img src="/images/north-fort-myers-river.jpg" alt="A man wading knee deep in floodwater on a street between mobile homes in North Fort Myers" width="480" height="273" loading="lazy" />
         </figure>
       )}
     </div>

@@ -62,3 +62,13 @@ Evidence: `qa/shots/lehigh-acres/` (la-1440-full.png + 10 slices, la-1440-top, l
 - Paste file + `qa/probe-lehigh-acres.py` left untracked (parent batches paste files later; probe is a helper).
 - **Image slots defined, UNFILLED** — hero `lehigh-acres-hero.jpg` 880×660, well 1120×640, services 1120×640. **Slot total is now 71** (homepage 5 + 22 inner × 3). This is the follow-up the parent needs to send to the image integrator (same no-empty/YouTube/zero-mistake rules, NO geo-tags on this page). Alt texts were written with NO em dashes, per the page-19 lesson.
 - I did not touch any other coordinator's files (cape-coral, north-fort-myers, image integrator all in flight).
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| lehigh-acres-hero.jpg | 384x288 | 9fTzXVIQDBY @ f008 (t≈70) | A blue well pressure tank and a water heater against a block wall with a presenter gesturing | INSTALL as-is |
+| lehigh-acres-services.jpg | 640x306 | 0INQhLXmkCs @ f007 (t≈30) | Two orange air movers and a blue dehumidifier on a concrete slab floor with flood cut baseboards | INSTALL as-is |
+| lehigh-acres-well.jpg | 640x288 | 9fTzXVIQDBY @ f013 (t≈120) | A pressure gauge, brass valves and blue PEX pipe with a hand turning a valve | INSTALL as-is |

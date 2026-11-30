@@ -150,3 +150,13 @@ same as every other page.)
 | /cape-coral/ | 54 | 136 | 1 | 8==8 | 0/0 | 2 | 2 | 0 | exit 0 |
 | /lehigh-acres/ | 56 | 135 | 1 | 8==8 | 0/0 | 1 | 2 | 0 | (building) |
 | **/north-fort-myers/** | **55** | **144** | **1** | **8==8** | **0/0** | **1** | **2** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| north-fort-myers-floor.jpg | 640x360 | iCNdHRoCags @ f010 (t≈90) | An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted | INSTALL as-is |
+| north-fort-myers-hero.jpg | 480x360 | iCNdHRoCags @ f002 (t≈10) | A man kneeling beside an opened rotten floor section in a manufactured home | INSTALL as-is |
+| north-fort-myers-river.jpg | 480x273 | x2cECG1pOBg @ f004 (t≈15) | A man wading knee deep in floodwater on a street between mobile homes in North Fort Myers | INSTALL as-is |

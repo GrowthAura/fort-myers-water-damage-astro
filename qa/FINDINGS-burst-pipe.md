@@ -125,3 +125,13 @@ author Noorullahmian <noorullahchhachher3@gmail.com>. Shared preview :8901 serve
 ## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
 - Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the 4 intro bullets (the intro's last element, below the "At a glance" table) and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
 - Verified: rebuild + qa/verify-burst-pipe.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), scrollW 1440/390/320. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing below the bullets, no overflow.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| burst-pipe-drying.jpg | 640x360 | 7sjMewv3wJg @ t=20 | A man laying out black floor drying mats with a yellow hose in a kitchen | INSTALL as-is |
+| burst-pipe-hero.jpg | 480x360 | OP30okjpCko @ f009 (t≈80) | A person bent over under a bathroom sink cabinet with water spraying out | INSTALL as-is |
+| burst-pipe-pipes.jpg | 640x360 | A5ADFInxg4s @ t=120 | White PVC drain pipes with red PEX pipe behind them in an opened ceiling | INSTALL as-is |

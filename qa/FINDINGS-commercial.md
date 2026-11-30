@@ -135,3 +135,13 @@ that also counts "home" inside "homeowners" — either way it is present). Docum
 | /floors/ | 56 | 149 | 1 | 10==10 | 0/0 | 2 | 2 | 0 | exit 0 |
 | /cabinets/ | 59 | 154 | 1 | 10==10 | 0/0 | 2 | 1 | 0 | exit 0 |
 | **/commercial/** | **60** | **152** | **1** | **10==10** | **0/0** | **2** | **2** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| commercial-arrival.jpg | 638x360 | CtNsrCV_R3k @ t=28 | A crew member cutting drywall in an office hallway with plastic containment and a grey air mover in the foreground | INSTALL as-is |
+| commercial-buildings.jpg | 638x360 | CtNsrCV_R3k @ t=5 (corrected from t=15, a caption bar and building icons mid frame) | An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left | INSTALL as-is |
+| commercial-hero.jpg | 354x266 | CtNsrCV_R3k @ t=10 | An office with plastic containment taped over a doorway and a person at the right | INSTALL as-is |

@@ -147,3 +147,13 @@ page-15 entry is left for the parent to fold in after the integrator lands.
 ## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
 - Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the lede paragraph 2 and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
 - Verified: rebuild + qa/verify-appliance-leak.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), overflow 0 at 1440/390/320; screenshots viewed (desktop intro crop + 390 top): button styled like the hero button, correct spacing, no overflow.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| appliance-leak-drying.jpg | 640x360 | zpZH6OFPBFA @ f028 (t≈270) | A hand carrying a white box fan onto a carpeted floor next to a wood vinyl plank floor | INSTALL as-is |
+| appliance-leak-hero.jpg | 432x324 | hAdoGHGpYjY @ t=115 (corrected from t=8, a blurry mess) | A green tub full of murky water on a wet concrete floor with a black hose and a white washer at the edge | INSTALL as-is |
+| appliance-leak-shutoff.jpg | 640x360 | B1qNLj2Ovbk @ t=25 | A washer supply valve box with red and blue valves, black hoses and a white drain pan below | INSTALL as-is |

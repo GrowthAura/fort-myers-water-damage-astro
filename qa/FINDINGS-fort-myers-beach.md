@@ -167,3 +167,13 @@ source comment.
 | /lehigh-acres/ | 56 | 135 | 1 | 8==8 | 0/0 | 1 | 2 | 0 | exit 0 |
 | /north-fort-myers/ | 55 | 144 | 1 | 8==8 | 0/0 | 1 | 2 | 0 | exit 0 |
 | **/fort-myers-beach/** | **55** | **119** | **1** | **8==8** | **0/0** | **1** | **3** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| fort-myers-beach-enclosures.jpg | 640x360 | COvfTSpnWrU @ f026 (t≈250) | A man sweeping the concrete slab floor of the ground level enclosure under an elevated home with stilt columns | INSTALL as-is |
+| fort-myers-beach-hero.jpg | 480x360 | COvfTSpnWrU @ f009 (t≈80) | An elevated home on white stilts with a white exterior staircase, a worker on the stairs and a ground level enclosure below | INSTALL as-is |
+| fort-myers-beach-reentry.jpg | 640x360 | COvfTSpnWrU @ f007 (t≈60) | A man in a white shirt, a respirator and red ear protection with storm debris and a damaged home behind him | INSTALL, alt corrected: the man wears a WHITE SHIRT, not a white Tyvek suit (see INSTALL-VERDICTS.md) |

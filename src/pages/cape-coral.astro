@@ -31,13 +31,13 @@ const canonical = 'https://fortmyerswaterdamagerestoration.us/cape-coral/';
 // page; H2 count is 7 (6 content + FAQ).
 // NOTE (FAQ heading): the FAQ heading is the single word "FAQ" as pasted - NOT
 // "Frequently Asked Questions". Render it as pasted.
-// NOTE (BREADCRUMB - 3 levels, special handling): the schema BreadcrumbList is
+// NOTE (BREADCRUMB - 3 levels): the schema BreadcrumbList is
 // Home (/) > Service Areas (/areas/) > Cape Coral (/cape-coral/). All three items
-// render visibly, BUT the /areas/ page is NOT built yet in this rebuild, so the
-// "Service Areas" breadcrumb item stays PLAIN TEXT (not a link) until that page is
-// built - a target with no page yet stays plain (recorded as a pending link in
-// qa/FINDINGS-cape-coral.md). The schema breadcrumb stays VERBATIM (it is schema,
-// not a visible link). The current item is plain as usual.
+// render visibly. The /areas/ page IS built, so the "Service Areas" breadcrumb item
+// is a LINK to /areas/ (retrofit 2026-11-30, owner's order "breadcrumb toota howa
+// na ho" - the pending link recorded in qa/FINDINGS-cape-coral.md is now CONNECTED).
+// The schema breadcrumb stays VERBATIM (it is schema, not a visible link).
+// The current item is plain as usual.
 // FLAG: ZERO internal body links - this paste carries NO [link → ...] annotations;
 // all mentions stay PLAIN TEXT per the standing rule.
 // WORD-DIFF NOTE: no breadcrumb exclusion needed on this page (unlike pages 14
@@ -66,7 +66,7 @@ const hasZip = existsSync('public/images/cape-coral-zip.jpg');
     </svg>
     <div class="container hero-inner">
       <div>
-        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span>Service Areas</span><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in Cape Coral, FL</span></p>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/areas/">Service Areas</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in Cape Coral, FL</span></p>
         <p class="eyebrow">Water damage restoration in Cape Coral</p>
         <h1>Water Damage Restoration <span class="accent">in Cape Coral, FL</span>: Slab Homes, Canals and Old Drains</h1>
         <p class="lede">Water damage restoration in Cape Coral starts with one fact: homes sit on slabs, so water runs sideways under tile and vinyl plank before it shows. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7, and we start with moisture readings, not guesses.</p>
@@ -80,7 +80,7 @@ const hasZip = existsSync('public/images/cape-coral-zip.jpg');
       </div>
       <figure class="hero-photo">
         {hasHero ? (
-          <img src="/images/cape-coral-hero.jpg" alt="Water damage restoration in Cape Coral, water under tile in a slab home with a moisture meter reading" width="880" height="660" fetchpriority="high" />
+          <img src="/images/cape-coral-hero.jpg" alt="A square hole cut through tile flooring into a concrete slab with muddy water at the bottom" width="480" height="360" fetchpriority="high" />
         ) : (
           <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
         )}
@@ -107,7 +107,7 @@ const hasZip = existsSync('public/images/cape-coral-zip.jpg');
       <p>Cape Coral runs three kinds of water through one neighborhood, and each calls for a different first move. Read the clue, then act.</p>
       {hasWater && (
         <figure class="figure">
-          <img src="/images/cape-coral-water.jpg" alt="Which water is it in Cape Coral, a drinking water meter and an irrigation valve in a real job" width="1120" height="640" loading="lazy" />
+          <img src="/images/cape-coral-water.jpg" alt="A flooded drinking water meter box in grass with brown water and the meter visible" width="640" height="320" loading="lazy" />
         </figure>
       )}
       <div class="table-wrap">
@@ -159,7 +159,7 @@ const hasZip = existsSync('public/images/cape-coral-zip.jpg');
       </div>
       {hasZip && (
         <figure class="figure">
-          <img src="/images/cape-coral-zip.jpg" alt="Cape Coral ZIP codes and neighborhoods, canal lots and slab homes in a real job" width="1120" height="640" loading="lazy" />
+          <img src="/images/cape-coral-zip.jpg" alt="A Cape Coral canal with slab homes, screened lanais, docks and boat lifts" width="640" height="360" loading="lazy" />
         </figure>
       )}
       <div class="table-wrap">

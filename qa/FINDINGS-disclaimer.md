@@ -127,3 +127,13 @@ dis-320-top, dis-390-menu, probe.json).
 ## Evidence
 
 [qa/shots/disclaimer/](sandbox://workspace/fort-myers-astro/qa/shots/disclaimer/)
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| disclaimer-hero.jpg | 480x360 | COvfTSpnWrU @ f013 (t≈120) | A gutted room with exposed studs and piles of insulation after a flood | INSTALL as-is |
+| disclaimer-questions.jpg | 640x360 | ANsiGdDGyT8 @ f013 (t≈60) | A man on the phone at a desk and a woman on the phone with a tablet | INSTALL as-is |
+| disclaimer-safety.jpg | 640x360 | BA4J1O0wsA8 @ f006 (t≈25) | A technician in a white protective suit, a respirator and yellow gloves working on a wall in a basement | INSTALL as-is |

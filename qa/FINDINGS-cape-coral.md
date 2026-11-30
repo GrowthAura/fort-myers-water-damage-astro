@@ -162,3 +162,13 @@ comment.
 | /cost/ | 58 | 151 | 1 | 10==10 | 0/0 | 2 | 1 | 0 | exit 0 |
 | /insurance/ | 58 | 147 | 1 | 10==10 | 0/0 | 2 | 2 | 0 | exit 0 |
 | **/cape-coral/** | **54** | **136** | **1** | **8==8** | **0/0** | **2** | **2** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| cape-coral-hero.jpg | 480x360 | gF-M9Kx5ojA @ f011 (t≈100) | A square hole cut through tile flooring into a concrete slab with muddy water at the bottom | INSTALL as-is |
+| cape-coral-water.jpg | 640x320 | cOkqhYAlu4U @ f021 (t≈200) | A flooded drinking water meter box in grass with brown water and the meter visible | INSTALL as-is |
+| cape-coral-zip.jpg | 640x360 | MJW2b4WY6Bo @ f006 (t≈50) | A Cape Coral canal with slab homes, screened lanais, docks and boat lifts | INSTALL as-is |

@@ -156,3 +156,13 @@ source comment.
   rule + labels rule) still needs folding in after the integrator lands. The paste file stays untracked
   (parent batches paste files later). No other coordinator's files touched (pages 25–29 and 31 builders
   were working in parallel; my build saw 31 pages).
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| about-guides.jpg | 640x360 | GUecuymrTVM @ f015 (t≈140) | A technician holding a phone showing a photo of a moisture meter reading | INSTALL as-is |
+| about-hero.jpg | 336x252 | 0INQhLXmkCs @ f006 (t≈25) | An orange air mover on a concrete slab floor | INSTALL, alt corrected: no blue dehumidifier visible, orange air mover only (see INSTALL-VERDICTS.md) |
+| about-work.jpg | 480x260 | 5Vl67YD38fQ @ f005 (t≈20) | Two workers in a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards | INSTALL as-is |

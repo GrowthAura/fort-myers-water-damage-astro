@@ -140,14 +140,14 @@ check('tables == 1 (who pays 3x4)', len(re.findall(r'<table>', raw)) == 1, f"fou
 check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('bullet lists == 3 in <main> (services 8 + back-for-season 5 + first-hour 4)', len(re.findall(r'<ul>', main_html)) == 3, f"found {len(re.findall(r'<ul>', main_html))}")
-# Breadcrumb: 3 levels, visible. Home is a link; "Service Areas" is PLAIN TEXT
-# (the /areas/ page is NOT built yet — a target with no page yet stays plain);
+# Breadcrumb: 3 levels, visible. Home is a link; "Service Areas" is a LINK to
+# /areas/ (the /areas/ page is built - retrofit 2026-11-30, owner's order);
 # the current item is plain as usual.
 _crumb = raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0]
-check('breadcrumb visible (Home link, Service Areas plain, current plain)',
+check('breadcrumb visible (Home link, Service Areas linked, current plain)',
       '<a href="/">Home</a>' in _crumb and '>Service Areas<' in _crumb and 'Water Damage Restoration in Estero, FL</span>' in _crumb)
-check('breadcrumb "Service Areas" NOT a link (no href="/areas/" — page not built yet)',
-      'href="/areas/"' not in _crumb)
+check('breadcrumb "Service Areas" IS a link to /areas/ (retrofit 2026-11-30)',
+      'href="/areas/"' in _crumb)
 check('breadcrumb current NOT a link', 'href="/estero/"' not in _crumb)
 check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
@@ -244,7 +244,7 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/estero/")', 'href="/estero/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
 # The 11 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # Counted FROM THIS PASTE ONLY (grep-verified): 9 service names in the services
 # section (8 bullets, one bullet carries two) + the insurance page + the

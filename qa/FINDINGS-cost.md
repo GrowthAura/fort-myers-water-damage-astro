@@ -51,3 +51,13 @@
 2. Verification race (known pattern): the second verifier run hit FileNotFoundError on dist/cost/index.html — the Call-to-Action-heading removal retrofit rebuilt dist/ mid-check (its commits 8093ecb / dad463a / 98ef505 landed in that window). Rebuilt and re-ran 1 minute later: exit 0. Not a page defect.
 3. Alt-text dash flag (from the page-19 builder's catch): my three image alt texts originally used em dashes. They are NOT rendered yet (slots unfilled, so the dist 0-dashes gate passed), but they would trip the gate the moment the image coordinator installs the files. Fixed all three to hyphens BEFORE the coordinator touches them. Also replaced all 11 em dashes in the page's source comments and all 11 in the verifier's comments/check names with hyphens (dist had 0; Astro strips HTML comments in the build output, verified: 0 `<!--` in dist). Source files now 0 em / 0 en dashes.
 4. Shared step-numbering fix in effect: the page-19 builder fixed `content: "0" counter(step)` to `counter(step, decimal-leading-zero)` in src/styles/global.css (step 10 rendered "010"). This page's 8 steps render 01-08 correctly (verified in slice 06). That CSS change is NOT mine — it was in the working tree when I built; I did not commit it.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| cost-hero.jpg | 480x360 | jg45cIRuBHM @ t=5 | Three blue air movers and a blue dehumidifier on a tile floor in an office with black floor drying mats | INSTALL as-is |
+| cost-questions.jpg | 640x360 | HE9aVU_9D-A @ f010 (t≈90) | A man adjusting a yellow air mover on a hardwood floor with a blue dehumidifier behind him | INSTALL as-is |
+| cost-sizes.jpg | 576x280 | 6r1Rs6TcLAQ @ t=30 | Two blue air movers and a blue dehumidifier on a tile floor with plastic sheeting on furniture | INSTALL as-is |

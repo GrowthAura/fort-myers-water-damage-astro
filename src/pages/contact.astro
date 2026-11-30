@@ -93,7 +93,7 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
       </div>
       <figure class="hero-photo">
         {hasHero ? (
-          <img src="/images/contact-hero.jpg" alt="Contact Fort Myers Water Damage Restoration Pros, call 239-356-3708 for water damage help any hour" width="880" height="660" fetchpriority="high" />
+          <img src="/images/contact-hero.jpg" alt="A SERVPRO technician holding a tablet beside a Sunbelt Rentals truck and a SERVPRO wrapped truck at a Fort Myers home" width="480" height="360" fetchpriority="high" />
         ) : (
           <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
         )}
@@ -146,6 +146,10 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
           </tbody>
         </table>
       </div>
+      <!-- Map: same embed as the homepage (chrome only, no visible words, no heading, no caption) -->
+      <div class="map-wrap" data-chrome="true">
+        <iframe title="Map: 3560 Work Dr, Fort Myers, FL 33916" src="https://www.google.com/maps?q=3560+Work+Dr,+Fort+Myers,+FL+33916&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </div>
   </section>
 
@@ -157,7 +161,7 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
       </div>
       {hasReady && (
         <figure class="figure">
-          <img src="/images/contact-ready.jpg" alt="What to have ready when you call, the address and what happened written down before the call" width="1120" height="640" loading="lazy" />
+          <img src="/images/contact-ready.jpg" alt="An empty apartment being dried with a technician, dehumidifiers and air movers" width="640" height="360" loading="lazy" />
         </figure>
       )}
       <ul>
@@ -207,7 +211,7 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
       </div>
       {hasAreas && (
         <figure class="figure">
-          <img src="/images/contact-areas.jpg" alt="Areas covered across Lee County, from Fort Myers to Bonita Springs" width="1120" height="640" loading="lazy" />
+          <img src="/images/contact-areas.jpg" alt="A flooded deck and lounge chair at a home in North Fort Myers" width="480" height="273" loading="lazy" />
         </figure>
       )}
       <div class="table-wrap">

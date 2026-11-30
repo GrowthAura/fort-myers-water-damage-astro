@@ -192,3 +192,13 @@ and in the page source comment.
 | /estero/ | 50 | 134 | 1 | 8==8 | — | — | — | — | (sibling coordinator) |
 | /areas/ | 60 | 140 | 1 | 8==8 | — | — | — | — | (sibling coordinator) |
 | **/bonita-springs/** | **53** | **113** | **1** | **8==8** | **0/0** | **1** | **2** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| bonita-springs-hero.jpg | 480x360 | h-YUmmO8ZFs @ f002 (t≈10) | A Bonita Springs home surrounded by floodwater with water reaching the walls and boarded windows | INSTALL as-is |
+| bonita-springs-river.jpg | 499x360 | h-YUmmO8ZFs @ f007 (t≈60) | A woman in waders photographing a flooded street with blue dumpsters floating | INSTALL as-is |
+| bonita-springs-services.jpg | 550x282 | 22nuvW5z1tQ @ f006 (t≈25) | A living room being dried with furniture in plastic sheeting, a worker with a blue air mover and a stained ceiling above | INSTALL, extra crop at install: bottom +2% to clear caption-bar strip; re-viewed clean (see INSTALL-VERDICTS.md) |

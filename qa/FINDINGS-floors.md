@@ -122,3 +122,13 @@ in `qa/verify-floors.py`.
 | /water-heater-leak/ | 57 | 152 | 1 | 10==10 | 0/0 | 3 | 2 | 0 | exit 0 |
 | /appliance-leak/ | 60 | 146 | 1 | 10==10 | 0/0 | 3 | 2 | 0 | exit 0 |
 | **/floors/** | **56** | **149** | **1** | **10==10** | **0/0** | **2** | **2** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| floors-drying.jpg | 640x360 | HE9aVU_9D-A @ f009 (t≈80) | A man kneeling beside a yellow air mover on a hardwood floor with a blue dehumidifier behind him | INSTALL as-is |
+| floors-hero.jpg | 480x360 | lX8-FL29btU @ t=55 (corrected from t=35, a dry floor) | Vinyl planks with a section removed, black underlayment exposed with water beading on it and a lifted plank | INSTALL as-is |
+| floors-types.jpg | 640x360 | zpZH6OFPBFA @ f010 (t≈90) | Water pooling at vinyl plank seams on a floor | INSTALL as-is |

@@ -150,3 +150,13 @@ from the word-diff input — like floors/cabinets/commercial, unlike page 14. Do
 | /cabinets/ | 59 | 154 | 1 | 10==10 | 0/0 | 2 | 1 | 0 | exit 0 |
 | /commercial/ | 60 | 152 | 1 | 10==10 | 0/0 | 2 | 2 | 0 | exit 0 |
 | **/first-hour-checklist/** | **60** | **155** | **1** | **10==10** | **0/0** | **2** | **1** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| first-hour-checklist-checklist.jpg | 640x360 | jg45cIRuBHM @ t=30 | A blue dehumidifier on a tile office floor with a desk chair beside it | INSTALL as-is |
+| first-hour-checklist-hero.jpg | 480x360 | 4fD6fy2PNM0 @ t=8 | A hand turning a blue washer supply valve on a green wall with a second blue valve beside it | INSTALL as-is |
+| first-hour-checklist-shutoff.jpg | 640x360 | 7-cCcYviJqQ @ f014 (t≈65) | Two hands working on the brass drain valve at the bottom of a water heater tank with blue PEX pipe beside it | INSTALL as-is |

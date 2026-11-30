@@ -155,3 +155,13 @@ commercial/first-hour-checklist/insurance/cape-coral, unlike pages 14 and 20. Do
 | /estero/ | 50 | 134 | 1 | 8==8 | — | — | — | — | building (own coordinator) |
 | /bonita-springs/ | 53 | 113 | 1 | 8==8 | — | — | — | — | building (own coordinator) |
 | **/areas/** | **60** | **140** | **1** | **8==8** | **0/0** | **2** | **1** | **0** | **exit 0** |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| areas-areas.jpg | 640x360 | jr-2j699XF8 @ t=55 | A woman standing on a flooded porch with floodwater and damaged palms behind her in Lee County, Florida | INSTALL as-is |
+| areas-hero.jpg | 480x360 | ANsiGdDGyT8 @ f008 (t≈35) | A gutted room with flood cut walls and a bathtub in Fort Myers | INSTALL as-is |
+| areas-permits.jpg | 640x360 | ANsiGdDGyT8 @ f006 (t≈25) | A SERVPRO truck on a flooded residential street in Fort Myers | INSTALL as-is |

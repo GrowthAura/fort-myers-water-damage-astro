@@ -33,16 +33,16 @@ const canonical = 'https://fortmyerswaterdamagerestoration.us/bonita-springs/';
 // NOTE (FAQ heading): the FAQ heading is the single word "FAQ" as pasted - NOT
 // "Frequently Asked Questions". Render it as pasted.
 // NOTE (BREADCRUMB - 3 levels): the schema BreadcrumbList is
-// Home (/) > Service Areas (/areas/) > Bonita Springs (/bonita-springs/). All three
-// items render visibly, BUT the /areas/ page is NOT built yet in this rebuild, so the
-// "Service Areas" breadcrumb item stays PLAIN TEXT (not a link) until that page is
-// built - a target with no page yet stays plain (recorded as a pending link in
-// qa/FINDINGS-bonita-springs.md). The schema breadcrumb stays VERBATIM (it is schema,
-// not a visible link). The current item is plain as usual.
+// Home (/) > Service Areas (/areas/) > Bonita Springs (/bonita-springs/). All three items
+// render visibly. The /areas/ page IS built, so the "Service Areas" breadcrumb item
+// is a LINK to /areas/ (retrofit 2026-11-30, owner's order "breadcrumb toota howa
+// na ho" - the pending link recorded in qa/FINDINGS-bonita-springs.md is now CONNECTED).
+// The schema breadcrumb stays VERBATIM (it is schema, not a visible link).
+// The current item is plain as usual.
 // NOTE (BREADCRUMB WORD-DIFF - no exclusion needed, like Cape Coral, unlike
 // Lehigh Acres): the paste body DOES contain standalone "home" (7x by the verifier's
 // tokenizer), "service" (2x) and "areas" (2x), so every breadcrumb word is a paste
-// word. The middle crumb is a plain <span>, no data-chrome needed.
+// word. The middle crumb is now a link to /areas/ (retrofit 2026-11-30); no data-chrome needed.
 // NOTE ("Why the river keeps rising after the rain stops" sub-label): inside the
 // first H2 section, after the 3 numbered steps, the paste has that standalone line
 // followed by its paragraph. It is rendered as a BOLD LABEL (<p><strong>...</strong></p>),
@@ -75,7 +75,7 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
     </svg>
     <div class="container hero-inner">
       <div>
-        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span>Service Areas</span><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in Bonita Springs, FL</span></p>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/areas/">Service Areas</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in Bonita Springs, FL</span></p>
         <p class="eyebrow">Water damage restoration in Bonita Springs</p>
         <h1>Water Damage Restoration <span class="accent">in Bonita Springs, FL</span>: River Flooding, Condos and Seasonal Homes</h1>
         <p class="lede">Water damage restoration in Bonita Springs often means waiting for the Imperial River to drop before anyone can safely start. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7, and we start with moisture readings, not guesses.</p>
@@ -89,7 +89,7 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
       </div>
       <figure class="hero-photo">
         {hasHero ? (
-          <img src="/images/bonita-springs-hero.jpg" alt="Water damage restoration in Bonita Springs, Imperial River floodwater at a home with the waterline on the wall" width="880" height="660" fetchpriority="high" />
+          <img src="/images/bonita-springs-hero.jpg" alt="A Bonita Springs home surrounded by floodwater with water reaching the walls and boarded windows" width="480" height="360" fetchpriority="high" />
         ) : (
           <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
         )}
@@ -123,7 +123,7 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
       <p>The Imperial River carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes. A clear sky does not mean the water has peaked.</p>
       {hasRiver && (
         <figure class="figure">
-          <img src="/images/bonita-springs-river.jpg" alt="Imperial River flooding in Bonita Springs, high river water near homes after heavy rain" width="1120" height="640" loading="lazy" />
+          <img src="/images/bonita-springs-river.jpg" alt="A woman in waders photographing a flooded street with blue dumpsters floating" width="499" height="360" loading="lazy" />
         </figure>
       )}
       <div class="table-wrap">
@@ -151,7 +151,7 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
       </div>
       {hasServices && (
         <figure class="figure">
-          <img src="/images/bonita-springs-services.jpg" alt="Water damage services in Bonita Springs, coastal condo drying with daily moisture readings" width="1120" height="640" loading="lazy" />
+          <img src="/images/bonita-springs-services.jpg" alt="A living room being dried with furniture in plastic sheeting, a worker with a blue air mover and a stained ceiling above" width="550" height="282" loading="lazy" />
         </figure>
       )}
       <ul>

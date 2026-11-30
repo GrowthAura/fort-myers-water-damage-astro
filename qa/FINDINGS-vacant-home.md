@@ -60,3 +60,14 @@ Date: 2026-11-30 ~02:15–02:30 PKT. Local only. No push/deploy.
 ## Call button after intro - retrofit 2026-11-30 (owner's standing rule)
 - Owner's order 2026-11-30 ~02:54 PKT ("har intro kye baad call button lazmi"): a real Call button MUST follow every intro. Retrofit: a `btn-call` button ("Call 239-356-3708", tel:+12393563708, exact hero markup, no hero-note) added inside the INTRO section, immediately after the "At a glance" facts table (the intro's last element) and before the first content H2. No paste words changed; the button text repeats paste words only, so the word-diff still passes (verifier exit 0, no verifier change needed).
 - Verified: rebuild + qa/verify-vacant-home.py exit 0; retrofit probe (qa/probe-cta.py) PASS - intro button 277x56 at 1440 (tap target >=44px), overflow 0 at 1440/390/320. Screenshots viewed (desktop intro crop): button styled like the hero button, correct spacing below the table, no overflow.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| vacant-home-drying.jpg | 480x260 | 5Vl67YD38fQ @ t=100 | A flood cut room with exposed studs, a worker crouching and a wet vacuum and dehumidifier | INSTALL as-is |
+| vacant-home-hero.jpg | 421x300 | DZI6TnF-fK4 @ f005 (t≈40) | A man standing in a muddy living room with a futon, a dresser and debris on the floor after a flood | INSTALL, extra crop at install: bottom +5% to clear caption-letter tops; re-viewed clean (see INSTALL-VERDICTS.md) |
+
+**Slot 24 EMPTY — `vacant-home-rooms.jpg` ("Room-by-Room Return Check") was NOT installed.** No usable frame found after exhaustive hunting: the hunter tried 4 videos, the integrator tried 4 more (8 total, 2 searches) — see the full hunt log in `qa/images/INSTALL-VERDICTS.md`. The section renders with its table only; the figure is gated by existsSync, so no broken image placeholder appears. It needs a new video (a real room-by-room inspection walkthrough of a vacant/seasonal home); a re-download cannot fix it because no frame exists yet.

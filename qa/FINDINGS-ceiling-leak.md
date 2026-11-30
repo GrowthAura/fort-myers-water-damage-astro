@@ -56,3 +56,13 @@ Date: 2026-11-30 ~02:00–02:15 PKT. Local only. No push/deploy.
 - `src/data/ceiling-leak-schema.json` (7800 bytes; FAQ 12; areaServed 7 cities incl. Fort Myers Beach)
 - `qa/verify-ceiling-leak.py`
 - `qa/FINDINGS-ceiling-leak.md` (this file)
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| ceiling-leak-drying.jpg | 640x360 | jg45cIRuBHM @ t=25 | A blue air mover on a tile floor against a wall with a black floor drying mat | INSTALL as-is |
+| ceiling-leak-hero.jpg | 480x360 | kMcbTJaVPuU @ t=230 | A white ceiling with a dark square hole and brown water stains around it | INSTALL as-is |
+| ceiling-leak-sagging.jpg | 544x360 | UerSWuet54Y @ t=570 | A ceiling panel sagging down with a large brown water stain | INSTALL as-is |

@@ -187,3 +187,13 @@ source comment.
 | closing CTA band | none (paste has no closing CTA paragraph — none added) |
 | **verifier** | **exit 0, 69 PASS, FAILURES: none** (siblings contact + areas + about + how-it-works re-run exit 0) |
 | **probe** | exit 0 (own server :8915, killed by PID after) |
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| privacy-policy-choices.jpg | 499x360 | h-YUmmO8ZFs @ f011 (t≈100) | A couple in waders standing in floodwater surveying their flooded home in Bonita Springs | INSTALL as-is |
+| privacy-policy-hero.jpg | 480x360 | COvfTSpnWrU @ f002 (t≈10) | A worker in a white protective suit tearing out a bathroom wall in a flooded home | INSTALL as-is |
+| privacy-policy-sharing.jpg | 640x360 | GUecuymrTVM @ f007 (t≈60) | Two technicians working together at an electrical panel in an apartment building | INSTALL as-is |

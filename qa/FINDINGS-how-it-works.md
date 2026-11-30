@@ -63,3 +63,13 @@ Links scope becomes **23 pages / 232 mentions** once this page is counted (was 2
 - PROGRESS.md NOT updated: it is modified in the working tree by the image integrator's in-flight edits — left alone to avoid clobbering (per brief). The page-29 entry still needs folding in after the integrator lands.
 - No other page's files touched (pages 25/26/27/30/31 in flight under their own coordinators; index.astro modified by the integrator — untouched).
 - Paste file `paste-how-it-works-2026-11-30.md` left untracked for the later batch-commit tidy-up.
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| how-it-works-hero.jpg | 480x360 | GUecuymrTVM @ f018 (t≈170) | A technician crouching at a hallway wall taking a moisture reading with a dehumidifier at the right | INSTALL as-is |
+| how-it-works-readings.jpg | 640x360 | XEG6wl3htec @ f007 (t≈60) | A hand holding a yellow and black pin moisture meter against a wall at the baseboard, the screen reading 8.0 | INSTALL as-is |
+| how-it-works-steps.jpg | 640x360 | ANsiGdDGyT8 @ f010 (t≈45) | A teal injection drying machine with yellow hoses connected to floor drying mats on a wet floor | INSTALL as-is |

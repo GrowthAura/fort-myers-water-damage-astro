@@ -96,3 +96,23 @@
   real 3560 Work Dr coordinates (geocode first, do not invent), real alt text,
   re-verify.
 - The /drying/ 6-city areaServed flag awaits the owner's call (see FINDINGS-drying.md).
+
+## Images — homepage (round 1 + round 2) <!-- images-round2 -->
+
+Full sitewide image findings: `qa/FINDINGS-homepage-images.md`. Per-slot viewed-pixel verdicts:
+`qa/images/INSTALL-VERDICTS.md`. Hunter report (round 2): `qa/images/IMAGE-REPORT-2.md`.
+
+| file | installed px | source (YouTube) | alt (installed) | geo-tag |
+| --- | --- | --- | --- | --- |
+| hero.jpg (+ hero@2x.jpg 990x742) | 495x371 | Armstrong video jUabFiLsg-M t=0:08 | Standing water on the wood floor of a flooded living room | YES — 26.62038, -81.84318 |
+| crew-work.jpg (+ crew-work@2x.jpg 1400x780) | 1132x631 | Flood & Fire video J6plwSo-KGw t=0:28 | Technician's gloved hand pressing a Delmhorst moisture meter against a wet wood stud, reading 19.8 percent moisture | YES — 26.62038, -81.84318 |
+| leak-damage.jpg (+ leak-damage@2x.jpg 1920x1080) | 1132x637 | Armstrong video jUabFiLsg-M t=0:03 | Water-stained and sagging ceiling drywall above a stairwell | YES — 26.62038, -81.84318 |
+| flood-storm.jpg (1x only, native 1280x610) | 1132x540 | FOX 4 video X1bZJ9VbJRM t=0:30 | Flood-ruined sofa and refrigerator piled on the front lawn of a Fort Myers Shores home after Hurricane Ian | YES — 26.62038, -81.84318 |
+| drying.jpg | 640x360 | 8R7hLGBumgU @ t=20 | Two blue air movers and a dehumidifier running in a room with flood cut walls and floor drying mats | YES — 26.62038, -81.84318 (the 5th and last geo-tag) |
+
+Geo-tag budget COMPLETE: 5/5, all on the homepage. Zero geo-tags on any inner page.
+Caveats (disclosed): hero shows no extractor; crew-work is a Michigan job per narration (no place
+markers visible in the pixels); leak-damage is the same Armstrong walkthrough as the hero (different
+room, no shared landmarks); flood-storm is aftermath, no standing water; drying.jpg is a FALLBACK
+(640x360 in a 1132px slot, ~1.77x CSS upscale, soft on desktop) — full-res replacement coordinates
+in `qa/FINDINGS-homepage-images.md`.

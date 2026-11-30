@@ -55,3 +55,13 @@ Date: 2026-11-30 ~01:47–02:00 PKT. Local only. No push/deploy.
 - `src/data/ac-leak-schema.json` (FAQ 13; areaServed 7 cities incl. Fort Myers Beach)
 - `qa/verify-ac-leak.py`
 - `qa/FINDINGS-ac-leak.md` (this file)
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| ac-leak-ceiling.jpg | 640x360 | qAxJb0J1HH0 @ f002 (t≈10) | A long water stain streak on a white ceiling | INSTALL as-is |
+| ac-leak-hero.jpg | 480x360 | UhdEyTKozII @ f003 (t≈20) | A hand touching a rust stained condensate drain pan under a ceiling air handler | INSTALL as-is |
+| ac-leak-mapping.jpg | 640x284 | 6LHEO6giT2A @ f001 (t=0) | A hand holding a thermal camera showing a thermal image of a wall | INSTALL as-is |

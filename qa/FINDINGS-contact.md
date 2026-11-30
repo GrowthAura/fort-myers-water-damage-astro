@@ -159,3 +159,84 @@ Documented in `qa/verify-contact.py` and in the page source comment.
 | street address | NOT in `<main>`; footer address exactly once |
 | **verifier** | **exit 0, 75 PASS, FAILURES: none** (re-run exit 0 after commit, on the current dist) |
 | **probe** | exit 0 (own server :8914, killed by PID after) |
+
+## MAP ADDED 2026-11-30 ~04:50 PKT (owner's order: "contact us page pr bhi map add krdena") — UNCOMMITTED
+
+Google Maps embed added to /contact/, directly after the "Contact Details" table
+(before "What to Have Ready When You Call"). Same embed as the homepage
+(`src/pages/index.astro`, "SERVICE AREAS + MAP"): `https://www.google.com/maps?q=3560+Work+Dr,+Fort+Myers,+FL+33916&output=embed`,
+same `.map-wrap[data-chrome]` responsive wrapper (iframe width 100%, height 420px,
+CSS already in `global.css` — no CSS change needed; `.table-wrap` already carries
+`margin-bottom: 28px`, so the map sits 28px below the table). NO heading above it,
+NO caption, NO "Open in Google Maps" link — the homepage carries that link, but it
+adds visible words ("Open in Google Maps"), so it is deliberately OMITTED here per
+the task's "no new visible words" instruction. The iframe adds zero visible words
+(no text content; `title` is an attribute, not copy) and `data-chrome` excludes the
+whole block from the word-diff input.
+
+| Map gate | Result |
+|---|---|
+| iframe present exactly once in `<main>` | 1 |
+| src EXACTLY the homepage embed URL | byte-identical to `dist/index.html` map src (Astro renders the source `&amp;` as raw `&` in dist — the first verifier run failed on the `&amp;` string; fixed to compare the actual URL + equality against the homepage dist src) |
+| title | "Map: 3560 Work Dr, Fort Myers, FL 33916" (attribute, not visible copy) |
+| wrapper | `.map-wrap[data-chrome]` (same as homepage) |
+| placement | after Contact Details `</table>`, before "What to Have Ready When You Call" |
+| "Open in Google Maps" link | absent (deliberate, see above) |
+| zero visible words | iframe title not in visible text (tags stripped) |
+| lazy-loaded | `loading="lazy"` (same as homepage) |
+| Contact Details table | UNCHANGED — still 4 rows, NO street address row (gates now measure VISIBLE text, not raw markup, because the iframe title attribute legitimately carries the address) |
+| phone-only | still NO form, NO email |
+| schema | UNCHANGED (ContactPage, NO Service node) |
+| word-diff | still SET 0/0 (verifier now 83 PASS, was 75; +8 map gates) |
+| **verifier** | **exit 0, 83 PASS, FAILURES: none** (re-run twice after the map edit) |
+| sibling re-run | about verifier exit 0, FAILURES: none |
+
+Overflow (probe `qa/probe-contact-map.py`, own server :8915, killed by PID after;
+results in `qa/shots/contact-map/probe.json`): iframe rects measured by the
+LINE-RECT method, NOT scrollW alone (standing lesson from the disclaimer 320px
+catch): 1440 → iframe [155, 1285] 1130×420, wrap right 1286; 390 → iframe
+[25, 365] 340×420, wrap right 366; 320 → iframe [25, 295] 270×420, wrap right 296.
+Right edge inside the viewport at all three sizes; scrollW == viewport at all
+three sizes. The only element with a right edge past the viewport is the hero-rings
+SVG (1580/530/460) — clipped by intentional `.hero { overflow: hidden }`, same as
+every page, not a defect. Tap targets unchanged (header 186×48, hero 277×56,
+closing 277×56, float 301×59); mobile menu opens at 390.
+
+Screenshots viewed with my own eyes (`qa/shots/contact-map/`: cm-1440-full +
+cm-1440-top, cm-390-top, cm-320-top, cm-390-menu, cm-390-map, cm-320-map,
+cm-1440-map-slice): Contact Details table intact (4 rows, no address row); map
+block directly below it, full container width, rounded corners, 420px tall, NO
+heading above it; "What to Have Ready" follows with the integrator-installed
+technician photo rendering. Hero clean at 390/320, menu opens.
+
+**HONEST LIMIT — map tiles NOT renderable in this VM's headless Chromium:**
+the map box renders DARK (the `.map-wrap` ink background) in every local
+screenshot because headless Chromium cannot reach google.com here — direct
+navigation to the embed URL fails with `net::ERR_TUNNEL_CONNECTION_FAILED`
+(proven), while curl reaches it (301/200). The HOMEPAGE map — the already-accepted
+reference embed, same iframe, same src — renders as the EXACT SAME dark box in
+this environment (`qa/shots/contact-map/home-map-check.png`), so the dark box is
+the environment's network block, NOT an embed defect. The embed itself is proven
+correct (src byte-identical to the homepage's, rects inside the viewport, iframe
+present). **Live tile rendering still needs one real-browser check (parent's
+cloud-browser route) before anyone calls the map visually confirmed.**
+
+Concurrency note: the image integrator is LIVE with uncommitted edits in this
+very file (its 3 image hunks: alt text + width/height on the hero/ready/areas
+imgs). Pre-edit diff captured (`/tmp/contact-diff-before.txt`): only the
+integrator's 3 hunks. Post-edit diff: those 3 hunks UNCHANGED (only line numbers
+shifted) + my 1 map hunk as the only NEW hunk. Re-read after the build: map edit
+still present at lines 150-151, NOT clobbered. NOTHING committed (parent commits
+after the integrator lands). `qa/PROGRESS.md`, `src/pages/index.astro` and all
+other coordinators' files untouched. Probe script `qa/probe-contact-map.py` left
+uncommitted (helper).
+
+## Images (round 2) — installed 2026-11-30, local only <!-- images-round2 -->
+
+Real YouTube job-video frames, viewed full-size by the integrator before install. Full sourcing report: `qa/images/IMAGE-REPORT-2.md`; per-slot viewed-pixel verdicts: `qa/images/INSTALL-VERDICTS.md`; install script: `qa/images/install-round2.py`. All files FALLBACK resolution (YouTube web client blocked full-res downloads; see `qa/FINDINGS-homepage-images.md` for the disclosure and the replacement coordinates). No geo-tags on this page (sitewide budget is 5, homepage only). Alt texts are dash-free (no em/en dash). Width/height attributes = the file's real pixel size.
+
+| file | installed px | source (YouTube) | alt (installed) | verdict |
+| --- | --- | --- | --- | --- |
+| contact-areas.jpg | 480x273 | x2cECG1pOBg @ f006 (t≈25) | A flooded deck and lounge chair at a home in North Fort Myers | INSTALL as-is |
+| contact-hero.jpg | 480x360 | ANsiGdDGyT8 @ f007 (t≈30) | A SERVPRO technician holding a tablet beside a Sunbelt Rentals truck and a SERVPRO wrapped truck at a Fort Myers home | INSTALL as-is |
+| contact-ready.jpg | 640x360 | GUecuymrTVM @ f009 (t≈80) | An empty apartment being dried with a technician, dehumidifiers and air movers | INSTALL as-is |

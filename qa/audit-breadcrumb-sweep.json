@@ -1,0 +1,3163 @@
+{
+  "": {
+    "slug": "(homepage)",
+    "exists": true,
+    "visible_crumbs": [],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": null,
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 14,
+    "bc_check": "homepage: visible as-is",
+    "bc_match": true,
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration &amp; Repair in Fort Myers, FL | 24/7"
+  },
+  "water-removal": {
+    "slug": "/water-removal/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Emergency Water Removal",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Emergency Water Removal in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/water-removal/"
+      }
+    ],
+    "faq_schema": 11,
+    "faq_nodes": [],
+    "faq_visible_h3": 11,
+    "bc_match": false,
+    "bc_names_match": false,
+    "bc_hrefs_match": true,
+    "bc_check": "NAMES differ (visible short label vs schema full name)",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Emergency Water Removal &amp; Extraction in Fort Myers | 24/7"
+  },
+  "drying": {
+    "slug": "/drying/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Mitigation and Structural Drying",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Mitigation and Structural Drying",
+        "item": "https://fortmyerswaterdamagerestoration.us/drying/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Mitigation &amp; Structural Drying in Fort Myers | 24/7"
+  },
+  "sewage-cleanup": {
+    "slug": "/sewage-cleanup/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Sewage Backup Cleanup",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Sewage Backup Cleanup",
+        "item": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"
+      }
+    ],
+    "faq_schema": 14,
+    "faq_nodes": [],
+    "faq_visible_h3": 14,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Sewage Backup Cleanup in Fort Myers, FL | 24/7 Emergency"
+  },
+  "ac-leak": {
+    "slug": "/ac-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "AC Leak Water Damage",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "AC Leak Water Damage",
+        "item": "https://fortmyerswaterdamagerestoration.us/ac-leak/"
+      }
+    ],
+    "faq_schema": 13,
+    "faq_nodes": [],
+    "faq_visible_h3": 13,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "AC Leak Water Damage in Fort Myers, FL | 24/7 Drying"
+  },
+  "ceiling-leak": {
+    "slug": "/ceiling-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Leaking Through the Ceiling",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Leaking Through the Ceiling",
+        "item": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/"
+      }
+    ],
+    "faq_schema": 12,
+    "faq_nodes": [],
+    "faq_visible_h3": 12,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Leaking Through Ceiling in Fort Myers, FL | 24/7"
+  },
+  "condo-leak": {
+    "slug": "/condo-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above",
+        "item": "https://fortmyerswaterdamagerestoration.us/condo-leak/"
+      }
+    ],
+    "faq_schema": 12,
+    "faq_nodes": [],
+    "faq_visible_h3": 12,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Condo Water Damage in Fort Myers, FL | Leak From Above"
+  },
+  "cast-iron-pipe": {
+    "slug": "/cast-iron-pipe/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Cast Iron Pipe Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Cast Iron Pipe Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/cast-iron-pipe/"
+      }
+    ],
+    "faq_schema": 12,
+    "faq_nodes": [],
+    "faq_visible_h3": 12,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Cast Iron Pipe Water Damage in Fort Myers, FL | Cleanup"
+  },
+  "vacant-home": {
+    "slug": "/vacant-home/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Vacant Home Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Vacant Home Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/vacant-home/"
+      }
+    ],
+    "faq_schema": 9,
+    "faq_nodes": [],
+    "faq_visible_h3": 9,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Vacant Home Water Damage in Fort Myers, FL | Seasonal Homes"
+  },
+  "burst-pipe": {
+    "slug": "/burst-pipe/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Burst Pipe Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Burst Pipe Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup"
+  },
+  "mobile-home": {
+    "slug": "/mobile-home/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Mobile Home Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Mobile Home Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/mobile-home/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Mobile Home Water Damage in Fort Myers, FL | Floor &amp; Belly"
+  },
+  "slab-leak": {
+    "slug": "/slab-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Slab Leak Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Slab Leak Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/slab-leak/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Slab Leak Water Damage in Fort Myers, FL | Dry the Slab"
+  },
+  "flood-cleanup": {
+    "slug": "/flood-cleanup/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Flood Cleanup in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Flood Cleanup in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Flood Cleanup in Fort Myers, FL | 24/7 Flood Water Removal"
+  },
+  "water-heater-leak": {
+    "slug": "/water-heater-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Heater Leak Cleanup in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Heater Leak Cleanup in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/water-heater-leak/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Heater Leak Cleanup in Fort Myers, FL | 24/7 Drying"
+  },
+  "appliance-leak": {
+    "slug": "/appliance-leak/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Appliance Leak Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Appliance Leak Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/appliance-leak/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Appliance Leak Water Damage in Fort Myers, FL | 24/7 Dry-Out"
+  },
+  "floors": {
+    "slug": "/floors/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damaged Floors in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damaged Floors in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/floors/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damaged Floors in Fort Myers, FL | Dry or Replace?"
+  },
+  "cabinets": {
+    "slug": "/cabinets/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damaged Cabinets in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damaged Cabinets in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/cabinets/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damaged Cabinets in Fort Myers, FL | Save or Replace?"
+  },
+  "commercial": {
+    "slug": "/commercial/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Commercial Water Damage Restoration in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Commercial Water Damage Restoration in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/commercial/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Commercial Water Damage Restoration in Fort Myers, FL | 24/7"
+  },
+  "north-fort-myers": {
+    "slug": "/north-fort-myers/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration in North Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration in North Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/north-fort-myers/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration in North Fort Myers, FL | 24/7"
+  },
+  "fort-myers-beach": {
+    "slug": "/fort-myers-beach/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration on Fort Myers Beach, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration on Fort Myers Beach, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/fort-myers-beach/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration on Fort Myers Beach, FL | 24/7"
+  },
+  "estero": {
+    "slug": "/estero/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration in Estero, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration in Estero, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/estero/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration in Estero, FL | 24/7 Help"
+  },
+  "bonita-springs": {
+    "slug": "/bonita-springs/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration in Bonita Springs, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration in Bonita Springs, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/bonita-springs/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration in Bonita Springs, FL | 24/7"
+  },
+  "cape-coral": {
+    "slug": "/cape-coral/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration in Cape Coral, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration in Cape Coral, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/cape-coral/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration in Cape Coral, FL | Call 24/7"
+  },
+  "lehigh-acres": {
+    "slug": "/lehigh-acres/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Service Areas",
+        "href": "/areas/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration in Lehigh Acres, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Service Areas",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      },
+      {
+        "name": "Water Damage Restoration in Lehigh Acres, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/lehigh-acres/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration in Lehigh Acres, FL | 24/7 Help"
+  },
+  "areas": {
+    "slug": "/areas/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Help Across Lee County, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damage Help Across Lee County, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/areas/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Help Across Lee County, FL | 24/7 Service Areas"
+  },
+  "first-hour-checklist": {
+    "slug": "/first-hour-checklist/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "What to Do After Water Damage in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "What to Do After Water Damage in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "What to Do After Water Damage in Fort Myers, FL | First Hour"
+  },
+  "cost": {
+    "slug": "/cost/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration Estimate in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damage Restoration Estimate in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/cost/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration Estimate in Fort Myers, FL | 24/7"
+  },
+  "insurance": {
+    "slug": "/insurance/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Insurance Claim in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damage Insurance Claim in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/insurance/"
+      }
+    ],
+    "faq_schema": 10,
+    "faq_nodes": [],
+    "faq_visible_h3": 10,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Insurance Claim in Fort Myers, FL | 24/7 Help"
+  },
+  "how-it-works": {
+    "slug": "/how-it-works/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Water Damage Restoration Process in Fort Myers, FL",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Water Damage Restoration Process in Fort Myers, FL",
+        "item": "https://fortmyerswaterdamagerestoration.us/how-it-works/"
+      }
+    ],
+    "faq_schema": 8,
+    "faq_nodes": [],
+    "faq_visible_h3": 8,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Water Damage Restoration Process in Fort Myers, FL | 24/7"
+  },
+  "about": {
+    "slug": "/about/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "About Fort Myers Water Damage Restoration Pros",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "About Fort Myers Water Damage Restoration Pros",
+        "item": "https://fortmyerswaterdamagerestoration.us/about/"
+      }
+    ],
+    "faq_schema": 6,
+    "faq_nodes": [],
+    "faq_visible_h3": 6,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "About Fort Myers Water Damage Restoration Pros | 24/7"
+  },
+  "contact": {
+    "slug": "/contact/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Contact Fort Myers Water Damage Restoration Pros",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 1,
+    "ld_parse_errors": 0,
+    "schema_crumbs": [
+      {
+        "name": "Home",
+        "item": "https://fortmyerswaterdamagerestoration.us/"
+      },
+      {
+        "name": "Contact Fort Myers Water Damage Restoration Pros",
+        "item": "https://fortmyerswaterdamagerestoration.us/contact/"
+      }
+    ],
+    "faq_schema": 5,
+    "faq_nodes": [],
+    "faq_visible_h3": 5,
+    "bc_match": true,
+    "bc_names_match": true,
+    "bc_hrefs_match": true,
+    "bc_check": "names+hrefs match schema",
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 0,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Contact Fort Myers Water Damage Restoration Pros | 24/7"
+  },
+  "privacy-policy": {
+    "slug": "/privacy-policy/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Privacy Policy",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 0,
+    "ld_parse_errors": 0,
+    "schema_crumbs": null,
+    "faq_schema": null,
+    "faq_nodes": [],
+    "faq_visible_h3": 0,
+    "bc_check": "legal-no-schema: visible only",
+    "bc_match": true,
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 1,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Privacy Policy | Fort Myers Water Damage Restoration Pros"
+  },
+  "terms": {
+    "slug": "/terms/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Terms of Use",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 0,
+    "ld_parse_errors": 0,
+    "schema_crumbs": null,
+    "faq_schema": null,
+    "faq_nodes": [],
+    "faq_visible_h3": 0,
+    "bc_check": "legal-no-schema: visible only",
+    "bc_match": true,
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 1,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Terms of Use | Fort Myers Water Damage Restoration Pros"
+  },
+  "disclaimer": {
+    "slug": "/disclaimer/",
+    "exists": true,
+    "visible_crumbs": [
+      {
+        "text": "Home",
+        "href": "/",
+        "current": false
+      },
+      {
+        "text": "Disclaimer",
+        "href": null,
+        "current": true
+      }
+    ],
+    "ld_blocks": 0,
+    "ld_parse_errors": 0,
+    "schema_crumbs": null,
+    "faq_schema": null,
+    "faq_nodes": [],
+    "faq_visible_h3": 0,
+    "bc_check": "legal-no-schema: visible only",
+    "bc_match": true,
+    "plain_non_last": [],
+    "bc_bad_hrefs": [],
+    "address_count": 1,
+    "footer_brand_ok": true,
+    "footer_address_ok": true,
+    "footer_phones": [
+      "tel:+12393563708",
+      "tel:+12393563708",
+      "tel:+12393563708"
+    ],
+    "footer_phone_texts": [
+      "239-356-3708",
+      "239-356-3708"
+    ],
+    "footer_hash": "a042b4382eee",
+    "footer_hrefs": [
+      "/#faq",
+      "/about/",
+      "/ac-leak/",
+      "/appliance-leak/",
+      "/areas/",
+      "/bonita-springs/",
+      "/burst-pipe/",
+      "/cabinets/",
+      "/cape-coral/",
+      "/cast-iron-pipe/",
+      "/ceiling-leak/",
+      "/commercial/",
+      "/condo-leak/",
+      "/contact/",
+      "/cost/",
+      "/drying/",
+      "/estero/",
+      "/first-hour-checklist/",
+      "/flood-cleanup/",
+      "/floors/",
+      "/fort-myers-beach/",
+      "/how-it-works/",
+      "/insurance/",
+      "/lehigh-acres/",
+      "/mobile-home/",
+      "/north-fort-myers/",
+      "/sewage-cleanup/",
+      "/slab-leak/",
+      "/vacant-home/",
+      "/water-heater-leak/",
+      "/water-removal/",
+      "tel:+12393563708"
+    ],
+    "footer_bad_hrefs": [],
+    "h1_count": 1,
+    "cta_h2": 0,
+    "details": 0,
+    "robots_noindex": 1,
+    "tel_all": [
+      "tel:+12393563708"
+    ],
+    "title": "Disclaimer | Fort Myers Water Damage Restoration Pros"
+  }
+}
