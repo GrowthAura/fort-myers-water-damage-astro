@@ -109,11 +109,6 @@ const hasDrying = existsSync('public/images/cabinets-drying.jpg');
       <div class="section-head">
         <h2>What the Box Is Made Of Decides the Outcome</h2>
       </div>
-      {hasBox && (
-        <figure class="figure">
-          <img src="/images/cabinets-box.jpg" alt="A swollen brown particleboard edge under a vanity countertop above a white cabinet door" width="1475" height="830" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -129,7 +124,16 @@ const hasDrying = existsSync('public/images/cabinets-drying.jpg');
           </tbody>
         </table>
       </div>
-      <p>Two cabinets in the same kitchen can end up in different rows of that table, which is why we measure each box instead of giving one answer for the room. A kitchen where water only reached the floor often ends with new boxes and the original doors, drawers and face frames put back on them.</p>
+      <div class="split">
+        {hasBox && (
+          <figure class="figure">
+            <img src="/images/cabinets-box.jpg" alt="A swollen brown particleboard edge under a vanity countertop above a white cabinet door" width="1475" height="830" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>Two cabinets in the same kitchen can end up in different rows of that table, which is why we measure each box instead of giving one answer for the room. A kitchen where water only reached the floor often ends with new boxes and the original doors, drawers and face frames put back on them.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -180,20 +184,24 @@ const hasDrying = existsSync('public/images/cabinets-drying.jpg');
       <div class="section-head">
         <h2>What Drying Cabinets in Place Looks Like</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/cabinets-drying.jpg" alt="A bathroom vanity with cabinet doors open and a black air mover on the floor in front" width="832" height="468" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Stop the water and photograph everything first. Photos of the cabinet, the toe-kick area and the floor before anything moves are what your adjuster will want to see.</li>
-        <li><strong>Take readings inside the box.</strong> The face of a cabinet dries well before the box does, so we meter the bottom shelf, the sides, the back and the wall behind, not just the front.</li>
-        <li><strong>Pull the toe-kick.</strong> This gives air and a meter access to the area under the cabinet, which is usually the wettest because water settles there.</li>
-        <li>Empty the cabinet and take off the doors and drawers. They are labeled so they go back where they came from.</li>
-        <li><strong>Open the cavity.</strong> Small access holes are made in the toe-kick area, the back of the box or the wall behind, using a drill stop to stay clear of pipes and wires. Warm, dry air is pushed in under pressure while air movers and dehumidifiers work the room. Structural drying is the same method used on walls and floors.</li>
-        <li><strong>Meter again every day.</strong> A cabinet is not dry because it feels dry. It is dry when the readings inside the box match a dry reference and stop dropping.</li>
-        <li><strong>Decide with the readings.</strong> Boxes that stay wet or keep swelling come out. Boxes that read dry stay. Standing water and wet drywall around them are handled first, as in water removal.</li>
-      </ol>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/cabinets-drying.jpg" alt="A bathroom vanity with cabinet doors open and a black air mover on the floor in front" width="832" height="468" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Stop the water and photograph everything first. Photos of the cabinet, the toe-kick area and the floor before anything moves are what your adjuster will want to see.</li>
+            <li><strong>Take readings inside the box.</strong> The face of a cabinet dries well before the box does, so we meter the bottom shelf, the sides, the back and the wall behind, not just the front.</li>
+            <li><strong>Pull the toe-kick.</strong> This gives air and a meter access to the area under the cabinet, which is usually the wettest because water settles there.</li>
+            <li>Empty the cabinet and take off the doors and drawers. They are labeled so they go back where they came from.</li>
+            <li><strong>Open the cavity.</strong> Small access holes are made in the toe-kick area, the back of the box or the wall behind, using a drill stop to stay clear of pipes and wires. Warm, dry air is pushed in under pressure while air movers and dehumidifiers work the room. Structural drying is the same method used on walls and floors.</li>
+            <li><strong>Meter again every day.</strong> A cabinet is not dry because it feels dry. It is dry when the readings inside the box match a dry reference and stop dropping.</li>
+            <li><strong>Decide with the readings.</strong> Boxes that stay wet or keep swelling come out. Boxes that read dry stay. Standing water and wet drywall around them are handled first, as in water removal.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

@@ -138,11 +138,6 @@ const hasSurge = existsSync('public/images/water-removal-surge.jpg');
       <div class="section-head">
         <h2>What equipment is used for water extraction in Fort Myers homes?</h2>
       </div>
-      {hasEquipment && (
-        <figure class="figure">
-          <img src="/images/water-removal-equipment.jpg" alt="A portable carpet extractor working on a flooded red carpet in a hallway" width="1280" height="720" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -158,7 +153,16 @@ const hasSurge = existsSync('public/images/water-removal-surge.jpg');
           </tbody>
         </table>
       </div>
-      <p>The more water extraction removes, the shorter the drying stage and the less tear-out the house needs.</p>
+      <div class="split">
+        {hasEquipment && (
+          <figure class="figure">
+            <img src="/images/water-removal-equipment.jpg" alt="A portable carpet extractor working on a flooded red carpet in a hallway" width="1280" height="720" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>The more water extraction removes, the shorter the drying stage and the less tear-out the house needs.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -237,18 +241,22 @@ const hasSurge = existsSync('public/images/water-removal-surge.jpg');
         <h2>Storm surge and saltwater: why water removal is different near the Gulf</h2>
       </div>
       <p>Storm surge in Lee County is salt or brackish water pushed in from the Gulf, up the Caloosahatchee and into the back bays. Homes on Fort Myers Beach, along the river and on Cape Coral canals are the most exposed. Surge does more than wet the house:</p>
-      {hasSurge && (
-        <figure class="figure">
-          <img src="/images/water-removal-surge.jpg" alt="A flooded street with brown floodwater covering the road and submerged cars" width="1280" height="720" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Mud and silt have to be shoveled and washed out before extraction can finish.</li>
-        <li>Salt stays behind in drywall, wood and insulation and keeps pulling moisture from humid air, so porous materials it touched are usually removed rather than dried.</li>
-        <li>Surfaces are washed, not just dried. Studs, block walls and the slab are rinsed of salt and silt before drying starts.</li>
-        <li>Metal corrodes fast. Have a qualified electrician check outlets, wiring, the panel, AC equipment and appliances before the power goes back on.</li>
-      </ul>
-      <p>Photograph the water line on the walls before anything is cut out. It shows your flood insurer and your building department how high the water rose.</p>
+      <div class="split">
+        {hasSurge && (
+          <figure class="figure">
+            <img src="/images/water-removal-surge.jpg" alt="A flooded street with brown floodwater covering the road and submerged cars" width="1280" height="720" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Mud and silt have to be shoveled and washed out before extraction can finish.</li>
+            <li>Salt stays behind in drywall, wood and insulation and keeps pulling moisture from humid air, so porous materials it touched are usually removed rather than dried.</li>
+            <li>Surfaces are washed, not just dried. Studs, block walls and the slab are rinsed of salt and silt before drying starts.</li>
+            <li>Metal corrodes fast. Have a qualified electrician check outlets, wiring, the panel, AC equipment and appliances before the power goes back on.</li>
+          </ul>
+          <p>Photograph the water line on the walls before anything is cut out. It shows your flood insurer and your building department how high the water rose.</p>
+        </div>
+      </div>
     </div>
   </section>
 

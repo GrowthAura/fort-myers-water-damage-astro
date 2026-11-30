@@ -162,21 +162,25 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
       <div class="section-head">
         <h2>What to Have Ready When You Call</h2>
       </div>
-      {hasReady && (
-        <figure class="figure">
-          <img src="/images/contact-ready.jpg" alt="Empty apartment being dried with dehumidifiers and blue air movers by large windows" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Your address, ZIP code and the best number to reach you</li>
-        <li>What happened and when you found it</li>
-        <li>Where the water came from, if you know</li>
-        <li>Which rooms are wet and roughly how big the area is</li>
-        <li>Whether the water is clean, from an appliance, or from a toilet, drain or flood</li>
-        <li>Whether the water and power are off</li>
-        <li>Condo or gated community: building management contact and gate instructions</li>
-        <li>Your insurance company, if you plan to file a claim</li>
-      </ul>
+      <div class="split">
+        {hasReady && (
+          <figure class="figure">
+            <img src="/images/contact-ready.jpg" alt="Empty apartment being dried with dehumidifiers and blue air movers by large windows" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Your address, ZIP code and the best number to reach you</li>
+            <li>What happened and when you found it</li>
+            <li>Where the water came from, if you know</li>
+            <li>Which rooms are wet and roughly how big the area is</li>
+            <li>Whether the water is clean, from an appliance, or from a toilet, drain or flood</li>
+            <li>Whether the water and power are off</li>
+            <li>Condo or gated community: building management contact and gate instructions</li>
+            <li>Your insurance company, if you plan to file a claim</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -212,11 +216,6 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
       <div class="section-head">
         <h2>Areas Covered Across Lee County</h2>
       </div>
-      {hasAreas && (
-        <figure class="figure">
-          <img src="/images/contact-areas.jpg" alt="A flooded deck and lounge chair at a home in North Fort Myers" width="480" height="273" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -233,7 +232,16 @@ const hasAreas = existsSync('public/images/contact-areas.jpg');
           </tbody>
         </table>
       </div>
-      <p>Nearby and not sure you are covered? Call and ask, or see all <a href="/areas/">service areas</a>.</p>
+      <div class="split">
+        {hasAreas && (
+          <figure class="figure">
+            <img src="/images/contact-areas.jpg" alt="A flooded deck and lounge chair at a home in North Fort Myers" width="480" height="273" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>Nearby and not sure you are covered? Call and ask, or see all <a href="/areas/">service areas</a>.</p>
+        </div>
+      </div>
     </div>
   </section>
 

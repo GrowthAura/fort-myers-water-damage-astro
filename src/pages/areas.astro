@@ -113,12 +113,16 @@ const hasAreas = existsSync('public/images/areas-areas.jpg');
       <div class="section-head">
         <h2>Which Part of Lee County Is Your Home In? It Decides Who Permits the Repair</h2>
       </div>
-      <p>An address can say Fort Myers and still sit in unincorporated Lee County. Your property tax bill or the Lee County Property Appraiser&rsquo;s record shows which applies.</p>
-      {hasPermits && (
-        <figure class="figure">
-          <img src="/images/areas-permits.jpg" alt="A green restoration truck on a flooded residential street" width="1280" height="720" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>An address can say Fort Myers and still sit in unincorporated Lee County. Your property tax bill or the Lee County Property Appraiser&rsquo;s record shows which applies.</p>
+        </div>
+        {hasPermits && (
+          <figure class="figure">
+            <img src="/images/areas-permits.jpg" alt="A green restoration truck on a flooded residential street" width="1280" height="720" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>

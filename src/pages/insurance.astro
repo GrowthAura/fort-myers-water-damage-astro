@@ -93,12 +93,16 @@ const hasAdjuster = existsSync('public/images/insurance-adjuster.jpg');
       <div class="section-head">
         <h2>Does Homeowners Insurance Cover Water Damage in Fort Myers? It Depends on Where the Water Came From</h2>
       </div>
-      <p>Often yes, when the water was sudden and accidental, like a burst pipe or a failed appliance. Usually no when it rose from outside or built up slowly. Your policy&rsquo;s wording, any limit on water losses, and your deductible decide the rest.</p>
-      {hasCoverage && (
-        <figure class="figure">
-          <img src="/images/insurance-coverage.jpg" alt="The inside of an opened ceiling with a black pipe, white PVC pipe and standing brown water below" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Often yes, when the water was sudden and accidental, like a burst pipe or a failed appliance. Usually no when it rose from outside or built up slowly. Your policy&rsquo;s wording, any limit on water losses, and your deductible decide the rest.</p>
+        </div>
+        {hasCoverage && (
+          <figure class="figure">
+            <img src="/images/insurance-coverage.jpg" alt="The inside of an opened ceiling with a black pipe, white PVC pipe and standing brown water below" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>

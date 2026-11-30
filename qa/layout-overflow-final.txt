@@ -1,0 +1,41 @@
+FAIL /@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=477', 'THEAD. w=477', 'TR. w=477', 'TBODY. w=477', 'TR. w=477', 'TR. w=477', 'TR. w=477', 'TR. w=477']}
+FAIL /@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=477', 'THEAD. w=477', 'TR. w=477', 'TBODY. w=477', 'TR. w=477', 'TR. w=477', 'TR. w=477', 'TR. w=477']}
+FAIL /water-removal/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=523', 'THEAD. w=523', 'TR. w=523', 'TBODY. w=523', 'TR. w=523', 'TR. w=523', 'TR. w=523', 'TR. w=523']}
+FAIL /water-removal/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=360', 'THEAD. w=360', 'TR. w=360', 'TBODY. w=360', 'TR. w=360', 'TR. w=360', 'TR. w=360', 'TR. w=360']}
+FAIL /drying/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=403', 'THEAD. w=403', 'TR. w=403', 'TBODY. w=403', 'TR. w=403', 'TR. w=403', 'TR. w=403', 'TR. w=403']}
+FAIL /drying/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=403', 'THEAD. w=403', 'TR. w=403', 'TBODY. w=403', 'TR. w=403', 'TR. w=403', 'TR. w=403', 'TR. w=403']}
+FAIL /sewage-cleanup/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=371', 'THEAD. w=371', 'TR. w=371', 'TBODY. w=371', 'TR. w=371', 'TR. w=371', 'TR. w=371', 'TR. w=371']}
+FAIL /ac-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=386', 'THEAD. w=386', 'TR. w=386', 'TBODY. w=386', 'TR. w=386', 'TR. w=386', 'TR. w=386', 'TR. w=386']}
+FAIL /ceiling-leak/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=514', 'THEAD. w=514', 'TR. w=514', 'TBODY. w=514', 'TR. w=514', 'TR. w=514', 'TR. w=514', 'TR. w=514']}
+FAIL /ceiling-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=514', 'THEAD. w=514', 'TR. w=514', 'TBODY. w=514', 'TR. w=514', 'TR. w=514', 'TR. w=514', 'TR. w=514']}
+FAIL /condo-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=369', 'THEAD. w=369', 'TR. w=369', 'TBODY. w=369', 'TR. w=369', 'TR. w=369', 'TR. w=369', 'TABLE. w=375']}
+FAIL /cast-iron-pipe/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=397', 'THEAD. w=397', 'TR. w=397', 'TBODY. w=397', 'TR. w=397', 'TR. w=397', 'TR. w=397', 'TR. w=397']}
+FAIL /cast-iron-pipe/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=397', 'THEAD. w=397', 'TR. w=397', 'TBODY. w=397', 'TR. w=397', 'TR. w=397', 'TR. w=397', 'TR. w=397']}
+FAIL /vacant-home/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=387', 'THEAD. w=387', 'TR. w=387', 'TBODY. w=387', 'TR. w=387', 'TR. w=387', 'TR. w=387', 'TR. w=387']}
+FAIL /burst-pipe/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=479', 'THEAD. w=479', 'TR. w=479', 'TBODY. w=479', 'TR. w=479', 'TR. w=479', 'TR. w=479', 'TR. w=479']}
+FAIL /burst-pipe/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=479', 'THEAD. w=479', 'TR. w=479', 'TBODY. w=479', 'TR. w=479', 'TR. w=479', 'TR. w=479', 'TR. w=479']}
+FAIL /mobile-home/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=491', 'THEAD. w=491', 'TR. w=491', 'TBODY. w=491', 'TR. w=491', 'TR. w=491', 'TR. w=491']}
+FAIL /mobile-home/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=491', 'THEAD. w=491', 'TR. w=491', 'TBODY. w=491', 'TR. w=491', 'TR. w=491', 'TR. w=491']}
+FAIL /slab-leak/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=460', 'THEAD. w=460', 'TR. w=460', 'TBODY. w=460', 'TR. w=460', 'TR. w=460', 'TR. w=460']}
+FAIL /slab-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=460', 'THEAD. w=460', 'TR. w=460', 'TBODY. w=460', 'TR. w=460', 'TR. w=460', 'TR. w=460']}
+FAIL /flood-cleanup/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=406', 'THEAD. w=406', 'TR. w=406', 'TBODY. w=406', 'TR. w=406', 'TR. w=406', 'TR. w=406']}
+FAIL /flood-cleanup/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=406', 'THEAD. w=406', 'TR. w=406', 'TBODY. w=406', 'TR. w=406', 'TR. w=406', 'TR. w=406']}
+FAIL /water-heater-leak/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=396', 'THEAD. w=396', 'TR. w=396', 'TBODY. w=396', 'TR. w=396', 'TR. w=396', 'TR. w=396', 'TR. w=396']}
+FAIL /water-heater-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=349', 'THEAD. w=349', 'TR. w=349', 'TBODY. w=349', 'TR. w=349', 'TR. w=349', 'TR. w=349', 'TR. w=349']}
+FAIL /appliance-leak/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=365', 'THEAD. w=365', 'TR. w=365', 'TBODY. w=365', 'TR. w=365', 'TR. w=365', 'TR. w=365', 'TR. w=365']}
+FAIL /floors/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=402', 'THEAD. w=402', 'TR. w=402', 'TBODY. w=402', 'TR. w=402', 'TR. w=402', 'TR. w=402', 'TR. w=402']}
+FAIL /floors/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=402', 'THEAD. w=402', 'TR. w=402', 'TBODY. w=402', 'TR. w=402', 'TR. w=402', 'TR. w=402', 'TR. w=402']}
+FAIL /cabinets/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=390', 'THEAD. w=390', 'TR. w=390', 'TBODY. w=390', 'TR. w=390', 'TR. w=390', 'TR. w=390', 'TR. w=390']}
+FAIL /commercial/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=375', 'THEAD. w=375', 'TR. w=375', 'TBODY. w=375', 'TR. w=375', 'TR. w=375', 'TR. w=375', 'TR. w=375']}
+FAIL /areas/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=361', 'THEAD. w=361', 'TR. w=361', 'TBODY. w=361', 'TR. w=361', 'TR. w=361', 'TR. w=361', 'TR. w=361']}
+FAIL /cape-coral/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=389', 'THEAD. w=389', 'TR. w=389', 'TBODY. w=389', 'TR. w=389', 'TR. w=389', 'TR. w=389', 'TR. w=389']}
+FAIL /lehigh-acres/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=344', 'THEAD. w=344', 'TR. w=344', 'TBODY. w=344', 'TR. w=344', 'TR. w=344', 'TR. w=344', 'TR. w=344']}
+FAIL /north-fort-myers/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=391', 'THEAD. w=391', 'TR. w=391', 'TBODY. w=391', 'TR. w=391', 'TR. w=391', 'TR. w=391']}
+FAIL /north-fort-myers/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=391', 'THEAD. w=391', 'TR. w=391', 'TBODY. w=391', 'TR. w=391', 'TR. w=391', 'TR. w=391']}
+FAIL /estero/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=384', 'THEAD. w=384', 'TR. w=384', 'TBODY. w=384', 'TR. w=384', 'TR. w=384', 'TR. w=384', 'TR. w=384']}
+FAIL /first-hour-checklist/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=324', 'THEAD. w=324', 'TR. w=324', 'TBODY. w=324', 'TR. w=324', 'TR. w=324', 'TR. w=324', 'TR. w=324']}
+FAIL /cost/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=375', 'THEAD. w=375', 'TR. w=375', 'TBODY. w=375', 'TR. w=375', 'TR. w=375', 'TR. w=375', 'TABLE. w=358']}
+FAIL /insurance/@390: {'scrollW': 390, 'vw': 390, 'wide': ['TABLE. w=421', 'THEAD. w=421', 'TR. w=421', 'TBODY. w=421', 'TR. w=421', 'TR. w=421', 'TR. w=421', 'TR. w=421']}
+FAIL /insurance/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=421', 'THEAD. w=421', 'TR. w=421', 'TBODY. w=421', 'TR. w=421', 'TR. w=421', 'TR. w=421', 'TR. w=421']}
+FAIL /how-it-works/@320: {'scrollW': 320, 'vw': 320, 'wide': ['TABLE. w=377', 'THEAD. w=377', 'TR. w=377', 'TBODY. w=377', 'TR. w=377', 'TR. w=377', 'TR. w=377', 'TR. w=377']}
+SWEEP: 102 checks, 40 failures

@@ -119,12 +119,16 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
         <h2>Who Handles Water Damage in Fort Myers and Lee County? What We Do and What We Leave to Other Trades</h2>
       </div>
       <p>We handle the water and the structure: homeowners, condo owners, landlords and businesses call, and the work is getting water out, drying what is wet to measured readings and explaining what can be saved. The source of the leak, mold that has already grown and your insurance claim belong to other people, and we say so up front.</p>
-      {hasWork && (
-        <figure class="figure">
-          <img src="/images/about-work.jpg" alt="A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards" width="1200" height="650" loading="lazy" />
-        </figure>
-      )}
-      <p><strong>What we do</strong></p>
+      <div class="split">
+        {hasWork && (
+          <figure class="figure">
+            <img src="/images/about-work.jpg" alt="A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards" width="1200" height="650" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p><strong>What we do</strong></p>
+        </div>
+      </div>
       <!-- "What we do" service cards (owner order 2026-11-30 ~12:55 PKT: link the
            services properly, make a good card): the 7 paste bullets VERBATIM as
            cards in the site's .group-grid/.group-card pattern, each service name
@@ -193,19 +197,23 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
         <h2>How the Guides on This Site Are Written for Lee County Homeowners</h2>
       </div>
       <p>The pages here are written to help people make decisions during a stressful situation, whether or not they ever call.</p>
-      {hasGuides && (
-        <figure class="figure">
-          <img src="/images/about-guides.jpg" alt="A digital moisture meter showing a reading against a damp wall with a blue air mover nearby" width="1458" height="820" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Practical first. Every page starts with what to do right now, then explains why.</li>
-        <li>Checked against primary sources where rules apply: Florida Statutes 718.111(11) for condos, 627.70131 and 627.70132 for property claims, 626.9744 for matching and 723.022 for mobile home parks, FEMA&rsquo;s National Flood Insurance Program for flood coverage, and EPA guidance on drying within 24 to 48 hours to limit mold.</li>
-        <li>Local details checked locally, such as which utility serves an area and which city, town, village or county decides permits and the 50% rule.</li>
-        <li>Insurance information is general, not advice about your policy.</li>
-        <li>No invented ratings, testimonials or customer quotes, and no promises about results or timing.</li>
-        <li>Kept current. If you spot something out of date, call 239-356-3708 and say which page.</li>
-      </ul>
+      <div class="split">
+        {hasGuides && (
+          <figure class="figure">
+            <img src="/images/about-guides.jpg" alt="A digital moisture meter showing a reading against a damp wall with a blue air mover nearby" width="1458" height="820" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Practical first. Every page starts with what to do right now, then explains why.</li>
+            <li>Checked against primary sources where rules apply: Florida Statutes 718.111(11) for condos, 627.70131 and 627.70132 for property claims, 626.9744 for matching and 723.022 for mobile home parks, FEMA&rsquo;s National Flood Insurance Program for flood coverage, and EPA guidance on drying within 24 to 48 hours to limit mold.</li>
+            <li>Local details checked locally, such as which utility serves an area and which city, town, village or county decides permits and the 50% rule.</li>
+            <li>Insurance information is general, not advice about your policy.</li>
+            <li>No invented ratings, testimonials or customer quotes, and no promises about results or timing.</li>
+            <li>Kept current. If you spot something out of date, call 239-356-3708 and say which page.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 

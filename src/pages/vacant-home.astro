@@ -141,12 +141,16 @@ const hasDrying = existsSync('public/images/vacant-home-drying.jpg');
       <div class="section-head">
         <h2>Room-by-Room Return Check</h2>
       </div>
-      <p>Walk the house before you unpack, with a flashlight and your nose.</p>
-      {hasRooms && (
-        <figure class="figure">
-          <img src="/images/vacant-home-rooms.jpg" alt="Flat illustration of a vacant home cutaway showing the kitchen, bedroom and bathroom for a room by room return check" width="1120" height="640" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Walk the house before you unpack, with a flashlight and your nose.</p>
+        </div>
+        {hasRooms && (
+          <figure class="figure">
+            <img src="/images/vacant-home-rooms.jpg" alt="Flat illustration of a vacant home cutaway showing the kitchen, bedroom and bathroom for a room by room return check" width="1120" height="640" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -209,18 +213,22 @@ const hasDrying = existsSync('public/images/vacant-home-drying.jpg');
         <h2>How a Vacant Home Gets Dried</h2>
       </div>
       <p>Seasonal home water damage in Fort Myers is dried in five steps. How long it takes depends on how long the water sat and what it soaked, so daily readings decide when it is done.</p>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/vacant-home-drying.jpg" alt="A flood cut room with exposed wall studs, a wet vacuum, a dehumidifier and an air mover fan" width="1200" height="650" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Find and stop the source.</strong> A plumber, HVAC technician or roofer fixes the cause.</li>
-        <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread under floors and into walls, often well beyond the visible stain.</li>
-        <li><strong>Extract and remove.</strong> Standing water is extracted, and soaked carpet pad and materials that can&rsquo;t be saved are removed and photographed. See emergency water removal.</li>
-        <li><strong>Dry the structure.</strong> Dehumidifiers and air movers dry the wet drywall and flooring, with readings logged daily. See structural drying.</li>
-        <li><strong>Bring the whole house down.</strong> Humidity is lowered across the house so closets, furniture and dry rooms stop absorbing moisture.</li>
-      </ol>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/vacant-home-drying.jpg" alt="A flood cut room with exposed wall studs, a wet vacuum, a dehumidifier and an air mover fan" width="1200" height="650" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Find and stop the source.</strong> A plumber, HVAC technician or roofer fixes the cause.</li>
+            <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread under floors and into walls, often well beyond the visible stain.</li>
+            <li><strong>Extract and remove.</strong> Standing water is extracted, and soaked carpet pad and materials that can&rsquo;t be saved are removed and photographed. See emergency water removal.</li>
+            <li><strong>Dry the structure.</strong> Dehumidifiers and air movers dry the wet drywall and flooring, with readings logged daily. See structural drying.</li>
+            <li><strong>Bring the whole house down.</strong> Humidity is lowered across the house so closets, furniture and dry rooms stop absorbing moisture.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

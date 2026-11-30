@@ -89,19 +89,23 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
         <h2>Slab Leak Signs in a Fort Myers Home: Run the Meter Test First</h2>
       </div>
       <p>Before anyone breaks a floor, confirm the leak and narrow it down. Twenty minutes at the meter tells a plumber where to start.</p>
-      {hasSigns && (
-        <figure class="figure">
-          <img src="/images/slab-leak-signs.jpg" alt="Illustration of a digital moisture meter reading 006 percent against a white baseboard and tile floor" width="1100" height="529" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Turn everything off.</strong> Every faucet, the dishwasher, the washer, the ice maker and the irrigation system. Sprinklers are the most common false alarm.</li>
-        <li><strong>Read the meter.</strong> Many meters have a small low-flow dial or triangle that spins when any water moves. Note the register reading, wait 30 to 60 minutes without using water, then read it again.</li>
-        <li>Moving means a leak on your side of the meter. To split it, close the main valve at the house. If the meter still moves, the leak is in the line between the meter and the house. If it stops, the leak is inside the house or under the slab.</li>
-        <li><strong>Test the hot side.</strong> Close the cold-water valve at the water heater. If the meter slows or stops, the leak is on a hot line, which is the one that warms the floor.</li>
-        <li>On a private well, common in parts of Lehigh Acres, listen at the pressure tank. A pump that kicks on with nothing running is the same signal.</li>
-      </ol>
-      <p>Then shut off the main, photograph the wet areas and warm spots, and call a plumber for leak detection. Every other first step is in the first-hour water damage checklist.</p>
+      <div class="split">
+        {hasSigns && (
+          <figure class="figure">
+            <img src="/images/slab-leak-signs.jpg" alt="Illustration of a digital moisture meter reading 006 percent against a white baseboard and tile floor" width="1100" height="529" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Turn everything off.</strong> Every faucet, the dishwasher, the washer, the ice maker and the irrigation system. Sprinklers are the most common false alarm.</li>
+            <li><strong>Read the meter.</strong> Many meters have a small low-flow dial or triangle that spins when any water moves. Note the register reading, wait 30 to 60 minutes without using water, then read it again.</li>
+            <li>Moving means a leak on your side of the meter. To split it, close the main valve at the house. If the meter still moves, the leak is in the line between the meter and the house. If it stops, the leak is inside the house or under the slab.</li>
+            <li><strong>Test the hot side.</strong> Close the cold-water valve at the water heater. If the meter slows or stops, the leak is on a hot line, which is the one that warms the floor.</li>
+            <li>On a private well, common in parts of Lehigh Acres, listen at the pressure tank. A pump that kicks on with nothing running is the same signal.</li>
+          </ol>
+          <p>Then shut off the main, photograph the wet areas and warm spots, and call a plumber for leak detection. Every other first step is in the first-hour water damage checklist.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -229,20 +233,24 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
         <h2>How Slab Leak Water Damage Is Dried</h2>
       </div>
       <p>Supply-line water starts as Category 1, clean water. Left under flooring for days or weeks it can degrade to Category 2, and mold often follows under vinyl plank or carpet. The longer the leak ran, the more material comes out.</p>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/slab-leak-drying.jpg" alt="A flood-cut wall with exposed studs and insulation, with a blue dehumidifier drying the tile floor" width="1201" height="561" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Repair the line.</strong> The plumber fixes it and confirms it holds pressure.</li>
-        <li>Extract surface water from carpet and the floor surface. See emergency water removal.</li>
-        <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread across the slab and up the walls. The wet area is usually much bigger than the warm spot.</li>
-        <li><strong>Open what traps water.</strong> Vinyl plank or laminate is lifted, baseboards are pulled and drywall is opened where needed.</li>
-        <li><strong>Dry the slab and walls.</strong> Dehumidifiers, air movers and sometimes specialty equipment for concrete run with readings logged daily. See structural drying.</li>
-        <li>Test the slab, then repair flooring, baseboards, drywall and cabinets once everything reads dry.</li>
-      </ol>
-      <p>A slab dries slower than drywall or carpet. How long depends on how long it was wet, how thick it is and what was covering it, so readings decide, not the calendar.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/slab-leak-drying.jpg" alt="A flood-cut wall with exposed studs and insulation, with a blue dehumidifier drying the tile floor" width="1201" height="561" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Repair the line.</strong> The plumber fixes it and confirms it holds pressure.</li>
+            <li>Extract surface water from carpet and the floor surface. See emergency water removal.</li>
+            <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread across the slab and up the walls. The wet area is usually much bigger than the warm spot.</li>
+            <li><strong>Open what traps water.</strong> Vinyl plank or laminate is lifted, baseboards are pulled and drywall is opened where needed.</li>
+            <li><strong>Dry the slab and walls.</strong> Dehumidifiers, air movers and sometimes specialty equipment for concrete run with readings logged daily. See structural drying.</li>
+            <li>Test the slab, then repair flooring, baseboards, drywall and cabinets once everything reads dry.</li>
+          </ol>
+          <p>A slab dries slower than drywall or carpet. How long depends on how long it was wet, how thick it is and what was covering it, so readings decide, not the calendar.</p>
+        </div>
+      </div>
     </div>
   </section>
 

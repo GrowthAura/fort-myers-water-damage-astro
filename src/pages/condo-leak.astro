@@ -111,12 +111,16 @@ const hasDrying = existsSync('public/images/condo-leak-drying.jpg');
       <div class="section-head">
         <h2>How Water Travels Between Fort Myers Condo Units</h2>
       </div>
-      <p>Water takes the easiest path, not the shortest one. The first damage often shows in the unit below or next door, not where the leak began.</p>
-      {hasUnits && (
-        <figure class="figure">
-          <img src="/images/condo-leak-units.jpg" alt="An opened wall cavity with a black cast iron drain pipe and wet stained studs" width="1475" height="830" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Water takes the easiest path, not the shortest one. The first damage often shows in the unit below or next door, not where the leak began.</p>
+        </div>
+        {hasUnits && (
+          <figure class="figure">
+            <img src="/images/condo-leak-units.jpg" alt="An opened wall cavity with a black cast iron drain pipe and wet stained studs" width="1475" height="830" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -259,19 +263,23 @@ const hasDrying = existsSync('public/images/condo-leak-drying.jpg');
       <div class="section-head">
         <h2>How Condo Water Damage Is Dried in Fort Myers</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/condo-leak-drying.jpg" alt="A blue dehumidifier in a bathroom with a toilet and bathtub behind it" width="1372" height="710" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Stop the source and check every affected unit. Moisture meters and a thermal camera trace the water from the source unit down through ceilings and walls.</li>
-        <li><strong>Remove standing water.</strong> Water on floors and in carpet is extracted. See emergency water removal.</li>
-        <li><strong>Open what cannot dry.</strong> Sagging ceiling drywall, soaked insulation and swollen cabinet bases are removed and photographed.</li>
-        <li><strong>Dry each unit.</strong> Dehumidifiers and air movers run in every wet unit, with readings logged for each one. See structural drying.</li>
-        <li><strong>Document for every insurer.</strong> Each unit&rsquo;s photos, readings and removed materials are recorded separately, because each owner&rsquo;s claim is separate.</li>
-      </ol>
-      <p>Clean-water drying usually takes a few days per unit, and the readings decide when it is done. Several wet units, sewage or wet concrete take longer. Drying often needs access to the unit above even if it is dry, to reach the source or the space between floors. Ask management to arrange that early.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/condo-leak-drying.jpg" alt="A blue dehumidifier in a bathroom with a toilet and bathtub behind it" width="1372" height="710" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Stop the source and check every affected unit. Moisture meters and a thermal camera trace the water from the source unit down through ceilings and walls.</li>
+            <li><strong>Remove standing water.</strong> Water on floors and in carpet is extracted. See emergency water removal.</li>
+            <li><strong>Open what cannot dry.</strong> Sagging ceiling drywall, soaked insulation and swollen cabinet bases are removed and photographed.</li>
+            <li><strong>Dry each unit.</strong> Dehumidifiers and air movers run in every wet unit, with readings logged for each one. See structural drying.</li>
+            <li><strong>Document for every insurer.</strong> Each unit&rsquo;s photos, readings and removed materials are recorded separately, because each owner&rsquo;s claim is separate.</li>
+          </ol>
+          <p>Clean-water drying usually takes a few days per unit, and the readings decide when it is done. Several wet units, sewage or wet concrete take longer. Drying often needs access to the unit above even if it is dry, to reach the source or the space between floors. Ask management to arrange that early.</p>
+        </div>
+      </div>
     </div>
   </section>
 

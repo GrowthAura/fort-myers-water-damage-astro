@@ -182,19 +182,23 @@ const hasChoices = existsSync('public/images/privacy-policy-choices.jpg');
       <div class="section-head">
         <h2>When we share information</h2>
       </div>
-      {hasSharing && (
-        <figure class="figure">
-          <img src="/images/privacy-policy-sharing.jpg" alt="An open electrical panel in an apartment building utility room with a toolbox and tools on a workbench beside it" width="1280" height="720" loading="lazy" />
-        </figure>
-      )}
-      <p>We do not sell your personal information. We share it only:</p>
-      <ul>
-        <li>With the restoration company, crew member or contractor who will assess or work on your property, so they can contact you and do the job.</li>
-        <li>With service providers who help us run the business, such as website hosting, call answering, scheduling and email tools. They may use the information only to provide those services to us.</li>
-        <li>With your insurance company or adjuster, only if you ask us to.</li>
-        <li>When required by law, a court order or to protect the rights, property or safety of you, us or others.</li>
-        <li>As part of a sale, merger or transfer of the business, in which case this policy continues to apply to the information transferred.</li>
-      </ul>
+      <div class="split">
+        {hasSharing && (
+          <figure class="figure">
+            <img src="/images/privacy-policy-sharing.jpg" alt="An open electrical panel in an apartment building utility room with a toolbox and tools on a workbench beside it" width="1280" height="720" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>We do not sell your personal information. We share it only:</p>
+          <ul>
+            <li>With the restoration company, crew member or contractor who will assess or work on your property, so they can contact you and do the job.</li>
+            <li>With service providers who help us run the business, such as website hosting, call answering, scheduling and email tools. They may use the information only to provide those services to us.</li>
+            <li>With your insurance company or adjuster, only if you ask us to.</li>
+            <li>When required by law, a court order or to protect the rights, property or safety of you, us or others.</li>
+            <li>As part of a sale, merger or transfer of the business, in which case this policy continues to apply to the information transferred.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -234,17 +238,21 @@ const hasChoices = existsSync('public/images/privacy-policy-choices.jpg');
       <div class="section-head">
         <h2>Your choices</h2>
       </div>
-      {hasChoices && (
-        <figure class="figure">
-          <img src="/images/privacy-policy-choices.jpg" alt="A flooded home surrounded by floodwater with sandbags at the front door and water inside the ground floor rooms" width="1200" height="866" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>You can ask what information we hold about you, ask us to correct it, or ask us to delete it, unless we must keep it for legal reasons.</li>
-        <li>You can opt out of non-essential emails or texts at any time.</li>
-        <li>You can block cookies in your browser.</li>
-      </ul>
-      <p>To make a request, call 239-356-3708.</p>
+      <div class="split">
+        {hasChoices && (
+          <figure class="figure">
+            <img src="/images/privacy-policy-choices.jpg" alt="A flooded home surrounded by floodwater with sandbags at the front door and water inside the ground floor rooms" width="1200" height="866" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>You can ask what information we hold about you, ask us to correct it, or ask us to delete it, unless we must keep it for legal reasons.</li>
+            <li>You can opt out of non-essential emails or texts at any time.</li>
+            <li>You can block cookies in your browser.</li>
+          </ul>
+          <p>To make a request, call 239-356-3708.</p>
+        </div>
+      </div>
     </div>
   </section>
 

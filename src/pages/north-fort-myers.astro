@@ -108,18 +108,22 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
         <h2>What Gets Wet Under a North Fort Myers Manufactured Home Floor?</h2>
       </div>
       <p>Water in a manufactured home does not stay on top. From the surface down, it travels like this:</p>
-      {hasFloor && (
-        <figure class="figure">
-          <img src="/images/north-fort-myers-floor.jpg" alt="An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Floor covering and pad:</strong> the part you can see and lift.</li>
-        <li><strong>Decking:</strong> often particle board or similar sheet material, which swells and goes soft, usually first near the water heater, toilet, kitchen sink or washer.</li>
-        <li><strong>Floor insulation:</strong> holds water against the decking and framing instead of letting it drain.</li>
-        <li><strong>Belly wrap:</strong> the bottom board under the home, which can fill with water and sag.</li>
-      </ol>
-      <p>Drying therefore usually means opening the belly, removing wet insulation and replacing damaged decking, not just running fans inside. Stay off soft spots, and have the floor system checked the same day, because particle board softens fast. Before anyone crawls under the home, make sure no wiring there is sitting in water.</p>
+      <div class="split">
+        {hasFloor && (
+          <figure class="figure">
+            <img src="/images/north-fort-myers-floor.jpg" alt="An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Floor covering and pad:</strong> the part you can see and lift.</li>
+            <li><strong>Decking:</strong> often particle board or similar sheet material, which swells and goes soft, usually first near the water heater, toilet, kitchen sink or washer.</li>
+            <li><strong>Floor insulation:</strong> holds water against the decking and framing instead of letting it drain.</li>
+            <li><strong>Belly wrap:</strong> the bottom board under the home, which can fill with water and sag.</li>
+          </ol>
+          <p>Drying therefore usually means opening the belly, removing wet insulation and replacing damaged decking, not just running fans inside. Stay off soft spots, and have the floor system checked the same day, because particle board softens fast. Before anyone crawls under the home, make sure no wiring there is sitting in water.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -183,12 +187,16 @@ const hasRiver = existsSync('public/images/north-fort-myers-river.jpg');
       <div class="section-head">
         <h2>River and Creek Flooding on the Caloosahatchee Side</h2>
       </div>
-      <p>North Fort Myers sits on the river&rsquo;s north bank. In hurricanes, surge and high water push up the river and into creeks such as Hancock Creek and Daughtrey&rsquo;s Creek and reach low-lying streets. Rising water is Category 3 even when it looks clear, so wet drywall, insulation, carpet and particle board usually come out before drying. In a manufactured home, floodwater also fills the belly and soaks the floor system from below. It is a flood-policy matter, not a standard homeowners one, and new flood policies usually have a waiting period. On a well, have the water tested before drinking it after a flood. The insurance page covers the claim clock.</p>
-      {hasRiver && (
-        <figure class="figure">
-          <img src="/images/north-fort-myers-river.jpg" alt="Illustration of a flooded street between mobile homes in North Fort Myers" width="1180" height="671" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>North Fort Myers sits on the river&rsquo;s north bank. In hurricanes, surge and high water push up the river and into creeks such as Hancock Creek and Daughtrey&rsquo;s Creek and reach low-lying streets. Rising water is Category 3 even when it looks clear, so wet drywall, insulation, carpet and particle board usually come out before drying. In a manufactured home, floodwater also fills the belly and soaks the floor system from below. It is a flood-policy matter, not a standard homeowners one, and new flood policies usually have a waiting period. On a well, have the water tested before drinking it after a flood. The insurance page covers the claim clock.</p>
+        </div>
+        {hasRiver && (
+          <figure class="figure">
+            <img src="/images/north-fort-myers-river.jpg" alt="Illustration of a flooded street between mobile homes in North Fort Myers" width="1180" height="671" loading="lazy" />
+          </figure>
+        )}
+      </div>
     </div>
   </section>
 

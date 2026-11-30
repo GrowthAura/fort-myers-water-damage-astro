@@ -165,12 +165,16 @@ const hasCleanup = existsSync('public/images/cast-iron-pipe-cleanup.jpg');
       <div class="section-head">
         <h2>What the Camera Shows: Stages of Cast Iron Failure</h2>
       </div>
-      <p>The plumber&rsquo;s camera video tells you how far the pipe has gone and how much of your floor is likely to be affected.</p>
-      {hasCamera && (
-        <figure class="figure">
-          <img src="/images/cast-iron-pipe-camera.jpg" alt="A sewer camera view looking down a dark cast-iron pipe, with the pipe opening centred" width="1464" height="675" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>The plumber&rsquo;s camera video tells you how far the pipe has gone and how much of your floor is likely to be affected.</p>
+        </div>
+        {hasCamera && (
+          <figure class="figure">
+            <img src="/images/cast-iron-pipe-camera.jpg" alt="A sewer camera view looking down a dark cast-iron pipe, with the pipe opening centred" width="1464" height="675" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -262,20 +266,24 @@ const hasCleanup = existsSync('public/images/cast-iron-pipe-cleanup.jpg');
       <div class="section-head">
         <h2>How a Cast Iron Cleanup Job Runs, Start to Finish</h2>
       </div>
-      {hasCleanup && (
-        <figure class="figure">
-          <img src="/images/cast-iron-pipe-cleanup.jpg" alt="Illustration of a flood cut room with exposed studs, stacked drywall, a dehumidifier and a wet vacuum" width="1200" height="650" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Camera inspection.</strong> The plumber finds the damage and records it. Keep the video and report.</li>
-        <li><strong>Containment.</strong> Plastic barriers keep contamination and dust out of clean rooms.</li>
-        <li><strong>Removal.</strong> Contaminated flooring, baseboards, lower drywall and swollen cabinetry come out and are bagged.</li>
-        <li><strong>Plumbing repair.</strong> The plumber trenches, tunnels or lines the pipe. The trench and access holes are planned with the cleanup crew so neither undoes the other&rsquo;s work.</li>
-        <li><strong>Cleaning and disinfection.</strong> The slab, studs and remaining surfaces are cleaned and treated with antimicrobial.</li>
-        <li><strong>Drying.</strong> Dehumidifiers and air movers dry the slab and wall framing, with readings logged daily. See structural drying.</li>
-        <li><strong>Rebuild.</strong> New drywall, baseboards, flooring and cabinets go in once everything reads dry and clean.</li>
-      </ol>
+      <div class="split">
+        {hasCleanup && (
+          <figure class="figure">
+            <img src="/images/cast-iron-pipe-cleanup.jpg" alt="Illustration of a flood cut room with exposed studs, stacked drywall, a dehumidifier and a wet vacuum" width="1200" height="650" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Camera inspection.</strong> The plumber finds the damage and records it. Keep the video and report.</li>
+            <li><strong>Containment.</strong> Plastic barriers keep contamination and dust out of clean rooms.</li>
+            <li><strong>Removal.</strong> Contaminated flooring, baseboards, lower drywall and swollen cabinetry come out and are bagged.</li>
+            <li><strong>Plumbing repair.</strong> The plumber trenches, tunnels or lines the pipe. The trench and access holes are planned with the cleanup crew so neither undoes the other&rsquo;s work.</li>
+            <li><strong>Cleaning and disinfection.</strong> The slab, studs and remaining surfaces are cleaned and treated with antimicrobial.</li>
+            <li><strong>Drying.</strong> Dehumidifiers and air movers dry the slab and wall framing, with readings logged daily. See structural drying.</li>
+            <li><strong>Rebuild.</strong> New drywall, baseboards, flooring and cabinets go in once everything reads dry and clean.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

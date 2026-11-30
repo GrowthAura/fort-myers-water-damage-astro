@@ -98,12 +98,16 @@ const hasDrying = existsSync('public/images/appliance-leak-drying.jpg');
       <div class="section-head">
         <h2>Washing Machine Leak in Fort Myers? Stop the Water Here</h2>
       </div>
-      <p>Unplug first if you can reach the cord from a dry spot. Then stop the water at the source, not at the whole house, so you keep working plumbing elsewhere.</p>
-      {hasShutoff && (
-        <figure class="figure">
-          <img src="/images/appliance-leak-shutoff.jpg" alt="A washer supply valve box with red and blue valves, black hoses and a white drain pan below" width="1458" height="820" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Unplug first if you can reach the cord from a dry spot. Then stop the water at the source, not at the whole house, so you keep working plumbing elsewhere.</p>
+        </div>
+        {hasShutoff && (
+          <figure class="figure">
+            <img src="/images/appliance-leak-shutoff.jpg" alt="A washer supply valve box with red and blue valves, black hoses and a white drain pan below" width="1458" height="820" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -194,20 +198,24 @@ const hasDrying = existsSync('public/images/appliance-leak-drying.jpg');
         <h2>How Appliance Leak Damage Is Dried</h2>
       </div>
       <p>Supply-side water from a hose or ice-maker line starts clean. Water from a washer&rsquo;s drain or a dishwasher&rsquo;s discharge can already be grayer, with detergent and soil in it, and clean water that sits for days is no longer clean. That affects what is dried and what is thrown out.</p>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/appliance-leak-drying.jpg" alt="Illustration of a white box fan on a carpeted floor next to a wood vinyl plank floor" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Stop the leak and fix it.</strong> A technician or plumber repairs or replaces the hose, fitting or appliance.</li>
-        <li>Extract the water from the floor surface and, where reachable, under the cabinet base. See emergency water removal.</li>
-        <li><strong>Pull the appliance and the toe kick</strong> so the floor edge and wall base can be reached.</li>
-        <li>Map the moisture with meters and a thermal camera. The spread is usually wider than the stain, and often runs under the cabinet and into the wall behind.</li>
-        <li><strong>Open what traps water:</strong> baseboards, damp drywall bottoms, and flooring that holds water against the subfloor.</li>
-        <li>Dry with dehumidifiers and air movers, logging readings each visit. See structural drying.</li>
-        <li>Rebuild only when the readings say dry.</li>
-      </ol>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/appliance-leak-drying.jpg" alt="Illustration of a white box fan on a carpeted floor next to a wood vinyl plank floor" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Stop the leak and fix it.</strong> A technician or plumber repairs or replaces the hose, fitting or appliance.</li>
+            <li>Extract the water from the floor surface and, where reachable, under the cabinet base. See emergency water removal.</li>
+            <li><strong>Pull the appliance and the toe kick</strong> so the floor edge and wall base can be reached.</li>
+            <li>Map the moisture with meters and a thermal camera. The spread is usually wider than the stain, and often runs under the cabinet and into the wall behind.</li>
+            <li><strong>Open what traps water:</strong> baseboards, damp drywall bottoms, and flooring that holds water against the subfloor.</li>
+            <li>Dry with dehumidifiers and air movers, logging readings each visit. See structural drying.</li>
+            <li>Rebuild only when the readings say dry.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

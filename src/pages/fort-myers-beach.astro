@@ -107,20 +107,24 @@ const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg'
         <h2>Can You Go Back After Water Damage on Fort Myers Beach? The Re-entry Order</h2>
       </div>
       <p>After a storm the order matters as much as the speed.</p>
-      {hasReentry && (
-        <figure class="figure">
-          <img src="/images/fort-myers-beach-reentry.jpg" alt="Storm debris piled in a yard with damaged homes behind it" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Wait for the all-clear from the Town of Fort Myers Beach or Lee County before you return.</li>
-        <li>Keep the power off if water reached outlets or the panel, until an electrician says the panel and wiring are safe.</li>
-        <li>Gear up: boots, gloves, N95 masks, a flashlight and a phone charger.</li>
-        <li>Shut off the water at the fixture or the main.</li>
-        <li>Photograph the water line inside and out, plus the ground-level enclosure, before anything is mucked out.</li>
-        <li>Start removal the same day once re-entry is allowed and the power is safe. Surge is Category 3: saltwater mixed with sewage, sand and debris, so porous materials it touched usually come out before drying.</li>
-        <li>Keep receipts for supplies, hotels and emergency work, and call early; demand across the island and the county is high after a major storm.</li>
-      </ol>
+      <div class="split">
+        {hasReentry && (
+          <figure class="figure">
+            <img src="/images/fort-myers-beach-reentry.jpg" alt="Storm debris piled in a yard with damaged homes behind it" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Wait for the all-clear from the Town of Fort Myers Beach or Lee County before you return.</li>
+            <li>Keep the power off if water reached outlets or the panel, until an electrician says the panel and wiring are safe.</li>
+            <li>Gear up: boots, gloves, N95 masks, a flashlight and a phone charger.</li>
+            <li>Shut off the water at the fixture or the main.</li>
+            <li>Photograph the water line inside and out, plus the ground-level enclosure, before anything is mucked out.</li>
+            <li>Start removal the same day once re-entry is allowed and the power is safe. Surge is Category 3: saltwater mixed with sewage, sand and debris, so porous materials it touched usually come out before drying.</li>
+            <li>Keep receipts for supplies, hotels and emergency work, and call early; demand across the island and the county is high after a major storm.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -184,17 +188,21 @@ const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg'
         <h2>Enclosures Under Elevated Homes</h2>
       </div>
       <p>Many rebuilt island homes sit above ground-level enclosures for parking, storage and entry that are built to flood. For an elevated, newer home in a high-risk flood zone, federal flood coverage below the lowest elevated floor is limited to a short list of items, such as:</p>
-      {hasEnclosures && (
-        <figure class="figure">
-          <img src="/images/fort-myers-beach-enclosures.jpg" alt="Illustration of the ground level enclosure under an elevated beach home with stilt columns and a concrete slab floor" width="950" height="534" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>foundation walls, anchorage and staircases attached to the building;</li>
-        <li>central air conditioners, water heaters and heat pumps, with the utility connections they need;</li>
-        <li>as contents, clothes washers and dryers, and food freezers with the food in them.</li>
-      </ul>
-      <p>Finished walls, flooring and most stored belongings are not on that list. Keep valuables and electronics out of these spaces and read what your flood policy says about the area below the lowest elevated floor.</p>
+      <div class="split">
+        {hasEnclosures && (
+          <figure class="figure">
+            <img src="/images/fort-myers-beach-enclosures.jpg" alt="Illustration of the ground level enclosure under an elevated beach home with stilt columns and a concrete slab floor" width="950" height="534" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>foundation walls, anchorage and staircases attached to the building;</li>
+            <li>central air conditioners, water heaters and heat pumps, with the utility connections they need;</li>
+            <li>as contents, clothes washers and dryers, and food freezers with the food in them.</li>
+          </ul>
+          <p>Finished walls, flooring and most stored belongings are not on that list. Keep valuables and electronics out of these spaces and read what your flood policy says about the area below the lowest elevated floor.</p>
+        </div>
+      </div>
     </div>
   </section>
 

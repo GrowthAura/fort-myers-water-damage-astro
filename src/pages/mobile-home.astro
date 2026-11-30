@@ -130,12 +130,16 @@ const hasDrying = existsSync('public/images/mobile-home-drying.jpg');
       <div class="section-head">
         <h2>Why Water Damage Is Different in a Manufactured Home</h2>
       </div>
-      <p>A slab house sends water across concrete. A manufactured home sits on a steel frame above the ground, and every layer under your feet can hold water.</p>
-      {hasLayers && (
-        <figure class="figure">
-          <img src="/images/mobile-home-layers.jpg" alt="Floor joists and pink insulation with decking removed under a manufactured home floor" width="1476" height="830" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>A slab house sends water across concrete. A manufactured home sits on a steel frame above the ground, and every layer under your feet can hold water.</p>
+        </div>
+        {hasLayers && (
+          <figure class="figure">
+            <img src="/images/mobile-home-layers.jpg" alt="Floor joists and pink insulation with decking removed under a manufactured home floor" width="1476" height="830" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -239,21 +243,25 @@ const hasDrying = existsSync('public/images/mobile-home-drying.jpg');
       <div class="section-head">
         <h2>How a Mobile Home Is Dried and Repaired</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/mobile-home-drying.jpg" alt="The underbelly of a manufactured home with black vapor barrier, a white drain pipe and a concrete pier block" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Stop the source.</strong> A plumber repairs the line, fixture or water heater; a roofer or HVAC technician fixes the roof or AC.</li>
-        <li><strong>Remove standing water.</strong> Water inside is extracted. See emergency water removal.</li>
-        <li><strong>Map the moisture inside and underneath.</strong> Meters and a thermal camera show how far water spread in the floor system and belly.</li>
-        <li><strong>Open the belly.</strong> The bottom board is opened where it holds water, the water is drained and soaked insulation is removed.</li>
-        <li><strong>Dry the floor system from above and below.</strong> Dehumidifiers and air movers dry the subfloor and belly wrap, with readings logged daily. See structural drying.</li>
-        <li><strong>Replace damaged decking.</strong> Particle board that swelled or softened is cut out and replaced.</li>
-        <li><strong>Close it up.</strong> New insulation goes in, the bottom board is patched or replaced and sealed, and flooring goes back down. Wet ducts in the belly are checked and cleaned or replaced.</li>
-      </ol>
-      <p>How long it takes depends on how far the water spread and how much decking has to be replaced. Daily readings say when the floor system is dry.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/mobile-home-drying.jpg" alt="The underbelly of a manufactured home with black vapor barrier, a white drain pipe and a concrete pier block" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Stop the source.</strong> A plumber repairs the line, fixture or water heater; a roofer or HVAC technician fixes the roof or AC.</li>
+            <li><strong>Remove standing water.</strong> Water inside is extracted. See emergency water removal.</li>
+            <li><strong>Map the moisture inside and underneath.</strong> Meters and a thermal camera show how far water spread in the floor system and belly.</li>
+            <li><strong>Open the belly.</strong> The bottom board is opened where it holds water, the water is drained and soaked insulation is removed.</li>
+            <li><strong>Dry the floor system from above and below.</strong> Dehumidifiers and air movers dry the subfloor and belly wrap, with readings logged daily. See structural drying.</li>
+            <li><strong>Replace damaged decking.</strong> Particle board that swelled or softened is cut out and replaced.</li>
+            <li><strong>Close it up.</strong> New insulation goes in, the bottom board is patched or replaced and sealed, and flooring goes back down. Wet ducts in the belly are checked and cleaned or replaced.</li>
+          </ol>
+          <p>How long it takes depends on how far the water spread and how much decking has to be replaced. Daily readings say when the floor system is dry.</p>
+        </div>
+      </div>
     </div>
   </section>
 

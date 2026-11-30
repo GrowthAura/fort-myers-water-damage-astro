@@ -110,12 +110,16 @@ const hasChecklist = existsSync('public/images/first-hour-checklist-checklist.jp
       <div class="section-head">
         <h2>Where Is the Water Shut-Off Valve in a Fort Myers Home? Start at the Garage Wall</h2>
       </div>
-      <p>In a slab house there is no basement to look in, and the main valve is not always where people expect it. Plumbers and restorers point to the same handful of places.</p>
-      {hasShutoff && (
-        <figure class="figure">
-          <img src="/images/first-hour-checklist-shutoff.jpg" alt="A brass drain valve on a water heater tank" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>In a slab house there is no basement to look in, and the main valve is not always where people expect it. Plumbers and restorers point to the same handful of places.</p>
+        </div>
+        {hasShutoff && (
+          <figure class="figure">
+            <img src="/images/first-hour-checklist-shutoff.jpg" alt="A brass drain valve on a water heater tank" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -139,23 +143,27 @@ const hasChecklist = existsSync('public/images/first-hour-checklist-checklist.jp
       <div class="section-head">
         <h2>The First-Hour Checklist, in Order</h2>
       </div>
-      {hasChecklist && (
-        <figure class="figure">
-          <img src="/images/first-hour-checklist-checklist.jpg" alt="A blue dehumidifier on a tile office floor with a desk chair beside it" width="640" height="360" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Get people and pets out of the wet area.</strong> Look up as well as down. A sagging or bulging ceiling can come down, and it can hold a lot of water.</li>
-        <li><strong>Stay away from electricity near water.</strong> If water is near outlets, cords, appliances or the panel, do not touch them. Never use electric tools or turn power on or off while standing in water. If you can reach the breaker panel on dry ground without touching anything wet, shut off the breakers for the wet area. Otherwise call an electrician or your electric utility.</li>
-        <li><strong>Stop the water.</strong> Use the valve closest to the leak first, then the main if it keeps coming.</li>
-        <li><strong>Photograph and film before anything is moved.</strong> Wide shots from each doorway, then close-ups, then the source.</li>
-        <li><strong>Lift what you can.</strong> Prop furniture off wet floors, pull up small rugs and move electronics, paper and valuables out of the wet area.</li>
-        <li><strong>Remove small amounts of clean water.</strong> Mop or use a wet vacuum made for water. Do not use a household vacuum, and do not wade into deep or dirty water.</li>
-        <li><strong>Call us and your insurance company.</strong> You do not have to wait for an adjuster to begin extraction and drying.</li>
-        <li><strong>Decide what to do with the air conditioning.</strong> If the leak came from the air handler or the ceiling above it, switch the system off at the thermostat. If it did not, cooling the house helps keep indoor humidity down.</li>
-        <li><strong>Open what holds water.</strong> Open cabinet doors, closet doors and drawers, and take cushions and bedding off wet surfaces.</li>
-        <li><strong>Keep evidence.</strong> Hold on to a few small samples of wet carpet or drywall, and keep every receipt from this point on.</li>
-      </ol>
+      <div class="split">
+        {hasChecklist && (
+          <figure class="figure">
+            <img src="/images/first-hour-checklist-checklist.jpg" alt="A blue dehumidifier on a tile office floor with a desk chair beside it" width="640" height="360" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Get people and pets out of the wet area.</strong> Look up as well as down. A sagging or bulging ceiling can come down, and it can hold a lot of water.</li>
+            <li><strong>Stay away from electricity near water.</strong> If water is near outlets, cords, appliances or the panel, do not touch them. Never use electric tools or turn power on or off while standing in water. If you can reach the breaker panel on dry ground without touching anything wet, shut off the breakers for the wet area. Otherwise call an electrician or your electric utility.</li>
+            <li><strong>Stop the water.</strong> Use the valve closest to the leak first, then the main if it keeps coming.</li>
+            <li><strong>Photograph and film before anything is moved.</strong> Wide shots from each doorway, then close-ups, then the source.</li>
+            <li><strong>Lift what you can.</strong> Prop furniture off wet floors, pull up small rugs and move electronics, paper and valuables out of the wet area.</li>
+            <li><strong>Remove small amounts of clean water.</strong> Mop or use a wet vacuum made for water. Do not use a household vacuum, and do not wade into deep or dirty water.</li>
+            <li><strong>Call us and your insurance company.</strong> You do not have to wait for an adjuster to begin extraction and drying.</li>
+            <li><strong>Decide what to do with the air conditioning.</strong> If the leak came from the air handler or the ceiling above it, switch the system off at the thermostat. If it did not, cooling the house helps keep indoor humidity down.</li>
+            <li><strong>Open what holds water.</strong> Open cabinet doors, closet doors and drawers, and take cushions and bedding off wet surfaces.</li>
+            <li><strong>Keep evidence.</strong> Hold on to a few small samples of wet carpet or drywall, and keep every receipt from this point on.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

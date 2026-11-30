@@ -154,12 +154,16 @@ const hasDrying = existsSync('public/images/burst-pipe-drying.jpg');
       <div class="section-head">
         <h2>What Kind of Pipe Is in Your Home?</h2>
       </div>
-      <p>The pipe type tells you how it is likely to fail and what to watch for.</p>
-      {hasPipes && (
-        <figure class="figure">
-          <img src="/images/burst-pipe-pipes.jpg" alt="White PVC drain pipes with red PEX pipe behind them in an opened ceiling" width="1470" height="827" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>The pipe type tells you how it is likely to fail and what to watch for.</p>
+        </div>
+        {hasPipes && (
+          <figure class="figure">
+            <img src="/images/burst-pipe-pipes.jpg" alt="White PVC drain pipes with red PEX pipe behind them in an opened ceiling" width="1470" height="827" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -267,20 +271,24 @@ const hasDrying = existsSync('public/images/burst-pipe-drying.jpg');
       <div class="section-head">
         <h2>How Burst Pipe Damage Is Cleaned Up and Dried</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/burst-pipe-drying.jpg" alt="Clear floor drying mats laid out in a kitchen with blue air movers and a dehumidifier" width="1156" height="650" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Plumbing repair.</strong> A plumber repairs or replaces the broken section. If the pipe is inside a wall, a section of drywall is opened.</li>
-        <li><strong>Water extraction.</strong> Standing water and water held in carpet are removed. See emergency water removal.</li>
-        <li><strong>Moisture mapping.</strong> Meters and a thermal camera find wet areas under flooring and inside walls.</li>
-        <li><strong>Remove what can&rsquo;t be saved.</strong> Carpet pad, swollen baseboards and cabinet bases, and drywall that stayed wet too long.</li>
-        <li><strong>Structural drying.</strong> Dehumidifiers and air movers run around the clock, with readings logged daily. See structural drying.</li>
-        <li><strong>Repair.</strong> Drywall, baseboards, flooring and cabinets are replaced once everything reads dry.</li>
-      </ol>
-      <p>Most burst pipe jobs involve clean water and dry in a few days if drying starts quickly. Daily readings, not the calendar, say when it is done.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/burst-pipe-drying.jpg" alt="Clear floor drying mats laid out in a kitchen with blue air movers and a dehumidifier" width="1156" height="650" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Plumbing repair.</strong> A plumber repairs or replaces the broken section. If the pipe is inside a wall, a section of drywall is opened.</li>
+            <li><strong>Water extraction.</strong> Standing water and water held in carpet are removed. See emergency water removal.</li>
+            <li><strong>Moisture mapping.</strong> Meters and a thermal camera find wet areas under flooring and inside walls.</li>
+            <li><strong>Remove what can&rsquo;t be saved.</strong> Carpet pad, swollen baseboards and cabinet bases, and drywall that stayed wet too long.</li>
+            <li><strong>Structural drying.</strong> Dehumidifiers and air movers run around the clock, with readings logged daily. See structural drying.</li>
+            <li><strong>Repair.</strong> Drywall, baseboards, flooring and cabinets are replaced once everything reads dry.</li>
+          </ol>
+          <p>Most burst pipe jobs involve clean water and dry in a few days if drying starts quickly. Daily readings, not the calendar, say when it is done.</p>
+        </div>
+      </div>
     </div>
   </section>
 

@@ -138,19 +138,23 @@ const hasContact = existsSync('public/images/terms-contact.jpg');
       <div class="section-head">
         <h2>Acceptable use</h2>
       </div>
-      {hasUse && (
-        <figure class="figure">
-          <img src="/images/terms-use.jpg" alt="A doorway with a blue pump and water on the floor beside an open crawlspace" width="1476" height="830" loading="lazy" />
-        </figure>
-      )}
-      <p>When using the Site, you agree not to:</p>
-      <ul>
-        <li>Submit false information or requests on behalf of someone else without their permission.</li>
-        <li>Try to gain unauthorized access to the Site, its servers or any connected system.</li>
-        <li>Use bots, scrapers or other automated tools to copy large parts of the Site.</li>
-        <li>Upload or send anything harmful, such as malware.</li>
-        <li>Use the Site for any unlawful purpose.</li>
-      </ul>
+      <div class="split">
+        {hasUse && (
+          <figure class="figure">
+            <img src="/images/terms-use.jpg" alt="A doorway with a blue pump and water on the floor beside an open crawlspace" width="1476" height="830" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>When using the Site, you agree not to:</p>
+          <ul>
+            <li>Submit false information or requests on behalf of someone else without their permission.</li>
+            <li>Try to gain unauthorized access to the Site, its servers or any connected system.</li>
+            <li>Use bots, scrapers or other automated tools to copy large parts of the Site.</li>
+            <li>Upload or send anything harmful, such as malware.</li>
+            <li>Use the Site for any unlawful purpose.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -240,15 +244,19 @@ const hasContact = existsSync('public/images/terms-contact.jpg');
       <div class="section-head">
         <h2>Contact us</h2>
       </div>
-      {hasContact && (
-        <figure class="figure">
-          <img src="/images/terms-contact.jpg" alt="Wet wood floors with black underlayment exposed and a section of planks removed" width="1170" height="410" loading="lazy" />
-        </figure>
-      )}
-      <p>Fort Myers Water Damage Restoration Pros</p>
-      <p>Service area: Fort Myers and Lee County, Florida</p>
-      <p>Phone: <a href="tel:+12393563708">239-356-3708</a> (answered 24/7)</p>
-      <p>Related pages: <a href="/privacy-policy/">Privacy Policy</a> · <a href="/disclaimer/">Disclaimer</a> · Contact</p>
+      <div class="split">
+        {hasContact && (
+          <figure class="figure">
+            <img src="/images/terms-contact.jpg" alt="Wet wood floors with black underlayment exposed and a section of planks removed" width="1170" height="410" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>Fort Myers Water Damage Restoration Pros</p>
+          <p>Service area: Fort Myers and Lee County, Florida</p>
+          <p>Phone: <a href="tel:+12393563708">239-356-3708</a> (answered 24/7)</p>
+          <p>Related pages: <a href="/privacy-policy/">Privacy Policy</a> · <a href="/disclaimer/">Disclaimer</a> · Contact</p>
+        </div>
+      </div>
     </div>
   </section>
 </Layout>

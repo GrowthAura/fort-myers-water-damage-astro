@@ -1,0 +1,750 @@
+{
+ "/": {
+  "1440": {
+   "text": "Water Damage Restoration in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/water-removal/": {
+  "1440": {
+   "text": "Emergency Water Removal in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Emergency Water Removal in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/drying/": {
+  "1440": {
+   "text": "Water Mitigation and Structural Drying in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Mitigation and Structural Drying in Fort Myers, FL",
+   "lines": 4,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/sewage-cleanup/": {
+  "1440": {
+   "text": "Sewage Backup Cleanup in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Sewage Backup Cleanup in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/burst-pipe/": {
+  "1440": {
+   "text": "Burst Pipe Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Burst Pipe Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/flood-cleanup/": {
+  "1440": {
+   "text": "Flood Cleanup in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Flood Cleanup in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/slab-leak/": {
+  "1440": {
+   "text": "Slab Leak Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Slab Leak Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/ac-leak/": {
+  "1440": {
+   "text": "AC Leak Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "AC Leak Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/ceiling-leak/": {
+  "1440": {
+   "text": "Water Leaking Through the Ceiling in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Leaking Through the Ceiling in Fort Myers, FL",
+   "lines": 4,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/water-heater-leak/": {
+  "1440": {
+   "text": "Water Heater Leak Cleanup in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Heater Leak Cleanup in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/appliance-leak/": {
+  "1440": {
+   "text": "Appliance Leak Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Appliance Leak Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/condo-leak/": {
+  "1440": {
+   "text": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/cast-iron-pipe/": {
+  "1440": {
+   "text": "Cast Iron Pipe Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Cast Iron Pipe Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/vacant-home/": {
+  "1440": {
+   "text": "Vacant Home Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Vacant Home Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/mobile-home/": {
+  "1440": {
+   "text": "Mobile Home Water Damage in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Mobile Home Water Damage in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/floors/": {
+  "1440": {
+   "text": "Water Damaged Floors in Fort Myers, FL",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damaged Floors in Fort Myers, FL",
+   "lines": 3,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/cabinets/": {
+  "1440": {
+   "text": "Water Damaged Cabinets in Fort Myers, FL: Dry Them or Replace Them",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damaged Cabinets in Fort Myers, FL: Dry Them or Replace Them",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/commercial/": {
+  "1440": {
+   "text": "Commercial Water Damage Restoration in Fort Myers, FL: Dry the Building, Protect the Business",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Commercial Water Damage Restoration in Fort Myers, FL: Dry the Building, Protect the Business",
+   "lines": 7,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/about/": {
+  "1440": {
+   "text": "About Fort Myers Water Damage Restoration Pros: Who Answers the Phone",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "About Fort Myers Water Damage Restoration Pros: Who Answers the Phone",
+   "lines": 6,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/contact/": {
+  "1440": {
+   "text": "Contact Fort Myers Water Damage Restoration Pros",
+   "lines": 2,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Contact Fort Myers Water Damage Restoration Pros",
+   "lines": 4,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/areas/": {
+  "1440": {
+   "text": "Water Damage Restoration Across Lee County, FL: Find Your Area",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration Across Lee County, FL: Find Your Area",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/cape-coral/": {
+  "1440": {
+   "text": "Water Damage Restoration in Cape Coral, FL: Slab Homes, Canals and Old Drains",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in Cape Coral, FL: Slab Homes, Canals and Old Drains",
+   "lines": 6,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/lehigh-acres/": {
+  "1440": {
+   "text": "Water Damage Restoration in Lehigh Acres, FL: Wells, Septic and Block Homes",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in Lehigh Acres, FL: Wells, Septic and Block Homes",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/north-fort-myers/": {
+  "1440": {
+   "text": "Water Damage Restoration in North Fort Myers, FL: Manufactured Homes and River Flooding",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in North Fort Myers, FL: Manufactured Homes and River Flooding",
+   "lines": 7,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/fort-myers-beach/": {
+  "1440": {
+   "text": "Water Damage Restoration on Fort Myers Beach, FL: Surge, Condos and Rentals",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration on Fort Myers Beach, FL: Surge, Condos and Rentals",
+   "lines": 6,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/estero/": {
+  "1440": {
+   "text": "Water Damage Restoration in Estero, FL: Condos, Coach Homes and Gated Communities",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in Estero, FL: Condos, Coach Homes and Gated Communities",
+   "lines": 7,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/bonita-springs/": {
+  "1440": {
+   "text": "Water Damage Restoration in Bonita Springs, FL: River Flooding, Condos and Seasonal Homes",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration in Bonita Springs, FL: River Flooding, Condos and Seasonal Homes",
+   "lines": 7,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/first-hour-checklist/": {
+  "1440": {
+   "text": "What to Do After Water Damage in Fort Myers, FL: The First-Hour Checklist",
+   "lines": 3,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "What to Do After Water Damage in Fort Myers, FL: The First-Hour Checklist",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/cost/": {
+  "1440": {
+   "text": "Water Damage Restoration Estimate in Fort Myers, FL: What Goes Into It and What to Ask",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration Estimate in Fort Myers, FL: What Goes Into It and What to Ask",
+   "lines": 6,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/insurance/": {
+  "1440": {
+   "text": "Water Damage Insurance Claim in Fort Myers, FL: What\u2019s Covered and What to Do",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Insurance Claim in Fort Myers, FL: What\u2019s Covered and What to Do",
+   "lines": 5,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/how-it-works/": {
+  "1440": {
+   "text": "Water Damage Restoration Process in Fort Myers, FL: From First Call to Dry Readings",
+   "lines": 4,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Water Damage Restoration Process in Fort Myers, FL: From First Call to Dry Readings",
+   "lines": 6,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/privacy-policy/": {
+  "1440": {
+   "text": "Privacy Policy",
+   "lines": 1,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Privacy Policy",
+   "lines": 1,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/terms/": {
+  "1440": {
+   "text": "Terms of Use",
+   "lines": 1,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Terms of Use",
+   "lines": 1,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ },
+ "/disclaimer/": {
+  "1440": {
+   "text": "Disclaimer",
+   "lines": 1,
+   "fontSize": "52px",
+   "lineHeight": "58.24px",
+   "colWidth": 705,
+   "gridCols": "704.875px 363.125px",
+   "photoWidth": 363,
+   "h1Width": 705
+  },
+  "390": {
+   "text": "Disclaimer",
+   "lines": 1,
+   "fontSize": "40px",
+   "lineHeight": "44.8px",
+   "colWidth": 342,
+   "gridCols": "342px",
+   "photoWidth": 300,
+   "h1Width": 342
+  }
+ }
+}

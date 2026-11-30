@@ -136,11 +136,6 @@ const hasDrying = existsSync('public/images/floors-drying.jpg');
       <div class="section-head">
         <h2>Floor by Floor: What Gets Saved</h2>
       </div>
-      {hasTypes && (
-        <figure class="figure">
-          <img src="/images/floors-types.jpg" alt="Water pooling at vinyl plank seams on a floor" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -159,7 +154,16 @@ const hasDrying = existsSync('public/images/floors-drying.jpg');
           </tbody>
         </table>
       </div>
-      <p>Two cautions apply to all of them. Do not sand or refinish any wood floor until it is confirmed dry, and do not assume that a waterproof top layer means a dry floor.</p>
+      <div class="split">
+        {hasTypes && (
+          <figure class="figure">
+            <img src="/images/floors-types.jpg" alt="Water pooling at vinyl plank seams on a floor" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>Two cautions apply to all of them. Do not sand or refinish any wood floor until it is confirmed dry, and do not assume that a waterproof top layer means a dry floor.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -186,21 +190,25 @@ const hasDrying = existsSync('public/images/floors-drying.jpg');
       <div class="section-head">
         <h2>How Wet Floors Are Dried</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/floors-drying.jpg" alt="A yellow air mover on a hardwood floor with a blue dehumidifier behind it" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Extract the standing water from the surface and, where possible, from under the flooring. See emergency water removal.</li>
-        <li>Map the moisture across the floor, baseboards and slab with meters and a thermal camera.</li>
-        <li>Decide, material by material, what can dry in place and what has to come up. Floors that trap water are lifted; sound tile and terrazzo often stay.</li>
-        <li><strong>Open the edges:</strong> pull baseboards and toe kicks so air reaches the wall base and the floor edge.</li>
-        <li>Dry with dehumidifiers and air movers, and where the floor cannot be lifted, with equipment that pushes air under or through it. Readings are logged each visit. See structural drying.</li>
-        <li>Check against a dry standard, the readings that unaffected material of the same kind shows in your home.</li>
-        <li>Test the slab before new flooring goes down, and install only when the flooring maker&rsquo;s limit is met.</li>
-      </ol>
-      <p>Humid Southwest Florida air slows all of this. Open windows add moisture instead of removing it, so doors stay closed, the A/C keeps running and dehumidifiers do the work.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/floors-drying.jpg" alt="A yellow air mover on a hardwood floor with a blue dehumidifier behind it" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Extract the standing water from the surface and, where possible, from under the flooring. See emergency water removal.</li>
+            <li>Map the moisture across the floor, baseboards and slab with meters and a thermal camera.</li>
+            <li>Decide, material by material, what can dry in place and what has to come up. Floors that trap water are lifted; sound tile and terrazzo often stay.</li>
+            <li><strong>Open the edges:</strong> pull baseboards and toe kicks so air reaches the wall base and the floor edge.</li>
+            <li>Dry with dehumidifiers and air movers, and where the floor cannot be lifted, with equipment that pushes air under or through it. Readings are logged each visit. See structural drying.</li>
+            <li>Check against a dry standard, the readings that unaffected material of the same kind shows in your home.</li>
+            <li>Test the slab before new flooring goes down, and install only when the flooring maker&rsquo;s limit is met.</li>
+          </ol>
+          <p>Humid Southwest Florida air slows all of this. Open windows add moisture instead of removing it, so doors stay closed, the A/C keeps running and dehumidifiers do the work.</p>
+        </div>
+      </div>
     </div>
   </section>
 

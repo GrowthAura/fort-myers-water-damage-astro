@@ -110,17 +110,21 @@ const hasServices = existsSync('public/images/lehigh-acres-services.jpg');
         <h2>Water Damage in Lehigh Acres: Is It the House, the Well or the Septic?</h2>
       </div>
       <p>Three questions sort most Lehigh calls in a minute.</p>
-      {hasWell && (
-        <figure class="figure">
-          <img src="/images/lehigh-acres-well.jpg" alt="Illustration of a residential water well head with a steel cap, pressure switch box and conduit on a concrete pad in a yard" width="1474" height="663" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Does the well pump keep running with every tap off? A pump or pressure tank that cycles when nothing is in use points to a hidden leak. Switch the pump off at its breaker.</li>
-        <li>Are toilets, tubs or floor drains gurgling or backing up after rain? That is the septic system, usually a full or flooded drain field. Stop using water.</li>
-        <li>Is the water coming from a fixture, the AC closet or a supply line? That is the house. Close the main valve (and the pump breaker on a well) and photograph it.</li>
-      </ol>
-      <p>If the water is arriving from outside after a storm, it is floodwater, Category 3, however clear it looks.</p>
+      <div class="split">
+        {hasWell && (
+          <figure class="figure">
+            <img src="/images/lehigh-acres-well.jpg" alt="Illustration of a residential water well head with a steel cap, pressure switch box and conduit on a concrete pad in a yard" width="1474" height="663" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Does the well pump keep running with every tap off? A pump or pressure tank that cycles when nothing is in use points to a hidden leak. Switch the pump off at its breaker.</li>
+            <li>Are toilets, tubs or floor drains gurgling or backing up after rain? That is the septic system, usually a full or flooded drain field. Stop using water.</li>
+            <li>Is the water coming from a fixture, the AC closet or a supply line? That is the house. Close the main valve (and the pump breaker on a well) and photograph it.</li>
+          </ol>
+          <p>If the water is arriving from outside after a storm, it is floodwater, Category 3, however clear it looks.</p>
+        </div>
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -145,24 +149,28 @@ const hasServices = existsSync('public/images/lehigh-acres-services.jpg');
       <div class="section-head">
         <h2>Water Damage Services in Lehigh Acres</h2>
       </div>
-      {hasServices && (
-        <figure class="figure">
-          <img src="/images/lehigh-acres-services.jpg" alt="Two orange air movers and a blue dehumidifier drying a concrete slab floor" width="1471" height="703" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Emergency water removal in Lehigh Acres: equipment spills in garages and utility closets, extracted before they reach the slab edge.</li>
-        <li>Structural drying in Lehigh Acres: block walls, furring gaps and slab dried with daily readings.</li>
-        <li>AC leak cleanup in Lehigh Acres: clogged condensate lines are a top cause when inland heat keeps the system running.</li>
-        <li>Burst pipe cleanup in Lehigh Acres and appliance leak cleanup in Lehigh Acres: braided lines, washer hoses, dishwasher and ice maker lines.</li>
-        <li>Water heater leak cleanup in Lehigh Acres: hard well water scales tanks and valves and can shorten their life.</li>
-        <li>Slab leak water damage in Lehigh Acres: supply lines under the concrete.</li>
-        <li>Ceiling leak water damage in Lehigh Acres: roof leaks and air handlers above the ceiling.</li>
-        <li>Septic backup cleanup in Lehigh Acres: backups treated as sewage, with materials removed before drying.</li>
-        <li>Flood damage cleanup in Lehigh Acres: street flooding that reaches a garage or living area.</li>
-        <li>Water damaged floor repair in Lehigh Acres: tile and vinyl plank over the slab.</li>
-        <li>Vacant and rental home water damage in Lehigh Acres: leaks that ran between tenants or while the owner was away.</li>
-      </ul>
+      <div class="split">
+        {hasServices && (
+          <figure class="figure">
+            <img src="/images/lehigh-acres-services.jpg" alt="Two orange air movers and a blue dehumidifier drying a concrete slab floor" width="1471" height="703" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Emergency water removal in Lehigh Acres: equipment spills in garages and utility closets, extracted before they reach the slab edge.</li>
+            <li>Structural drying in Lehigh Acres: block walls, furring gaps and slab dried with daily readings.</li>
+            <li>AC leak cleanup in Lehigh Acres: clogged condensate lines are a top cause when inland heat keeps the system running.</li>
+            <li>Burst pipe cleanup in Lehigh Acres and appliance leak cleanup in Lehigh Acres: braided lines, washer hoses, dishwasher and ice maker lines.</li>
+            <li>Water heater leak cleanup in Lehigh Acres: hard well water scales tanks and valves and can shorten their life.</li>
+            <li>Slab leak water damage in Lehigh Acres: supply lines under the concrete.</li>
+            <li>Ceiling leak water damage in Lehigh Acres: roof leaks and air handlers above the ceiling.</li>
+            <li>Septic backup cleanup in Lehigh Acres: backups treated as sewage, with materials removed before drying.</li>
+            <li>Flood damage cleanup in Lehigh Acres: street flooding that reaches a garage or living area.</li>
+            <li>Water damaged floor repair in Lehigh Acres: tile and vinyl plank over the slab.</li>
+            <li>Vacant and rental home water damage in Lehigh Acres: leaks that ran between tenants or while the owner was away.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 

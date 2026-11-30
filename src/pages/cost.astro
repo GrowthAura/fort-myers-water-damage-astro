@@ -108,11 +108,6 @@ const hasQuestions = existsSync('public/images/cost-questions.jpg');
       <div class="section-head">
         <h2>Three Typical Sizes of Job</h2>
       </div>
-      {hasSizes && (
-        <figure class="figure">
-          <img src="/images/cost-sizes.jpg" alt="Two blue air movers and a blue dehumidifier on a tile floor with plastic sheeting on furniture" width="1100" height="535" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -125,7 +120,16 @@ const hasQuestions = existsSync('public/images/cost-questions.jpg');
           </tbody>
         </table>
       </div>
-      <p>The exact amount depends on the readings in your building, which is why a phone number cannot give you a reliable figure and a visit can. Call and we will tell you which row you are in.</p>
+      <div class="split">
+        {hasSizes && (
+          <figure class="figure">
+            <img src="/images/cost-sizes.jpg" alt="Two blue air movers and a blue dehumidifier on a tile floor with plastic sheeting on furniture" width="1100" height="535" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>The exact amount depends on the readings in your building, which is why a phone number cannot give you a reliable figure and a visit can. Call and we will tell you which row you are in.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -178,22 +182,26 @@ const hasQuestions = existsSync('public/images/cost-questions.jpg');
       <div class="section-head">
         <h2>Questions to Ask Any Restoration Company Before You Say Yes</h2>
       </div>
-      {hasQuestions && (
-        <figure class="figure">
-          <img src="/images/cost-questions.jpg" alt="Illustration of a hardwood floor with a yellow air mover and a blue dehumidifier" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>What is the drying goal, and how will you prove it was reached?</li>
-        <li>Will you take readings every day and share them with me?</li>
-        <li>Why is each material coming out, and what do the readings say about it?</li>
-        <li>How much equipment are you setting, and why that amount?</li>
-        <li>Are the emergency work and the rebuild estimated separately?</li>
-        <li>What am I signing, and does it do anything beyond authorizing the work?</li>
-        <li>Who will speak to my insurance company? (It should be you, first.)</li>
-        <li>How will you tell me if the scope changes, and will it be in writing before extra work starts?</li>
-      </ol>
-      <p>Watch for pressure to sign on the spot, a document that signs over your insurance benefits, no moisture readings, or a vague &ldquo;we&rsquo;ll see when we get in there.&rdquo;</p>
+      <div class="split">
+        {hasQuestions && (
+          <figure class="figure">
+            <img src="/images/cost-questions.jpg" alt="Illustration of a hardwood floor with a yellow air mover and a blue dehumidifier" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>What is the drying goal, and how will you prove it was reached?</li>
+            <li>Will you take readings every day and share them with me?</li>
+            <li>Why is each material coming out, and what do the readings say about it?</li>
+            <li>How much equipment are you setting, and why that amount?</li>
+            <li>Are the emergency work and the rebuild estimated separately?</li>
+            <li>What am I signing, and does it do anything beyond authorizing the work?</li>
+            <li>Who will speak to my insurance company? (It should be you, first.)</li>
+            <li>How will you tell me if the scope changes, and will it be in writing before extra work starts?</li>
+          </ol>
+          <p>Watch for pressure to sign on the spot, a document that signs over your insurance benefits, no moisture readings, or a vague &ldquo;we&rsquo;ll see when we get in there.&rdquo;</p>
+        </div>
+      </div>
     </div>
   </section>
 

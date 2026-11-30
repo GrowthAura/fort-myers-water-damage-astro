@@ -211,22 +211,26 @@ const hasDrying = existsSync('public/images/water-heater-leak-drying.jpg');
       <div class="section-head">
         <h2>How a Water Heater Leak Is Dried</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/water-heater-leak-drying.jpg" alt="A white home dehumidifier on a carpeted bedroom floor plugged into the wall" width="1372" height="710" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li>Confirm the heater is off and the leak is stopped. The plumber repairs or replaces it.</li>
-        <li>Extract standing water from the floor and any pan. See emergency water removal.</li>
-        <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread past the puddle, along the wall base and into adjoining rooms.</li>
-        <li>Open the damp wall bottoms and lift flooring that traps water.</li>
-        <li>Dry with dehumidifiers and air movers, with readings logged each visit. See structural drying.</li>
-        <li>Confirm dry before the new heater is set, then close up and repair.</li>
-      </ol>
-      <p>Attic heaters are a ceiling problem too. A leak up there goes down through insulation into the ceiling below, and the stain may show in a different room than the tank. Ceiling drywall, insulation and the attic floor all get checked.</p>
-      <p>Closet and garage units on a shared wall push water through the drywall into the room on the other side. A wet carpet edge on the far side of a wall is a clue.</p>
-      <p>Mold can start within a day or two in Florida humidity, so a slow leak that has been running behind the tank for weeks is checked behind the wall, not just on the floor.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/water-heater-leak-drying.jpg" alt="A white home dehumidifier on a carpeted bedroom floor plugged into the wall" width="1372" height="710" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li>Confirm the heater is off and the leak is stopped. The plumber repairs or replaces it.</li>
+            <li>Extract standing water from the floor and any pan. See emergency water removal.</li>
+            <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread past the puddle, along the wall base and into adjoining rooms.</li>
+            <li>Open the damp wall bottoms and lift flooring that traps water.</li>
+            <li>Dry with dehumidifiers and air movers, with readings logged each visit. See structural drying.</li>
+            <li>Confirm dry before the new heater is set, then close up and repair.</li>
+          </ol>
+          <p>Attic heaters are a ceiling problem too. A leak up there goes down through insulation into the ceiling below, and the stain may show in a different room than the tank. Ceiling drywall, insulation and the attic floor all get checked.</p>
+          <p>Closet and garage units on a shared wall push water through the drywall into the room on the other side. A wet carpet edge on the far side of a wall is a clue.</p>
+          <p>Mold can start within a day or two in Florida humidity, so a slow leak that has been running behind the tank for weeks is checked behind the wall, not just on the floor.</p>
+        </div>
+      </div>
     </div>
   </section>
 

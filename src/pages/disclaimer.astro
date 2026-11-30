@@ -136,12 +136,16 @@ const hasQuestions = existsSync('public/images/disclaimer-questions.jpg');
       <div class="section-head">
         <h2>Health and safety</h2>
       </div>
-      {hasSafety && (
-        <figure class="figure">
-          <img src="/images/disclaimer-safety.jpg" alt="Basement wall cut open to the studs with mold staining, a respirator and yellow gloves hanging on hooks and a work light and bucket nearby" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <p>Water damage can involve electrical hazards, weakened ceilings, sewage, floodwater and mold. Safety tips on the Site are general. If anyone is in danger, call 911. If you smell gas, leave the building and call the gas company or 911 from outside. If someone feels unwell after exposure to sewage, floodwater or mold, contact a doctor.</p>
+      <div class="split">
+        {hasSafety && (
+          <figure class="figure">
+            <img src="/images/disclaimer-safety.jpg" alt="Basement wall cut open to the studs with mold staining, a respirator and yellow gloves hanging on hooks and a work light and bucket nearby" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>Water damage can involve electrical hazards, weakened ceilings, sewage, floodwater and mold. Safety tips on the Site are general. If anyone is in danger, call 911. If you smell gas, leave the building and call the gas company or 911 from outside. If someone feels unwell after exposure to sewage, floodwater or mold, contact a doctor.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -201,13 +205,17 @@ const hasQuestions = existsSync('public/images/disclaimer-questions.jpg');
       <div class="section-head">
         <h2>Questions</h2>
       </div>
-      {hasQuestions && (
-        <figure class="figure">
-          <img src="/images/disclaimer-questions.jpg" alt="Office desk with a phone and a tablet beside a notebook and pen" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <p>If you have questions about anything on the Site, call 239-356-3708 (answered 24/7) or see our <a href="/contact/">Contact page</a>.</p>
-      <p>Related pages: <a href="/privacy-policy/">Privacy Policy</a> · Terms of Use · About</p>
+      <div class="split">
+        {hasQuestions && (
+          <figure class="figure">
+            <img src="/images/disclaimer-questions.jpg" alt="Office desk with a phone and a tablet beside a notebook and pen" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>If you have questions about anything on the Site, call 239-356-3708 (answered 24/7) or see our <a href="/contact/">Contact page</a>.</p>
+          <p>Related pages: <a href="/privacy-policy/">Privacy Policy</a> · Terms of Use · About</p>
+        </div>
+      </div>
     </div>
   </section>
 </Layout>

@@ -112,12 +112,16 @@ const hasSeason = existsSync('public/images/estero-season.jpg');
       <div class="section-head">
         <h2>Who Pays When Water Damages an Estero Condo or Coach Home? Check the Documents First</h2>
       </div>
-      <p>Who is responsible depends on what your community&rsquo;s documents and policies say, so find them before you argue about it. Drying does not wait for that answer, so start while it is being sorted out.</p>
-      {hasPays && (
-        <figure class="figure">
-          <img src="/images/estero-pays.jpg" alt="An opened wall with a blue riser pipe and pink insulation between wooden studs" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Who is responsible depends on what your community&rsquo;s documents and policies say, so find them before you argue about it. Drying does not wait for that answer, so start while it is being sorted out.</p>
+        </div>
+        {hasPays && (
+          <figure class="figure">
+            <img src="/images/estero-pays.jpg" alt="An opened wall with a blue riser pipe and pink insulation between wooden studs" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -172,18 +176,22 @@ const hasSeason = existsSync('public/images/estero-season.jpg');
       <div class="section-head">
         <h2>Back for the Season? Check Before You Unpack</h2>
       </div>
-      {hasSeason && (
-        <figure class="figure">
-          <img src="/images/estero-season.jpg" alt="A stained ceiling with a blue moisture meter pressed against the stain" width="1351" height="760" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Walk every room and look at ceilings, baseboards and under sinks.</li>
-        <li>Open the AC closet and look for a wet floor or a full drain pan.</li>
-        <li>Check the water heater base and washer hoses.</li>
-        <li>Smell for musty areas, especially closets and cabinets.</li>
-        <li>If anything is wet, photograph it and call. A leak that ran for months needs readings, not a quick wipe.</li>
-      </ul>
+      <div class="split">
+        {hasSeason && (
+          <figure class="figure">
+            <img src="/images/estero-season.jpg" alt="A stained ceiling with a blue moisture meter pressed against the stain" width="1351" height="760" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Walk every room and look at ceilings, baseboards and under sinks.</li>
+            <li>Open the AC closet and look for a wet floor or a full drain pan.</li>
+            <li>Check the water heater base and washer hoses.</li>
+            <li>Smell for musty areas, especially closets and cabinets.</li>
+            <li>If anything is wet, photograph it and call. A leak that ran for months needs readings, not a quick wipe.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 

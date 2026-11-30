@@ -49,7 +49,12 @@ a[href^="tel:"] { white-space: nowrap; }
 a:hover { color: var(--ink); }
 
 h1, h2, h3 { line-height: 1.12; margin: 0 0 20px; font-weight: 800; text-wrap: balance; }
-h1 { font-size: 60px; color: #fff; max-width: 1180px; }
+h1 { font-size: 52px; color: #fff; max-width: 1180px; }
+/* H1 60px -> 52px (layout round 2026-11-30, owner order: homepage H1 must be
+   exactly 2 lines at 1440px). Measured with the real Inter 800 webfont:
+   "Water Damage Restoration" is 789px at 60px but 686px at 52px in the 705px
+   hero text column (19px spare); at 54px it is 713px and still wraps to 3
+   lines. The hero image column is untouched (363px). Mobile h1 stays 40px. */
 h2 { font-size: 40px; color: var(--h2); }
 h3 { font-size: 22px; font-weight: 700; color: var(--h3); }
 p { margin: 0 0 20px; overflow-wrap: break-word; } /* break long unbreakable words (e.g. the domain in the disclaimer lede) instead of clipping them at 320px - no effect on normal text */
@@ -291,6 +296,21 @@ td:first-child { font-weight: 600; color: #111827; }
 .figure--side { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
 .figure--side .figure { margin: 0; }
 
+/* ---------- body figure splits (layout round 2026-11-30) ---------- */
+/* Text one side, image the other — replaces the centred stacked figure
+   (design-fix round C cap, owner order ~15:02 PKT: the centred pattern
+   is "bakwass"). Same grid as the hero (1.32fr/0.68fr, gap 64px) so the
+   page reads as one rhythm: text left, image right, H2 full-width above.
+   The figure is sticky on desktop (top ~100px) so it stays visible beside
+   long text; sticky is a no-op when the text is shorter than the figure.
+   Grid placement (not DOM order) decides the sides, so case-B splits
+   (text first in DOM) still render text-left / image-right. */
+.split { display: grid; grid-template-columns: 1.32fr 0.68fr; gap: 64px; align-items: start; margin-bottom: 32px; }
+.split > * { min-width: 0; }
+.split-text { grid-column: 1; grid-row: 1; }
+.split-text > :last-child { margin-bottom: 0; }
+.split > .figure { grid-column: 2; grid-row: 1; position: sticky; top: 96px; margin: 0; max-width: none; }
+
 /* service-area section + map */
 .areas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .areas-grid ul { list-style: none; padding: 0; margin: 0 0 24px; }
@@ -391,7 +411,13 @@ td:first-child { font-weight: 600; color: #111827; }
   .hero-photo { max-width: 560px; margin-inline: auto; }
   .trust-strip .container { grid-template-columns: 1fr 1fr; gap: 20px 0; }
   .trust-item:nth-child(3) { border-left: 0; padding-left: 0; }
-  .group-grid, .areas-grid, .figure--side { grid-template-columns: 1fr; }
+  .group-grid, .areas-grid, .figure--side, .split { grid-template-columns: 1fr; }
+  /* Split stacks on tablet/mobile: image above the text (figure row 1,
+     text row 2, regardless of DOM order), sticky OFF, figure capped at
+     the old 760px so it never runs full-width on tablets. */
+  .split { gap: 32px; }
+  .split-text { grid-column: 1; grid-row: 2; }
+  .split > .figure { grid-column: 1; grid-row: 1; position: static; max-width: 760px; margin-inline: auto; }
   .footer-inner { grid-template-columns: 1fr 1fr; gap: 40px; }
 }
 @media (max-width: 640px) {

@@ -105,20 +105,24 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
         <h2>Is a sagging ceiling in your Fort Myers home about to fall?</h2>
       </div>
       <p>A flat stain is a warning. A sag or bubble is an emergency. Treat the ceiling as dangerous if you see:</p>
-      {hasSagging && (
-        <figure class="figure">
-          <img src="/images/ceiling-leak-sagging.jpg" alt="Ceiling panel sagging down with a large brown water stain and a bucket below catching drips" width="1251" height="828" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>A bulge or bubble in the ceiling or the paint.</li>
-        <li>Cracks or a sagging line along a drywall seam.</li>
-        <li>Screw heads popping through the surface.</li>
-        <li>Water dripping from more than one spot.</li>
-        <li>A ceiling that feels soft when gently pressed from a ladder at the edge.</li>
-      </ul>
-      <p><strong>Relieving a single bulge.</strong> Only if one bubble keeps growing and the rest of the ceiling is firm: stand to the side, make one small hole at the lowest point of the bulge with a long screwdriver, away from light fixtures, wiring and framing, and let it drain into a bucket. If the ceiling sags across a wide area, or water is at a light fixture, don&rsquo;t. Keep everyone out of the room and call.</p>
-      <p>A sagging section almost always has to be cut out and replaced once the area is dry.</p>
+      <div class="split">
+        {hasSagging && (
+          <figure class="figure">
+            <img src="/images/ceiling-leak-sagging.jpg" alt="Ceiling panel sagging down with a large brown water stain and a bucket below catching drips" width="1251" height="828" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>A bulge or bubble in the ceiling or the paint.</li>
+            <li>Cracks or a sagging line along a drywall seam.</li>
+            <li>Screw heads popping through the surface.</li>
+            <li>Water dripping from more than one spot.</li>
+            <li>A ceiling that feels soft when gently pressed from a ladder at the edge.</li>
+          </ul>
+          <p><strong>Relieving a single bulge.</strong> Only if one bubble keeps growing and the rest of the ceiling is firm: stand to the side, make one small hole at the lowest point of the bulge with a long screwdriver, away from light fixtures, wiring and framing, and let it drain into a bucket. If the ceiling sags across a wide area, or water is at a light fixture, don&rsquo;t. Keep everyone out of the room and call.</p>
+          <p>A sagging section almost always has to be cut out and replaced once the area is dry.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -244,20 +248,24 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
       <div class="section-head">
         <h2>How a wet ceiling is dried or replaced in Fort Myers</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/ceiling-leak-drying.jpg" alt="A blue air mover on a tile floor against a wall" width="1475" height="830" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Find and stop the source.</strong> An HVAC technician, plumber or roofer fixes the cause. A tarp goes on the roof if rain is still getting in.</li>
-        <li><strong>Measure the moisture.</strong> A moisture meter and thermal camera show how far the water spread across the ceiling and down the walls, which is usually wider than the stain.</li>
-        <li><strong>Decide what stays.</strong> A small, recent, clean-water stain can often be dried in place. A ceiling that sagged, stayed wet for days or has wet insulation above it is usually opened up.</li>
-        <li><strong>Remove wet insulation and damaged drywall.</strong> Soaked insulation is bagged out and the wet section of ceiling is cut back to sound drywall.</li>
-        <li><strong>Dry the framing and attic space.</strong> Dehumidifiers and air movers run until the joists and remaining drywall read dry. <a href="/drying/">How structural drying works</a></li>
-        <li><strong>Repair.</strong> New insulation, new drywall, tape, texture and paint, with knockdown or other texture matched to the rest of the ceiling so the patch doesn&rsquo;t show.</li>
-      </ol>
-      <p>Water often runs along joists and down the inside of walls, so the walls below the stain are checked too. If water reached the floor, <a href="/water-removal/">emergency water removal</a> comes first.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/ceiling-leak-drying.jpg" alt="A blue air mover on a tile floor against a wall" width="1475" height="830" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Find and stop the source.</strong> An HVAC technician, plumber or roofer fixes the cause. A tarp goes on the roof if rain is still getting in.</li>
+            <li><strong>Measure the moisture.</strong> A moisture meter and thermal camera show how far the water spread across the ceiling and down the walls, which is usually wider than the stain.</li>
+            <li><strong>Decide what stays.</strong> A small, recent, clean-water stain can often be dried in place. A ceiling that sagged, stayed wet for days or has wet insulation above it is usually opened up.</li>
+            <li><strong>Remove wet insulation and damaged drywall.</strong> Soaked insulation is bagged out and the wet section of ceiling is cut back to sound drywall.</li>
+            <li><strong>Dry the framing and attic space.</strong> Dehumidifiers and air movers run until the joists and remaining drywall read dry. <a href="/drying/">How structural drying works</a></li>
+            <li><strong>Repair.</strong> New insulation, new drywall, tape, texture and paint, with knockdown or other texture matched to the rest of the ceiling so the patch doesn&rsquo;t show.</li>
+          </ol>
+          <p>Water often runs along joists and down the inside of walls, so the walls below the stain are checked too. If water reached the floor, <a href="/water-removal/">emergency water removal</a> comes first.</p>
+        </div>
+      </div>
     </div>
   </section>
 

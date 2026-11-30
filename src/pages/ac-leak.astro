@@ -209,18 +209,22 @@ const hasCeiling = existsSync('public/images/ac-leak-ceiling.jpg');
       </div>
       <p>An HVAC technician fixes the cause: clears the drain line, replaces the pan, installs or resets the float switch, or repairs a frozen coil. That stops new water. It does not dry your house. Water already in the ceiling, walls, insulation and floor stays there unless it is measured and dried.</p>
       <p>Restoration covers the rest:</p>
-      {hasMapping && (
-        <figure class="figure">
-          <img src="/images/ac-leak-mapping.jpg" alt="A thermal camera showing a yellow and pink thermal image of a wall" width="1037" height="460" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Moisture mapping with meters and a thermal camera to find every wet area, including inside walls and above the ceiling.</li>
-        <li>Removing what can&rsquo;t be dried, such as soaked insulation, sagging drywall and swollen baseboards.</li>
-        <li>Drying with dehumidifiers and air movers, with readings logged daily. <a href="/drying/">Structural drying</a></li>
-        <li>Photos and moisture logs for your records and your insurer.</li>
-      </ul>
-      <p>The best order is the HVAC company first to stop the water, then drying the same day. If the HVAC company can&rsquo;t come until tomorrow, drying can still start as long as the AC stays off.</p>
+      <div class="split">
+        {hasMapping && (
+          <figure class="figure">
+            <img src="/images/ac-leak-mapping.jpg" alt="A thermal camera showing a yellow and pink thermal image of a wall" width="1037" height="460" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Moisture mapping with meters and a thermal camera to find every wet area, including inside walls and above the ceiling.</li>
+            <li>Removing what can&rsquo;t be dried, such as soaked insulation, sagging drywall and swollen baseboards.</li>
+            <li>Drying with dehumidifiers and air movers, with readings logged daily. <a href="/drying/">Structural drying</a></li>
+            <li>Photos and moisture logs for your records and your insurer.</li>
+          </ul>
+          <p>The best order is the HVAC company first to stop the water, then drying the same day. If the HVAC company can&rsquo;t come until tomorrow, drying can still start as long as the AC stays off.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -230,19 +234,23 @@ const hasCeiling = existsSync('public/images/ac-leak-ceiling.jpg');
       <div class="section-head">
         <h2>How AC leak damage is dried and repaired in Fort Myers</h2>
       </div>
-      {hasCeiling && (
-        <figure class="figure">
-          <img src="/images/ac-leak-ceiling.jpg" alt="A long water stain streak on a white ceiling" width="1458" height="820" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li><strong>Ceiling.</strong> A small stain from a short leak can often be dried in place. A sagging, soft or stained-through ceiling is usually cut out and replaced, and the wet insulation above it is removed.</li>
-        <li><strong>Walls.</strong> Drywall beside an air handler closet often wicks water up from the floor. If caught early it can usually be dried in place; if it stayed wet for days, the bottom of the wall may be cut out.</li>
-        <li><strong>Floors.</strong> Tile on slab usually stays and is dried. Luxury vinyl plank often has to be lifted because it traps water on the concrete. Carpet pad near the closet is usually replaced. <a href="/floors/">Water-damaged floors</a></li>
-        <li><strong>Closet.</strong> The air handler platform, closet baseboards and any particle board nearby are checked for swelling.</li>
-        <li><strong>Attic insulation.</strong> Wet blown-in insulation is pulled back or removed so the ceiling drywall can dry from above, then replaced once the ceiling reads dry.</li>
-      </ul>
-      <p>A clean-water AC leak caught early often dries in a few days once drying starts. Leaks that ran for weeks take longer and usually mean more tear-out.</p>
+      <div class="split">
+        {hasCeiling && (
+          <figure class="figure">
+            <img src="/images/ac-leak-ceiling.jpg" alt="A long water stain streak on a white ceiling" width="1458" height="820" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li><strong>Ceiling.</strong> A small stain from a short leak can often be dried in place. A sagging, soft or stained-through ceiling is usually cut out and replaced, and the wet insulation above it is removed.</li>
+            <li><strong>Walls.</strong> Drywall beside an air handler closet often wicks water up from the floor. If caught early it can usually be dried in place; if it stayed wet for days, the bottom of the wall may be cut out.</li>
+            <li><strong>Floors.</strong> Tile on slab usually stays and is dried. Luxury vinyl plank often has to be lifted because it traps water on the concrete. Carpet pad near the closet is usually replaced. <a href="/floors/">Water-damaged floors</a></li>
+            <li><strong>Closet.</strong> The air handler platform, closet baseboards and any particle board nearby are checked for swelling.</li>
+            <li><strong>Attic insulation.</strong> Wet blown-in insulation is pulled back or removed so the ceiling drywall can dry from above, then replaced once the ceiling reads dry.</li>
+          </ul>
+          <p>A clean-water AC leak caught early often dries in a few days once drying starts. Leaks that ran for weeks take longer and usually mean more tear-out.</p>
+        </div>
+      </div>
     </div>
   </section>
 

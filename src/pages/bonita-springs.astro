@@ -112,19 +112,23 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
       <div class="section-head">
         <h2>Imperial River Flooding in Bonita Springs: When Is It Safe to Start Cleanup?</h2>
       </div>
-      <p>Not while the water is still up. The order is:</p>
-      <ol class="steps">
-        <li><strong>While the river is high:</strong> stay out of the water, keep the power off at wet areas and photograph the waterline from a safe spot.</li>
-        <li>Once it has receded and officials say it is safe: go in with boots, gloves and an N95 mask, and photograph every room before moving anything.</li>
-        <li><strong>Start removal right away:</strong> floodwater is Category 3 even when it looks clear, and mold can start within 24 to 48 hours. Wet drywall, insulation, carpet and pad usually come out before drying.</li>
-      </ol>
-      <p><strong>Why the river keeps rising after the rain stops</strong></p>
-      <p>The Imperial River carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes. A clear sky does not mean the water has peaked.</p>
-      {hasRiver && (
-        <figure class="figure">
-          <img src="/images/bonita-springs-river.jpg" alt="Illustration of a flooded residential street with two blue dumpsters floating in brown floodwater" width="1200" height="866" loading="lazy" />
-        </figure>
-      )}
+      <div class="split">
+        <div class="split-text">
+          <p>Not while the water is still up. The order is:</p>
+          <ol class="steps">
+            <li><strong>While the river is high:</strong> stay out of the water, keep the power off at wet areas and photograph the waterline from a safe spot.</li>
+            <li>Once it has receded and officials say it is safe: go in with boots, gloves and an N95 mask, and photograph every room before moving anything.</li>
+            <li><strong>Start removal right away:</strong> floodwater is Category 3 even when it looks clear, and mold can start within 24 to 48 hours. Wet drywall, insulation, carpet and pad usually come out before drying.</li>
+          </ol>
+          <p><strong>Why the river keeps rising after the rain stops</strong></p>
+          <p>The Imperial River carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes. A clear sky does not mean the water has peaked.</p>
+        </div>
+        {hasRiver && (
+          <figure class="figure">
+            <img src="/images/bonita-springs-river.jpg" alt="Illustration of a flooded residential street with two blue dumpsters floating in brown floodwater" width="1200" height="866" loading="lazy" />
+          </figure>
+        )}
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -148,22 +152,26 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
       <div class="section-head">
         <h2>Water Damage Services in Bonita Springs</h2>
       </div>
-      {hasServices && (
-        <figure class="figure">
-          <img src="/images/bonita-springs-services.jpg" alt="Illustration of a living room being dried with a blue air mover and furniture covered in plastic sheeting" width="917" height="470" loading="lazy" />
-        </figure>
-      )}
-      <ul>
-        <li>Imperial River flooding cleanup in Bonita Springs: flood-cut, clean and dry after the water has gone down.</li>
-        <li>Coastal condo water damage in Bonita Springs: leaks between units and from shared risers.</li>
-        <li>Seasonal home water damage in Bonita Springs: leaks that ran while owners were away for the summer.</li>
-        <li>AC leak cleanup in Bonita Springs: condensate drains that clog in humid weather.</li>
-        <li>Water heater leak cleanup in Bonita Springs: tanks and fittings aging in salt air.</li>
-        <li>Water damaged floor repair in Bonita Springs: tile and wood after flooding or a slow leak.</li>
-        <li>Emergency water removal in Bonita Springs and structural drying in Bonita Springs: extraction first, then readings logged daily.</li>
-        <li>Sewage cleanup in Bonita Springs: backups and flood-related contamination.</li>
-        <li>Burst pipe cleanup in Bonita Springs: failed supply lines.</li>
-      </ul>
+      <div class="split">
+        {hasServices && (
+          <figure class="figure">
+            <img src="/images/bonita-springs-services.jpg" alt="Illustration of a living room being dried with a blue air mover and furniture covered in plastic sheeting" width="917" height="470" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ul>
+            <li>Imperial River flooding cleanup in Bonita Springs: flood-cut, clean and dry after the water has gone down.</li>
+            <li>Coastal condo water damage in Bonita Springs: leaks between units and from shared risers.</li>
+            <li>Seasonal home water damage in Bonita Springs: leaks that ran while owners were away for the summer.</li>
+            <li>AC leak cleanup in Bonita Springs: condensate drains that clog in humid weather.</li>
+            <li>Water heater leak cleanup in Bonita Springs: tanks and fittings aging in salt air.</li>
+            <li>Water damaged floor repair in Bonita Springs: tile and wood after flooding or a slow leak.</li>
+            <li>Emergency water removal in Bonita Springs and structural drying in Bonita Springs: extraction first, then readings logged daily.</li>
+            <li>Sewage cleanup in Bonita Springs: backups and flood-related contamination.</li>
+            <li>Burst pipe cleanup in Bonita Springs: failed supply lines.</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 

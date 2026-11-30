@@ -123,11 +123,6 @@ const hasArrival = existsSync('public/images/commercial-arrival.jpg');
       <div class="section-head">
         <h2>The Building Type Changes the Plan</h2>
       </div>
-      {hasBuildings && (
-        <figure class="figure">
-          <img src="/images/commercial-buildings.jpg" alt="An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left" width="1453" height="820" loading="lazy" />
-        </figure>
-      )}
       <div class="table-wrap">
         <table>
           <thead>
@@ -143,7 +138,16 @@ const hasArrival = existsSync('public/images/commercial-arrival.jpg');
           </tbody>
         </table>
       </div>
-      <p>The last row is more Southwest Florida than it looks. Seasonal businesses and empty suites are common here, and a vacant space is where a small leak has the longest head start.</p>
+      <div class="split">
+        {hasBuildings && (
+          <figure class="figure">
+            <img src="/images/commercial-buildings.jpg" alt="An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left" width="1453" height="820" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <p>The last row is more Southwest Florida than it looks. Seasonal businesses and empty suites are common here, and a vacant space is where a small leak has the longest head start.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -187,21 +191,25 @@ const hasArrival = existsSync('public/images/commercial-arrival.jpg');
       <div class="section-head">
         <h2>What Happens After We Arrive</h2>
       </div>
-      {hasArrival && (
-        <figure class="figure">
-          <img src="/images/commercial-arrival.jpg" alt="Illustration of an office hallway with plastic containment, stacked cut drywall and a grey air mover" width="1453" height="820" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Make the space safe.</strong> Power to wet areas is isolated, and the water source is confirmed shut.</li>
-        <li><strong>Remove standing water.</strong> Heavy extraction first, as described in water removal.</li>
-        <li><strong>Map the moisture.</strong> Meters and a thermal camera follow the water through ceilings, wall cavities, floors and the space above the grid, and into adjoining suites.</li>
-        <li><strong>Contain.</strong> Barriers go up where demolition or mold risk calls for them, and shared air handling is kept from moving moisture or odor to dry suites.</li>
-        <li><strong>Take out what cannot dry.</strong> Wet ceiling tiles, insulation and drywall that stayed wet, and carpet where it applies, are removed and bagged.</li>
-        <li><strong>Dry to readings.</strong> Air movers and dehumidifiers run, and readings are logged every day until the materials match a dry standard, the same method used in structural drying.</li>
-        <li><strong>Treat surfaces after drying is confirmed.</strong> Antimicrobial treatment goes on once the materials are dry, not before.</li>
-        <li><strong>Hand over the records.</strong> Photos, readings, a dated work log and a list of removed materials go to whoever is handling the claim and the repair.</li>
-      </ol>
+      <div class="split">
+        {hasArrival && (
+          <figure class="figure">
+            <img src="/images/commercial-arrival.jpg" alt="Illustration of an office hallway with plastic containment, stacked cut drywall and a grey air mover" width="1453" height="820" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Make the space safe.</strong> Power to wet areas is isolated, and the water source is confirmed shut.</li>
+            <li><strong>Remove standing water.</strong> Heavy extraction first, as described in water removal.</li>
+            <li><strong>Map the moisture.</strong> Meters and a thermal camera follow the water through ceilings, wall cavities, floors and the space above the grid, and into adjoining suites.</li>
+            <li><strong>Contain.</strong> Barriers go up where demolition or mold risk calls for them, and shared air handling is kept from moving moisture or odor to dry suites.</li>
+            <li><strong>Take out what cannot dry.</strong> Wet ceiling tiles, insulation and drywall that stayed wet, and carpet where it applies, are removed and bagged.</li>
+            <li><strong>Dry to readings.</strong> Air movers and dehumidifiers run, and readings are logged every day until the materials match a dry standard, the same method used in structural drying.</li>
+            <li><strong>Treat surfaces after drying is confirmed.</strong> Antimicrobial treatment goes on once the materials are dry, not before.</li>
+            <li><strong>Hand over the records.</strong> Photos, readings, a dated work log and a list of removed materials go to whoever is handling the claim and the repair.</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 

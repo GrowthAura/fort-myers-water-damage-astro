@@ -90,21 +90,25 @@ const hasDrying = existsSync('public/images/flood-cleanup-drying.jpg');
         <h2>Flooded Home Cleanup in Fort Myers: Safe Re-Entry First</h2>
       </div>
       <p>The water may be gone from the street and still be dangerous inside. Before you walk in:</p>
-      {hasReentry && (
-        <figure class="figure">
-          <img src="/images/flood-cleanup-reentry.jpg" alt="An open doorway into a home interior with a floor mat at the threshold" width="495" height="278" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Wait for the all-clear.</strong> Do not go back until local officials say the area is safe, and treat any structure that shifted or sagged as off limits.</li>
-        <li><strong>Power off first.</strong> Have the electricity shut off at the main from a dry spot, and do not touch outlets, panels or appliances while standing in water. If the panel is wet, an electrician checks it before anything is turned back on.</li>
-        <li>Smell for gas and leave if you smell it.</li>
-        <li><strong>Dress for contamination:</strong> boots, waterproof gloves, eye protection and an N95 mask. Floodwater can carry sewage and chemicals.</li>
-        <li><strong>Open doors and windows to air the house out.</strong> If it has been shut up for days, step in briefly, open up, and wait outside before working.</li>
-        <li><strong>Photograph everything before moving it:</strong> the waterline on each wall, damaged contents, appliances, the street.</li>
-        <li><strong>Skip anything wet you plan to eat.</strong> Food, drinks and medicines that touched floodwater are thrown out. When in doubt, throw it out.</li>
-      </ol>
-      <p>A wet house that cannot be dried within a day or two should be assumed to have mold growing, hidden or not. Every other step on the first day is in the first-hour water damage checklist.</p>
+      <div class="split">
+        {hasReentry && (
+          <figure class="figure">
+            <img src="/images/flood-cleanup-reentry.jpg" alt="An open doorway into a home interior with a floor mat at the threshold" width="495" height="278" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Wait for the all-clear.</strong> Do not go back until local officials say the area is safe, and treat any structure that shifted or sagged as off limits.</li>
+            <li><strong>Power off first.</strong> Have the electricity shut off at the main from a dry spot, and do not touch outlets, panels or appliances while standing in water. If the panel is wet, an electrician checks it before anything is turned back on.</li>
+            <li>Smell for gas and leave if you smell it.</li>
+            <li><strong>Dress for contamination:</strong> boots, waterproof gloves, eye protection and an N95 mask. Floodwater can carry sewage and chemicals.</li>
+            <li><strong>Open doors and windows to air the house out.</strong> If it has been shut up for days, step in briefly, open up, and wait outside before working.</li>
+            <li><strong>Photograph everything before moving it:</strong> the waterline on each wall, damaged contents, appliances, the street.</li>
+            <li><strong>Skip anything wet you plan to eat.</strong> Food, drinks and medicines that touched floodwater are thrown out. When in doubt, throw it out.</li>
+          </ol>
+          <p>A wet house that cannot be dried within a day or two should be assumed to have mold growing, hidden or not. Every other step on the first day is in the first-hour water damage checklist.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -196,22 +200,26 @@ const hasDrying = existsSync('public/images/flood-cleanup-drying.jpg');
       <div class="section-head">
         <h2>How a Flooded House Gets Cleaned and Dried</h2>
       </div>
-      {hasDrying && (
-        <figure class="figure">
-          <img src="/images/flood-cleanup-drying.jpg" alt="Illustration of a flood cut room with a coiled hose, a wet vacuum and a dehumidifier" width="1200" height="650" loading="lazy" />
-        </figure>
-      )}
-      <ol class="steps">
-        <li><strong>Safety check.</strong> Power, gas, structure and a quick look at what the water carried in.</li>
-        <li><strong>Remove the water and silt.</strong> Pumps and extractors for standing water, then shovels and squeegees for mud. See emergency water removal.</li>
-        <li><strong>Muck-out and sort.</strong> Carpet, pad, soaked drywall and insulation, and anything porous come out and go to the curb pile, with photos first.</li>
-        <li>Wash and disinfect hard surfaces, framing and the slab.</li>
-        <li><strong>Open the walls.</strong> Drywall and insulation that touched floodwater are cut out, usually above the waterline, so the studs and cavity can dry.</li>
-        <li><strong>Dry to readings.</strong> Dehumidifiers and air movers run while moisture meters log wall, framing and slab readings each visit. See structural drying.</li>
-        <li><strong>Treat and confirm.</strong> Remaining surfaces are checked for mold growth before anything is closed back up.</li>
-        <li><strong>Rebuild.</strong> Insulation, drywall, flooring and cabinets go back only once readings say dry.</li>
-      </ol>
-      <p>Do not close the walls on a schedule. Drywall installed over damp framing is how a flood job turns into a mold job six weeks later.</p>
+      <div class="split">
+        {hasDrying && (
+          <figure class="figure">
+            <img src="/images/flood-cleanup-drying.jpg" alt="Illustration of a flood cut room with a coiled hose, a wet vacuum and a dehumidifier" width="1200" height="650" loading="lazy" />
+          </figure>
+        )}
+        <div class="split-text">
+          <ol class="steps">
+            <li><strong>Safety check.</strong> Power, gas, structure and a quick look at what the water carried in.</li>
+            <li><strong>Remove the water and silt.</strong> Pumps and extractors for standing water, then shovels and squeegees for mud. See emergency water removal.</li>
+            <li><strong>Muck-out and sort.</strong> Carpet, pad, soaked drywall and insulation, and anything porous come out and go to the curb pile, with photos first.</li>
+            <li>Wash and disinfect hard surfaces, framing and the slab.</li>
+            <li><strong>Open the walls.</strong> Drywall and insulation that touched floodwater are cut out, usually above the waterline, so the studs and cavity can dry.</li>
+            <li><strong>Dry to readings.</strong> Dehumidifiers and air movers run while moisture meters log wall, framing and slab readings each visit. See structural drying.</li>
+            <li><strong>Treat and confirm.</strong> Remaining surfaces are checked for mold growth before anything is closed back up.</li>
+            <li><strong>Rebuild.</strong> Insulation, drywall, flooring and cabinets go back only once readings say dry.</li>
+          </ol>
+          <p>Do not close the walls on a schedule. Drywall installed over damp framing is how a flood job turns into a mold job six weeks later.</p>
+        </div>
+      </div>
     </div>
   </section>
 
