@@ -224,3 +224,17 @@ dropped). Place caveat stands: this is the same Brooklyn video as the
 round-2 file; the banner is gone, the place is still Brooklyn, not Bonita
 Springs. `width`/`height` on the img tag set from the real size. Verifier
 exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 5) — river figure HELD, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`bonita-springs-river.jpg` HELD (installed 499x360 file stays). The
+batch-5 cloud-browser frame (h-YUmmO8ZFs @ 64s) is the same moment from the
+same 360p-max video — the browser screenshot is an upscale of a 640x360
+frame, so a crop from it has LESS effective detail (~460x360) than the
+installed file. Display-size side-by-side
+(`qa/images/stage-batch5/bonita-river-side-by-side.jpg`, 1132x817) proves no
+genuine gain; the new crop's framing is also slightly tighter on the woman.
+The AP watermark top-right (left edge x=1161, measured) would have needed a
+crop anyway. This slot needs a different (higher-res) video, not another
+capture from h-YUmmO8ZFs. Full batch-5 report:
+`qa/FINDINGS-fullres-batch5.md`.

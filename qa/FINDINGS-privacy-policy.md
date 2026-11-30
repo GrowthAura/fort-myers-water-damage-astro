@@ -208,3 +208,16 @@ bottom-right — none exists in the pixels at 100%. ALT CORRECTED: the worker
 is removing the bathroom vanity, not tearing out a wall. `width`/`height` on
 the img tag set from the real size. Verifier exit 0. Full batch-4 report:
 `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 5) — choices figure HELD, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`privacy-policy-choices.jpg` HELD (installed 499x360 file stays). The
+batch-5 cloud-browser frame (h-YUmmO8ZFs @ 106s) is the same moment from the
+same 360p-max video — the browser screenshot is an upscale of a 640x360
+frame, so a crop from it has LESS effective detail (~454x360) than the
+installed file. Display-size side-by-side
+(`qa/images/stage-batch5/privacy-choices-side-by-side.jpg`, 1132x817) proves
+no genuine gain; the installed framing (man's face more toward camera) is as
+good or better. This slot needs a different (higher-res) video, not another
+capture from h-YUmmO8ZFs. Full batch-5 report:
+`qa/FINDINGS-fullres-batch5.md`.

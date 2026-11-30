@@ -77,3 +77,13 @@ button (bottom-right corner) are excluded by the right edge. ALT CORRECTED:
 the ceiling is beige/tan, not white — "white" -> "beige". `width`/`height`
 on the img tag set from the real size. Crop viewed at 100%. Verifier exit
 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 5) — sagging figure installed, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`ceiling-leak-sagging.jpg` replaced 544x360 with a 1251x828 full-res frame
+(UerSWuet54Y @ 576s, 720p max, cloud-browser batch 5; requested 570s had a
+man drilling obscuring the panel). Popcorn ceiling panel sagging down with a
+large brown water stain, worker in mask/ear protection bottom-right not
+obscuring the panel; slight softness; no banner/watermark. Crop
+(110,0,1361,828). `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.

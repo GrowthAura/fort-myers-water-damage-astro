@@ -93,3 +93,15 @@ t=60) shows him from behind, carrying drywall past the exposed studs, sharp.
 Same 480p source, no honest resolution gain. The installed file stays; a
 better frame needs a different video or a still moment. Verifier exit 0
 (unchanged). Full batch-1 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 5) — camera figure installed, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`cast-iron-pipe-camera.jpg` replaced 640x295 with a 1464x675 full-res frame
+(LFIcRlAOFw0 @ 25s, 720p max, cloud-browser batch 5; requested 20s was the
+trench/monitor setup). Sewer-camera view down a dark scaled/corroded
+cast-iron pipe, pipe opening centred. The burned-in "4 ft" distance overlay
+(x~1010-1190, y~690-760, located by viewing the bottom-right quadrant at
+100%) is excluded by ending the crop at y=675 (crop (5,0,1469,675)).
+Camera-light flare washes out the bottom-left corner (in the scene, same as
+the installed file). `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.

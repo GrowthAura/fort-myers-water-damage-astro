@@ -69,3 +69,21 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
 
 Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video UhdEyTKozII at 0:21 (2160p 4K), player frame cropped to 4:3 (229,68,1138,750). Old 480x360 → new 909x682 (1.89x linear). HAND DISCLOSURE: the hand is fingertips-only at 0:21 (two fingertips touching the pan at the bottom-right corner). The 0:18 frame shows the full hand but carries a buffering spinner; the 0:20 frames are washed out — so 0:21 is the best clean full-res frame; the alt ("a hand touching...") stays accurate. The channel's small red Subscribe watermark at the frame's right edge is excluded by the centred crop. QA by viewed pixels at 100%: sharp, scene matches the alt (rust-stained condensate drain pan under a ceiling air handler), no captions, no overlays, no progress bar in the crop (bar top row measured y=758, crop ends y=750). Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 24. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 909). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 5) — mapping figure installed, alt corrected, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`ac-leak-mapping.jpg` replaced 640x284 with a 1037x460 full-res frame
+(6LHEO6giT2A @ 0s exact, 1080p, cloud-browser batch 5). Thermal camera
+close-up, yellow/pink thermal image, all three on-screen readings (73.2, 77.3,
+70.0) fully visible. The burned-in "CALIBER HOME INSPECTIONS, LLC" banner
+(white-text top row y=620) and the leg at top-right are both excluded by
+ending the crop at x=1037 (crop (0,215,1037,675)). The camera's top curve and
+E8 logo are cut by this crop — no clean crop keeps both the full display and
+the camera top at the slot ratio; disclosed trade-off. The first staged crop
+(0,30,1290,602) cut the display bottom and was rejected + restaged twice.
+ALT CORRECTED: no hand is visible in any frame of this video — "a hand
+holding a thermal camera" -> "a thermal camera". The installed alt was wrong
+for the installed file too, and the installed file carried a tiny CALIBER
+house-logo sliver at its bottom-right corner, which the new crop removes.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.

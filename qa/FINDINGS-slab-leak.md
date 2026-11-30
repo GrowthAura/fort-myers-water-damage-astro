@@ -172,3 +172,21 @@ muddy water (0/3 of the installed alt's claims visible). The installed
 left, so it is better for the page. A better hero needs a different video or
 a re-capture of the wider hole view at ~3:17. Verifier re-run exit 0.
 Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.
+
+## Images (full-res batch 5) — drying figure installed, hero re-capture HELD, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`slab-leak-drying.jpg` replaced 640x299 with a 1201x561 full-res frame
+(0INQhLXmkCs @ 14s, 1080p, cloud-browser batch 5). Flood-cut wall with
+exposed studs and CertainTeed insulation, blue dehumidifier on a tile floor.
+Phone "866-869-4167" (white-text bottom y=108), "FLOOD DAMAGE PRO" and the
+"Available 24/7" blue banner (top y=682) are ALL excluded by the crop
+(200,120,1401,681). The left windowsill is cut by this crop (disclosed).
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+HERO HELD: the batch-5 re-capture (NJWss4WGBHA @ 199s, 2160p 4K, wider view)
+IS sharper, but the worker's head is cut at the top edge and the pipe fitting
+is obscured by the plastic sheet the worker is holding over the hole's
+centre; display-size side-by-side
+(`qa/images/stage-batch5/slab-leak-hero-side-by-side.jpg`, 495x371) proves
+it. The installed 480x360 hero (hole + fitting + muddy water + white slab
+edge, clean, no people) stays. Needs a different video. Full batch-5 report:
+`qa/FINDINGS-fullres-batch5.md`.

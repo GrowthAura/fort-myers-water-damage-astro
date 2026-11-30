@@ -184,3 +184,14 @@ are excluded by the right edge. The worker's shoe-cover foot at the bottom
 is part of the scene. Alt unchanged. `width`/`height` on the img tag set
 from the real size. Crop viewed at 100%. Verifier exit 0. Full batch-3
 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 5) — water figure installed, 2026-11-30 <!-- images-fullres-batch5 -->
+
+`cape-coral-water.jpg` replaced 640x320 with a 1474x737 full-res frame
+(cOkqhYAlu4U @ 201s, 2160p 4K, cloud-browser batch 5). Flooded
+drinking-water meter box in grass, dark/brown water, meter visible in the
+centre, probe stick at left; exact match, sharp/well-lit. The tiny channel
+subscribe mark at the extreme bottom-right edge is excluded by ending the
+crop at y=737 (crop (0,0,1474,737)). `width`/`height` on the img tag set from
+the real size. Verifier exit 0. Full batch-5 report:
+`qa/FINDINGS-fullres-batch5.md`.

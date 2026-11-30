@@ -85,3 +85,20 @@ on the control box and the "WELL-X-TROL" tank label are real equipment labels
 in the scene (same class as the DRI-EAZ caveat). `width`/`height` on the img
 tag set from the real size. Crop viewed at 100%: no watermark. Verifier exit 0.
 Full batch-1 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 5) — well + services figures installed, 2026-11-30 <!-- images-fullres-batch5 -->
+
+Two figures installed from cloud-browser batch 5. `lehigh-acres-well.jpg`
+replaced 640x288 with a 1474x663 full-res frame (9fTzXVIQDBY @ 125s, 1080p;
+requested 120s was an electrical switch). Pressure gauge, brass valves, blue
+PEX pipe, hand turning a valve. "THE FAMILY Handyman" watermark (grey-text
+top row y=704) excluded by ending the crop at y=663 (crop (0,0,1474,663)).
+`lehigh-acres-services.jpg` replaced 640x306 with a 1471x703 full-res frame
+(0INQhLXmkCs @ 33s, 1080p). Two orange Ridgid air movers + blue LGR 2000
+dehumidifier. The phone-number banner and "FLOOD DAMAGE PRO" logo are both
+excluded by the crop (0,125,1471,828) — the first staged crop
+(0,100,1474,805) CAUGHT the logo at its top-right corner, proving the
+white-text detector's y=79 was wrong; restaged to start y=125 and re-verified
+at 100%. The LGR 2000 label sits at the top edge, slightly cut — same as the
+installed file. `width`/`height` on both img tags set from the real sizes.
+Verifier exit 0. Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.
