@@ -53,6 +53,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # NOTE: no breadcrumb exclusion needed for "Home" on this page (unlike pages 14 and
 # 20): the paste body DOES contain standalone "home" (4x by the verifier's
@@ -158,8 +159,8 @@ check('intro Call button present right after intro paragraph in hero (btn-call, 
       and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
 check('intro paragraph is the lede (starts "Water damage restoration in Lehigh Acres often begins outside the house")',
       'Water damage restoration in Lehigh Acres often begins outside the house: a private well keeps pushing water into a broken line until its pump is switched off.' in raw)
-check('three-questions steps present (3)',
-      all(x in raw for x in ['<strong>Does the well pump keep running with every tap off?</strong>', '<strong>Are toilets, tubs or floor drains gurgling or backing up after rain?</strong>', '<strong>Is the water coming from a fixture, the AC closet or a supply line?</strong>']))
+check('three-questions steps present, plain text (3 - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['Does the well pump keep running with every tap off?', 'Are toilets, tubs or floor drains gurgling or backing up after rain?', 'Is the water coming from a fixture, the AC closet or a supply line?']))
 check('floodwater paragraph present', 'If the water is arriving from outside after a storm, it is floodwater, Category 3, however clear it looks.' in raw)
 check('what-leaked table present (5 rows)',
       all(x in raw for x in ['<td>Pressure tank</td>', '<td>Well pump and lines</td>', '<td>Water softener</td>', '<td>Under-sink filter or reverse osmosis unit</td>', '<td>Septic system</td>']))

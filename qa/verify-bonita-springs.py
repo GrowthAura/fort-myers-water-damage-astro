@@ -60,6 +60,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # NOTE: no breadcrumb exclusion needed on this page (unlike Lehigh Acres, like
 # Cape Coral): the paste body DOES contain standalone "home" (7x by the verifier's
@@ -164,10 +165,10 @@ check('intro Call button present right after intro paragraph in hero (btn-call, 
       and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
 check('intro paragraph is the lede (starts "Water damage restoration in Bonita Springs often means waiting")',
       'Water damage restoration in Bonita Springs often means waiting for the Imperial River to drop before anyone can safely start.' in raw)
-check('numbered steps present (3, bold leads with colons)',
-      all(x in raw for x in ['<li><strong>While the river is high:</strong> stay out of the water, keep the power off at wet areas and photograph the waterline from a safe spot.</li>',
-                            '<li><strong>Once it has receded and officials say it is safe:</strong> go in with boots, gloves and an N95 mask, and photograph every room before moving anything.</li>',
-                            '<li><strong>Start removal right away:</strong> floodwater is Category 3 even when it looks clear, and mold can start within 24 to 48 hours. Wet drywall, insulation, carpet and pad usually come out before drying.</li>']))
+check('numbered steps present (3, plain text - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['<li>While the river is high: stay out of the water, keep the power off at wet areas and photograph the waterline from a safe spot.</li>',
+                            '<li>Once it has receded and officials say it is safe: go in with boots, gloves and an N95 mask, and photograph every room before moving anything.</li>',
+                            '<li>Start removal right away: floodwater is Category 3 even when it looks clear, and mold can start within 24 to 48 hours. Wet drywall, insulation, carpet and pad usually come out before drying.</li>']))
 check('"Why the river keeps rising after the rain stops" is a BOLD LABEL, not a heading',
       '<p><strong>Why the river keeps rising after the rain stops</strong></p>' in raw
       and '<h2>Why the river keeps rising' not in raw and '<h3>Why the river keeps rising' not in raw)

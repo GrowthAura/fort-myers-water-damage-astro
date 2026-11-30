@@ -53,6 +53,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # NOTE: no breadcrumb exclusion needed on this page (unlike pages 14 and 20):
 # the paste body DOES contain standalone "home" (2x by the verifier's tokenizer:
@@ -146,8 +147,8 @@ check('intro paragraph is the lede (starts "In Fort Myers, a water damage insura
       'In Fort Myers, a water damage insurance claim runs on deadlines and records that start the day the water does.' in raw)
 check('coverage table present (6 rows)',
       all(x in raw for x in ['<td>A burst pipe or a failed appliance</td>', '<td>A slow leak behind a wall or under the slab, such as a slab leak or an aging cast iron drain</td>', '<td>An AC drain line that overflowed</td>', '<td>Rain through a storm-damaged roof, with a ceiling leak as the result</td>', '<td>Rising water, storm surge or an overflowing canal, the kind of flood cleanup job</td>', '<td>A drain or sewage backup</td>']))
-check('The Clock steps present (7: day one / as soon as possible / 7 days report / 7 days estimate / 60 days / one year / 18 months)',
-      all(x in raw for x in ['<strong>Day one:</strong>', '<strong>As soon as possible:</strong>', '<strong>Within 7 days of your report:</strong>', '<strong>Within 7 days of an adjuster generating an estimate:</strong>', '<strong>Within 60 days of your notice:</strong>', '<strong>One year from the date of loss:</strong>', '<strong>18 months from the date of loss:</strong>']))
+check('The Clock steps present, plain text (7: day one / as soon as possible / 7 days report / 7 days estimate / 60 days / one year / 18 months - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['Day one:', 'As soon as possible:', 'Within 7 days of your report:', 'Within 7 days of an adjuster generating an estimate:', 'Within 60 days of your notice:', 'One year from the date of loss:', '18 months from the date of loss:']))
 check('dates-run paragraph present', 'The dates run from the loss, not from when you finally got around to the paperwork.' in raw)
 check('mitigation paragraph present', 'Most policies expect you to protect the property after a loss, and the state&rsquo;s own claims guidance says the same: make and document the emergency repairs needed to prevent more damage, keep receipts, and photograph before and after.' in raw)
 check('mitigation bullets present (3)',

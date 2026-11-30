@@ -45,6 +45,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # BREADCRUMB CHROME EXCLUSION (documented, not a paste change): the paste body
 # contains NO standalone word "home" (only "house", "homeowners") - verified
@@ -160,15 +161,15 @@ check('rate paragraph present', 'Nothing about the rate changed between the two 
 check('line-items bullets present (7: response / moisture / drying equipment / removal / containment / cleaning / rebuild)',
       all(x in raw for x in ['<strong>Emergency response and extraction.</strong>', '<strong>Moisture inspection and mapping.</strong>', '<strong>Drying equipment.</strong>', '<strong>Removal of materials.</strong>', '<strong>Containment.</strong>', '<strong>Cleaning and antimicrobial treatment.</strong>', '<strong>Rebuild.</strong>']))
 check('insurers paragraph present', 'Insurers tend to question lines they cannot verify, which is why readings, photos and a drying log belong with every estimate.' in raw)
-check('questions steps present (8)',
-      all(x in raw for x in ['<strong>What is the drying goal, and how will you prove it was reached?</strong>',
-      '<strong>Will you take readings every day and share them with me?</strong>',
-      '<strong>Why is each material coming out, and what do the readings say about it?</strong>',
-      '<strong>How much equipment are you setting, and why that amount?</strong>',
-      '<strong>Are the emergency work and the rebuild estimated separately?</strong>',
-      '<strong>What am I signing, and does it do anything beyond authorizing the work?</strong>',
-      '<strong>Who will speak to my insurance company? (It should be you, first.)</strong>',
-      '<strong>How will you tell me if the scope changes, and will it be in writing before extra work starts?</strong>']))
+check('questions steps present, plain text (8 - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['What is the drying goal, and how will you prove it was reached?',
+      'Will you take readings every day and share them with me?',
+      'Why is each material coming out, and what do the readings say about it?',
+      'How much equipment are you setting, and why that amount?',
+      'Are the emergency work and the rebuild estimated separately?',
+      'What am I signing, and does it do anything beyond authorizing the work?',
+      'Who will speak to my insurance company? (It should be you, first.)',
+      'How will you tell me if the scope changes, and will it be in writing before extra work starts?']))
 check('watch-for-pressure paragraph present', 'Watch for pressure to sign on the spot, a document that signs over your insurance benefits, no moisture readings, or a vague &ldquo;we&rsquo;ll see when we get in there.&rdquo;' in raw)
 check('estimate-can-change paragraph present', 'Water is rarely only where it shows. Once walls are metered and flooring is lifted, the readings sometimes find wet insulation, a wet wall base or water under a floor that looked fine.' in raw)
 check('florida-insurance paragraph present', 'For property policies issued or renewed on or after January 1, 2023, Florida bars policyholders from assigning post-loss benefits to a contractor.' in raw)

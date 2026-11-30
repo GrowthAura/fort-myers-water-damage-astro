@@ -1,0 +1,214 @@
+# Bold fix — changed instances (owner order 2026-11-30 ~06:15 PKT)
+
+Rule: un-bold whole bullet lines + lead-ins over 45 chars. Words unchanged; only <strong> wrapping removed.
+
+Total un-bolded: 191 (203 flagged, 12 restored — see below)
+
+- ac-leak.astro:94 [whole-line] Catch the water with buckets and towels, and move furniture, rugs and electronics away.
+- ac-leak.astro:97 [long-lead] Photograph the stain, the drip, the pan and the wet floor before cleanup.
+- ac-leak.astro:155 [long-lead] An auxiliary drain pan under the air handler, with its own drain line.
+- ac-leak.astro:156 [whole-line] A separate overflow drain from the unit&rsquo;s own pan, also ending at a spot where you will notice it.
+- ac-leak.astro:157 [whole-line] A float switch in the pan or drain line that shuts the AC off when water rises.
+- ac-leak.astro:268 [whole-line] Shut your AC off and tell building management right away.
+- ac-leak.astro:269 [whole-line] Knock on the unit below and ask the owner to check their ceiling and walls.
+- ac-leak.astro:270 [whole-line] Photograph both units before anything is removed.
+- ac-leak.astro:288 [whole-line] Mold coverage is often capped.
+- appliance-leak.astro:205 [long-lead] Extract the water from the floor surface and, where reachable, under the cabinet base.
+- appliance-leak.astro:207 [long-lead] Map the moisture with meters and a thermal camera.
+- appliance-leak.astro:209 [long-lead] Dry with dehumidifiers and air movers, logging readings each visit.
+- appliance-leak.astro:210 [whole-line] Rebuild only when the readings say dry.
+- appliance-leak.astro:250 [whole-line] The damage to floors, walls and cabinets is often covered when the leak was sudden and accidental.
+- appliance-leak.astro:251 [whole-line] The appliance itself, and a slow leak that ran for a long time, may not be.
+- appliance-leak.astro:252 [whole-line] Some Florida policies have a limited water damage endorsement that caps this kind of loss.
+- appliance-leak.astro:253 [long-lead] Keep the failed hose or part, your photos and the repair invoice until the adjuster has seen them.
+- appliance-leak.astro:254 [whole-line] If the leak ran while you were away, say so in writing; see vacant home water damage.
+- appliance-leak.astro:267 [long-lead] Replace supply hoses every three to five years and use braided stainless steel,
+- appliance-leak.astro:268 [whole-line] Close the washer&rsquo;s valves when you are away, or fit an automatic shut-off valve or leak sensor behind the machine.
+- appliance-leak.astro:271 [long-lead] Check the dishwasher&rsquo;s door seal and the line under the sink
+- appliance-leak.astro:272 [long-lead] Replace plastic ice-maker lines with braided ones
+- bonita-springs.astro:119 [long-lead] Once it has receded and officials say it is safe:
+- burst-pipe.astro:96 [long-lead] Supply-line water is Category 1 (clean) when caught fast,
+- burst-pipe.astro:97 [long-lead] Pressurized lines release far more water than drain leaks,
+- burst-pipe.astro:98 [long-lead] Insurance often covers the sudden resulting damage,
+- burst-pipe.astro:119 [whole-line] On a private well, turn off the well pump at its breaker too.
+- burst-pipe.astro:120 [whole-line] Cut power at the breaker to rooms where water reaches outlets, cords or appliances.
+- burst-pipe.astro:121 [whole-line] Drain the pressure by opening a faucet at the lowest point of the house.
+- burst-pipe.astro:122 [whole-line] Turn off the water heater (breaker, or gas to pilot) if the water will be off for a while.
+- burst-pipe.astro:123 [whole-line] Move belongings out of the water and lift furniture onto blocks or foil.
+- burst-pipe.astro:124 [whole-line] Photograph the broken pipe or line, the water, and wet walls and floors before cleanup.
+- burst-pipe.astro:125 [whole-line] Call a plumber to repair the pipe, and start water removal and drying the same day.
+- burst-pipe.astro:139 [long-lead] Braided supply lines to toilets, sinks and faucets.
+- burst-pipe.astro:141 [long-lead] Water heater connectors and valves in garages, closets and condo utility rooms.
+- burst-pipe.astro:212 [long-lead] Runs under kitchen and bathroom cabinets and swells particle board bases.
+- burst-pipe.astro:213 [long-lead] In a condo, travels through the ceiling into the unit below.
+- burst-pipe.astro:308 [long-lead] Some Florida policies, often on older homes, carry a limited water damage endorsement that caps damage from plumbing.
+- burst-pipe.astro:309 [whole-line] Slow leaks that ran for weeks are often excluded as gradual.
+- burst-pipe.astro:310 [long-lead] Vacant homes can have limits after a set number of days unoccupied.
+- burst-pipe.astro:325 [whole-line] Know your main shut-off and make sure it turns easily.
+- burst-pipe.astro:326 [whole-line] Install leak sensors under sinks, behind toilets, at the water heater and washer, or an automatic shut-off valve on the main.
+- burst-pipe.astro:327 [long-lead] Replace polybutylene if your home still has it,
+- burst-pipe.astro:328 [whole-line] Turn off the main water when you leave for more than a few days.
+- cabinets.astro:167 [whole-line] The bottom shelf or toe-kick has swollen edges, a lifted seam or a darker color.
+- cabinets.astro:168 [whole-line] A door or drawer no longer closes square.
+- cabinets.astro:169 [whole-line] Thermofoil or paint is bubbling or peeling at the bottom of the doors.
+- cabinets.astro:170 [whole-line] A musty smell comes out when you open a door that has been shut overnight.
+- cabinets.astro:171 [whole-line] A fingertip pressed into the inside bottom corner leaves a dent or the board crumbles.
+- cabinets.astro:172 [whole-line] The wall behind or beside the cabinet has stains, peeling paint or a soft spot.
+- cabinets.astro:190 [long-lead] Stop the water and photograph everything first.
+- cabinets.astro:193 [long-lead] Empty the cabinet and take off the doors and drawers.
+- cast-iron-pipe.astro:105 [whole-line] Keep people and pets away from any area where wastewater is on the floor or the smell is strong.
+- cast-iron-pipe.astro:106 [whole-line] Cut power at the breaker if wastewater reaches outlets or appliances.
+- cast-iron-pipe.astro:108 [whole-line] Photograph the backup, wet floors, cracked tile and stained baseboards.
+- cast-iron-pipe.astro:109 [long-lead] Call a plumber for a camera inspection and a cleanup crew for the house.
+- cast-iron-pipe.astro:155 [long-lead] Check the year built on the Lee County Property Appraiser record or your closing documents.
+- cast-iron-pipe.astro:156 [long-lead] Look at exposed drain pipe under sinks, in the garage or at a cleanout.
+- ceiling-leak.astro:93 [long-lead] Turn off power at the breaker for any room where water drips from a light fixture, ceiling fan or smoke detector.
+- ceiling-leak.astro:95 [whole-line] Catch the water with buckets, towels and plastic sheeting, and move furniture, rugs and electronics out of the way.
+- ceiling-leak.astro:96 [long-lead] Draw a pencil line around the stain and note the time.
+- ceiling-leak.astro:97 [whole-line] Photograph and video the ceiling, the drip and anything damaged before you clean up.
+- ceiling-leak.astro:282 [whole-line] Tell building management and the unit owner above right away so the water can be shut off.
+- ceiling-leak.astro:283 [whole-line] Photograph your ceiling, walls and floor before anything is removed.
+- ceiling-leak.astro:284 [whole-line] Notify the association in writing and call your HO-6 insurer.
+- ceiling-leak.astro:285 [long-lead] Expect drying in both units: the source unit&rsquo;s floor and your ceiling are usually wet at the same time.
+- commercial.astro:162 [long-lead] Call the property manager or landlord, then your agent.
+- commercial.astro:226 [whole-line] When the water was discovered and by whom
+- commercial.astro:227 [whole-line] When the manager, landlord and agent were told
+- commercial.astro:228 [whole-line] Photos and video of every affected area before anything was moved
+- commercial.astro:229 [whole-line] A timed log of what was done and by whom
+- commercial.astro:230 [whole-line] Moisture readings and daily drying logs
+- commercial.astro:231 [whole-line] Names and contact details of every vendor, with work orders and invoices
+- commercial.astro:232 [whole-line] Dated written notices sent to tenants
+- commercial.astro:233 [whole-line] A list of damaged inventory, equipment and improvements
+- condo-leak.astro:97 [long-lead] No answer? Call building management or the association now.
+- condo-leak.astro:98 [long-lead] Cut power at your breaker to any room where water drips from a light, fan or smoke detector.
+- condo-leak.astro:103 [whole-line] Report the loss to your HO-6 insurer and start drying the same day.
+- condo-leak.astro:269 [long-lead] Stop the source and check every affected unit.
+- condo-leak.astro:286 [long-lead] Interior finishes the association does not cover:
+- cost.astro:188 [whole-line] What is the drying goal, and how will you prove it was reached?
+- cost.astro:189 [whole-line] Will you take readings every day and share them with me?
+- cost.astro:190 [whole-line] Why is each material coming out, and what do the readings say about it?
+- cost.astro:191 [whole-line] How much equipment are you setting, and why that amount?
+- cost.astro:192 [whole-line] Are the emergency work and the rebuild estimated separately?
+- cost.astro:193 [whole-line] What am I signing, and does it do anything beyond authorizing the work?
+- cost.astro:194 [whole-line] Who will speak to my insurance company? (It should be you, first.)
+- cost.astro:195 [whole-line] How will you tell me if the scope changes, and will it be in writing before extra work starts?
+- drying.astro:260 [whole-line] Daily readings show the wet materials at the drying goal, with the last two days stable.
+- drying.astro:261 [whole-line] Indoor humidity is back in the normal range for the home.
+- drying.astro:262 [whole-line] The slab has been tested before any new flooring goes down.
+- drying.astro:263 [whole-line] Any removed drywall, baseboards and insulation are documented with photos, because they will need replacing.
+- drying.astro:264 [whole-line] You have the drying log, equipment record and photos in one place.
+- drying.astro:265 [whole-line] The rebuild scope names what was removed, so repairs match what was drawn up.
+- flood-cleanup.astro:102 [whole-line] Smell for gas and leave if you smell it.
+- flood-cleanup.astro:175 [long-lead] Kids, pets and anyone with a weak immune system
+- flood-cleanup.astro:209 [whole-line] Wash and disinfect hard surfaces, framing and the slab.
+- flood-cleanup.astro:236 [long-lead] Running the A/C in a flooded house to &ldquo;dry it out.&rdquo;
+- flood-cleanup.astro:237 [whole-line] Turning the power back on before it has been checked.
+- flood-cleanup.astro:238 [whole-line] Throwing away everything without photos, then having nothing to show the adjuster.
+- flood-cleanup.astro:239 [whole-line] Closing the walls once they feel dry to the touch.
+- flood-cleanup.astro:240 [whole-line] Leaving carpet pad in place because the top looks fine.
+- flood-cleanup.astro:241 [whole-line] Entering without gloves, boots and a mask.
+- flood-cleanup.astro:254 [long-lead] Most standard homeowners policies exclude flood:
+- flood-cleanup.astro:255 [long-lead] A new flood policy normally has a 30-day waiting period before it takes effect,
+- flood-cleanup.astro:256 [long-lead] Flood claims can come from outside mapped high-risk zones,
+- flood-cleanup.astro:257 [long-lead] A burst pipe or a leaking roof inside the same house is a different claim from the flood,
+- flood-cleanup.astro:258 [whole-line] Keep photos, receipts for cleanup and a list of discarded items before they go to the curb.
+- floors.astro:99 [whole-line] Stop the source and shut off power to any outlet or fixture the water reached.
+- floors.astro:100 [whole-line] Remove standing water and lift rugs, furniture and boxes off the floor.
+- floors.astro:103 [whole-line] Do not sand, refinish or paint a floor you have not confirmed is dry.
+- floors.astro:104 [long-lead] Photograph the damage before anything is moved or lifted,
+- floors.astro:196 [long-lead] Extract the standing water from the surface and, where possible, from under the flooring.
+- floors.astro:197 [whole-line] Map the moisture across the floor, baseboards and slab with meters and a thermal camera.
+- floors.astro:198 [long-lead] Decide, material by material, what can dry in place and what has to come up.
+- floors.astro:200 [long-lead] Dry with dehumidifiers and air movers, and where the floor cannot be lifted, with equipment that pushes air under or through it.
+- floors.astro:201 [whole-line] Check against a dry standard, the readings that unaffected material of the same kind shows in your home.
+- floors.astro:202 [whole-line] Test the slab before new flooring goes down, and install only when the flooring maker&rsquo;s limit is met.
+- floors.astro:237 [whole-line] The floors damaged by a sudden leak are often covered; floors ruined by a slow, long-running leak may be excluded.
+- floors.astro:238 [whole-line] Some Florida policies cap water damage losses in a limited water damage endorsement, and the cap can include tearing up flooring to reach th
+- floors.astro:239 [whole-line] Matching is a policy question: some policies limit how far a repair must extend into adjoining areas.
+- floors.astro:240 [whole-line] Keep photos of the floor before anything is lifted, plus the moisture readings and the list of what was removed.
+- floors.astro:252 [whole-line] Put leak sensors by the water heater, the washer, the dishwasher and the A/C air handler.
+- floors.astro:254 [whole-line] Use an underlayment that matches the flooring, and leave the expansion gap at the walls the maker specifies.
+- floors.astro:255 [long-lead] Keep the A/C running when you leave for the season,
+- insurance.astro:131 [long-lead] Within 7 days of an adjuster generating an estimate:
+- lehigh-acres.astro:120 [long-lead] Does the well pump keep running with every tap off?
+- lehigh-acres.astro:121 [long-lead] Are toilets, tubs or floor drains gurgling or backing up after rain?
+- lehigh-acres.astro:122 [long-lead] Is the water coming from a fixture, the AC closet or a supply line?
+- mobile-home.astro:95 [long-lead] Homes built after June 15, 1976 carry a federal HUD label and are called manufactured homes;
+- mobile-home.astro:96 [long-lead] Floor decking is typically structural particle board,
+- mobile-home.astro:97 [long-lead] The belly holds floor insulation, ducts and plumbing, enclosed by a bottom board.
+- mobile-home.astro:118 [whole-line] Turn off the water heater at its breaker if it&rsquo;s leaking or the water is off.
+- mobile-home.astro:119 [whole-line] Cut power at the breaker to rooms where water reaches outlets or appliances.
+- mobile-home.astro:121 [whole-line] Look underneath from outside with a flashlight: is the bottom board sagging, torn or dripping?
+- mobile-home.astro:122 [whole-line] Photograph everything, inside and under the home, before cleanup.
+- mobile-home.astro:285 [whole-line] Sudden leaks, such as a burst supply line or a failed water heater, are often covered for the resulting damage.
+- mobile-home.astro:286 [whole-line] Slow leaks that rotted the floor over months are often excluded as gradual damage or wear and tear.
+- mobile-home.astro:288 [whole-line] Mold coverage is often capped.
+- mobile-home.astro:302 [whole-line] Let the community office know when contractors will work under the home.
+- mobile-home.astro:303 [whole-line] Check whether skirting removal needs approval, and who puts it back.
+- mobile-home.astro:304 [long-lead] Many owners are seasonal, so a leak can run for weeks before anyone sees it.
+- mobile-home.astro:316 [whole-line] Check the floor around the toilet, tub and water heater every few months for softness.
+- mobile-home.astro:317 [whole-line] Look under the home after heavy rain and storms for a sagging bottom board.
+- mobile-home.astro:318 [whole-line] Replace old supply lines and add a water heater pan with a drain.
+- mobile-home.astro:319 [whole-line] Keep roof seams, vents and the marriage line sealed, especially before hurricane season.
+- mobile-home.astro:320 [whole-line] Make sure the AC condensate line drains away from the home, not under it.
+- mobile-home.astro:321 [whole-line] Shut off the water at the main valve when you leave for the season.
+- sewage-cleanup.astro:95 [whole-line] Cut the power at the breaker if sewage has reached outlets, cords or appliances.
+- sewage-cleanup.astro:96 [whole-line] Turn off the AC and fans that could move air from the affected area through the rest of the house.
+- sewage-cleanup.astro:97 [long-lead] Don&rsquo;t mop or vacuum it with household equipment.
+- sewage-cleanup.astro:98 [whole-line] Photograph everything, then call a plumber for the line and a cleanup crew for the house.
+- sewage-cleanup.astro:254 [whole-line] Every porous material the sewage touched is gone, including drywall and insulation below the wet line.
+- sewage-cleanup.astro:255 [whole-line] Hard surfaces were cleaned and then disinfected, not just sprayed.
+- sewage-cleanup.astro:256 [whole-line] Moisture readings in the slab and framing are back to normal.
+- sewage-cleanup.astro:257 [whole-line] There is no sewage smell with the doors closed. A smell that lingers means something contaminated is still in place.
+- sewage-cleanup.astro:258 [whole-line] A plumber has cleared the line and confirmed it drains, ideally with a camera inspection that shows what caused the backup.
+- sewage-cleanup.astro:259 [whole-line] If the AC ran while sewage was in the house, the air handler and nearby ducts have been checked.
+- sewage-cleanup.astro:260 [whole-line] You have the photos, the list of removed items and the drying log.
+- slab-leak.astro:101 [long-lead] Moving means a leak on your side of the meter.
+- slab-leak.astro:103 [long-lead] On a private well, common in parts of Lehigh Acres, listen at the pressure tank.
+- slab-leak.astro:148 [whole-line] Installation damage from the original build.
+- slab-leak.astro:240 [long-lead] Extract surface water from carpet and the floor surface.
+- slab-leak.astro:244 [whole-line] Test the slab, then repair flooring, baseboards, drywall and cabinets once everything reads dry.
+- slab-leak.astro:269 [whole-line] The resulting damage to floors, walls and cabinets is often covered when the leak was sudden.
+- slab-leak.astro:270 [whole-line] The pipe repair itself may not be covered.
+- slab-leak.astro:272 [whole-line] Long-running leaks may be excluded as continuous or repeated seepage.
+- slab-leak.astro:296 [whole-line] Read the meter once a month with everything off.
+- slab-leak.astro:297 [whole-line] Install a leak-detecting shut-off valve that closes the main when it senses continuous flow.
+- slab-leak.astro:298 [whole-line] After one slab leak, ask the plumber whether the rest of the copper is worth rerouting.
+- vacant-home.astro:111 [long-lead] Photograph and video everything before touching it:
+- vacant-home.astro:114 [long-lead] Report the loss to your insurer and get drying started.
+- vacant-home.astro:132 [long-lead] Roof and window leaks from summer downpours and tropical storms,
+- vacant-home.astro:181 [long-lead] Read indoor humidity with an inexpensive hygrometer.
+- water-heater-leak.astro:101 [long-lead] Close the cold water valve on the pipe feeding the top of the tank,
+- water-heater-leak.astro:106 [long-lead] Leave the heater off until a plumber has checked it.
+- water-heater-leak.astro:221 [long-lead] Confirm the heater is off and the leak is stopped.
+- water-heater-leak.astro:222 [long-lead] Extract standing water from the floor and any pan.
+- water-heater-leak.astro:224 [whole-line] Open the damp wall bottoms and lift flooring that traps water.
+- water-heater-leak.astro:225 [long-lead] Dry with dehumidifiers and air movers, with readings logged each visit.
+- water-heater-leak.astro:226 [whole-line] Confirm dry before the new heater is set, then close up and repair.
+- water-heater-leak.astro:242 [whole-line] The damage to floors, walls and cabinets is often covered when the leak was sudden and accidental.
+- water-heater-leak.astro:243 [whole-line] The heater itself, which usually fails from wear or corrosion, is often not covered.
+- water-heater-leak.astro:244 [whole-line] A leak that ran for a long time can be excluded as continuous or repeated seepage.
+- water-heater-leak.astro:245 [whole-line] Some Florida policies carry a limited water damage endorsement, which caps what is paid for this kind of loss.
+- water-heater-leak.astro:246 [long-lead] Keep the old heater, or photos of the failed part, until the adjuster has seen them,
+- water-heater-leak.astro:259 [long-lead] A drain pan with a pipe to the outside or a drain
+- water-heater-leak.astro:260 [long-lead] A leak sensor on the floor beside the tank, or an automatic shut-off valve
+- water-heater-leak.astro:261 [long-lead] Test the relief valve once a year and have the anode rod checked,
+- water-heater-leak.astro:264 [whole-line] For other appliances, see appliance leak water damage.
+
+## Unmatched (1)
+- ('index.html', 'no src file', 'Call for emergency water removal and drying today.')
+- index.astro:102 [long-lead] Call for emergency water removal and drying today.
+
+## Restored (12) — misclassified by the first classifier run (a <p> label directly after a closed list was read as inside an <li>); bold restored, these are short sub-labels the owner order keeps:
+- about.astro:138 [whole-line] What we leave to other trades
+- bonita-springs.astro:122 [whole-line] Why the river keeps rising after the rain stops
+- ceiling-leak.astro:121 [whole-line] Relieving a single bulge.
+- cost.astro:218 [whole-line] What that means in practice:
+- how-it-works.astro:155 [whole-line] Dry in Place or Take Out? The Water Source Decides
+- vacant-home.astro:169 [whole-line] Turning the water back on.
+- water-removal.astro:225 [whole-line] Concrete block homes.
+- water-removal.astro:226 [whole-line] Tile on slab.
+- water-removal.astro:227 [whole-line] Condos.
+- water-removal.astro:228 [whole-line] Garages.
+- water-removal.astro:229 [whole-line] Lanais and sliding doors.
+- water-removal.astro:230 [whole-line] Mobile and manufactured homes.

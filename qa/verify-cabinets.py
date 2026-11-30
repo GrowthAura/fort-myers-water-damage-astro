@@ -42,6 +42,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # NOTE: no breadcrumb exclusion needed on this page (unlike page 14): the
 # paste body DOES contain standalone "home" ("how a flooded home is handled"),
@@ -130,10 +131,10 @@ check('water-source table present (4 rows: floor / under-sink / roof / neighbor)
       all(x in raw for x in ['<td>Water on the floor (burst line, water heater, washer, flood)</td>', '<td>Under-sink supply or drain, dishwasher or ice maker line, see appliance leaks</td>', '<td>Roof, AC or plumbing leak above, see ceiling leaks</td>', '<td>Neighbor&rsquo;s unit or the other side of a shared wall, see condo leaks</td>']))
 check('two-cabinets paragraph present', 'Two cabinets in the same kitchen can end up in different rows of that table, which is why we measure each box instead of giving one answer for the room.' in raw)
 check('sink-base paragraph present', 'The sink base is the most common starting point because it holds the supply lines, the drain and often the dishwasher and ice maker connections.' in raw)
-check('signs bullets present (6: swollen edges / no longer closes square / bubbling / musty smell / fingertip / stains)',
-      all(x in raw for x in ['<strong>The bottom shelf or toe-kick has swollen edges, a lifted seam or a darker color.</strong>', '<strong>A door or drawer no longer closes square.</strong>', '<strong>Thermofoil or paint is bubbling or peeling at the bottom of the doors.</strong>', '<strong>A musty smell comes out when you open a door that has been shut overnight.</strong>', '<strong>A fingertip pressed into the inside bottom corner leaves a dent or the board crumbles.</strong>', '<strong>The wall behind or beside the cabinet has stains, peeling paint or a soft spot.</strong>']))
-check('drying steps present (7: stop the water / take readings / pull the toe-kick / empty the cabinet / open the cavity / meter again / decide)',
-      all(x in raw for x in ['<strong>Stop the water and photograph everything first.</strong>', '<strong>Take readings inside the box.</strong>', '<strong>Pull the toe-kick.</strong>', '<strong>Empty the cabinet and take off the doors and drawers.</strong>', '<strong>Open the cavity.</strong>', '<strong>Meter again every day.</strong>', '<strong>Decide with the readings.</strong>']))
+check('signs bullets present, plain text (6: swollen edges / no longer closes square / bubbling / musty smell / fingertip / stains - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['The bottom shelf or toe-kick has swollen edges, a lifted seam or a darker color.', 'A door or drawer no longer closes square.', 'Thermofoil or paint is bubbling or peeling at the bottom of the doors.', 'A musty smell comes out when you open a door that has been shut overnight.', 'A fingertip pressed into the inside bottom corner leaves a dent or the board crumbles.', 'The wall behind or beside the cabinet has stains, peeling paint or a soft spot.']))
+check('drying steps present, plain text (7: stop the water / take readings / pull the toe-kick / empty the cabinet / open the cavity / meter again / decide - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['Stop the water and photograph everything first.', 'Take readings inside the box.', 'Pull the toe-kick.', 'Empty the cabinet and take off the doors and drawers.', 'Open the cavity.', 'Meter again every day.', 'Decide with the readings.']))
 check('mold paragraph present', 'Health agencies advise treating anything that has stayed wet for more than a day or two as a mold risk.' in raw)
 check('floodwater paragraph present', 'Federal damage guides call for replacing particleboard and MDF base cabinets after even a short, shallow flood' in raw)
 check('insurance paragraph present', 'Adjusters tend to scope the kitchen as a whole rather than cabinet by cabinet.' in raw)

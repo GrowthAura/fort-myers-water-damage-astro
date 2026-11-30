@@ -41,6 +41,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 class MainText(HTMLParser):
     def __init__(self):
@@ -108,7 +109,7 @@ check('trust strip present with exactly 2 items (paste trust line, nothing inven
 check('trust items are the 2 pasted items', '<strong>Answered 24/7</strong>' in raw and '<strong>Moisture readings logged</strong>' in raw)
 check('"At a glance" label present for facts list', '<strong>At a glance</strong>' in raw)
 check('facts table present (Where water hides + Help rows)', '<td>Where water hides</td>' in raw and '<td>Help</td>' in raw)
-check('intro bullets present (HUD label bullet)', '<strong>Homes built after June 15, 1976 carry a federal HUD label and are called manufactured homes;</strong>' in raw)
+check('intro bullets present, plain text (HUD label bullet - un-bolded per owner order 2026-11-30)', 'Homes built after June 15, 1976 carry a federal HUD label and are called manufactured homes;' in plain)
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)

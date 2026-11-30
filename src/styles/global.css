@@ -41,6 +41,10 @@ img, iframe, svg { max-width: 100%; }
 img { height: auto; display: block; }
 
 a { color: var(--link); text-underline-offset: 3px; }
+/* Phone numbers inside paragraphs show NO underline (owner order 2026-11-30
+   ~06:11 PKT) — scoped to p tel: links only; every other link keeps its
+   underline (incl. tel: links in tables, which are not inside <p>). */
+p a[href^="tel:"] { text-decoration: none; }
 a[href^="tel:"] { white-space: nowrap; }
 a:hover { color: var(--ink); }
 
@@ -164,7 +168,11 @@ strong { color: #111827; }
   font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--mint-soft); margin: 0 0 18px; display: flex; align-items: center; gap: 10px;
 }
-.eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--mint); border-radius: 2px; }
+/* No mint bar before the eyebrow: the 28px bar read as a stray line below the
+   breadcrumb AND above the heading (owner order 2026-11-30 ~06:02 + clarification
+   ~06:12 PKT: remove the line above the heading and below the breadcrumb — ALL
+   lines in that zone). Removed GLOBALLY (homepage eyebrow included), not just
+   inner pages, so no line remains above any heading. */
 .hero h1 .accent { color: var(--mint-soft); }
 .hero .lede { font-size: 21px; line-height: 1.65; color: var(--muted-on-dark); margin: 0 0 28px; }
 .hero .lede a { color: #fff; }
@@ -289,11 +297,17 @@ td:first-child { font-weight: 600; color: #111827; }
 .site-footer { background: var(--ink); color: var(--muted-on-dark); }
 .footer-inner {
   display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 48px;
-  padding: 72px 24px 48px;
+  padding: 56px 24px 32px;
 }
-.site-footer h3 { color: #fff; font-size: 15px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 18px; }
+/* Services column (2nd) runs 17 links in two columns — the single column was
+   1078px tall and made the whole footer 1319px (owner order 2026-11-30 ~06:03
+   PKT: footer too big, services in 2 columns). CSS-only: the footer HTML stays
+   byte-identical (the header verifier gates its sha256). */
+.footer-inner > div:nth-child(2) ul { column-count: 2; column-gap: 32px; }
+.footer-inner > div:nth-child(2) li { break-inside: avoid; }
+.site-footer h3 { color: #fff; font-size: 15px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
-.site-footer li { margin-bottom: 10px; }
+.site-footer li { margin-bottom: 8px; }
 .site-footer a { color: #e5e7eb; text-decoration: none; font-size: 17px; }
 .site-footer a:hover { color: var(--mint-soft); text-decoration: underline; }
 .footer-brand p { font-size: 17px; }
@@ -315,6 +329,11 @@ td:first-child { font-weight: 600; color: #111827; }
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
 }
 .float-call:hover { color: var(--cta-text); background: #5ce99b; }
+/* Hidden while any part of the hero is visible (JS IntersectionObserver in
+   Layout.astro): the fixed pill otherwise covers the hero Call button / the
+   "Answered 24/7" badge at narrow viewports (live-check defect ~06:02 PKT).
+   No-JS default is visible (class only added by JS). */
+.float-call--hidden { display: none; }
 .float-call .pill-247 {
   background: var(--ink); color: var(--mint-soft); font-size: 13px; font-weight: 700;
   padding: 3px 8px; border-radius: 999px; letter-spacing: 0.04em;
@@ -346,6 +365,9 @@ td:first-child { font-weight: 600; color: #111827; }
   .steps li { padding: 96px 22px 22px; }
   .steps li::before { left: 22px; top: 20px; }
   .footer-inner { grid-template-columns: 1fr; }
+  /* Single-column Services list on phones: 2 narrow columns would wrap every
+     long label (e.g. "Water damaged kitchen cabinets") into 3 lines. */
+  .footer-inner > div:nth-child(2) ul { column-count: 1; }
   .float-call { right: 12px; bottom: 12px; font-size: 17px; padding: 12px 18px; }
   .btn-call { font-size: 19px; padding: 15px 24px; }
   table { font-size: 18px; }

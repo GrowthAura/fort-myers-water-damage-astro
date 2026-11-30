@@ -255,6 +255,16 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
         btn.setAttribute('aria-expanded', String(!expanded));
       });
     });
+    // Floating call pill: hide while any part of the hero is visible, so the fixed
+    // pill never covers the hero Call button or the "Answered 24/7" badge at narrow
+    // viewports (live-check defect 2026-11-30 ~06:02 PKT). No-JS default: visible.
+    const heroEl = document.querySelector('.hero');
+    const floatCall = document.querySelector('.float-call');
+    if (heroEl && floatCall && 'IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        floatCall.classList.toggle('float-call--hidden', entries[0].isIntersecting);
+      }, { threshold: 0 }).observe(heroEl);
+    }
   </script>
 </body>
 </html>

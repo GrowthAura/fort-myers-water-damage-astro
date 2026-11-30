@@ -42,6 +42,7 @@ expected = Counter(tokens(content))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
+plain = re.sub(r'</?strong>', '', raw)  # bold-stripped view for un-bolded list checks
 
 # NOTE: no breadcrumb exclusion needed on this page (unlike page 14): the
 # paste body DOES contain standalone "home" ("a home job", "a vacant home"),
@@ -132,16 +133,16 @@ check('building-type table present (6 rows: office / retail / restaurant / strip
       all(x in raw for x in ['<td>Office suite</td>', '<td>Retail shop</td>', '<td>Restaurant or food service</td>', '<td>Strip plaza or multi-tenant building</td>', '<td>Warehouse or storage unit</td>', '<td>Closed or seasonal unit</td>']))
 check('triple-net paragraph present', 'In a triple-net lease the tenant often carries more of the interior upkeep, and a gross lease usually leaves more with the landlord.' in raw)
 check('last-row paragraph present', 'The last row is more Southwest Florida than it looks. Seasonal businesses and empty suites are common here, and a vacant space is where a small leak has the longest head start.' in raw)
-check('first-hour steps present (6: clear people / stop the source / lift / photograph / call manager / stay off)',
-      all(x in raw for x in ['<strong>Clear people from anything unsafe.</strong>', '<strong>Stop the source.</strong>', '<strong>Lift what can be lifted.</strong>', '<strong>Photograph before anything is moved.</strong>', '<strong>Call the property manager or landlord, then your agent.</strong>', '<strong>Stay off wet ceiling tiles and wet carpet.</strong>']))
+check('first-hour steps present, plain text (6: clear people / stop the source / lift / photograph / call manager / stay off - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['Clear people from anything unsafe.', 'Stop the source.', 'Lift what can be lifted.', 'Photograph before anything is moved.', 'Call the property manager or landlord, then your agent.', 'Stay off wet ceiling tiles and wet carpet.']))
 check('first-hour closing line present', 'The general steps for the first hours are in the first-hour checklist. Call us in the middle of it, not after.' in raw)
 check('leaks-hide bullets present (5: air handlers / fire sprinklers / roof and ceilings / restrooms / empty units)',
       all(x in raw for x in ['<strong>Air handlers:</strong>', '<strong>Fire sprinklers:</strong>', '<strong>Roof and ceilings:</strong>', '<strong>Restrooms and break rooms:</strong>', '<strong>Empty units:</strong>']))
 check('arrival steps present (8: make safe / remove water / map moisture / contain / take out / dry to readings / treat surfaces / hand over records)',
       all(x in raw for x in ['<strong>Make the space safe.</strong>', '<strong>Remove standing water.</strong>', '<strong>Map the moisture.</strong>', '<strong>Contain.</strong>', '<strong>Take out what cannot dry.</strong>', '<strong>Dry to readings.</strong>', '<strong>Treat surfaces after drying is confirmed.</strong>', '<strong>Hand over the records.</strong>']))
 check('working-around paragraph present', 'A commercial job is rarely done with the building empty. Work is planned in sections so one part of the space can keep operating while another is dried.' in raw)
-check('records bullets present (8: discovered / told / photos / timed log / readings / vendors / notices / inventory)',
-      all(x in raw for x in ['<strong>When the water was discovered and by whom</strong>', '<strong>When the manager, landlord and agent were told</strong>', '<strong>Photos and video of every affected area before anything was moved</strong>', '<strong>A timed log of what was done and by whom</strong>', '<strong>Moisture readings and daily drying logs</strong>', '<strong>Names and contact details of every vendor, with work orders and invoices</strong>', '<strong>Dated written notices sent to tenants</strong>', '<strong>A list of damaged inventory, equipment and improvements</strong>']))
+check('records bullets present, plain text (8: discovered / told / photos / timed log / readings / vendors / notices / inventory - un-bolded per owner order 2026-11-30)',
+      all(x in plain for x in ['When the water was discovered and by whom', 'When the manager, landlord and agent were told', 'Photos and video of every affected area before anything was moved', 'A timed log of what was done and by whom', 'Moisture readings and daily drying logs', 'Names and contact details of every vendor, with work orders and invoices', 'Dated written notices sent to tenants', 'A list of damaged inventory, equipment and improvements']))
 check('business-interruption paragraph present', 'Business interruption coverage usually needs direct physical damage from a covered cause, and many commercial policies apply a waiting period, commonly 72 hours, before lost income is covered.' in raw)
 check('matching-statute paragraph present', 'Florida&rsquo;s matching statute is written for homeowners policies, and courts have treated commercial policies differently, so a commercial loss follows the policy wording.' in raw)
 check('restaurants paragraph present', 'Food, packaging and single-use items that touched water are thrown out. Floors, walls, drains and equipment are cleaned and sanitized, and refrigeration is checked inside the insulation as well as on the surface.' in raw)
