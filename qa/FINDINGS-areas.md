@@ -165,3 +165,7 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | areas-areas.jpg | 640x360 | jr-2j699XF8 @ t=55 | A woman standing on a flooded porch with floodwater and damaged palms behind her in Lee County, Florida | INSTALL as-is |
 | areas-hero.jpg | 480x360 | ANsiGdDGyT8 @ f008 (t≈35) | A gutted room with flood cut walls and a bathtub in Fort Myers | INSTALL as-is |
 | areas-permits.jpg | 640x360 | ANsiGdDGyT8 @ f006 (t≈25) | A SERVPRO truck on a flooded residential street in Fort Myers | INSTALL as-is |
+
+## Images (full-res pilot) — illustration STANDBY, real photo kept, 2026-11-30 <!-- images-fullres-pilot -->
+
+An illustration of this slot's scene was generated per the owner's order (flat-3D gutted room with flood-cut walls and a bathtub, 960x720, standby at `qa/images/illustrations/areas-hero-illustration-960x720.jpg`) but was NOT installed: the slot already holds a genuine real photo of exactly that scene (480x360, ANsiGdDGyT8 @ f008), verified by viewed pixels against the installed file. CORRECTION to the browser task's report: its claim that video ANsiGdDGyT8 "contains NO gutted-room/bathtub scene at all" is wrong — the scene IS in that video (the round-2 file came from it); the pilot's t=35 sampling simply missed it. Follow-up is therefore a re-capture of the bathtub moment from the SAME video by scrubbing — NOT a new-video hunt. If the owner still wants the illustration instead of the real photo, the swap is one file copy. Verifier exit 0 (unchanged). Full pilot report: `qa/FINDINGS-fullres-pilot.md`.

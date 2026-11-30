@@ -78,3 +78,7 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | cast-iron-pipe-camera.jpg | 640x295 | LFIcRlAOFw0 @ f003 (t≈20) | A sewer camera view looking down a dark scaled and corroded cast iron drain pipe | INSTALL as-is |
 | cast-iron-pipe-cleanup.jpg | 480x260 | 5Vl67YD38fQ @ t=60 | A technician carrying flood cut drywall past exposed studs with a dehumidifier and a wet vacuum | INSTALL as-is |
 | cast-iron-pipe-hero.jpg | 360x270 | 9x3THMb7bfI @ t=35 | A trench with a new white PVC elbow and an old dark cast iron pipe stub | INSTALL, alt corrected: no brick house visible in the tight trench crop (see INSTALL-VERDICTS.md) |
+
+## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
+
+Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video 9x3THMb7bfI at exactly 0:35 (1080p), vertical video, player frame cropped to 4:3 (437,380,965,776). Old 360x270 → new 528x396 (1.47x linear). QA by viewed pixels at 100%: sharp, scene matches the alt (trench with a new white PVC elbow and an old dark cast-iron stub at the left), no captions, no overlays, no player chrome in the crop. Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 20. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 528). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.

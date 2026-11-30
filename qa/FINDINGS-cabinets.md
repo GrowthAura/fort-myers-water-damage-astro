@@ -137,3 +137,7 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | cabinets-box.jpg | 640x360 | -epwO5ZawjM @ t=10 (corrected from t=8, a blurry hand on a countertop) | A swollen brown particleboard edge under a vanity countertop with water droplets on the cabinet door below | INSTALL as-is |
 | cabinets-drying.jpg | 640x360 | vZlz3D_gt3Y @ f006 (t≈25) | A bathroom vanity with cabinet doors open and a black air mover on the floor in front | INSTALL as-is |
 | cabinets-hero.jpg | 202x151 | 3GpzCWyD4Yw @ t=2 (corrected from t=10, blurry and washed) | A white kitchen cabinet with a swollen brown MDF core exposed at the bottom edge of a door | INSTALL as-is |
+
+## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
+
+Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video 3GpzCWyD4Yw at 0:06 (1080p60), player frame cropped to 4:3 (437,300,965,696). Old 202x151 → new 528x396 (2.61x linear). QA by viewed pixels at 100%: sharp, scene matches the alt (white cabinet, swollen brown MDF core at the door's bottom edge), no captions, no overlays, no player chrome in the crop. Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 20. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 528). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
