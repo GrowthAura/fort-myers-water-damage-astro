@@ -169,3 +169,17 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — illustration STANDBY, real photo kept, 2026-11-30 <!-- images-fullres-pilot -->
 
 An illustration of this slot's scene was generated per the owner's order (flat-3D gutted room with flood-cut walls and a bathtub, 960x720, standby at `qa/images/illustrations/areas-hero-illustration-960x720.jpg`) but was NOT installed: the slot already holds a genuine real photo of exactly that scene (480x360, ANsiGdDGyT8 @ f008), verified by viewed pixels against the installed file. CORRECTION to the browser task's report: its claim that video ANsiGdDGyT8 "contains NO gutted-room/bathtub scene at all" is wrong — the scene IS in that video (the round-2 file came from it); the pilot's t=35 sampling simply missed it. Follow-up is therefore a re-capture of the bathtub moment from the SAME video by scrubbing — NOT a new-video hunt. If the owner still wants the illustration instead of the real photo, the swap is one file copy. Verifier exit 0 (unchanged). Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 1) — hero installed (tooltip + cursor cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`areas-hero.jpg` replaced 480x360 with an 856x642 full-res frame (ANsiGdDGyT8
+@ 0:37, 1080p, cloud-browser batch 1). The gutted-room/bathtub scene IS at
+0:37 — found by scrubbing the full 1:15 video (0:34/0:35 is a worker close-up,
+0:39 cuts to an aerial exterior). This overturns the pilot's rejection a
+second time. Crop (379,68,1235,710) clears the "Settings" tooltip (top row
+y=727), the progress bar (rows y=759-762) and the mouse cursor (x1240-1247,
+y638-651). The first crop (515,68,1355,698) caught the cursor and was rejected
++ rebuilt; the v2 crop was re-verified by row scan and viewed at 100%. Alt
+unchanged. The pilot's standby illustration remains uninstalled.
+`width`/`height` on the img tag set from the real size. Verifier exit 0. Full
+batch-1 report: `qa/FINDINGS-fullres-batch1.md`.

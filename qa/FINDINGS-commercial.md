@@ -145,3 +145,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | commercial-arrival.jpg | 638x360 | CtNsrCV_R3k @ t=28 | A crew member cutting drywall in an office hallway with plastic containment and a grey air mover in the foreground | INSTALL as-is |
 | commercial-buildings.jpg | 638x360 | CtNsrCV_R3k @ t=5 (corrected from t=15, a caption bar and building icons mid frame) | An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left | INSTALL as-is |
 | commercial-hero.jpg | 354x266 | CtNsrCV_R3k @ t=10 | An office with plastic containment taped over a doorway and a person at the right | INSTALL as-is |
+
+## Images (full-res batch 1) — hero installed (banner cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`commercial-hero.jpg` replaced 354x266 with a 747x560 full-res frame
+(CtNsrCV_R3k @ 0:11, 2160p 4K, cloud-browser batch 1). The burned-in banner
+"Water damage also affected eight offices" (top row y=638) is present at 0:06,
+0:11 AND 0:16 — no banner-free frame in this scene — so the crop
+(16,68,763,628) sits above the banner and keeps the taped doorway + sheeting +
+gesturing hand; the person at the right is out of frame, so the alt is
+corrected to "An office with plastic containment taped over a doorway".
+`width`/`height` on the img tag set from the real size. Crop viewed at 100%:
+no banner pixels. Verifier exit 0. Full batch-1 report:
+`qa/FINDINGS-fullres-batch1.md`.

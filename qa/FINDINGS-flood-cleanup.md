@@ -142,3 +142,14 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
 
 Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video DZI6TnF-fK4 at 0:31 (1080p), player frame cropped to 4:3 (229,68,1138,750). Old 345x259 → new 909x682 (2.63x linear). Note: the 0:30 frame carries a burned-in title ("REMOVE WATER FROM CRAWL SPACE") — the capture was taken at 0:31 to avoid it; the installed crop has no burned-in text. QA by viewed pixels at 100%: sharp, scene matches the alt (blue submersible pump into a hole in a wood floor), no captions, no overlays, no progress bar in the crop (bar top row measured y=759, crop ends y=750). Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 21. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 909). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 1) — re-entry figure installed, 2026-11-30 <!-- images-fullres-batch1 -->
+
+`flood-cleanup-reentry.jpg` replaced 360x202 with a 495x278 full-res frame
+(U6lEVpn-SzQ @ 0:10, 1080p, cloud-browser batch 1). 16:9 crop (436,250,931,528)
+of the vertical player frame; respirator + eyes preserved, head top clipped
+(as in round 2); the window glare top-right is the real scene. Alt unchanged.
+`width`/`height` on the img tag set from the real size. The figure slot
+displays at 1132px wide on desktop, so the file is still upscaled ~2.29x in
+display — a wider re-entry frame would need a different video. Verifier exit 0.
+Full batch-1 report: `qa/FINDINGS-fullres-batch1.md`.

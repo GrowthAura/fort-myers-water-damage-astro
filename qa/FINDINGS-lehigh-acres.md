@@ -72,3 +72,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | lehigh-acres-hero.jpg | 384x288 | 9fTzXVIQDBY @ f008 (t≈70) | A blue well pressure tank and a water heater against a block wall with a presenter gesturing | INSTALL as-is |
 | lehigh-acres-services.jpg | 640x306 | 0INQhLXmkCs @ f007 (t≈30) | Two orange air movers and a blue dehumidifier on a concrete slab floor with flood cut baseboards | INSTALL as-is |
 | lehigh-acres-well.jpg | 640x288 | 9fTzXVIQDBY @ f013 (t≈120) | A pressure gauge, brass valves and blue PEX pipe with a hand turning a valve | INSTALL as-is |
+
+## Images (full-res batch 1) — hero installed (watermark cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`lehigh-acres-hero.jpg` replaced 384x288 with an 880x660 full-res frame
+(9fTzXVIQDBY @ 1:09, 1080p Premium, cloud-browser batch 1). Crop
+(16,68,896,728); the "THE FAMILY Handyman" watermark (leftmost x=924) is
+cleared by the right edge. The water heater is out of frame, so the alt drops
+that clause: "A blue well pressure tank against a block wall with a presenter
+gesturing". Disclosed: the small "Laurel McCullough Well Drilling, Inc." sign
+on the control box and the "WELL-X-TROL" tank label are real equipment labels
+in the scene (same class as the DRI-EAZ caveat). `width`/`height` on the img
+tag set from the real size. Crop viewed at 100%: no watermark. Verifier exit 0.
+Full batch-1 report: `qa/FINDINGS-fullres-batch1.md`.

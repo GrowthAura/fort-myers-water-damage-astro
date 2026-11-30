@@ -191,3 +191,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | estero-hero.jpg | 360x270 | 22nuvW5z1tQ @ f001 (t≈0) | A damaged apartment ceiling with a hole, water stains, peeling paint and a bucket hanging to catch drips | INSTALL as-is |
 | estero-pays.jpg | 640x360 | GUecuymrTVM @ f003 (t≈20) | An opened wall with a blue riser pipe and a technician pointing at it | INSTALL as-is |
 | estero-season.jpg | 640x360 | XEG6wl3htec @ f003 (t≈20) | A man pointing at a stained ceiling in a home | INSTALL as-is |
+
+## Images (full-res batch 1) — hero installed (banner cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`estero-hero.jpg` replaced 360x270 with a 787x590 full-res frame (22nuvW5z1tQ
+@ 0:04, 1080p, cloud-browser batch 1). The blue banner "Water coming through
+your ceiling" (top row y=668) is present at 0:01, 0:04 and 0:09 — no
+banner-free frame in this opening shot — so the crop (170,68,957,658) sits
+above the banner and keeps the torn ceiling hole, stains, peeling paint and
+the hanging bucket; the alt matches exactly and is unchanged. Left edge clears
+the "-10" seek overlay (rightmost x=150); right edge clears the channel logo
+(x>1210). `width`/`height` on the img tag set from the real size. Crop viewed
+at 100%: no banner, no logo, no overlay. Verifier exit 0. Full batch-1 report:
+`qa/FINDINGS-fullres-batch1.md`.

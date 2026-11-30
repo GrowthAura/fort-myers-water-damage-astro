@@ -75,3 +75,16 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — ILLUSTRATION installed 2026-11-30, slot 24 FILLED, local only <!-- images-fullres-pilot -->
 
 Slot 24 (`vacant-home-rooms.jpg`, "Room-by-Room Return Check") is FILLED — it was EMPTY since round 2 (no usable real frame after 8 videos + 2 searches). Per the owner's order (2026-11-30 ~05:37 PKT) it now holds an ILLUSTRATION, not a photo: a flat-3D isometric cutaway of an empty home — an inspector with a flashlight in the bare living room, open doorways to the kitchen and bathroom, bare floors, no furniture. Generated 1920x1280, cropped to the slot ratio and resized to exactly 1120x640. Viewed at 100%: clean, no text anywhere. The figure is existsSync-gated, so it simply appears now; no .astro edit was needed (the tag already carried width 1120 height 640, alt unchanged). Metadata: the generated source carried no EXIF at all; the installed file has ImageDescription "fortmyerswaterdamagerestoration.us" only, no GPS, no XMP (asserted). Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 1120). Install script: `qa/images/install-illustrations.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 1) — hero installed (banner cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`vacant-home-hero.jpg` replaced 421x300 with an 856x642 full-res frame
+(DZI6TnF-fK4 @ 0:44, 1080p, cloud-browser batch 1). The burned-in banner
+"REMOVE WET OR DAMP BELONGINGS" (text top row y=724) is present at 0:41, 0:44
+and 0:46 — no banner-free frame in this scene — so the crop (499,68,1355,710)
+sits above the banner and keeps the man + futon + debris; the dresser is out
+of frame, so the alt drops it: "A man standing in a muddy living room with a
+futon and debris on the floor after a flood". Disclosed: the man's feet are
+slightly clipped at the bottom edge. `width`/`height` on the img tag set from
+the real size. Crop viewed at 100%: no banner pixels. Verifier exit 0. Full
+batch-1 report: `qa/FINDINGS-fullres-batch1.md`.

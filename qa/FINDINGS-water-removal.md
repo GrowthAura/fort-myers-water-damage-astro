@@ -19,3 +19,15 @@ Alt texts are dash-free (no em/en dash). Width/height attributes = the file's re
 | water-removal-equipment.jpg | 640x360 | OP30okjpCko @ t=150 | A portable carpet extractor working on a flooded red carpet in a hallway | INSTALL as-is |
 | water-removal-hero.jpg | 393x295 | Ti0BuZ354is @ t=30 (NOT t=20, no technician; NOT t=25, dark silhouette) | A flooded commercial space with a red wall, debris and standing water | INSTALL, alt corrected: no extraction wand visible in the pixels (see INSTALL-VERDICTS.md) |
 | water-removal-surge.jpg | 640x360 | jr-2j699XF8 @ t=65 | Two people wading knee deep in brown floodwater on a flooded street in Lee County, Florida, after Hurricane Ian | INSTALL as-is |
+
+## Images (full-res batch 1) — hero installed (logo + controls cropped out), 2026-11-30 <!-- images-fullres-batch1 -->
+
+`water-removal-hero.jpg` replaced 393x295 with a 907x680 full-res frame
+(Ti0BuZ354is @ 0:30, 1080p, cloud-browser batch 1). Crop (16,68,923,748): the
+SERVPRO logo (leftmost x=1116) is cleared by the right edge; the progress bar
+(rows y=759-762) is cleared by the bottom edge. Alt unchanged. Disclosed: the
+worker's head is out of frame in the SOURCE at 0:30 (low camera angle) — the
+video's own framing, not a crop artifact; no crop of this moment can include
+his head. `width`/`height` on the img tag set from the real size. Crop viewed
+at 100%: no logo, no progress bar, no controls. Verifier exit 0. Full batch-1
+report: `qa/FINDINGS-fullres-batch1.md`.

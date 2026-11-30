@@ -170,3 +170,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 ## Images (full-res pilot) — 2026-11-30, local only <!-- images-fullres-pilot -->
 
 Full-resolution photo replaces the round-2 fallback. Source: cloud-browser screenshot of YouTube video 0INQhLXmkCs at 0:25 (1080p), player frame cropped to 4:3 (335,160,1031,682). Old 336x252 → new 696x522 (2.07x linear). Correction to the browser task's report: the shot's player reads 0:25, not 0:24 as claimed. BURNED-IN PHONE/LOGO VERDICT: the source video has "866-869-4167" + a "FLOOD DAMAGE PRO" logo + a "Specialized Equipment" banner burned in throughout — all three are fully legible in the raw screenshot. The installed crop excludes all three (number y95-150, banner top y688, logo x>1240 all outside the crop box); verified absent at 100% zoom. The small "Flood Damage Pro" sticker on the air mover body itself remains, as in the round-2 fallback — equipment branding on the machine, not an overlay. QA by viewed pixels at 100%: sharp, scene matches the alt (orange RIDGID air mover on a concrete slab floor), no captions, no overlays. Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), nearest aHash dist 19. EXIF: ImageDescription only, no GPS, no XMP. Alt unchanged; img tag width/height set from the real file size. Verifier exit 0; overflow 0 at 1440/390/320; image loads (naturalWidth 696). Install script: `qa/images/install-fullres-pilot.py`. Full pilot report: `qa/FINDINGS-fullres-pilot.md`.
+
+## Images (full-res batch 1) — about-work HELD, 2026-11-30 <!-- images-fullres-batch1 -->
+
+`about-work.jpg` (480x260) was NOT replaced. The batch-1 capture
+(5Vl67YD38fQ @ 0:21, 480p max) is not genuinely better by viewed pixels: same
+480p source, the crouching worker's arm is motion-blurred mid-swing and the
+standing worker's face is a smeared blob, while the installed frame (same
+video, t≈20) shows both workers still and clean. The screenshot is a 1.37x
+upscale of the 480p source, so there is no honest resolution gain either. The
+installed file stays; a better frame needs a different video or a still moment
+from this one. Verifier exit 0 (unchanged). Full batch-1 report:
+`qa/FINDINGS-fullres-batch1.md`.
