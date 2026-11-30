@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    {
+      "dims": [
+        1351,
+        760
+      ],
+      "file": "estero-pays.jpg",
+      "new_alt": "An opened wall with a blue riser pipe and pink insulation between wooden studs",
+      "old_alt": "An opened wall with a blue riser pipe and a technician standing beside it",
+      "source": "Flat-3D illustration generated 2026-11-30, qa/images/illustrations/media-generation-estero-pays-illustration-wave1-0-f991e8ac-b078-430e-ace3-eda7b1181da5.webp (1920x1280), centre-crop to 16:9, LANCZOS to 1351x760, JPG q85",
+      "staged": "estero-pays.jpg"
+    },
+    {
+      "dims": [
+        1351,
+        760
+      ],
+      "file": "estero-season.jpg",
+      "new_alt": "A stained ceiling with a blue moisture meter pressed against the stain",
+      "old_alt": "A man pressing a moisture meter to a stained ceiling in a home",
+      "source": "Flat-3D illustration generated 2026-11-30, qa/images/illustrations/media-generation-estero-season-illustration-wav-0-fd2bd736-9d04-4355-b3d3-41a1192a9088.webp (1920x1280), centre-crop to 16:9, LANCZOS to 1351x760, JPG q85",
+      "staged": "estero-season.jpg"
+    },
+    {
+      "dims": [
+        1351,
+        760
+      ],
+      "file": "floors-drying.jpg",
+      "new_alt": "A yellow air mover on a hardwood floor with a blue dehumidifier behind it",
+      "old_alt": "A man kneeling beside a yellow air mover on a hardwood floor with a blue dehumidifier behind him",
+      "source": "Flat-3D illustration generated 2026-11-30, qa/images/illustrations/media-generation-floors-drying-illustration-wav-0-bb3c52f5-1f1a-4943-b452-34cc5ac9ff1a.webp (1920x1280), centre-crop to 16:9, LANCZOS to 1351x760, JPG q85",
+      "staged": "floors-drying.jpg"
+    },
+    {
+      "dims": [
+        1476,
+        830
+      ],
+      "file": "terms-use.jpg",
+      "new_alt": "A doorway with a blue pump and water on the floor beside an open crawlspace",
+      "old_alt": "A man standing in a doorway holding a tool with a blue pump at his feet and water on the floor",
+      "source": "Flat-3D illustration generated 2026-11-30, qa/images/illustrations/media-generation-terms-use-illustration-wave1-0-095e2fe9-b073-4425-872c-262cc1e8853a.webp (1920x1280), centre-crop to 16:9, LANCZOS to 1476x830, JPG q85",
+      "staged": "terms-use.jpg"
+    },
+    {
+      "dims": [
+        495,
+        278
+      ],
+      "file": "flood-cleanup-reentry.jpg",
+      "new_alt": "An open doorway into a home interior with a floor mat at the threshold",
+      "old_alt": "A man in a blue protective suit and a full face respirator entering a home",
+      "source": "ILLUSTRATION, generated 1920x1280, centre-cropped to 495:278, LANCZOS resized",
+      "staged": "flood-cleanup-reentry.jpg"
+    },
+    {
+      "dims": [
+        640,
+        360
+      ],
+      "file": "fort-myers-beach-reentry.jpg",
+      "new_alt": "Storm debris piled in a yard with damaged homes behind it",
+      "old_alt": "A man in a white shirt, a respirator and red ear protection with storm debris and a damaged home behind him",
+      "source": "YouTube COvfTSpnWrU @6s (ledger ~60s), yt-dlp android client format 18, 640x360, direct save JPG q85; mp4 deleted after extraction",
+      "staged": "fort-myers-beach-reentry.jpg"
+    }
+  ]
+}
