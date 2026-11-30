@@ -55,3 +55,11 @@ two alts were applied NOW, not queued for wave 2. Do NOT re-apply.
 | privacy-policy-hero.jpg | A worker in a white protective suit removing a bathroom vanity in a flooded home | A flooded bathroom with a bathtub and toilet surrounded by debris and damaged walls |
 | sewage-cleanup-hero.jpg | Two technicians in white protective suits and respirators removing sewage water from a flooded basement | A flooded basement with standing sewage water, storage shelves and a floor drain |
 | water-removal-hero.jpg | A flooded commercial space with a red wall, debris and standing water | A flooded commercial space with a red wall, debris, standing water and a wet vacuum |
+
+## Applied in wave 2 — 2026-11-30 ~13:35 PKT
+
+All 38 pending rows above were applied by qa/apply-alt-queue-wave2.py
+(each old alt found exactly once, in exactly one page file; 0 missing,
+0 ambiguous). 21 page files changed, 38 insertions / 38 deletions.
+Build 34 pages exit 0; the 21 affected page verifiers + header verifier
+all report FAILURES: none. The 2 About rows were already applied in wave 1.
