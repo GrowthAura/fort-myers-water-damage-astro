@@ -177,3 +177,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | fort-myers-beach-enclosures.jpg | 640x360 | COvfTSpnWrU @ f026 (t≈250) | A man sweeping the concrete slab floor of the ground level enclosure under an elevated home with stilt columns | INSTALL as-is |
 | fort-myers-beach-hero.jpg | 480x360 | COvfTSpnWrU @ f009 (t≈80) | An elevated home on white stilts with a white exterior staircase, a worker on the stairs and a ground level enclosure below | INSTALL as-is |
 | fort-myers-beach-reentry.jpg | 640x360 | COvfTSpnWrU @ f007 (t≈60) | A man in a white shirt, a respirator and red ear protection with storm debris and a damaged home behind him | INSTALL, alt corrected: the man wears a WHITE SHIRT, not a white Tyvek suit (see INSTALL-VERDICTS.md) |
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`fort-myers-beach-hero.jpg` replaced 480x360 with a 1000x750 full-res frame
+(COvfTSpnWrU @ 160s, 1080p, cloud-browser batch 4). The ledger's t≈80 was
+WRONG — at 1:20 the video shows the bathroom demo; the exterior shot is brief
+at ~2:40. Crop (250,0,1250,750) shaves the bottom to kill the red progress-bar
+seek dot (the only player-chrome artifact in the batch). The browser claimed a
+small channel watermark bottom-right — none exists in the pixels at 100%.
+ALT CORRECTED: the worker is in the yard BESIDE the stairs, not on them.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

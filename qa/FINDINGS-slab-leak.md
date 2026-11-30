@@ -161,3 +161,14 @@ margins). Cursor at (30,725) is below the crop. Crop viewed at 100%:
 gloved hand + digital meter at the baseboard, no banner, no logo, no
 cursor. `width`/`height` on the img tag set from the real size. Verifier
 exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 4) — hero HELD, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`slab-leak-hero.jpg` NOT changed. The new cloud-browser frame (NJWss4WGBHA @
+204s, 2160p 4K) is a muddy close-up — blue-gloved hand + trowel + mud clods,
+examined at 100%: NO concrete slab edge, NO identifiable pipe fitting, NO
+muddy water (0/3 of the installed alt's claims visible). The installed
+480x360 frame DOES show the hole + a pipe fitting + the white slab edge at
+left, so it is better for the page. A better hero needs a different video or
+a re-capture of the wider hole view at ~3:17. Verifier re-run exit 0.
+Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

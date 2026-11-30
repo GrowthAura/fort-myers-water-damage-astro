@@ -102,3 +102,14 @@ white suit + respirator (mask strap visible) behind yellow CAUTION tape,
 mold-stained walls, window — no subtitle, no cursor. Alt unchanged.
 `width`/`height` on the img tag set from the real size. Verifier exit 0.
 Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`sewage-cleanup-hero.jpg` replaced 480x360 with a 1027x770 full-res frame
+(BA4J1O0wsA8 @ 38s, 720p MAX, cloud-browser batch 4). Two technicians in
+white protective suits and respirators removing sewage water from a flooded
+basement, work light at right. YouTube's 'AI content' label is on the PAGE,
+not burned into the frame; no banner in frame. Display-size side-by-side
+proves genuinely better — sharper, both techs fully visible, no work-light
+glare. Alt unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

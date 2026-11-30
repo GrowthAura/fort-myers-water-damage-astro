@@ -135,3 +135,14 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | mobile-home-drying.jpg | 640x360 | lu1JR4I_9xg @ f013 (t≈120) | The underbelly of a manufactured home with black vapor barrier, a white drain pipe and a concrete pier block | INSTALL as-is |
 | mobile-home-hero.jpg | 480x360 | 67ANuMRcjJo @ f003 (t≈20) | A water stained rotten mobile home floor with a hole and pink insulation, seen through a doorway | INSTALL as-is |
 | mobile-home-layers.jpg | 640x360 | GfT_viEHN7M @ f010 (t≈100) | Floor joists and pink insulation with decking removed under a manufactured home floor | INSTALL as-is |
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`mobile-home-hero.jpg` replaced 480x360 with a 1027x770 full-res frame
+(67ANuMRcjJo @ 24s, 1080p, cloud-browser batch 4). Rotten water-stained
+mobile-home floor with a hole and pink insulation through a doorway; slight
+softness in the dark hole area only. The browser claimed a small Drew's
+channel watermark bottom-right — none exists in the pixels at 100%.
+Display-size side-by-side proves genuinely better than the installed 480x360.
+Alt unchanged. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

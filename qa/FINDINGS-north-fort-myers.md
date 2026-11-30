@@ -174,3 +174,13 @@ caveat: the source is 360p, so the gain is display-size matching, NOT true
 resolution. Alt unchanged. `width`/`height` on the img tag set from the real
 size. Crop viewed at 100%. Verifier exit 0. Full batch-2 report:
 `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`north-fort-myers-hero.jpg` replaced 480x360 with a 1035x776 full-res frame
+(iCNdHRoCags @ 9s, 1080p, cloud-browser batch 4). Man kneeling beside an
+opened rotten floor section in a manufactured home; window backlight at right.
+The browser claimed a Straight Arrow channel watermark bottom-right — none
+exists in the pixels at 100%. Alt unchanged. `width`/`height` on the img tag
+set from the real size. Verifier exit 0. Full batch-4 report:
+`qa/FINDINGS-fullres-batch4.md`.

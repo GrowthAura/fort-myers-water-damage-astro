@@ -154,3 +154,12 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | water-heater-leak-drying.jpg | 640x331 | uSr-cdld2Sc @ f015 (t≈140) | A white home dehumidifier on a carpeted bedroom floor plugged into the wall | INSTALL as-is |
 | water-heater-leak-hero.jpg | 480x360 | 7-cCcYviJqQ @ t=12 | A grey water heater with a rusty brown puddle spreading across a concrete floor around the tank base in a utility room | INSTALL as-is |
 | water-heater-leak-locations.jpg | 640x360 | wxrlIFlKaIk @ t=18 | A water heater in a utility room with a laundry sink beside it and a furnace on the right | INSTALL as-is |
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`water-heater-leak-hero.jpg` replaced 480x360 with a 1027x770 full-res frame
+(7-cCcYviJqQ @ 12s exact, 1080p, cloud-browser batch 4). Grey water heater
+with a rusty brown puddle spreading across the concrete floor around the tank
+base in a utility room; exact match, sharp, well-lit, no caveat. Alt
+unchanged. `width`/`height` on the img tag set from the real size. Verifier
+exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

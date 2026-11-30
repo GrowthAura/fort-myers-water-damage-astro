@@ -73,3 +73,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | how-it-works-hero.jpg | 480x360 | GUecuymrTVM @ f018 (t≈170) | A technician crouching at a hallway wall taking a moisture reading with a dehumidifier at the right | INSTALL as-is |
 | how-it-works-readings.jpg | 640x360 | XEG6wl3htec @ f007 (t≈60) | A hand holding a yellow and black pin moisture meter against a wall at the baseboard, the screen reading 8.0 | INSTALL as-is |
 | how-it-works-steps.jpg | 640x360 | ANsiGdDGyT8 @ f010 (t≈45) | A teal injection drying machine with yellow hoses connected to floor drying mats on a wet floor | INSTALL as-is |
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`how-it-works-hero.jpg` replaced 480x360 with a 1035x776 full-res frame
+(GUecuymrTVM @ 184s, 2160p 4K, cloud-browser batch 4). Requested 170s shows
+only the dehumidifier/meter close-up without the technician; 184s is the same
+sequence WITH him. ALT CORRECTED: no moisture meter is visible in frame —
+the technician crouches at a hallway wall, hand flat on the wall, with a blue
+dehumidifier at the right. Disclosure: RCR branding on the cap + dehumidifier
+(same class as the TRAMEX/Dri-Eaz equipment labels). `width`/`height` on the
+img tag set from the real size. Verifier exit 0. Full batch-4 report:
+`qa/FINDINGS-fullres-batch4.md`.

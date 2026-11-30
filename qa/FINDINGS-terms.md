@@ -171,3 +171,12 @@ x~1230 excluded by the right edge (1170). Crop viewed at 100%: wet wood
 floors + black underlayment + planks removed, no phone, no logo, no cursor.
 Alt unchanged. `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 4) — hero HELD, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`terms-hero.jpg` NOT changed. The new cloud-browser frame (ANsiGdDGyT8 @ 0s,
+1080p) is a DIFFERENT scene from the installed frame: a red LOG CABIN in a
+mountain valley with pines, unambiguously not Fort Myers. The installed
+480x360 frame is a maroon street building standing in floodwater — a better
+place fit. A genuinely Fort Myers flood shot needs a different video.
+Verifier re-run exit 0. Full batch-4 report: `qa/FINDINGS-fullres-batch4.md`.

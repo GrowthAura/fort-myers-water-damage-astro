@@ -197,3 +197,14 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | privacy-policy-choices.jpg | 499x360 | h-YUmmO8ZFs @ f011 (t≈100) | A couple in waders standing in floodwater surveying their flooded home in Bonita Springs | INSTALL as-is |
 | privacy-policy-hero.jpg | 480x360 | COvfTSpnWrU @ f002 (t≈10) | A worker in a white protective suit tearing out a bathroom wall in a flooded home | INSTALL as-is |
 | privacy-policy-sharing.jpg | 640x360 | GUecuymrTVM @ f007 (t≈60) | Two technicians working together at an electrical panel in an apartment building | INSTALL as-is |
+
+## Images (full-res batch 4) — hero installed, 2026-11-30 <!-- images-fullres-batch4 -->
+
+`privacy-policy-hero.jpg` replaced 480x360 with a 1027x770 full-res frame
+(COvfTSpnWrU @ 20s, 1080p, cloud-browser batch 4). The ledger's t≈10 was
+WRONG — 0:10 is a black fade-in; the bathroom scene runs ~0:16–0:40, 20s is
+the cleanest frame. The browser claimed a small channel watermark
+bottom-right — none exists in the pixels at 100%. ALT CORRECTED: the worker
+is removing the bathroom vanity, not tearing out a wall. `width`/`height` on
+the img tag set from the real size. Verifier exit 0. Full batch-4 report:
+`qa/FINDINGS-fullres-batch4.md`.
