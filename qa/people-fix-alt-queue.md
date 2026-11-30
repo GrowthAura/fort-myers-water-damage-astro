@@ -26,3 +26,23 @@ two alts were applied NOW, not queued for wave 2. Do NOT re-apply.
 |---|---|---|
 | about-work.jpg | Two workers in a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards | A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards |
 | about-guides.jpg | A technician holding a phone showing a photo of a moisture meter reading | A digital moisture meter showing a reading against a damp wall with a blue air mover nearby |
+| estero-pays.jpg | An opened wall with a blue riser pipe and a technician standing beside it | An opened wall with a blue riser pipe and pink insulation between wooden studs |
+| estero-season.jpg | A man pressing a moisture meter to a stained ceiling in a home | A stained ceiling with a blue moisture meter pressed against the stain |
+| floors-drying.jpg | A man kneeling beside a yellow air mover on a hardwood floor with a blue dehumidifier behind him | A yellow air mover on a hardwood floor with a blue dehumidifier behind it |
+| terms-use.jpg | A man standing in a doorway holding a tool with a blue pump at his feet and water on the floor | A doorway with a blue pump and water on the floor beside an open crawlspace |
+| flood-cleanup-reentry.jpg | A man in a blue protective suit and a full face respirator entering a home | An open doorway into a home interior with a floor mat at the threshold |
+| fort-myers-beach-reentry.jpg | A man in a white shirt, a respirator and red ear protection with storm debris and a damaged home behind him | Storm debris piled in a yard with damaged homes behind it |
+| bonita-springs-river.jpg | A woman in waders photographing a flooded street with blue dumpsters floating | Illustration of a flooded residential street with two blue dumpsters floating in brown floodwater |
+| bonita-springs-services.jpg | A living room being dried with a worker and a blue air mover, furniture in plastic sheeting | Illustration of a living room being dried with a blue air mover and furniture covered in plastic sheeting |
+| cast-iron-pipe-cleanup.jpg | A technician carrying flood cut drywall past exposed studs with a dehumidifier and a wet vacuum | Illustration of a flood cut room with exposed studs, stacked drywall, a dehumidifier and a wet vacuum |
+| commercial-arrival.jpg | A crew member cutting drywall in an office hallway with plastic containment and a grey air mover in the foreground | Illustration of an office hallway with plastic containment, stacked cut drywall and a grey air mover |
+| cost-questions.jpg | A man adjusting a yellow air mover on a hardwood floor with a blue dehumidifier behind him | Illustration of a hardwood floor with a yellow air mover and a blue dehumidifier |
+| flood-cleanup-drying.jpg | Two workers in a flood cut room with a hose, a wet vacuum and a dehumidifier | Illustration of a flood cut room with a coiled hose, a wet vacuum and a dehumidifier |
+| fort-myers-beach-enclosures.jpg | A man sweeping the concrete slab floor of the ground level enclosure under an elevated home with stilt columns | Illustration of the ground level enclosure under an elevated beach home with stilt columns and a concrete slab floor |
+| north-fort-myers-river.jpg | A man wading knee deep in floodwater on a street between mobile homes in North Fort Myers | Illustration of a flooded street between mobile homes in North Fort Myers |
+| privacy-policy-choices.jpg | A couple in waders standing in floodwater surveying their flooded home | A flooded home surrounded by floodwater with sandbags at the front door and water inside the ground floor rooms |
+| privacy-policy-sharing.jpg | Two technicians working together at an electrical panel in an apartment building | An open electrical panel in an apartment building utility room with a toolbox and tools on a workbench beside it |
+| sewage-cleanup-safety.jpg | A technician in a white protective suit and respirator behind yellow caution tape in a room with mold stained walls | A room with mold stained walls and yellow caution tape across the doorway with cleaning supplies and a dehumidifier |
+| vacant-home-drying.jpg | A flood cut room with exposed studs, a worker crouching and a wet vacuum and a dehumidifier | A flood cut room with exposed wall studs, a wet vacuum, a dehumidifier and an air mover fan |
+| water-removal-surge.jpg | Two people wading knee deep in brown floodwater on a flooded street | A flooded street with brown floodwater covering the road and submerged cars |
+| sewage-cleanup-containment.jpg | A technician in a protective suit taping clear plastic sheeting over a doorway | Clear plastic sheeting taped over a doorway in a water damaged room with a dehumidifier and a bucket beside it |
