@@ -238,3 +238,28 @@ The AP watermark top-right (left edge x=1161, measured) would have needed a
 crop anyway. This slot needs a different (higher-res) video, not another
 capture from h-YUmmO8ZFs. Full batch-5 report:
 `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (illustration round 3) — river figure ILLUSTRATION installed, 2026-11-30 <!-- images-illustration-round3 -->
+
+`bonita-springs-river.jpg` 499x360 (round-2 frame, h-YUmmO8ZFs 360p max)
+replaced with a 1200x866 flat-3D ILLUSTRATION (NOT a photo), honestly
+labelled as an illustration in the ledger and in
+`qa/FINDINGS-illustration-bonita-springs-river.md`. Hunt-research round 3
+found NO plausible YouTube video for this scene after 4 search rounds — it
+exists only on Facebook/Instagram reels, which the capture pipeline
+excludes — so per the owner's standing order (slots with NO good real frame
+get a 3D illustration), one was generated (1920x1280), centre-cropped to the
+exact 499/360 ratio and LANCZOS resized to 1200x866, JPG q85. Viewed at
+100%: a woman in waders, seen from behind, holding a camera up and
+photographing the scene, with two blue dumpsters floating in the brown
+floodwater behind her; flooded residential street, single-story homes, palm
+trees, overcast sky. No text, no logos, no phone, no legible plates; hands
+natural on the camera, face not visible. The right palm tree is slightly cut
+at the frame edge (acceptable framing, same class as areas-permits' cut palm);
+faint hills on the distant horizon (the setting otherwise reads flat
+Florida). Alt UNCHANGED — the illustration shows exactly what the alt
+claims. EXIF ImageDescription only, NO GPS, NO XMP (fresh PIL save strips
+all source metadata). Probe FAILURES: none (overflow 0 at 1440/390/320;
+figure loads at natural 1200x866, displays 1130x815 @1440 and 342x247 @390,
+exact ratio, no distortion). Verifier exit 0. NOTE: this is the river figure
+only — the bonita-springs HERO (Brooklyn place caveat) is untouched.
