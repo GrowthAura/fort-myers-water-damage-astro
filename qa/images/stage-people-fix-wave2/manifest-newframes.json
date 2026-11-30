@@ -1,0 +1,125 @@
+{
+  "jobs": [
+    {
+      "dims": [
+        747,
+        560
+      ],
+      "file": "commercial-hero.jpg",
+      "new_alt": "An office with plastic containment taped over a doorway",
+      "old_alt": "An office with plastic containment taped over a doorway",
+      "source": "real frame: video CtNsrCV_R3k f007",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/commercial-hero.jpg"
+    },
+    {
+      "dims": [
+        640,
+        360
+      ],
+      "file": "north-fort-myers-floor.jpg",
+      "new_alt": "An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted",
+      "old_alt": "An opened manufactured home floor with soaked yellow insulation, rotten decking and a new joist being fitted",
+      "source": "real frame: video iCNdHRoCags f033",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/north-fort-myers-floor.jpg"
+    },
+    {
+      "dims": [
+        909,
+        682
+      ],
+      "file": "flood-cleanup-hero.jpg",
+      "new_alt": "Illustration of a blue submersible pump being lowered into a hole in a wood floor",
+      "old_alt": "A blue submersible pump being lowered into a hole in a wood floor",
+      "source": "illustration: no clean frame exists; the only pump frame in video DZI6TnF-fK4 (f004, @0:31) shows legs and muddy boots, all other frames have no pump",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/flood-cleanup-hero.jpg"
+    },
+    {
+      "dims": [
+        933,
+        700
+      ],
+      "file": "insurance-hero.jpg",
+      "new_alt": "Illustration of a black analog moisture meter with a needle gauge visible",
+      "old_alt": "A hand holding a black analog moisture meter against a wall with a needle gauge visible",
+      "source": "illustration: no clean frame exists; every meter frame in video uSr-cdld2Sc shows a hand holding the meter",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/insurance-hero.jpg"
+    },
+    {
+      "dims": [
+        1372,
+        710
+      ],
+      "file": "insurance-adjuster.jpg",
+      "new_alt": "Illustration of an analog moisture meter, the meter held horizontal",
+      "old_alt": "A hand holding an analog moisture meter against a wall, the meter held horizontal",
+      "source": "illustration: no clean frame exists; every meter frame in video uSr-cdld2Sc shows a hand holding the meter; large slot also prefers illustration over a 2.1x upscale of a 640x360 frame",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/insurance-adjuster.jpg"
+    },
+    {
+      "dims": [
+        640,
+        360
+      ],
+      "file": "drying-moisture.jpg",
+      "new_alt": "Illustration of a moisture meter against a wall at the baseboard with a pipe and a hole beside it",
+      "old_alt": "A hand holding a moisture meter against a wall at the baseboard",
+      "source": "illustration: no clean frame of the scene exists in video HE9aVU_9D-A; the only hand-free meter frame (f021) shows the meter lying on the floor with no pipe or hole, and the wall/baseboard meter frame (@~192s) has a hand and is blurry",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/drying-moisture.jpg"
+    },
+    {
+      "dims": [
+        1351,
+        760
+      ],
+      "file": "how-it-works-readings.jpg",
+      "new_alt": "Illustration of a yellow and black pin moisture meter against a wall at the baseboard, the screen reading 8.0",
+      "old_alt": "A hand holding a yellow and black pin moisture meter against a wall at the baseboard, the screen reading 8.0",
+      "source": "illustration: no clean frame exists; the only meter frame in video XEG6wl3htec (@65s) shows a hand plus the back of a head; large slot also prefers illustration over a 2.1x upscale of a 640x360 frame",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/how-it-works-readings.jpg"
+    },
+    {
+      "dims": [
+        1474,
+        663
+      ],
+      "file": "lehigh-acres-well.jpg",
+      "new_alt": "Illustration of a well pressure tank with a pressure gauge and blue PEX pipe",
+      "old_alt": "A hand turning a valve on a well pressure tank, with a pressure gauge and blue PEX pipe visible",
+      "source": "illustration: no clean frame exists; the only valve frame in video 9fTzXVIQDBY (@125s) shows a hand turning the valve, and every frame carries a Handyman watermark; large slot also prefers illustration over a 2.3x upscale of a 640x360 frame",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/lehigh-acres-well.jpg"
+    },
+    {
+      "dims": [
+        940,
+        705
+      ],
+      "file": "first-hour-checklist-hero.jpg",
+      "new_alt": "Two blue washer supply valves on a green wall",
+      "old_alt": "A hand turning a blue washer supply valve on a green wall with a second blue valve beside it",
+      "source": "real frame: video 4fD6fy2PNM0 f001",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/first-hour-checklist-hero.jpg"
+    },
+    {
+      "dims": [
+        640,
+        360
+      ],
+      "file": "first-hour-checklist-shutoff.jpg",
+      "new_alt": "A brass drain valve on a water heater tank",
+      "old_alt": "Two hands working on the brass drain valve at the bottom of a water heater tank with blue PEX pipe beside it",
+      "source": "real frame: video 7-cCcYviJqQ f010; NOTE: new alt differs from the prescribed alt because the staged pixels show the brass drain valve closeup with no blue PEX pipe in frame",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/first-hour-checklist-shutoff.jpg"
+    },
+    {
+      "dims": [
+        640,
+        360
+      ],
+      "file": "appliance-leak-drying.jpg",
+      "new_alt": "Illustration of a white box fan on a carpeted floor next to a wood vinyl plank floor",
+      "old_alt": "A hand carrying a white box fan onto a carpeted floor next to a wood vinyl plank floor",
+      "source": "illustration: no clean frame exists; the only fan frame in video zpZH6OFPBFA (f028, @~270s) shows a hand and forearm carrying the fan, and no frame shows the fan sitting on the floor",
+      "staged": "qa/images/stage-people-fix-wave2/newframes/appliance-leak-drying.jpg"
+    }
+  ]
+}
