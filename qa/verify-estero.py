@@ -134,7 +134,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 8', len(re.findall(r'class="faq-item"', raw)) == 8)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 8 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 8 and faq_answer_links == ['/cape-coral/'], str(faq_answer_links))
 check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
 check('tables == 1 (who pays 3x4)', len(re.findall(r'<table>', raw)) == 1, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -186,8 +187,9 @@ check('back-for-season bullets present (5)',
       all(x in raw for x in ['Walk every room and look at ceilings, baseboards and under sinks.', 'Open the AC closet and look for a wet floor or a full drain pan.', 'Check the water heater base and washer hoses.', 'Smell for musty areas, especially closets and cabinets.', 'If anything is wet, photograph it and call. A leak that ran for months needs readings, not a quick wipe.']))
 check('permits paragraph present', 'Estero is an incorporated Village, so repair permits and flood-zone decisions go through the Village of Estero&rsquo;s building department.' in raw)
 check('utilities paragraph present', 'Water and sewer come from Lee County Utilities or Bonita Springs Utilities depending on the neighborhood, and some older areas near the river are still on septic.' in raw)
+# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
 check('first-hour bullets present (4)',
-      all(x in raw for x in ['Shut off the water at the unit&rsquo;s shutoff or main, and the water heater.', 'Cut power to wet areas and turn the AC off if its closet is flooded.', 'Photograph the damage and any ceiling stains, then contact management.', 'Start drying the same day. The order is on the first-hour checklist.']))
+      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the unit&rsquo;s shutoff or main, and the water heater.', 'Cut power to wet areas and turn the AC off if its closet is flooded.', 'Photograph the damage and any ceiling stains, then contact management.', 'Start drying the same day. The order is on the first-hour checklist.']))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -244,13 +246,15 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/estero/")', 'href="/estero/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/cape-coral/', '/first-hour-checklist/'], str(main_internal))
 # The 11 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # Counted FROM THIS PASTE ONLY (grep-verified): 9 service names in the services
 # section (8 bullets, one bullet carries two) + the insurance page + the
 # first-hour checklist. "AC closet overflow in Estero" has NO page on this site
 # (no route for it) — it stays plain like every other mention; do NOT invent a
 # link or a page for it (same as "Septic backup cleanup" on lehigh-acres).
+# owner order 2026-11-30 ~13:02 PKT: /cape-coral/, /first-hour-checklist/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('condo water damage in estero', '/condo-leak/'),
     ('seasonal home water damage in estero', '/vacant-home/'),
@@ -261,7 +265,6 @@ see_mentions = [
     ('ceiling leak water damage in estero', '/ceiling-leak/'),
     ('flood damage cleanup in estero', '/flood-cleanup/'),
     ('the insurance page', '/insurance/'),
-    ('the first-hour checklist', '/first-hour-checklist/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -270,7 +273,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 10 linked-target mentions present as plain text, none linked', plain_ok)
+check('all 9 linked-target mentions present as plain text, none linked', plain_ok)
 check('"AC closet overflow in Estero" present as plain text (NO page exists for it — no link invented)',
       'ac closet overflow in estero' in stripped_main)
 

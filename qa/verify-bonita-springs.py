@@ -184,8 +184,9 @@ check('ZIP section is a PARAGRAPH, not a table (34134 and 34135)',
       '34134 and 34135, from the coast and Bonita Bay to neighborhoods along the Imperial River.' in raw)
 check('away-for-the-summer paragraph present', 'Ask a neighbor, home watch service or property manager to photograph each room, check ceilings and floors, and call 239-356-3708 if they find water.' in raw)
 check('utilities paragraph present', 'Bonita Springs Utilities, a member-owned cooperative, supplies water and sewer; call them about a leak at the meter or a backup in the public line.' in raw)
+# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
 check('first-hour bullets present (4)',
-      all(x in raw for x in ['Shut off the water at the main and cut power to wet areas.', 'Photograph everything before moving it.', 'Call management if you are in a condo.', 'Start drying the same day. The order is on the first-hour checklist.']))
+      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the main and cut power to wet areas.', 'Photograph everything before moving it.', 'Call management if you are in a condo.', 'Start drying the same day. The order is on the first-hour checklist.']))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -242,12 +243,14 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/bonita-springs/")', 'href="/bonita-springs/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/estero/', '/first-hour-checklist/'], str(main_internal))
 # The 12 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # Counted ONLY from THIS paste (grep-verified 1 hit each in
 # paste-bonita-springs-2026-11-30.md; the Cape Coral builder's catch: do NOT carry
 # over a phrase from another page's paste): 10 service names + the insurance page
 # + the first-hour checklist.
+# owner order 2026-11-30 ~13:02 PKT: /estero/, /first-hour-checklist/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('imperial river flooding cleanup in bonita springs', '/flood-cleanup/'),
     ('coastal condo water damage in bonita springs', '/condo-leak/'),
@@ -260,7 +263,6 @@ see_mentions = [
     ('sewage cleanup in bonita springs', '/sewage-cleanup/'),
     ('burst pipe cleanup in bonita springs', '/burst-pipe/'),
     ('the insurance page', '/insurance/'),
-    ('the first-hour checklist', '/first-hour-checklist/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -269,7 +271,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 12 mentions present as plain text, none linked', plain_ok)
+check('all 11 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

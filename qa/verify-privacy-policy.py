@@ -157,9 +157,12 @@ check('"Contact us" block present verbatim (brand, service area, phone)',
       all(x in raw for x in ['<p>Fort Myers Water Damage Restoration Pros</p>',
                              '<p>Service area: Fort Myers and Lee County, Florida</p>',
                              'Phone: <a href="tel:+12393563708">239-356-3708</a> (answered 24/7)']))
-check('"Related pages" line present as plain text',
-      'Related pages: Terms of Use &middot; Disclaimer &middot; Contact' in raw
-      or 'Related pages: Terms of Use · Disclaimer · Contact' in raw)
+# owner order 2026-11-30 ~13:02 PKT: the Related pages line now carries the intended Terms + Disclaimer links.
+check('"Related pages" line has the intended Terms + Disclaimer links',
+      '<a href="/terms/">Terms of Use</a>' in raw
+      and '<a href="/disclaimer/">Disclaimer</a>' in raw
+      and 'Related pages: Terms of Use &middot; Disclaimer &middot; Contact' in re.sub(r'<[^>]+>', '', raw)
+      and 'href="/contact/"' not in main_html)
 check('NO form on this page', '<form' not in raw)
 check('NO email on this page', 'mailto:' not in raw)
 check('NO FAQ section on this page (none in paste)', 'faq-item' not in raw and '<h2>FAQ</h2>' not in raw)
@@ -184,13 +187,14 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
  '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
  '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/privacy-policy/',
+ '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/privacy-policy/', '/terms/',
  '/terms-of-use/', '/disclaimer/', '/#faq', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/privacy-policy/")', 'href="/privacy-policy/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/disclaimer/', '/terms/'], str(main_internal))
 # The 3 mentions are PLAIN TEXT per the standing rule - counted FROM THIS paste
 # file only (grep-verified before building): all 3 sit in the "Related pages"
 # line (Terms of Use, Disclaimer, Contact). External names (FEMA, National
@@ -198,12 +202,15 @@ check('ZERO internal body links in <main> except breadcrumb Home "/"', main_inte
 # the paste carries no URLs for them.
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
 plain_ok = True
-for text, slug in [('terms of use', '/terms-of-use/'), ('disclaimer', '/disclaimer/'), ('contact', '/contact/')]:
+# owner order 2026-11-30 ~13:02 PKT: 'Terms of Use' -> /terms/ and 'Disclaimer' -> /disclaimer/ are now
+# linked from the Related pages line (the old '/terms-of-use/' slug was not a
+# real route); only Contact stays plain.
+for text, slug in [('contact', '/contact/')]:
     if text not in stripped_main:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 3 mentions present as plain text, none linked', plain_ok)
+check('contact mention present as plain text, none linked', plain_ok)
 check('external names plain text, no hrefs (FEMA / NFIP / Lee County pages)',
       'fema' in stripped_main and 'national flood insurance program' in stripped_main
       and 'lee county government pages' in stripped_main

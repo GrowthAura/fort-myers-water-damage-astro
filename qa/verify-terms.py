@@ -197,8 +197,12 @@ check('contact-us block present verbatim (brand, service area, phone tel link)',
           '<p>Fort Myers Water Damage Restoration Pros</p>',
           '<p>Service area: Fort Myers and Lee County, Florida</p>',
           '<p>Phone: <a href="tel:+12393563708">239-356-3708</a> (answered 24/7)</p>']))
-check('"Related pages:" line present as plain text',
-      '<p>Related pages: Privacy Policy \u00b7 Disclaimer \u00b7 Contact</p>' in raw)
+# owner order 2026-11-30 ~13:02 PKT: the Related pages line now carries the intended Privacy Policy + Disclaimer links.
+check('"Related pages:" line has the intended Privacy Policy + Disclaimer links',
+      '<a href="/privacy-policy/">Privacy Policy</a>' in raw
+      and '<a href="/disclaimer/">Disclaimer</a>' in raw
+      and 'Related pages: Privacy Policy \u00b7 Disclaimer \u00b7 Contact' in re.sub(r'<[^>]+>', '', raw)
+      and 'href="/contact/"' not in main_html)
 check('disclaimer paragraph present ("See our Disclaimer for more")',
       'See our Disclaimer for more.' in raw)
 check('cost guide paragraph present ("Any cost ranges on the Cost Guide")',
@@ -222,18 +226,16 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/terms/")', 'href="/terms/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/disclaimer/', '/privacy-policy/'], str(main_internal))
 # The 6 mentions are PLAIN TEXT per the standing rule - counted FROM THIS paste
 # file only (grep-verified before building): Disclaimer x2 ("See our
 # Disclaimer", Related pages), Privacy Policy x2 ("our Privacy Policy",
 # Related pages), Cost Guide x1, Contact x1 (Related pages). External names
 # (FEMA, FloodSmart, Lee County) stay plain text too - no hrefs anywhere.
+# owner order 2026-11-30 ~13:02 PKT: /disclaimer/, /privacy-policy/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
-    ('see our disclaimer', '/disclaimer/'),
-    ('our privacy policy', '/privacy-policy/'),
     ('cost guide', '/cost/'),
-    ('related pages: privacy policy', '/privacy-policy/'),
-    ('disclaimer', '/disclaimer/'),
     ('contact', '/contact/'),
 ]
 plain_ok = True
@@ -243,7 +245,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 6 mentions present as plain text, none linked', plain_ok)
+check('all 2 mentions present as plain text, none linked', plain_ok)
 check('no external ANCHOR hrefs added (paste carries no URLs; the canonical link is the only http href)',
       not re.search(r'<a[^>]+href="https?://', raw))
 

@@ -171,8 +171,9 @@ check('ZIP section is a PARAGRAPH, not a table',
       'All of Lehigh Acres: 33936, 33971, 33972, 33973, 33974 and 33976, from the older central neighborhoods to newer subdivisions on the edges of the community.' in raw)
 check('renting paragraph present', 'Tenants: stop the water if you safely can, photograph everything and tell your landlord or property manager the same hour.' in raw)
 check('street-flooding paragraph present', 'Heavy summer rain can leave streets and low lots under deep water.' in raw)
+# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
 check('first-hour bullets present (5)',
-      all(x in raw for x in ['Shut off the water at the main and the well pump at its breaker; cut power to wet rooms.', 'Turn the AC off at the thermostat if it is leaking.', 'On septic, stop using water if toilets or tubs are backing up.', 'Photograph everything, including the pressure tank and well equipment if they are involved.', 'Start drying the same day. The full order is on the first-hour checklist.']))
+      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the main and the well pump at its breaker; cut power to wet rooms.', 'Turn the AC off at the thermostat if it is leaking.', 'On septic, stop using water if toilets or tubs are backing up.', 'Photograph everything, including the pressure tank and well equipment if they are involved.', 'Start drying the same day. The full order is on the first-hour checklist.']))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -232,10 +233,12 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/lehigh-acres/")', 'href="/lehigh-acres/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/cape-coral/', '/first-hour-checklist/'], str(main_internal))
 # The 14 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # "Septic backup cleanup" names a service with NO page on this site: it stays plain
 # like every other mention; there is no slug to check for it.
+# owner order 2026-11-30 ~13:02 PKT: /cape-coral/, /first-hour-checklist/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('emergency water removal in lehigh acres', '/water-removal/'),
     ('structural drying in lehigh acres', '/drying/'),
@@ -250,7 +253,6 @@ see_mentions = [
     ('water damaged floor repair in lehigh acres', '/floors/'),
     ('vacant and rental home water damage in lehigh acres', '/vacant-home/'),
     ('the insurance page', '/insurance/'),
-    ('the first-hour checklist', '/first-hour-checklist/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -259,7 +261,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 14 mentions present as plain text, none linked', plain_ok)
+check('all 13 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

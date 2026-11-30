@@ -123,7 +123,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 5', len(re.findall(r'class="faq-item"', raw)) == 5)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 5 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 5 and faq_answer_links == ['/water-removal/'], str(faq_answer_links))
 check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
 check('tables == 2 (contact details 2x4 + areas covered 3x7)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 1 (three things, <ol class="steps">)', len(re.findall(r'<ol class="steps">', raw)) == 1, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -205,7 +206,7 @@ check('what-to-have-ready bullets present (8)',
 check('calling-about-a-home bullets present (4)',
       all(x in raw for x in ['Name the person who can open the door: a home watch service, neighbor, property manager or building management.', 'Have the gate code, lockbox details or front desk contact ready.', 'Ask whoever is there to shut off the water and send you photos before anything is moved.', 'Give the best number to reach you for approvals, since you get the scope in writing before work beyond emergency water removal.']))
 check('what-happens paragraph present', 'You describe the water, timing is confirmed with you, the wet area is measured on site, and you get the scope in writing before work beyond emergency water removal. The full order is on how it works, and about us explains who we are and what we leave to other trades.' in raw)
-check('areas covered closing line present', 'Nearby and not sure you are covered? Call and ask, or see all service areas.' in raw)
+check('areas covered closing line present', 'Nearby and not sure you are covered? Call and ask, or see all service areas.' in re.sub(r'<[^>]+>', '', raw))  # tag-tolerant: 'service areas' now carries a link
 check('NO form on this page (phone-only, as pasted)', '<form' not in raw)
 check('NO email on this page (phone-only, as pasted)', 'mailto:' not in raw)
 
@@ -256,18 +257,19 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/contact/")', 'href="/contact/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/water-removal/'], str(main_internal))
 # The 11 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): 4 page mentions + the 7 area names
 # in the Areas Covered table's "Local page" column. The Contact Details table's
 # "Service area" cell lists the same 7 areas by name, and FAQ answer 6 says
 # "see the contact page" (a self-reference, plain text) — covered by the
 # 0-links gate, not double-counted.
+# owner order 2026-11-30 ~13:02 PKT: /areas/, /water-removal/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('first-hour water damage checklist', '/first-hour-checklist/'),
     ('how it works', '/how-it-works/'),
     ('about us', '/about/'),
-    ('see all service areas', '/areas/'),
     ('home page', None),             # homepage — text only (breadcrumb "/" is chrome)
     ('cape coral', '/cape-coral/'),
     ('lehigh acres', '/lehigh-acres/'),
@@ -283,7 +285,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 11 mentions present as plain text, none linked', plain_ok)
+check('all 10 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

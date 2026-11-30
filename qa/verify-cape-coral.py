@@ -165,8 +165,9 @@ check('ZIP table present (4 rows; ZIP 33909 in BOTH Central and North rows, as p
       all(x in raw for x in ['<td>Southeast</td><td>33904</td>', '<td>Southwest</td><td>33914</td>', '<td>Central</td><td>33909, 33990, 33991</td>', '<td>North and northwest</td><td>33909, 33993</td>']))
 check('hookups paragraph present', 'City water, sewer and irrigation have reached most of the Cape and are working north.' in raw)
 check('canal flooding paragraph present', 'Rising water is a flood-policy matter, not a standard homeowners one, and it is Category 3 even when it looks clear, so wet drywall, insulation, carpet and particle board usually come out before drying.' in raw)
+# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
 check('first-hour bullets present (4)',
-      all(x in raw for x in ['Shut off the water at the fixture or at the meter.', 'Cut power at the breaker to wet rooms; if a drain is backing up, stop using water entirely.', 'Photograph everything, including cracked tile or damp grout that could point to a slab or drain leak.', 'Start drying the same day. Every step in order is on the first-hour checklist.']))
+      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the fixture or at the meter.', 'Cut power at the breaker to wet rooms; if a drain is backing up, stop using water entirely.', 'Photograph everything, including cracked tile or damp grout that could point to a slab or drain leak.', 'Start drying the same day. Every step in order is on the first-hour checklist.']))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -223,7 +224,8 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/cape-coral/")', 'href="/cape-coral/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/" + Service Areas "/areas/"', main_internal == ['/', '/areas/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/cast-iron-pipe/', '/first-hour-checklist/'], str(main_internal))
 # The 16 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # NOTE (own catch, verifier-side): an earlier draft of this list had a 17th entry,
 # "the kind of flood cleanup job" — that phrase is from the INSURANCE paste, NOT
@@ -231,11 +233,11 @@ check('ZERO internal body links in <main> except breadcrumb Home "/" + Service A
 # is 16: 12 service names + the insurance page + the first-hour checklist + a slab
 # leak + a cast iron drain. The clue table also names an AC failure and canal surge
 # in passing — plain text too, covered by the same 0-links gate above.
+# owner order 2026-11-30 ~13:02 PKT: /cast-iron-pipe/, /first-hour-checklist/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('emergency water removal in cape coral', '/water-removal/'),
     ('structural drying in cape coral', '/drying/'),
     ('slab leak water damage in cape coral', '/slab-leak/'),
-    ('cast iron drain water damage in cape coral', '/cast-iron-pipe/'),
     ('ac leak cleanup in cape coral', '/ac-leak/'),
     ('burst pipe cleanup in cape coral', '/burst-pipe/'),
     ('water heater leak cleanup in cape coral', '/water-heater-leak/'),
@@ -245,9 +247,7 @@ see_mentions = [
     ('vacant and seasonal home water damage in cape coral', '/vacant-home/'),
     ('commercial water damage in cape coral', '/commercial/'),
     ('the insurance page', '/insurance/'),
-    ('the first-hour checklist', '/first-hour-checklist/'),
     ('a slab leak', '/slab-leak/'),
-    ('a cast iron drain', '/cast-iron-pipe/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
@@ -256,7 +256,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 16 mentions present as plain text, none linked', plain_ok)
+check('all 13 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

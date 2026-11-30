@@ -125,7 +125,8 @@ check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 8', len(re.findall(r'class="faq-item"', raw)) == 8)
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 8 and not any('<a ' in a for _, a in faq_html))
+faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 8 and faq_answer_links == ['/cape-coral/', '/lehigh-acres/'], str(faq_answer_links))
 check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
 check('tables == 2 (permits 2x7 + areas 3x9)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -238,14 +239,14 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/areas/")', 'href="/areas/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/cape-coral/', '/lehigh-acres/'], str(main_internal))
 # The 13 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): 9 area-table rows + 4 page mentions.
 # The permits table names the same jurisdictions as permit authorities, and FAQ
 # answer 1 lists 13 covered areas — plain text too, covered by the 0-links gate.
+# owner order 2026-11-30 ~13:02 PKT: /cape-coral/, /lehigh-acres/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
-    ('cape coral', '/cape-coral/'),
-    ('lehigh acres', '/lehigh-acres/'),
     ('north fort myers', '/north-fort-myers/'),
     ('fort myers beach', '/fort-myers-beach/'),
     ('estero', '/estero/'),
@@ -265,7 +266,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 13 mentions present as plain text, none linked', plain_ok)
+check('all 11 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

@@ -154,8 +154,10 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/condo-leak/")', 'href="/condo-leak/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-check('ZERO internal body links in <main> except breadcrumb Home "/"', main_internal == ['/'], str(main_internal))
+# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/estero/', '/vacant-home/'], str(main_internal))
 # The 8 "See X" / "Read how..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
+# owner order 2026-11-30 ~13:02 PKT: /estero/, /vacant-home/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
     ('See AC leak water damage.', '/ac-leak/'),
     ('See burst pipe cleanup.', '/burst-pipe/'),
@@ -163,7 +165,6 @@ see_mentions = [
     ('See emergency water removal.', '/water-removal/'),
     ('See structural drying.', '/drying/'),
     ('Read how insurance handles water damage in Florida.', '/insurance/'),
-    ('See water damage in vacant homes.', '/vacant-home/'),
     ('the first-hour water damage checklist', '/first-hour-checklist/'),
     ('the ceiling leak page', '/ceiling-leak/'),
 ]
@@ -173,7 +174,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 9 "See X" mentions present as plain text, none linked', plain_ok)
+check('all 8 "See X" mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):
