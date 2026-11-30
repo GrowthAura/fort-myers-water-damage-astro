@@ -74,3 +74,19 @@ dehumidifier on tile floor + plastic sheeting, no banner, no logo, no
 cursor. Alt unchanged. `width`/`height` on the img tag set from the real
 size. Verifier exit 0. Full batch-2 report:
 `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`cost-hero.jpg` replaced 480x360 with a 940x705 full-res frame (jg45cIRuBHM
+@ 4s, 1080p, cloud-browser batch 3). The wide frame shows three blue air
+movers, but the mouse cursor sits ON the right mover (x~1185) and no 4:3
+crop can include all three movers without it. All 7 alternate look.0.jpg
+shots were checked (black, quality menu, close-ups, same frame with
+controls visible) — the chosen look.1.png frame is the best available.
+Installed crop (0,0,940,705) keeps the left + centre movers, black drying
+mats and cords, clean of cursor and the Express watermark (bottom-right
+corner). ALT CORRECTED: two movers in frame, no dehumidifier visible
+("Three blue air movers and a blue dehumidifier" -> "Two blue air movers on
+a tile floor in an office with black floor drying mats"). `width`/`height`
+on the img tag set from the real size. Crop viewed at 100%. Verifier exit
+0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.

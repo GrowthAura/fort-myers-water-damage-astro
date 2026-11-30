@@ -257,3 +257,19 @@ FLAGGED for the parent: if a sharper deck/chair frame is ever wanted, it
 needs a different moment/video — or the parent's explicit call to illustrate
 over a correct real photo. The installed file stays. Verifier re-run exit 0.
 Full batch-2 report: `qa/FINDINGS-fullres-batch2.md`.
+
+## Images (full-res batch 3) — hero FLAGGED (not changed), 2026-11-30 <!-- images-fullres-batch3 -->
+
+`contact-hero.jpg` FLAGGED, NOT changed. The INSTALLED 480x360 frame IS the
+dissolve-ghosted frame: the technician's face is doubled and the truck
+scene shows through him — a real defect, live since the round-2 install.
+The video ANsiGdDGyT8 has NO clean frame of the intended scene (tech +
+tablet + Sunbelt truck + SERVPRO truck): 30s loads black, ~32s is the
+ghosted dissolve (checked across all 10 look.0.jpg shots). The clean 28s
+frame shows only the SERVPRO wrapped truck + tech walking, and the truck
+door carries a third-party phone number "480-503-2090" (Phoenix area code)
+legibly. A phone-free tight crop IS possible ((0,0,850,638) of the 022807
+player frame: truck front + tech, phone at x~880 excluded) but it changes
+the scene and drops the "Fort Myers home" claim — the parent's call (tight
+crop / illustration / new-video hunt). The ghosted frame stays until he
+decides. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.

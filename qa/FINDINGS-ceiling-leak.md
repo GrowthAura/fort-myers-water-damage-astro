@@ -66,3 +66,14 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | ceiling-leak-drying.jpg | 640x360 | jg45cIRuBHM @ t=25 | A blue air mover on a tile floor against a wall with a black floor drying mat | INSTALL as-is |
 | ceiling-leak-hero.jpg | 480x360 | kMcbTJaVPuU @ t=230 | A white ceiling with a dark square hole and brown water stains around it | INSTALL as-is |
 | ceiling-leak-sagging.jpg | 544x360 | UerSWuet54Y @ t=570 | A ceiling panel sagging down with a large brown water stain | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`ceiling-leak-hero.jpg` replaced 480x360 with a 940x705 full-res frame
+(kMcbTJaVPuU @ 235s, 1080p, cloud-browser batch 3). Ceiling with a dark
+square hole and peeling water-stained paint around it. Crop
+(180,0,1120,705): the mouse cursor (x~1160) and the red YouTube Subscribe
+button (bottom-right corner) are excluded by the right edge. ALT CORRECTED:
+the ceiling is beige/tan, not white — "white" -> "beige". `width`/`height`
+on the img tag set from the real size. Crop viewed at 100%. Verifier exit
+0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.

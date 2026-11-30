@@ -132,3 +132,13 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | floors-drying.jpg | 640x360 | HE9aVU_9D-A @ f009 (t≈80) | A man kneeling beside a yellow air mover on a hardwood floor with a blue dehumidifier behind him | INSTALL as-is |
 | floors-hero.jpg | 480x360 | lX8-FL29btU @ t=55 (corrected from t=35, a dry floor) | Vinyl planks with a section removed, black underlayment exposed with water beading on it and a lifted plank | INSTALL as-is |
 | floors-types.jpg | 640x360 | zpZH6OFPBFA @ f010 (t≈90) | Water pooling at vinyl plank seams on a floor | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`floors-hero.jpg` replaced 480x360 with a 940x705 full-res frame
+(lX8-FL29btU @ 59s, 1080p, cloud-browser batch 3). Vinyl planks with a
+section removed, black underlayment exposed with water beading on it and a
+lifted plank; exact match, sharp, well-lit. Crop (160,0,1100,705): the
+mouse cursor (x~1255) is excluded by the right edge. Alt unchanged.
+`width`/`height` on the img tag set from the real size. Crop viewed at
+100%. Verifier exit 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.

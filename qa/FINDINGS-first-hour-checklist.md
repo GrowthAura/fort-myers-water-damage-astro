@@ -160,3 +160,14 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | first-hour-checklist-checklist.jpg | 640x360 | jg45cIRuBHM @ t=30 | A blue dehumidifier on a tile office floor with a desk chair beside it | INSTALL as-is |
 | first-hour-checklist-hero.jpg | 480x360 | 4fD6fy2PNM0 @ t=8 | A hand turning a blue washer supply valve on a green wall with a second blue valve beside it | INSTALL as-is |
 | first-hour-checklist-shutoff.jpg | 640x360 | 7-cCcYviJqQ @ f014 (t≈65) | Two hands working on the brass drain valve at the bottom of a water heater tank with blue PEX pipe beside it | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`first-hour-checklist-hero.jpg` replaced 480x360 with a 940x705 full-res
+frame (4fD6fy2PNM0 @ 8s exact, 1080p, cloud-browser batch 3). Hand turning
+a blue washer supply valve on a green wall with a second blue valve beside
+it; exact match. Crop (180,0,1120,705): the mouse cursor (x~1210) and the
+tiny channel watermark (bottom-right) are excluded by the right edge. Alt
+unchanged. `width`/`height` on the img tag set from the real size. Crop
+viewed at 100%. Verifier exit 0. Full batch-3 report:
+`qa/FINDINGS-fullres-batch3.md`.

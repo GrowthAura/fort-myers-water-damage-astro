@@ -137,3 +137,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | disclaimer-hero.jpg | 480x360 | COvfTSpnWrU @ f013 (t≈120) | A gutted room with exposed studs and piles of insulation after a flood | INSTALL as-is |
 | disclaimer-questions.jpg | 640x360 | ANsiGdDGyT8 @ f013 (t≈60) | A man on the phone at a desk and a woman on the phone with a tablet | INSTALL as-is |
 | disclaimer-safety.jpg | 640x360 | BA4J1O0wsA8 @ f006 (t≈25) | A technician in a white protective suit, a respirator and yellow gloves working on a wall in a basement | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`disclaimer-hero.jpg` replaced 480x360 with a 940x705 full-res frame
+(COvfTSpnWrU @ 125s, 1080p, cloud-browser batch 3). Gutted room with piles
+of pink insulation and debris, exposed ceiling joists, a worker clearing
+debris; sharp, well-lit. Crop (160,0,1100,705): the mouse cursor (x~1255)
+is excluded by the right edge. ALT CORRECTED: the exposed framing is
+ceiling joists, not wall studs ("exposed studs" -> "exposed ceiling
+joists"). `width`/`height` on the img tag set from the real size. Crop
+viewed at 100%. Verifier exit 0. Full batch-3 report:
+`qa/FINDINGS-fullres-batch3.md`.

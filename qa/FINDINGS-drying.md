@@ -87,3 +87,17 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | drying-equipment.jpg | 640x360 | 9kcCq0y3evw @ t=40 | A dehumidifier and a yellow hose beside a flood cut wall in a room being dried | INSTALL as-is |
 | drying-hero.jpg | 480x360 | 8R7hLGBumgU @ t=35 | A blue air mover and a blue dehumidifier drying a room with flood cut walls | INSTALL as-is |
 | drying-moisture.jpg | 640x360 | HE9aVU_9D-A @ f020 (t≈190) | A hand holding a moisture meter against a wall at the baseboard | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`drying-hero.jpg` replaced 480x360 with a 940x705 full-res frame
+(8R7hLGBumgU @ 38s, 720p max, cloud-browser batch 3). Two blue air movers
+and a black dehumidifier drying a room with flood-cut walls, yellow hose,
+black floor drying mats. Crop (100,0,1040,705): the mouse cursor (x~1290)
+is excluded by the right edge. ALT CORRECTED: two movers, and the
+dehumidifier at bottom-left is BLACK, not blue ("A blue air mover and a
+blue dehumidifier" -> "Two blue air movers and a black dehumidifier drying
+a room with flood cut walls"). Disclosure: the dehumidifier carries a small
+Dri-Eaz equipment label — same class as the batch-2 TRAMEX label.
+`width`/`height` on the img tag set from the real size. Crop viewed at
+100%. Verifier exit 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.

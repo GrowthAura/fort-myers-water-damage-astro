@@ -172,3 +172,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | cape-coral-hero.jpg | 480x360 | gF-M9Kx5ojA @ f011 (t≈100) | A square hole cut through tile flooring into a concrete slab with muddy water at the bottom | INSTALL as-is |
 | cape-coral-water.jpg | 640x320 | cOkqhYAlu4U @ f021 (t≈200) | A flooded drinking water meter box in grass with brown water and the meter visible | INSTALL as-is |
 | cape-coral-zip.jpg | 640x360 | MJW2b4WY6Bo @ f006 (t≈50) | A Cape Coral canal with slab homes, screened lanais, docks and boat lifts | INSTALL as-is |
+
+## Images (full-res batch 3) — hero installed, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`cape-coral-hero.jpg` replaced 480x360 with a 940x705 full-res frame
+(gF-M9Kx5ojA @ 104s, 1080p60, cloud-browser batch 3). Square hole cut
+through tile flooring into a concrete slab with muddy water at the bottom;
+fisheye wide-angle, sharp, well-lit. Crop (200,0,1140,705): the mouse
+cursor (x~1170) and the red YouTube Subscribe button (bottom-right corner)
+are excluded by the right edge. The worker's shoe-cover foot at the bottom
+is part of the scene. Alt unchanged. `width`/`height` on the img tag set
+from the real size. Crop viewed at 100%. Verifier exit 0. Full batch-3
+report: `qa/FINDINGS-fullres-batch3.md`.

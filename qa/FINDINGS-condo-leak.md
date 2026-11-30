@@ -72,3 +72,15 @@ Real YouTube job-video frames, viewed full-size by the integrator before install
 | condo-leak-drying.jpg | 640x331 | uSr-cdld2Sc @ f013 (t≈120) | A blue dehumidifier in a bathroom with a toilet and bathtub behind it | INSTALL as-is |
 | condo-leak-hero.jpg | 480x360 | A5ADFInxg4s @ t=12 | A wet ceiling bulge with a water droplet forming and running down | INSTALL as-is |
 | condo-leak-units.jpg | 640x360 | kMcbTJaVPuU @ t=210 | An opened wall cavity with a black cast iron drain pipe and wet stained studs | INSTALL as-is |
+
+## Images (full-res batch 3) — hero HELD, 2026-11-30 <!-- images-fullres-batch3 -->
+
+`condo-leak-hero.jpg` HELD at 480x360. The new cloud-browser frame
+(A5ADFInxg4s @ 17s, 2160p 4K) is NOT genuinely better than the installed
+frame at display size (495x371): same washed-out gray low-contrast scene,
+looser framing, the installed frame is tighter. Proven by a display-size
+side-by-side (`qa/images/stage-batch3/condo-side-by-side.jpg`, left=new,
+right=installed). 4K of a soft source adds no detail; the DIY ELIE
+watermark (bottom-right) was excludable by crop, but sharpness is the
+blocker, not the watermark. A better hero needs a different video. Full
+batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
