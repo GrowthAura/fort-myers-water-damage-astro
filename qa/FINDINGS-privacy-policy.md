@@ -231,3 +231,19 @@ hallway, at 300s drying equipment. NO frame near 60s shows two
 technicians at an electrical panel. The round-2 ledger timestamp was
 WRONG - do NOT re-capture at t=60; this slot needs a DIFFERENT video.
 Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.
+
+## Images (illustration round 2) — 2026-11-30 ~11:10 PKT
+
+`privacy-policy-sharing.jpg` ILLUSTRATION INSTALLED: 640x360 (round-2
+frame, ledger timestamp WRONG) → 1280x720 flat-3D illustration, honestly
+labelled (NOT a photo). Two technicians working together at an electrical
+panel in an apartment building. Two hunt rounds found no good real frame
+(weak primary owXuIuCCnaw shows men STANDING/TALKING next to a closed SPAN
+panel in a single-family new-build garage); round-2 research recommended
+illustration fallback. Alt unchanged. Door numbers 101/102 are apartment
+unit numbers, not a phone number; the tool bag at the bottom edge is slightly
+cut (acceptable framing). EXIF ImageDescription only, no GPS/XMP, no AI
+metadata (fresh PIL save). Probe FAILURES: none (overflow 0 at 1440/390/320;
+figure loads at 1280x720; desktop + mobile screenshots viewed, technicians
+and panel whole and legible). Full report:
+`qa/FINDINGS-illustration-round2.md`.

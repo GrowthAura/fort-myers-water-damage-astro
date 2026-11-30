@@ -153,3 +153,17 @@ of the vertical player frame; respirator + eyes preserved, head top clipped
 displays at 1132px wide on desktop, so the file is still upscaled ~2.29x in
 display — a wider re-entry frame would need a different video. Verifier exit 0.
 Full batch-1 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (illustration round 2) — 2026-11-30 ~11:10 PKT
+
+`flood-cleanup-drying.jpg` ILLUSTRATION INSTALLED: 480x260 (480p round-2
+frame) → 1200x650 flat-3D illustration, honestly labelled (NOT a photo). Two
+workers in a flood cut room with a hose, a wet vacuum and a dehumidifier. Two
+hunt rounds found no good real frame (primary TNxT6CxEpfI carries a legible
+third-party phone "(425) 279-7097" + HelpMeNow.com banners in every frame;
+alternate f1M2QKvYh7Y flood-cut kitchen at 1:32 is EMPTY). Alt unchanged
+(the left worker's hose is spraying water — reads as rinsing the studs; the
+alt claims only "with a hose"). EXIF ImageDescription only, no GPS/XMP, no
+AI metadata (fresh PIL save). Probe FAILURES: none (overflow 0 at 1440/390/
+320; figure loads at 1200x650; desktop + mobile screenshots viewed, all
+subjects whole). Full report: `qa/FINDINGS-illustration-round2.md`.

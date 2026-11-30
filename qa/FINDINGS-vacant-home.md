@@ -88,3 +88,20 @@ futon and debris on the floor after a flood". Disclosed: the man's feet are
 slightly clipped at the bottom edge. `width`/`height` on the img tag set from
 the real size. Crop viewed at 100%: no banner pixels. Verifier exit 0. Full
 batch-1 report: `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (illustration round 2) — 2026-11-30 ~11:10 PKT
+
+`vacant-home-drying.jpg` ILLUSTRATION INSTALLED: 480x260 (480p round-2
+frame) → 1200x650 flat-3D illustration, honestly labelled (NOT a photo). A
+flood cut room with exposed studs, a worker crouching and a wet vacuum and a
+dehumidifier. Two hunt rounds found no good real frame (primary jTmQ3hdhGG0's
+closest frame at 0:24-0:29 has exposed studs + dehumidifier + air movers but
+NO crouching worker and NO wet vacuum, plus burned-in "Step 2: Dry it out"
+text and an EnduraFlood logo watermark). Alt unchanged. Ledger note: this
+row's alt in the ledger drops the word "a" before "dehumidifier" (a
+pre-existing round-2 ledger transcription); the page alt reads "...and a wet
+vacuum and a dehumidifier" and that is what the illustration shows. EXIF
+ImageDescription only, no GPS/XMP, no AI metadata (fresh PIL save). Probe
+FAILURES: none (overflow 0 at 1440/390/320; figure loads at 1200x650;
+desktop + mobile screenshots viewed, all subjects whole). Full report:
+`qa/FINDINGS-illustration-round2.md`.

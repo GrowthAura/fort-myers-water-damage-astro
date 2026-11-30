@@ -194,3 +194,16 @@ but phone screen sharp; no banner/watermark. Staged crop viewed at 100%
 before install. Alt unchanged. `width`/`height` on the img tag set from
 the real size. Verifier exit 0. Full batch-6 report:
 `qa/FINDINGS-fullres-batch6.md`.
+
+## Images (illustration round 2) — 2026-11-30 ~11:10 PKT
+
+`about-work.jpg` ILLUSTRATION INSTALLED: 480x260 (480p round-2 frame,
+motion blur, smeared faces) → 1200x650 flat-3D illustration, honestly
+labelled (NOT a photo). Two workers in a basement room with an orange wet
+vacuum and a green dehumidifier and flood cut baseboards. Two hunt rounds
+found no good real frame (primary nRDLMvTDk7g vertical with burned-in text
+banners; alternate xwnLqVPS4Bk single-presenter demo). Alt unchanged. EXIF
+ImageDescription only, no GPS/XMP, no AI metadata (fresh PIL save). Probe
+FAILURES: none (overflow 0 at 1440/390/320; figure loads at 1200x650;
+desktop + mobile screenshots viewed, all subjects whole). Full report:
+`qa/FINDINGS-illustration-round2.md`.

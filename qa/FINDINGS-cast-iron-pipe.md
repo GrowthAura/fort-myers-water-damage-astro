@@ -105,3 +105,18 @@ cast-iron pipe, pipe opening centred. The burned-in "4 ft" distance overlay
 Camera-light flare washes out the bottom-left corner (in the scene, same as
 the installed file). `width`/`height` on the img tag set from the real size.
 Verifier exit 0. Full batch-5 report: `qa/FINDINGS-fullres-batch5.md`.
+
+## Images (illustration round 2) — 2026-11-30 ~11:10 PKT
+
+`cast-iron-pipe-cleanup.jpg` ILLUSTRATION INSTALLED: 480x260 (480p round-2
+frame, technician heavily motion-blurred) → 1200x650 flat-3D illustration,
+honestly labelled (NOT a photo). A technician carrying flood cut drywall past
+exposed studs with a dehumidifier and a wet vacuum. Two hunt rounds found no
+good real frame (primary HWmLP4KnaJo vertical Short; alternate TxMC4MkLPRw
+static studio shot with burned-in captions); round-2 research already flagged
+this slot as an illustration candidate. Alt unchanged. The dehumidifier's
+small display shows tiny illegible digits (in-scene equipment readout). EXIF
+ImageDescription only, no GPS/XMP, no AI metadata (fresh PIL save). Probe
+FAILURES: none (overflow 0 at 1440/390/320; figure loads at 1200x650;
+desktop + mobile screenshots viewed, all subjects whole). Full report:
+`qa/FINDINGS-illustration-round2.md`.
