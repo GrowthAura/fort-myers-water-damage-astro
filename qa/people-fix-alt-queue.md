@@ -46,3 +46,12 @@ two alts were applied NOW, not queued for wave 2. Do NOT re-apply.
 | vacant-home-drying.jpg | A flood cut room with exposed studs, a worker crouching and a wet vacuum and a dehumidifier | A flood cut room with exposed wall studs, a wet vacuum, a dehumidifier and an air mover fan |
 | water-removal-surge.jpg | Two people wading knee deep in brown floodwater on a flooded street | A flooded street with brown floodwater covering the road and submerged cars |
 | sewage-cleanup-containment.jpg | A technician in a protective suit taping clear plastic sheeting over a doorway | Clear plastic sheeting taped over a doorway in a water damaged room with a dehumidifier and a bucket beside it |
+| contact-hero.jpg | A SERVPRO wrapped truck with a technician walking beside it | A green and white wrapped restoration truck parked in a driveway in front of a Florida home |
+| lehigh-acres-hero.jpg | A blue well pressure tank against a block wall with a presenter gesturing | A blue well pressure tank with copper pipes against a concrete block wall |
+| north-fort-myers-hero.jpg | A man kneeling beside an opened rotten floor section in a manufactured home | An opened rotten floor section with exposed joists and insulation in a manufactured home |
+| vacant-home-hero.jpg | A man standing in a muddy living room with a futon and debris on the floor after a flood | A muddy living room with a blue futon and debris on the floor after a flood |
+| disclaimer-hero.jpg | A gutted room with exposed ceiling joists and piles of insulation after a flood | A gutted room with exposed ceiling joists and piles of pink insulation after a flood |
+| fort-myers-beach-hero.jpg | An elevated white home with a white exterior staircase, a worker in the yard beside the stairs and a ground level enclosure below | An elevated white home with a ground level enclosure below, seen from the driveway |
+| privacy-policy-hero.jpg | A worker in a white protective suit removing a bathroom vanity in a flooded home | A flooded bathroom with a bathtub and toilet surrounded by debris and damaged walls |
+| sewage-cleanup-hero.jpg | Two technicians in white protective suits and respirators removing sewage water from a flooded basement | A flooded basement with standing sewage water, storage shelves and a floor drain |
+| water-removal-hero.jpg | A flooded commercial space with a red wall, debris and standing water | A flooded commercial space with a red wall, debris, standing water and a wet vacuum |
