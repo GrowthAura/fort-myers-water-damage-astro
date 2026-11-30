@@ -101,3 +101,26 @@ a room with flood cut walls"). Disclosure: the dehumidifier carries a small
 Dri-Eaz equipment label — same class as the batch-2 TRAMEX label.
 `width`/`height` on the img tag set from the real size. Crop viewed at
 100%. Verifier exit 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 8) — 2 held, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`drying-equipment.jpg` HELD: the new cloud-browser frame (9kcCq0y3evw @ 47s,
+1080p) cuts the dehumidifier off at the bottom edge (only the top half +
+handle visible) and the grey machine dominates the right. The INSTALLED
+640x360 file shows the FULL dehumidifier on wheels, the whole white cabinet
+and the yellow hose — the better photo. Display-size side-by-side
+(`qa/images/stage-batch8/drying-equipment-side-by-side.jpg`) proves it.
+Sharper but worse-composed is not genuinely better. Installed file stays;
+no re-capture needed (the installed photo is the good full view).
+
+`drying-moisture.jpg` HELD: the new cloud-browser frame (HE9aVU_9D-A @ 192s,
+1080p) is a blurry close-up of a wall corner with the moisture meter mostly
+out of frame at bottom-right — you cannot tell it is a meter. The INSTALLED
+640x360 file shows the meter clearly with its "REL" display, the hand
+holding it against the wall at the baseboard, and the pipe + hole — far
+better. Display-size side-by-side
+(`qa/images/stage-batch8/drying-moisture-side-by-side.jpg`) proves it. The
+browser's "No caveat" was wrong. Installed file stays; no re-capture needed
+(the installed photo is the good meter shot).
+
+Full batch-8 report: `qa/FINDINGS-fullres-batch8.md`.

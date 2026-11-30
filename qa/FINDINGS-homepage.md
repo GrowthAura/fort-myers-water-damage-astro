@@ -116,3 +116,14 @@ markers visible in the pixels); leak-damage is the same Armstrong walkthrough as
 room, no shared landmarks); flood-storm is aftermath, no standing water; drying.jpg is a FALLBACK
 (640x360 in a 1132px slot, ~1.77x CSS upscale, soft on desktop) — full-res replacement coordinates
 in `qa/FINDINGS-homepage-images.md`.
+
+## Images (full-res batch 8) — 1 installed, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`drying.jpg` (homepage figure) replaced 640x360 with a 1351x760 full-res
+frame (8R7hLGBumgU @ 23s, 720p max, cloud-browser batch 8). Two blue air
+movers and a black dehumidifier running in a room with flood cut walls and
+floor drying mats, yellow hose; sharp, well-lit; same scene as the installed
+file, much sharper. No banner or watermark in the crop. Alt unchanged.
+Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads), no close
+aHash flags. `width`/`height` on the img tag set from the real size.
+Verifier exit 0. Full batch-8 report: `qa/FINDINGS-fullres-batch8.md`.

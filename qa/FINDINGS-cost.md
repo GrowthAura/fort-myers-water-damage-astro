@@ -90,3 +90,15 @@ corner). ALT CORRECTED: two movers in frame, no dehumidifier visible
 a tile floor in an office with black floor drying mats"). `width`/`height`
 on the img tag set from the real size. Crop viewed at 100%. Verifier exit
 0. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 8) — 1 installed, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`cost-questions.jpg` replaced 640x360 with a 1351x760 full-res frame
+(HE9aVU_9D-A @ 94s, 1080p max, cloud-browser batch 8). Man adjusting a
+yellow air mover on a hardwood floor, blue dehumidifier behind him; sharp,
+well-lit; same scene as the installed file, much sharper. No banner or
+watermark in the crop. The "ZEUS EXTREME" label on the air mover is
+in-scene equipment branding. Alt unchanged. Reuse net: 0 exact md5 vs the
+99 PHP images (fresh disk reads), no close aHash flags. `width`/`height` on
+the img tag set from the real size. Verifier exit 0. Full batch-8 report:
+`qa/FINDINGS-fullres-batch8.md`.

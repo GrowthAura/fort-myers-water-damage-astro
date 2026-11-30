@@ -300,3 +300,19 @@ exit 0, FAILURES: none; Playwright probe (server :8934, killed by PID):
 overflow 0 at 1440/390/320, hero loads complete at natural size 850x638;
 desktop hero-zone + mobile-390 top viewed — hero renders sharp, no
 ghosting, no defects. Full record: `qa/FINDINGS-contact-hero-fix.md`.
+
+## Images (full-res batch 8) — 1 installed, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`contact-ready.jpg` replaced 640x360 with a 1351x760 full-res frame
+(GUecuymrTVM @ 83s, 2160p 4K, cloud-browser batch 8). Empty apartment being
+dried, technician in a yellow shirt, blue dehumidifier + two air movers at
+right; sharp, well-lit; same scene as the installed file, much sharper. The
+80s frame carried hover-state player chrome (progress bar, "Day 6 - Drying"
+chapter pill, play button), so 83s was used; the crop (62,0,1413,760) ends
+above the bottom-edge progress bar (seek dot y~762, verified by viewing the
+bottom 40 rows at 2x). RCR branding on the cap + shirt (same video as
+how-it-works-hero — already disclosed there); DRI-EAZ branding on the
+dehumidifier (in-scene equipment branding). Alt unchanged. Reuse net: 0
+exact md5 vs the 99 PHP images (fresh disk reads), no close aHash flags.
+`width`/`height` on the img tag set from the real size. Verifier exit 0.
+Full batch-8 report: `qa/FINDINGS-fullres-batch8.md`.

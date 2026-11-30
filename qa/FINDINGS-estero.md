@@ -204,3 +204,29 @@ the "-10" seek overlay (rightmost x=150); right edge clears the channel logo
 (x>1210). `width`/`height` on the img tag set from the real size. Crop viewed
 at 100%: no banner, no logo, no overlay. Verifier exit 0. Full batch-1 report:
 `qa/FINDINGS-fullres-batch1.md`.
+
+## Images (full-res batch 8) — 2 installed, 2 alt corrections, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`estero-pays.jpg` replaced 640x360 with a 1351x760 full-res frame
+(GUecuymrTVM @ 27s, 2160p 4K, cloud-browser batch 8). Opened wall with a
+blue riser pipe and a technician standing beside it; sharp. **Alt corrected**
+to "An opened wall with a blue riser pipe and a technician standing beside
+it" — at 27s his hand is on his HIP, not pointing (the pointing gesture is
+at ~22-24s, under the "5 floors affected" text overlay that was correctly
+avoided). RCR branding on the cap + shirt (same video as how-it-works-hero
+— already disclosed there). No banner/watermark in the crop.
+
+`estero-season.jpg` replaced 640x360 with a 1351x760 full-res frame
+(XEG6wl3htec @ 39s, 720p max, cloud-browser batch 8). A man pressing a
+moisture meter to a stained ceiling in a home; the meter is clearly visible
+in his raised hand (the installed file's meter is out of frame entirely).
+**Alt corrected** to "A man pressing a moisture meter to a stained ceiling
+in a home" — neither file shows pointing. Display-size side-by-side
+(`qa/images/stage-batch8/estero-season-side-by-side.jpg`) proves the new
+frame is genuinely better. The channel watermark at bottom-right reported by
+the browser is NOT in the player crop (verified by viewing the bottom strip
+at 100%).
+
+Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads) on both, no
+close aHash flags. `width`/`height` on both img tags set from the real size.
+Verifier exit 0. Full batch-8 report: `qa/FINDINGS-fullres-batch8.md`.

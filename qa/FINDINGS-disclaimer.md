@@ -149,3 +149,22 @@ ceiling joists, not wall studs ("exposed studs" -> "exposed ceiling
 joists"). `width`/`height` on the img tag set from the real size. Crop
 viewed at 100%. Verifier exit 0. Full batch-3 report:
 `qa/FINDINGS-fullres-batch3.md`.
+
+## Images (full-res batch 8) — 2 installed, 2026-11-30 <!-- images-fullres-batch8 -->
+
+`disclaimer-questions.jpg` replaced 640x360 with a 1351x760 full-res frame
+(ANsiGdDGyT8 @ 63s, 1080p, cloud-browser batch 8). Split screen: man on the
+phone at a desk and a woman on the phone with a tablet, water overlay
+top/bottom; source soft/old, but the display-size side-by-side
+(`qa/images/stage-batch8/disclaimer-questions-side-by-side.jpg`) proves the
+new frame reads clearly better than the installed file. Alt unchanged.
+
+`disclaimer-safety.jpg` replaced 640x360 with a 1351x760 full-res frame
+(BA4J1O0wsA8 @ 31s, 720p max, cloud-browser batch 8). Technician in a white
+protective suit, respirator and yellow gloves taping plastic sheeting to a
+wall in a basement; dark basement but the subject is well-lit and sharp.
+Alt unchanged.
+
+Reuse net: 0 exact md5 vs the 99 PHP images (fresh disk reads) on both, no
+close aHash flags. `width`/`height` on both img tags set from the real size.
+Verifier exit 0. Full batch-8 report: `qa/FINDINGS-fullres-batch8.md`.
