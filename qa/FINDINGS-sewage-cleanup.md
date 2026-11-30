@@ -123,3 +123,21 @@ technician taping clear plastic sheeting over a doorway was found. The
 round-2 ledger timestamp was WRONG (or the moment is not in this video)
 - do NOT re-capture at t=28; this slot needs a DIFFERENT video.
 Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.
+
+## Hunt round 3 — install adjudication (2026-11-30)
+
+Candidate Rn91_Rujiyw @0:04 (alternate video; primary nw532-37Cvc had no taping
+moment) — two men taping clear plastic sheeting over a doorway under an EXIT
+sign. The video was downloaded and the frames viewed at 100%: both frames carry
+burned-in "Damage Log Ep. 28" text at the top and a burned-in caption at the
+bottom ("A WALL" at 0:04, "INSIDE A MACHINE" at 0:14); the men are NOT in
+protective suits (street clothes); vertical 360x640 source, so a 16:9 crop is a
+360x202 band (1.78x upscale) and the only text-free band loses the doorway
+context. HELD — the installed 640x360 file (round 2, BA4J1O0wsA8 @28), viewed at
+100% this round, IS a technician in a white protective suit + respirator +
+yellow gloves taping clear plastic sheeting: close-up, sharp, well-lit, no
+burned text, matches the alt exactly. Ledger correction: batch 10's "the moment
+is NOT in this video" records the browser's sampling, but the installed file
+extracted from the downloaded mp4 at t=28 shows the taping — the installed
+photo is the good view; no different video and no re-capture needed. Alt
+corrections: 0. Full round-3 report: `qa/FINDINGS-hunt-round3-install.md`.

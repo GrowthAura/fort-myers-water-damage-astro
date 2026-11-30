@@ -49,3 +49,25 @@ street. The round-2 ledger timestamp was WRONG - do NOT re-capture at
 t=65; this slot needs a DIFFERENT video.
 
 Verifier exit 0. Full batch-10 report: `qa/FINDINGS-fullres-batch10.md`.
+
+## Images (illustration round 4) — 2026-11-30
+- water-removal-surge (640x360 round-2 frame replaced) — **1280x720 flat-3D ILLUSTRATION installed**. Honestly labelled as an illustration, NOT a photo. Hunt round 3's browser capture found NO good real frame: primary VcsWETLR4ag (vertical, boat/debris, no two people wading), alternate tJe1XL9aWdA (press conference/aerials, single wader only, burned yellow banners, Guardian watermark). Per the owner's standing order, a 3D illustration was generated instead (two people from behind, wading knee deep in brown floodwater on a flooded Florida street, single-story homes, palm trees, overcast sky). The first generation's water was only shin-deep, so a second generation was made with the water reaching up to the knees; the v2 frame was installed (v1 kept as an untracked source in `qa/images/illustrations/`). Viewed at 100%: faces not visible (hood + bucket hat, from behind), hands natural, no text, no logos, no phone; the right palm tree is slightly cut at the frame edge (acceptable framing, same class as areas-permits' cut palm). Disclosed: the v2 figures read slightly younger (shorts, backpacks, bucket hat) than v1's hooded adults, and the waterline is just below the knee on the right figure, shin on the left, mid-stride — it reads as knee-deep wading at display size. ALT CORRECTED (explicit, areas-permits precedent): OLD "Two people wading knee deep in brown floodwater on a flooded street in Lee County, Florida, after Hurricane Ian" → NEW "Two people wading knee deep in brown floodwater on a flooded street" — an illustration cannot show a specific place/event. EXIF ImageDescription only, no GPS/XMP, no AI metadata (fresh PIL save). Probe FAILURES: none (overflow 0 at 1440/390/320; figure loads at 1280x720, displays 1130x636 @1440, exact 16:9; desktop + mobile screenshots viewed, subjects whole and legible). Full report: `qa/FINDINGS-illustration-round4.md`.
+
+## Hunt round 3 — install adjudication (2026-11-30)
+
+Candidate p1Q8YrlQB1A @1:04 (browser-reported only, NOT pixel-verified):
+portable HydroX Extreme Extractor working on brown carpet in a basement room;
+browser-reported caveats: 360p max (blurry), red "R" channel watermark
+bottom-right, man talking to camera. NOT ADJUDICATED — the browser task's
+screenshot i144 was never saved to disk and is not in this coordinator's
+context, and the video is bot-blocked for download on every client tried
+(android, ios, tv_embedded, web_safari, default format 18, android_creator —
+all "Sign in to confirm you're not a bot"). No install, no HOLD verdict on the
+candidate's quality. Baseline viewed at 100% this round: the installed 640x360
+file (round 2, OP30okjpCko @150) DOES show a portable carpet extractor on a
+flooded red carpet in a hallway — the alt matches exactly; dark and somewhat
+soft, but the scene, red carpet and hallway are all correct. A brown-carpet
+basement candidate would need an alt correction even if installed. Next step
+(parent's call): adjudicate from trajectory screenshot i144, re-run the capture
+with the frame delivered as a file, or hunt a different video. Alt corrections:
+0. Full round-3 report: `qa/FINDINGS-hunt-round3-install.md`.
