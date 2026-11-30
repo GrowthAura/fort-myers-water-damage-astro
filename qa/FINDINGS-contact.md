@@ -273,3 +273,30 @@ player frame: truck front + tech, phone at x~880 excluded) but it changes
 the scene and drops the "Fort Myers home" claim — the parent's call (tight
 crop / illustration / new-video hunt). The ghosted frame stays until he
 decides. Full batch-3 report: `qa/FINDINGS-fullres-batch3.md`.
+
+## Contact-hero fix — ghosted frame replaced, 2026-11-30 <!-- images-contact-hero-fix -->
+
+Parent's decision (option i): install the phone-free tight crop of the clean
+28s frame. Installed 2026-11-30 ~02:45 PKT: `public/images/contact-hero.jpg`
+480x360 ghosted frame replaced with the (0,0,850,638) crop of the 022807
+player frame (ANsiGdDGyT8 @ 28s, 1080p) — SERVPRO wrapped truck front with
+the technician walking beside it, 850x638, JPG q85, no upscaling.
+Third-party phone "480-503-2090" (x~880 in the player frame) excluded by
+measured rows (30px margin); verified at 100% on the installed file: NO
+phone digits anywhere, no player chrome, no cursor, no watermark, no banner.
+The SERVPRO logo on the truck hood is visible — vehicle branding inherent
+to the photo, same class as the batch-2 TRAMEX and batch-3 Dri-Eaz equipment
+labels (disclosed, not a channel watermark).
+ALT CORRECTED to match the photo: "A SERVPRO wrapped truck with a
+technician walking beside it" (was: "A SERVPRO technician holding a tablet
+beside a Sunbelt Rentals truck and a SERVPRO wrapped truck at a Fort Myers
+home" — no tablet, no Sunbelt truck, no Fort Myers home in the new scene).
+width/height updated to 850/638 in `src/pages/contact.astro`.
+Reuse: 0 exact md5 vs the 99 PHP images (nearest aHash 20) and vs the 106
+installed Astro images (nearest 15). EXIF ImageDescription only, no GPS,
+no XMP.
+Verification: `npm run build` exit 0 (34 pages); `qa/verify-contact.py`
+exit 0, FAILURES: none; Playwright probe (server :8934, killed by PID):
+overflow 0 at 1440/390/320, hero loads complete at natural size 850x638;
+desktop hero-zone + mobile-390 top viewed — hero renders sharp, no
+ghosting, no defects. Full record: `qa/FINDINGS-contact-hero-fix.md`.
