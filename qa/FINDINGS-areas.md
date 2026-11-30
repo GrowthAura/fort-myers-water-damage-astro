@@ -203,3 +203,19 @@ truck door, proven by viewing the door region at 100% (see
 exclude it. The installed 640x360 file (the mid-dissolve ghosted frame,
 round-2's weakest) stays; this slot needs a different video. Full batch-7
 report: `qa/FINDINGS-fullres-batch7.md`.
+
+## Images (illustration round) — 2026-11-30 ~10:55 PKT
+
+`areas-permits.jpg` ILLUSTRATION INSTALLED: 640x360 (mid-dissolve ghosted
+round-2 frame, the site's weakest) → 1280x720 flat-3D illustration, honestly
+labelled (NOT a photo). A plain green restoration truck, no logos/text/phone,
+on a flooded residential street — single-story homes, palms, brown
+floodwater, overcast sky. No YouTube video of a restoration truck on a
+flooded street exists after 4 search rounds, so the owner's illustration
+order applies. Alt CORRECTED: "A SERVPRO truck on a flooded residential
+street in Fort Myers" → "A green restoration truck on a flooded residential
+street" (an unbranded illustration cannot show SERVPRO or Fort Myers).
+EXIF ImageDescription only, no GPS/XMP, no AI metadata (fresh PIL save).
+Probe FAILURES: none (overflow 0 at 1440/390/320; figure loads at 1280x720;
+desktop + mobile screenshots viewed, truck whole). Full report:
+`qa/FINDINGS-illustration-areas-permits.md`.
