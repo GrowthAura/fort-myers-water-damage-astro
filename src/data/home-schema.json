@@ -152,7 +152,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Ceiling Leak Water Damage",
+              "name": "Water Leaking Through the Ceiling",
               "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/",
               "provider": {
                 "@id": "https://fortmyerswaterdamagerestoration.us/#org"
@@ -373,7 +373,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Ceiling Leak Water Damage",
+              "name": "Water Leaking Through the Ceiling",
               "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/"
             }
           },

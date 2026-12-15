@@ -3,13 +3,17 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/ceiling-leak-schema.json?raw';
 import { existsSync } from 'node:fs';
 
+// Page content replaced 2026-12-15 with the owner's new paste
+// (paste-ceiling-leak-2026-12-15.md), verbatim. Links are exactly the
+// paste's 3 bracket annotations (ac-leak, drying, condo-leak),
+// anchored on the phrases before the brackets. Call buttons carry
+// the phone number only (standing rule). Image slots/alts unchanged.
 const title = 'Water Leaking Through Ceiling in Fort Myers, FL | 24/7';
-const description = 'Water dripping or sagging ceiling in Fort Myers? Call 239-356-3708, answered 24/7. Moisture mapping, wet insulation removal, drying and repair plan.';
+const description = 'Ceiling dripping, stained or sagging in Fort Myers? Keep out from under it and call 239-356-3708, 24/7. Wet insulation out, ceiling dried to readings.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/ceiling-leak/';
 
 // Image slots render only when the real frame file exists; otherwise honestly empty.
-// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
-// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
+// NO geo-tagging on this page: zero geo-tags on inner pages.
 const hasHero = existsSync('public/images/ceiling-leak-hero.jpg');
 const hasSagging = existsSync('public/images/ceiling-leak-sagging.jpg');
 const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
@@ -20,7 +24,6 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
     <script type="application/ld+json" set:html={schemaRaw}></script>
   </Fragment>
 
-  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
   <section class="hero hero--inner-page">
     <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
       <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
@@ -29,15 +32,14 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
     </svg>
     <div class="container hero-inner">
       <div>
-        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Leaking Through the Ceiling</span></p>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Leaking Through the Ceiling in Fort Myers, FL</span></p>
         <h1>Water Leaking Through the Ceiling <span class="accent">in Fort Myers, FL</span></h1>
-        <p class="lede">Water coming through a Fort Myers ceiling usually comes from an attic air handler, the roof or a bathroom above. Keep people out from under it, switch off power to wet lights or fans at the breaker, and call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7. A sagging or bulging ceiling is an emergency.</p>
+        <p class="lede">Water dripping, a stain growing, or a bulge forming in the ceiling of your Fort Myers home? Get everyone out from under it, cut power to any wet light or fan, and call 239-356-3708.</p>
         <div class="hero-cta">
           <a class="btn-call" href="tel:+12393563708">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Call 239-356-3708
+            239-356-3708
           </a>
-          <p class="hero-note">Answered 24/7.</p>
         </div>
       </div>
       <figure class="hero-photo">
@@ -60,51 +62,31 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
     <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
   </div>
 
-  <!-- ============ TRUST STRIP (paste trust line, 4 items) ============ -->
   <section class="trust-strip" aria-label="What you get">
     <div class="container">
-      <div class="trust-item"><strong>Answered 24/7</strong><span>Call 239-356-3708</span></div>
-      <div class="trust-item"><strong>Moisture and thermal-camera mapping</strong><span>A moisture meter and thermal camera show how far the water spread</span></div>
-      <div class="trust-item"><strong>Wet insulation removal</strong><span>Soaked insulation is bagged out</span></div>
-      <div class="trust-item"><strong>Photos for your claim</strong><span>Photograph the ceiling before anything is removed</span></div>
+      <div class="trust-item"><strong>Answered 24/7</strong></div>
+      <div class="trust-item"><strong>Sagging ceilings</strong><span>treated as an emergency</span></div>
+      <div class="trust-item"><strong>Wet insulation above the stain</strong><span>found and removed</span></div>
+      <div class="trust-item"><strong>Texture matched in the repair plan</strong><span>so the patch doesn&rsquo;t show</span></div>
     </div>
   </section>
 
-  <!-- ============ WHERE IT COMES FROM ============ -->
   <section class="section section--paper">
     <div class="container">
+      <p>Fort Myers Water Damage Restoration Pros dries and repairs ceilings soaked by roof leaks, bathrooms and laundries above, attic water lines and condo units overhead, across Lee County. Phone: 239-356-3708.</p>
       <div class="section-head">
-        <h2>Water leaking through the ceiling in Fort Myers: where it comes from and why it can drop</h2>
+        <h2>Water leaking through the ceiling in Fort Myers: what is actually wet?</h2>
       </div>
-      <p>A ceiling stain means the insulation and drywall above are already wet. In a Fort Myers slab home with the AC in the attic, most ceiling leaks come from above: the air handler, the ducts or the roof. In two-story homes and condos the usual source is a bathroom, laundry or unit above. Painting over the stain fixes nothing.</p>
-      <p>The danger is weight. Drywall is gypsum held together by paper. Once it is soaked it loses strength, and the water pooled above it pulls it off the screws, so a ceiling full of water can come down without warning.</p>
+      <p>By the time a stain shows, the insulation above it and the drywall itself are already soaked. In a one-story slab home the water usually comes from above the ceiling: the air handler, an attic water line or the roof. In two-story homes and condos it is usually a bathroom, laundry or unit overhead. Painting over the stain fixes nothing, because wet insulation and the back of the drywall can grow mold within a day or two in this humidity.</p>
     </div>
   </section>
-
-  <!-- ============ DO THIS RIGHT NOW ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Water coming through your Fort Myers ceiling? Do this right now</h2>
+        <h2>Is the ceiling about to come down?</h2>
       </div>
-      <ol class="steps">
-        <li><strong>Get people and pets out from under it.</strong> Wet drywall is heavy.</li>
-        <li>Turn off power at the breaker for any room where water drips from a light fixture, ceiling fan or smoke detector. Don&rsquo;t touch a wet switch.</li>
-        <li><strong>Stop the source if you can.</strong> AC in the attic: switch it off at the thermostat. Bathroom above: shut off its water. Rain coming in: focus on catching the water.</li>
-        <li>Catch the water with buckets, towels and plastic sheeting, and move furniture, rugs and electronics out of the way.</li>
-        <li>Draw a pencil line around the stain and note the time. If it grows past the line, the leak is still active. A round stain usually has its source near the center.</li>
-        <li>Photograph and video the ceiling, the drip and anything damaged before you clean up.</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ SAGGING CEILING ============ -->
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head">
-        <h2>Is a sagging ceiling in your Fort Myers home about to fall?</h2>
-      </div>
-      <p>A flat stain is a warning. A sag or bubble is an emergency. Treat the ceiling as dangerous if you see:</p>
+      <p>Drywall is gypsum held together by paper. Once soaked it loses its strength, and water pooled above pulls it off the screws, so a ceiling full of water can drop without warning.</p>
+      <p>A flat stain is a warning. Treat the ceiling as dangerous if you see:</p>
       <div class="split">
         {hasSagging && (
           <figure class="figure">
@@ -112,141 +94,97 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
           </figure>
         )}
         <div class="split-text">
-          <ul>
-            <li>A bulge or bubble in the ceiling or the paint.</li>
-            <li>Cracks or a sagging line along a drywall seam.</li>
-            <li>Screw heads popping through the surface.</li>
-            <li>Water dripping from more than one spot.</li>
-            <li>A ceiling that feels soft when gently pressed from a ladder at the edge.</li>
-          </ul>
-          <p><strong>Relieving a single bulge.</strong> Only if one bubble keeps growing and the rest of the ceiling is firm: stand to the side, make one small hole at the lowest point of the bulge with a long screwdriver, away from light fixtures, wiring and framing, and let it drain into a bucket. If the ceiling sags across a wide area, or water is at a light fixture, don&rsquo;t. Keep everyone out of the room and call.</p>
-          <p>A sagging section almost always has to be cut out and replaced once the area is dry.</p>
+        <ul>
+          <li>A bulge or bubble in the ceiling or the paint.</li>
+          <li>Cracks or a sagging line along a drywall seam.</li>
+          <li>Screw heads popping through the surface.</li>
+          <li>Water dripping from more than one spot.</li>
+          <li>A ceiling that feels soft when pressed gently from a ladder at the edge.</li>
+        </ul>
+      <p>Draining one bubble: only if a single bubble keeps growing and the rest of the ceiling is firm. Stand to the side, make one small hole at the lowest point with a long screwdriver, away from fixtures, wiring and framing, and let it drain into a bucket. If the ceiling sags across a wide area, or water is at a light fixture, don&rsquo;t. Keep everyone out of the room and call.</p>
+      <p>A section that sagged almost always has to be cut out and replaced once the area is dry.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ WHERE IS THE WATER COMING FROM ============ -->
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head">
-        <h2>Where is the water in your Fort Myers ceiling coming from?</h2>
-      </div>
-      <p>The stain&rsquo;s location is the best clue, and it tells you who fixes the source.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Where the stain is</th><th scope="col">Most likely source</th><th scope="col">What to check</th><th scope="col">Who fixes the source</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Hallway or near the AC return</td><td>Attic air handler overflow or a clogged condensate line</td><td>Is the AC drain pan full? Did the AC shut off on its own?</td><td>HVAC company</td></tr>
-            <tr><td>Around a ceiling vent</td><td>Sweating ducts or a loose duct connection in a hot, humid attic</td><td>Is the vent wet even on dry days?</td><td>HVAC company</td></tr>
-            <tr><td>Near an exterior wall, after rain</td><td>Roof leak, flashing, a soffit or a window above</td><td>Does it get worse during storms?</td><td>Roofer</td></tr>
-            <tr><td>Under a bathroom (two-story homes, condos)</td><td>Toilet wax ring, shower pan, tub drain or supply line above</td><td>Does it drip after someone showers or flushes?</td><td>Plumber</td></tr>
-            <tr><td>Under a laundry room or kitchen above</td><td>Washer hose, dishwasher or ice maker line upstairs</td><td>Is there water on the floor above?</td><td>Plumber or appliance tech</td></tr>
-            <tr><td>Anywhere in a condo</td><td>The unit above, or a shared line or roof</td><td>Ask the neighbor and building management right away</td><td>The neighbor or the association</td></tr>
-            <tr><td>Garage ceiling</td><td>Water heater, AC or plumbing above the garage, or the roof</td><td>Check the appliance area above</td><td>Plumber, HVAC company or roofer</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHY ISN'T IT RAINING ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Why is my Fort Myers ceiling leaking when it isn&rsquo;t raining?</h2>
+        <h2>The next ten minutes</h2>
       </div>
-      <p>Most often it is the AC: a clogged condensate line or sweating ducts in the attic. In two-story homes and condos it can be a bathroom, laundry or kitchen above. Some homes also have water lines running through the attic, where a pinhole leak shows up as a ceiling stain.</p>
+        <ol class="steps">
+          <li>Get people and pets out from under it.</li>
+          <li>Turn off the breaker for any room where water drips from a light, ceiling fan or smoke detector. Don&rsquo;t touch a wet switch.</li>
+          <li>Stop the source if you can. Bathroom above: shut off its water. Attic line: close the main. Rain coming in: focus on catching the water.</li>
+          <li>Put down buckets, towels and plastic sheeting, and move furniture and electronics.</li>
+          <li>Draw a pencil line around the stain and note the time. If it grows past the line, the leak is still active. A round stain usually has its source near the center.</li>
+          <li>Photograph and video the ceiling, the drip and anything damaged before you clean up.</li>
+        </ol>
     </div>
   </section>
-
-  <!-- ============ WHY SO COMMON ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Why ceiling leaks are so common in Fort Myers homes</h2>
+        <h2>Where the stain is tells you where the water is from</h2>
       </div>
-      <ul>
-        <li><strong>Attic air handlers.</strong> A clogged condensate line overflows straight onto the ceiling below.</li>
-        <li><strong>Humid attics.</strong> Hot, humid attic air makes cold ducts sweat and drip through ceiling vents.</li>
-        <li><strong>Afternoon storms and hurricanes.</strong> Wind-driven rain gets past flashing, vents and soffits, especially after storms that loosen shingles or tiles.</li>
-        <li><strong>Two-story homes and condos.</strong> Bathrooms and laundry rooms above living spaces send leaks straight down.</li>
-        <li><strong>Plumbing in the attic.</strong> A supply line in the attic leaks directly onto the ceiling.</li>
-      </ul>
+        <ul>
+          <li>Near an exterior wall, worse after rain: the roof, flashing, a soffit or a window above. A roofer fixes the source.</li>
+          <li>Under a bathroom in a two-story home or condo: a toilet wax ring, shower pan, tub drain or supply line above. Check whether it drips after someone showers or flushes. A plumber fixes the source.</li>
+          <li>Under a laundry or kitchen upstairs: a washer hose, dishwasher or ice maker line. A plumber or appliance tech fixes it.</li>
+          <li>A stain with no rain and no bathroom above: an attic water line. Many repiped slab homes run water lines through the attic, and a pinhole or cracked fitting there drips straight onto the drywall.</li>
+          <li>Hallway, near the AC return or around a ceiling vent: the air handler or sweating ducts. That has its own page: <a href="/ac-leak/">AC leak water damage</a></li>
+          <li>In the garage ceiling: a water heater, plumbing or AC above the garage, or the roof.</li>
+          <li>Anywhere in a condo: the unit above, or a shared line or roof. Tell the neighbor and building management right away.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ ROOF LEAKS ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Roof leaks in Fort Myers: tile, shingle and flat roofs</h2>
+        <h2>Roof leaks: tile, shingle and flat roofs</h2>
       </div>
       <p>The roof over your ceiling decides where rain gets in.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Roof type</th><th scope="col">Where it usually leaks</th><th scope="col">Good to know</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Concrete or clay tile</td><td>Worn underlayment, cracked or slipped tiles, valleys and roof vents</td><td>The tiles shed most of the rain; the underlayment beneath them keeps it out, so a tile roof can leak with no broken tiles in sight</td></tr>
-            <tr><td>Asphalt shingle</td><td>Lifted or missing shingles after wind, flashing where the roof meets a wall, pipe boots</td><td>Damage often shows only after the next heavy rain</td></tr>
-            <tr><td>Flat or low-slope (lanai roofs, porch additions, many condos)</td><td>Seams, clogged drains and scuppers, standing water</td><td>Water spreads across the roof before it finds a way in, so the stain can be far from the leak</td></tr>
-            <tr><td>Metal</td><td>Loose fasteners, seams and flashing at walls</td><td>Fasteners can back out over years of heat</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>After a storm, have a roofer put a tarp on as soon as it is safe, and never go on a wet roof yourself. <a href="/flood-cleanup/">Storm and flood cleanup</a></p>
+        <ul>
+          <li>Concrete or clay tile: the tiles shed most of the rain, and the underlayment beneath them keeps the rest out. When that underlayment wears out, a tile roof can leak with no broken tile in sight. Valleys, roof vents and slipped tiles are the usual entry points.</li>
+          <li>Asphalt shingle: lifted or missing shingles after wind, flashing where the roof meets a wall, and pipe boots. Damage often shows only after the next heavy rain.</li>
+          <li>Flat or low-slope roofs over lanais, porch additions and many condos: seams, clogged drains and scuppers, and standing water. Water spreads across the roof before it finds a way in, so the stain can be far from the hole.</li>
+          <li>Metal: fasteners that back out after years of heat, seams, and flashing at walls.</li>
+        </ul>
+      <p>If it only leaks when rain comes from one direction, wind-driven rain is getting past flashing, a soffit, a vent or a window on that side. Tell the roofer which way the storm came from; it narrows the search.</p>
+      <p>After a storm, have a roofer tarp the roof as soon as it is safe, and never go on a wet roof yourself.</p>
     </div>
   </section>
-
-  <!-- ============ MORE THAN A PAINT PROBLEM ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Why a ceiling stain in a Fort Myers home is more than a paint problem</h2>
+        <h2>Should you go up into the attic?</h2>
       </div>
-      <p>By the time a stain shows, water has soaked through the insulation above and the drywall itself. In Florida humidity that moisture rarely dries on its own. Left alone it leads to mold on the back of the drywall and in the insulation, which can begin within a day or two, stains that bleed back through fresh paint, sagging and eventual collapse, and rot in ceiling joists or roof decking if the leak keeps going.</p>
-      <p>The insulation above the ceiling changes what happens next:</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Attic insulation</th><th scope="col">What water does to it</th><th scope="col">What usually happens</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Blown-in cellulose</td><td>Soaks up water, packs down and gets heavy on the drywall</td><td>Removed and replaced</td></tr>
-            <tr><td>Blown-in or batt fiberglass</td><td>Holds water against the drywall and loses its fluff</td><td>Usually removed and replaced</td></tr>
-            <tr><td>Radiant barrier on the roof deck</td><td>Not a water problem itself, but can hide a roof leak above it</td><td>Checked for stains on the decking</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p>Only if it is safe. Attics here get very hot, and one missed step goes straight through the ceiling.</p>
+        <ul>
+          <li>Never go above a ceiling that is sagging, soft or dripping.</li>
+          <li>Step only on the joists or a walkboard, never on the drywall between them.</li>
+          <li>Go early in the morning, take a flashlight, and keep someone at the bottom of the ladder.</li>
+          <li>Look for a wet duct, a dripping pipe, a full AC pan or daylight through the roof deck. Don&rsquo;t try to fix anything up there.</li>
+          <li>If you&rsquo;re not sure, leave it to the roofer, plumber or HVAC company, and to the moisture mapping afterward.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ SHOULD YOU GO INTO THE ATTIC ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Should you go into the attic in a Fort Myers home?</h2>
+        <h2>What the insulation above the stain does</h2>
       </div>
-      <p>Only if it is safe. Fort Myers attics get very hot, and a misstep goes straight through the ceiling.</p>
-      <ul>
-        <li>Never go above a ceiling that is sagging, soft or dripping.</li>
-        <li>Step only on the joists or a walkboard, never on the drywall between them.</li>
-        <li>Go early in the morning, bring a flashlight and keep someone at the bottom of the ladder.</li>
-        <li>Look for a full AC drain pan, a wet duct, a dripping pipe or daylight through the roof deck. Don&rsquo;t try to fix anything up there.</li>
-        <li>If you&rsquo;re not sure, leave it to the HVAC company, plumber or roofer, and to the moisture mapping that follows.</li>
-      </ul>
+        <ul>
+          <li>Blown-in cellulose soaks up water, packs down and gets heavy on the drywall. It is removed and replaced.</li>
+          <li>Fiberglass, blown or batt, holds water against the drywall and loses its loft. It is usually removed and replaced.</li>
+          <li>A radiant barrier on the roof deck isn&rsquo;t harmed by water, but it can hide a roof leak above it. The decking behind it is checked for stains.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ HOW A WET CEILING IS DRIED OR REPLACED ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>How a wet ceiling is dried or replaced in Fort Myers</h2>
+        <h2>How a wet ceiling is dried or replaced</h2>
       </div>
       <div class="split">
         {hasDrying && (
@@ -255,148 +193,105 @@ const hasDrying = existsSync('public/images/ceiling-leak-drying.jpg');
           </figure>
         )}
         <div class="split-text">
-          <ol class="steps">
-            <li><strong>Find and stop the source.</strong> An HVAC technician, plumber or roofer fixes the cause. A tarp goes on the roof if rain is still getting in.</li>
-            <li><strong>Measure the moisture.</strong> A moisture meter and thermal camera show how far the water spread across the ceiling and down the walls, which is usually wider than the stain.</li>
-            <li><strong>Decide what stays.</strong> A small, recent, clean-water stain can often be dried in place. A ceiling that sagged, stayed wet for days or has wet insulation above it is usually opened up.</li>
-            <li><strong>Remove wet insulation and damaged drywall.</strong> Soaked insulation is bagged out and the wet section of ceiling is cut back to sound drywall.</li>
-            <li><strong>Dry the framing and attic space.</strong> Dehumidifiers and air movers run until the joists and remaining drywall read dry. <a href="/drying/">How structural drying works</a></li>
-            <li><strong>Repair.</strong> New insulation, new drywall, tape, texture and paint, with knockdown or other texture matched to the rest of the ceiling so the patch doesn&rsquo;t show.</li>
-          </ol>
-          <p>Water often runs along joists and down the inside of walls, so the walls below the stain are checked too. If water reached the floor, <a href="/water-removal/">emergency water removal</a> comes first.</p>
+        <ol class="steps">
+          <li>The roofer, plumber or HVAC technician stops the source. A tarp goes on if rain is still getting in.</li>
+          <li>A moisture meter and thermal camera show how far the water spread across the ceiling and down the walls, which is usually wider than the stain.</li>
+          <li>A small, recent, clean-water stain is often dried in place. A ceiling that sagged, stayed wet for days or has soaked insulation above it is opened.</li>
+          <li>Wet insulation is bagged out, and the damaged drywall is cut back to sound board.</li>
+          <li>Dehumidifiers and air movers dry the joists, the remaining drywall and the attic space until they read dry. How that target is set is on <a href="/drying/">structural drying</a>.</li>
+          <li>The repair goes in last: new insulation and drywall, tape, and texture matched to the rest of the ceiling so the patch doesn&rsquo;t show.</li>
+        </ol>
+      <p>Water often runs along joists and down the inside of walls, so the walls below the stain are checked too.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ POPCORN CEILINGS ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Popcorn ceilings in older Fort Myers homes</h2>
+        <h2>Popcorn ceilings in older homes</h2>
       </div>
-      <p>Many older homes in Fort Myers and Cape Coral have textured &ldquo;popcorn&rdquo; ceilings. Some textures applied before the mid-1980s contain asbestos, and you can&rsquo;t tell by looking. Before a wet popcorn ceiling is scraped or cut, have a sample tested by a lab, and don&rsquo;t scrape or sand it yourself.</p>
+      <p>Many older homes here have textured &ldquo;popcorn&rdquo; ceilings. Some textures applied before the mid-1980s contain asbestos, and you can&rsquo;t tell by looking. Before a wet popcorn ceiling is scraped or cut, have a sample lab-tested, and don&rsquo;t scrape or sand it yourself.</p>
     </div>
   </section>
-
-  <!-- ============ CONDO CEILING LEAKS ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Condo ceiling leaks in Fort Myers: water from the unit above</h2>
+        <h2>Water coming through from the condo above</h2>
       </div>
-      <ol class="steps">
-        <li>Tell building management and the unit owner above right away so the water can be shut off.</li>
-        <li>Photograph your ceiling, walls and floor before anything is removed.</li>
-        <li>Notify the association in writing and call your HO-6 insurer.</li>
-        <li>Expect drying in both units: the source unit&rsquo;s floor and your ceiling are usually wet at the same time. <a href="/condo-leak/">Condo water damage</a></li>
-      </ol>
+        <ol class="steps">
+          <li>Tell the owner above and building management right away so the water can be shut off.</li>
+          <li>Photograph your ceiling, walls and floor before anything is removed.</li>
+          <li>Notify the association in writing and call your HO-6 insurer.</li>
+          <li>Expect drying in both units. The source unit&rsquo;s floor and your ceiling are usually wet at the same time.</li>
+        </ol>
+      <p>Who pays for what: <a href="/condo-leak/">condo water damage</a></p>
     </div>
   </section>
-
-  <!-- ============ INSURANCE ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Does insurance cover a leaking ceiling in Florida?</h2>
+        <h2>For your insurance claim</h2>
       </div>
-      <p>This is general information, not advice about your policy. It depends on what caused the leak:</p>
-      <ul>
-        <li>Sudden leaks from a burst supply line, an appliance or an AC overflow are often covered for the resulting damage. <a href="/burst-pipe/">Burst pipe water damage</a></li>
-        <li>Roof leaks after a storm may be covered when wind damaged the roof, and hurricane claims usually carry a separate hurricane deductible.</li>
-        <li>Roof leaks from age or wear are often excluded.</li>
-        <li>Slow leaks that ran for weeks are often treated as gradual damage.</li>
-        <li>Condo leaks from the unit above involve your HO-6 policy, the neighbor&rsquo;s policy and the association.</li>
-      </ul>
-      <p>Photograph the ceiling before anything is removed, keep the repair invoices that show the cause and report the date you found the leak truthfully. <a href="/insurance/">How insurance handles water damage in Florida</a></p>
+      <p>It depends on what caused the leak. A sudden burst line, an appliance or an AC overflow is often covered for the resulting damage. A roof leak after a storm may be covered when wind damaged the roof, usually under a separate hurricane deductible for named storms. Leaks from an old, worn roof and slow seepage that ran for weeks are often excluded. Photograph the ceiling before anything is removed, keep the roofer&rsquo;s or plumber&rsquo;s invoice showing the cause, and report the date you found it truthfully.</p>
     </div>
   </section>
-
-  <!-- ============ HOW TO PREVENT ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>How to prevent ceiling leaks in your Fort Myers home</h2>
+        <h2>How to catch the next one early</h2>
       </div>
-      <ul>
-        <li>Have the AC condensate line cleared at every service and the float switch tested.</li>
-        <li>Have the roof checked after any big storm, even if nothing looks wrong from the ground.</li>
-        <li>Keep gutters, scuppers and flat-roof drains clear before the summer rainy season.</li>
-        <li>In two-story homes and condos, recaulk showers and tubs and replace old washer hoses upstairs.</li>
-        <li>Glance at the ceilings near the air handler and bathrooms once a month for new stains.</li>
-      </ul>
+        <ul>
+          <li>Have the roof checked after every big storm, even if nothing looks wrong from the ground.</li>
+          <li>Keep gutters, scuppers and flat-roof drains clear before the summer rainy season.</li>
+          <li>In two-story homes and condos, recaulk showers and tubs and replace old washer hoses upstairs.</li>
+          <li>If your water lines run through the attic, have old CPVC fittings checked for brittleness.</li>
+          <li>Glance at the ceilings near bathrooms, the air handler and outside walls once a month for new stains.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ FAQ — ALWAYS OPEN, never collapsed ============ -->
-  <section class="section section--white" id="faq">
+  <section class="section section--paper" id="faq">
     <div class="container">
       <div class="section-head">
-        <h2>Ceiling leak questions from Fort Myers homeowners</h2>
+        <h2>Questions about ceiling leaks</h2>
       </div>
       <div class="faq-list">
         <div class="faq-item">
-          <h3>What should I do if water is leaking through my ceiling?</h3>
-          <p>Keep people out from under it, turn off power to wet fixtures at the breaker, stop the source if you can, catch the water and photograph everything. Then have the ceiling measured for moisture.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Should I poke a hole in a ceiling bubble?</h3>
-          <p>Only if one bubble keeps growing and the rest of the ceiling is firm: stand to the side, make one small hole at the lowest point, away from light fixtures and framing, and drain it into a bucket. If the ceiling is sagging across a wide area or water is at a light, keep everyone out of the room instead.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Is water dripping from a light fixture dangerous?</h3>
-          <p>Yes. Turn off that circuit at the breaker, don&rsquo;t touch the switch and keep clear. Have an electrician check the fixture and box before you turn the power back on.</p>
-        </div>
-        <div class="faq-item">
-          <h3>What if water dripped from a smoke detector?</h3>
-          <p>Turn off that circuit and have the detector checked or replaced. Don&rsquo;t count on a smoke detector that got wet.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Why does my ceiling leak only when rain comes from one direction?</h3>
-          <p>Wind-driven rain is getting past flashing, a soffit, a vent or a window on that side of the house. Tell the roofer which direction the storm came from; it narrows the search.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Can my tile roof leak if no tiles are broken?</h3>
-          <p>Yes. On a tile roof the underlayment beneath the tiles keeps the water out. When it wears out, rain gets through even with every tile in place.</p>
+          <h3>Why is my ceiling leaking when it isn&rsquo;t raining?</h3>
+          <p>Usually it is the AC, a bathroom or laundry above, or a water line running through the attic. A stain that grows on a dry day almost always points to plumbing or the air handler, not the roof.</p>
         </div>
         <div class="faq-item">
           <h3>Can I just paint over a ceiling water stain?</h3>
-          <p>Only after the leak is fixed and the drywall and insulation are confirmed dry with a moisture meter. Paint over wet drywall traps moisture, and the stain usually comes back.</p>
+          <p>Only after the leak is fixed and the drywall and insulation read dry on a meter. Paint over wet drywall traps the moisture, and the stain usually bleeds back through.</p>
         </div>
         <div class="faq-item">
-          <h3>How long does a wet ceiling take to dry?</h3>
-          <p>A small clean-water area often dries in a few days with drying equipment. If insulation or a large section of drywall has to come out, repairs add time after drying.</p>
+          <h3>Is water dripping from a light fixture dangerous?</h3>
+          <p>Yes. Turn that circuit off at the breaker, don&rsquo;t touch the switch, and keep clear. Have an electrician check the fixture and box before the power goes back on.</p>
         </div>
         <div class="faq-item">
-          <h3>Who fixes the ceiling after the leak is repaired?</h3>
-          <p>The plumber, roofer or HVAC company fixes the source. Drying the ceiling, removing wet insulation and replacing drywall is water damage restoration work.</p>
+          <h3>What if water dripped from a smoke detector?</h3>
+          <p>Turn off that circuit and have the detector replaced. Don&rsquo;t rely on a smoke detector that got wet.</p>
         </div>
         <div class="faq-item">
-          <h3>Can a ceiling leak cause mold?</h3>
-          <p>Yes. Wet insulation and the back of the drywall can start to grow mold within a day or two in humid conditions, often before anything shows on the painted side.</p>
+          <h3>Can my tile roof leak if no tiles are broken?</h3>
+          <p>Yes. The underlayment under the tiles is what keeps the water out. When it wears out, rain gets through even with every tile in place.</p>
         </div>
         <div class="faq-item">
-          <h3>Is a ceiling leak covered by homeowners insurance in Florida?</h3>
-          <p>Often, if it was sudden, such as a burst line or an AC overflow, or if wind damaged the roof. Leaks from roof wear or from slow seepage are often excluded, and hurricane claims usually carry a separate deductible. Policies differ, so check yours.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Who can help with a leaking ceiling tonight in Fort Myers or Cape Coral?</h3>
-          <p>Call 239-356-3708. The line is answered 24/7 for ceiling leaks in Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs.</p>
+          <h3>Who handles roof leak water damage in Fort Myers after the roofer is done?</h3>
+          <p>The roofer fixes the roof. Drying the ceiling, removing wet insulation and replacing the drywall is restoration work. Call 239-356-3708 any hour and say which room the stain is in and whether it is still dripping.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ CLOSING CTA ============ -->
   <section class="section section--dark closing">
     <div class="container">
       <div class="section-head section-head--center">
-        <h2>Ceiling leaking in your Fort Myers home right now?</h2>
+        <h2>Stain still growing past the pencil line?</h2>
       </div>
-      <p>Keep everyone out from under it, cut power to wet fixtures and call 239-356-3708, answered 24/7, including holidays and the days after a storm. The sooner the ceiling is opened and dried, the less of it has to be replaced.</p>
+      <p>Then water is still getting in, and the ceiling is getting heavier. Keep everyone out from under it, cut power to wet fixtures and call 239-356-3708. The sooner the ceiling is opened and dried, the less of it has to be replaced.</p>
       <a class="btn-call" href="tel:+12393563708">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Call 239-356-3708
+        239-356-3708
       </a>
     </div>
   </section>

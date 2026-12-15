@@ -2,14 +2,31 @@
 """Ceiling-leak verifier: word-diff vs paste, schema, structure, contrast, links.
 Run: python3 qa/verify-ceiling-leak.py  (from ~/workspace/fort-myers-astro)
 Exit 0 = all gates pass, 1 = defect found. No network needed.
+
+Source: paste-ceiling-leak-2026-12-15.md (owner paste, replaces the previous
+page verbatim; no keywords/redirect note at its top). Chrome exclusions
+(documented, exact): Title/Meta lines are head metadata, gated
+separately below; paste labels (H1:/H2:/H3:/Trust strip:) are structure
+markers, not copy; each "Button: Call 239-356-3708" renders as a
+number-only call button (standing rule), so the word "Call" is dropped
+twice; bracket link annotations are stripped, anchors stay. Rendered
+chrome added to expected: breadcrumb ("Home" + current-page H1 label)
+and the hero badge ("Answered 24/7 Call 239-356-3708"). With those, the
+word multiset must match EXACTLY (inserted = removed = {}).
+Menu label: "Ceiling leak water damage" (header + mobile + footer) kept
+unchanged - sensible short form. Homepage hasOfferCatalog entry
+updated to "Water Leaking Through the Ceiling" (x2, H1 minus location).
 """
 import json, re, sys, html as H
 from collections import Counter
 from html.parser import HTMLParser
 
 ROOT = __file__.rsplit('/qa/', 1)[0]
-PASTE = f'{ROOT}/paste-ceiling-leak-2026-11-30.md'
+PASTE = f'{ROOT}/paste-ceiling-leak-2026-12-15.md'
 DIST = f'{ROOT}/dist/ceiling-leak/index.html'
+TITLE = 'Water Leaking Through Ceiling in Fort Myers, FL | 24/7'
+META = 'Ceiling dripping, stained or sagging in Fort Myers? Keep out from under it and call 239-356-3708, 24/7. Wet insulation out, ceiling dried to readings.'
+H1 = 'Water Leaking Through the Ceiling in Fort Myers, FL'
 failures = []
 
 def check(name, ok, detail=''):
@@ -31,25 +48,23 @@ def tokens(text):
 
 # ---------- expected words from paste ----------
 paste = open(PASTE, encoding='utf-8').read()
-content = paste.split('## H1:', 1)[1].split('## JSON-LD schema', 1)[0]
-content = content.replace('## H1:', '')
-content = re.sub(r'(?m)^## H2: ', ' ', content)
-content = re.sub(r'(?m)^## (FAQ|Final CTA|\d+\..*)$', ' ', content)  # paste-structure markers, not copy
-content = re.sub(r'(?m)^Call 239-356-3708$', ' ', content)  # bare button-label line, not copy
-content = re.sub(r'(?m)^Trust strip: ', ' ', content)  # drop label only; the 4 items ARE content
-content = content.replace('The FAQ text below is the exact text used in the FAQPage schema in section 6. No links inside answers.', ' ')
-content = re.sub(r'\[link \u2192 (/[a-z0-9\-/]+/)\]', ' ', content)
-content = content.replace('|', ' ').replace('\u2022', ' ')
-content = re.sub(r'(?m)^\s*\d+\.\s*', ' ', content)
+check('paste Title line exact', f'Title: {TITLE}' in paste)
+check('paste Meta line exact', f'Meta Description: {META}' in paste)
+check('paste H1 line exact', f'H1: {H1}' in paste)
+check('paste has exactly 3 bracket link annotations',
+      re.findall(r'\[(https://[^\]]+)\]', paste) == [
+        'https://fortmyerswaterdamagerestoration.us/ac-leak/',
+        'https://fortmyerswaterdamagerestoration.us/drying/',
+        'https://fortmyerswaterdamagerestoration.us/condo-leak/'])
+content = paste.split('H1:', 1)[1]                      # body starts at H1
+content = re.sub(r'(?m)^H[23]: ', ' ', content)          # structure labels
+content = re.sub(r'(?m)^Trust strip:$', ' ', content)
+content = content.replace('Button: Call 239-356-3708', '239-356-3708')  # number-only button
+content = re.sub(r'\[https://fortmyerswaterdamagerestoration\.us[^\]]*\]', ' ', content)
 expected = Counter(tokens(content))
-# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
-# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
-# line was removed from every hero. Its words are paste words, so subtract
-# the eyebrow's tokens from expected once — the rendered page no longer
-# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
-# as the breadcrumb exclusions).
-EYEBROW_TOKENS = Counter(tokens("Water leaking through the ceiling in Fort Myers"))
-
+# rendered chrome (exact): breadcrumb + hero badge
+expected += Counter(tokens(f'Home {H1}'))
+expected += Counter(tokens('Answered 24/7 Call 239-356-3708'))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
@@ -74,92 +89,100 @@ class MainText(HTMLParser):
 
 p = MainText(); p.feed(raw)
 page = Counter(tokens(' '.join(p.out)))
-# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
-# eyebrow's tokens, but never drop a word to zero while the rendered page
-# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
-# report it as inserted. (First version subtracted outright and zeroed
-# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
-for _w, _c in EYEBROW_TOKENS.items():
-    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
-        expected[_w] = 1
-    else:
-        expected -= Counter({_w: _c})
-
-
-set_inserted = sorted(set(page) - set(expected))
-set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
 multi_removed = {w: c for w, c in (expected - page).items()}
-print(f"page words: {sum(page.values())} | paste words: {sum(expected.values())}")
-print(f"SET inserted (must be []): {set_inserted}")
-print(f"SET removed (must be []): {set_removed}")
-print(f"MULTISET inserted repeats (all must be paste words): {multi_inserted}")
+print(f"page words: {sum(page.values())} | paste+chrome words: {sum(expected.values())}")
+print(f"MULTISET inserted (must be {{}}): {multi_inserted}")
 print(f"MULTISET removed (must be {{}}): {multi_removed}")
-check('word-diff SET inserted = 0', not set_inserted, str(set_inserted))
-check('word-diff SET removed = 0', not set_removed, str(set_removed))
-check('word-diff MULTISET removed = 0', not multi_removed, str(multi_removed))
-check('word-diff MULTISET inserted are repeats only', all(w in expected for w in multi_inserted), str(multi_inserted))
+check('word-diff EXACT (inserted = {})', not multi_inserted, str(multi_inserted))
+check('word-diff EXACT (removed = {})', not multi_removed, str(multi_removed))
+check('old page copy gone', all(x not in raw for x in (
+    'Water dripping or sagging ceiling in Fort Myers? Call 239-356-3708, answered 24/7',
+    'Water leaking through the ceiling in Fort Myers: where it comes from and why it can drop',
+    'Ceiling leak questions from Fort Myers homeowners',
+    'Ceiling leaking in your Fort Myers home right now?</h2>',
+    'Ceiling Leak Water Damage Restoration in Fort Myers, FL')))
 check('0 em/en dashes in dist page', '\u2014' not in raw and '\u2013' not in raw)
 check('no byline words: no "sheza" anywhere', 'sheza' not in raw.lower())
+check('no price figures ($ amounts) on page', not re.search(r'\$[0-9]', raw))
 
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
-check('H2 == 16 (14 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 16, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 20 (12 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 20, f"found {len(re.findall(r'<h3[ >]', raw))}")
-check('title 54 chars', '<title>Water Leaking Through Ceiling in Fort Myers, FL | 24/7</title>' in raw)
-check('meta description present', 'Water dripping or sagging ceiling in Fort Myers? Call 239-356-3708, answered 24/7. Moisture mapping, wet insulation removal, drying and repair plan.' in raw)
+h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
+check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
+check('H2 == 14 (paste H2s incl. FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 14,
+      f"found {len(re.findall(r'<h2[ >]', raw))}")
+check('H3 == 14 (6 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 14,
+      f"found {len(re.findall(r'<h3[ >]', raw))}")
+check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE}</title>' in raw)
+check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
 check('canonical /ceiling-leak/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/ceiling-leak/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
-check('FAQ items visible == 12', len(re.findall(r'class="faq-item"', raw)) == 12)
-check('no <details> accordion anywhere', '<details' not in raw)
+check('FAQ items visible == 6', len(re.findall(r'class="faq-item"', raw)) == 6)
+check('no <details> accordion anywhere (FAQs open)', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 12 and not any('<a ' in a for _, a in faq_html))
-check('tables == 3', len(re.findall(r'<table>', raw)) == 3, f"found {len(re.findall(r'<table>', raw))}")
-check('numbered lists == 3 (do-first + how-dried + condo steps)', len(re.findall(r'<ol class="steps">', raw)) == 3, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
-check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in raw and 'Water Leaking Through the Ceiling</span>' in raw)
-check('breadcrumb current NOT a link', 'href="/ceiling-leak/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
-check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
+check('breadcrumb visible (Home link, current = H1, plain)',
+      '<a href="/">Home</a>' in raw and f'<span class="crumb-current">{H1}</span>' in raw)
+check('breadcrumb current NOT a link',
+      'href="/ceiling-leak/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
+check('address NOT in schema (lives on homepage #org only)',
+      '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
-check('closing CTA H2 present', '<h2>Ceiling leaking in your Fort Myers home right now?</h2>' in raw)
+check('closing CTA H2 present', '<h2>Stain still growing past the pencil line?</h2>' in raw)
+check('trust strip exactly 4 items (paste)', raw.count('class="trust-item"') == 4)
+for frag in ('<strong>Answered 24/7</strong>', '<strong>Sagging ceilings</strong><span>treated as an emergency</span>', '<strong>Wet insulation above the stain</strong><span>found and removed</span>', '<strong>Texture matched in the repair plan</strong><span>so the patch doesn&rsquo;t show</span>'):
+    check(f'trust item: {frag[:52]}', frag in raw)
+main_only = raw.split('<main', 1)[1].split('</main>', 1)[0]
+btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', main_only, re.S)
+btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
+check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
+imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
+check('image slots/alts unchanged', imgs == [('/images/ceiling-leak-hero.jpg', 'A beige ceiling with a dark square hole and brown water stains around it'), ('/images/ceiling-leak-sagging.jpg', 'A water-stained textured ceiling with peeling paint at the wall junction'), ('/images/ceiling-leak-drying.jpg', 'A blue air mover on a tile floor against a wall')], str(imgs))
+check('menu label = "Ceiling leak water damage" (header+mobile+footer links)',
+      raw.count('href="/ceiling-leak/">Ceiling leak water damage</a>') == 3)
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
 check('exactly 1 JSON-LD block', len(re.findall(r'application/ld\+json', raw)) == 1)
 schema = json.loads(m.group(1))
-_sec = paste.split('## JSON-LD schema', 1)[1]
-_json = _sec[_sec.index('{'):].rstrip()
-if _json.endswith('```'):
-    _json = _json[:-3].rstrip()
-expected_schema = json.loads(_json)
-
-# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
-# must be preserved verbatim as a subset; only documented additions allowed.
-def _subset(exp, got):
-    if isinstance(exp, dict):
-        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
-    if isinstance(exp, list):
-        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
-    return exp == got
-_schema_preserved = _subset(expected_schema, schema)
-check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
+nodes = {n.get('@type'): n for n in schema['@graph']}
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
-check('schema FAQ 12 == visible 12', len(schema['@graph'][3]['mainEntity']) == 12)
-check('schema BreadcrumbList has item on both ListItems',
-      all('item' in li for li in schema['@graph'][1]['itemListElement']))
+check('schema WebPage name = title', nodes['WebPage'].get('name') == TITLE)
+check('schema WebPage headline = H1', nodes['WebPage'].get('headline') == H1)
+check('schema WebPage description = meta', nodes['WebPage'].get('description') == META)
+check('schema Service name = H1', nodes['Service'].get('name') == H1)
+check('schema Service description = meta', nodes['Service'].get('description') == META)
+check('schema breadcrumb label = H1',
+      nodes['BreadcrumbList']['itemListElement'][1]['name'] == H1
+      and all('item' in li for li in nodes['BreadcrumbList']['itemListElement']))
 check('schema references homepage #org and #website',
-      schema['@graph'][2]['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
-      and schema['@graph'][0]['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
-cities = [c['name'] for c in schema['@graph'][2]['areaServed']]
+      nodes['Service']['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
+      and nodes['WebPage']['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
+check('schema Service url', nodes['Service'].get('url') == 'https://fortmyerswaterdamagerestoration.us/ceiling-leak/')
+cities = [c['name'] for c in nodes['Service']['areaServed']]
 check('schema areaServed has all 7 cities incl. Fort Myers Beach',
       len(cities) == 7 and 'Fort Myers Beach' in cities, str(cities))
+check('schema FAQ == 6', len(nodes['FAQPage']['mainEntity']) == 6)
 def norm(s):
     return H.unescape(s).replace('\u2019', "'").replace('\u2018', "'").strip()
-faq_ok = len(faq_html) == 12
-for q, a in zip(schema['@graph'][3]['mainEntity'], faq_html):
-    if norm(re.sub(r'<[^>]+>', '', q['name'])) != norm(q['name']) or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
+faq_ok = len(faq_html) == 6
+for q, a in zip(nodes['FAQPage']['mainEntity'], faq_html):
+    if norm(re.sub(r'<[^>]+>', '', a[0])) != norm(q['name']) \
+       or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
         faq_ok = False; print('  FAQ mismatch:', q['name'][:40])
-check('visible FAQ text == schema text (12/12)', faq_ok, f'{len(faq_html)} items')
+check('visible FAQ text == schema text word-for-word (6/6)', faq_ok, f'{len(faq_html)} items')
+# schema FAQ also == paste FAQ programmatic (not just visible)
+paste_faq = re.findall(r'(?m)^H3: (.+)\n(.+)$', paste)
+check('schema FAQ == paste FAQ word-for-word (6/6)',
+      [(q['name'], q['acceptedAnswer']['text']) for q in nodes['FAQPage']['mainEntity']]
+      == [(q.strip(), a.strip()) for q, a in paste_faq], f'{len(paste_faq)} paste FAQs')
+home_schema = open(f'{ROOT}/src/data/home-schema.json', encoding='utf-8').read()
+check('homepage hasOfferCatalog ceiling name updated (x2 copies)',
+      home_schema.count('"name": "Water Leaking Through the Ceiling"') == 2)
+llms = open(f'{ROOT}/public/llms.txt', encoding='utf-8').read()
+check('llms.txt ceiling-leak line = title + meta',
+      f'- [{TITLE}](https://fortmyerswaterdamagerestoration.us/ceiling-leak/): {META}' in llms)
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
@@ -167,7 +190,7 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
  '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg', '/photo-credits.txt'}
@@ -175,9 +198,10 @@ unknown = sorted(set(h for h in internal if h not in known and not h.startswith(
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/ceiling-leak/")', 'href="/ceiling-leak/"' not in main_html)
-missing = [s for s in ['/flood-cleanup/', '/drying/', '/water-removal/',
- '/condo-leak/', '/burst-pipe/', '/insurance/'] if f'href="{s}"' not in main_html]
-check('all 6 paste-annotated slugs linked in <main>', not missing, str(missing))
+anchors = re.findall(r'<a href="(/[^"]*)">([^<]+)</a>', main_html)
+check('body links exactly 3 paste annotations + breadcrumb, anchors exact', anchors == [('/', 'Home'), ('/ac-leak/', 'AC leak water damage'), ('/drying/', 'structural drying'), ('/condo-leak/', 'condo water damage')], str(anchors))
+removed = ['/appliance-leak/', '/water-heater-leak/', '/cast-iron-pipe/', '/floors/', '/cabinets/', '/how-it-works/']
+check('no removed-URL links in <main>', not any(x in main_html for x in removed))
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):
