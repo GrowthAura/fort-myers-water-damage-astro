@@ -5,7 +5,7 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/cape-coral/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/cape-coral/",
-      "name": "Water Damage Restoration in Cape Coral, FL | Call 24/7",
+      "name": "Water Damage Restoration in Cape Coral, FL | Slab & Canal Homes",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -15,7 +15,9 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "headline": "Water Damage Restoration in Cape Coral, FL",
+      "description": "Water under the tile, a drain backing up or canal water inside your Cape Coral home? Call 239-356-3708 at any hour. Slab homes read and dried."
     },
     {
       "@type": "BreadcrumbList",
@@ -80,7 +82,8 @@
           "telephone": "+1-239-356-3708",
           "contactType": "customer service"
         }
-      }
+      },
+      "description": "Water under the tile, a drain backing up or canal water inside your Cape Coral home? Call 239-356-3708 at any hour. Slab homes read and dried."
     },
     {
       "@type": "FAQPage",
@@ -91,23 +94,23 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is there 24-hour water damage help in Cape Coral?",
+          "name": "Why does water spread so far in a Cape Coral home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in Cape Coral, including nights, weekends and the days after a storm."
+            "text": "Nearly every home here sits on a slab with no crawlspace, so water runs under tile and vinyl plank and wicks up drywall into rooms that look dry. That is why the whole area is read with meters, not just the puddle."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I tell an irrigation leak from a drinking-water leak in Cape Coral?",
+          "name": "Is irrigation water safe if it leaked into the house?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Watch your drinking-water meter with every tap off. If the dial moves, the leak is on the drinking line. Irrigation runs on a separate system that carries reclaimed or canal water, so a leak there will not move that meter, and water from it inside the house should be treated as contaminated."
+            "text": "Treat it as contaminated. The irrigation system carries reclaimed or canal water, not drinking water, so carpet and pad it soaked usually come out and hard surfaces are cleaned and disinfected before drying."
           }
         },
         {
           "@type": "Question",
-          "name": "Do older Cape Coral homes have cast iron pipes?",
+          "name": "Do older Cape homes have cast iron drains?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Many homes from the 1970s and 1980s still have original cast iron drain lines. Slow drains, a sewer smell and damp, cracked tile are warning signs, and a plumber's camera inspection confirms it."
@@ -115,10 +118,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why does water spread so far in a Cape Coral home?",
+          "name": "We just connected to city sewer and now there's a leak. Is it related?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nearly all Cape homes sit on concrete slabs. Water runs under tile and vinyl plank and wicks up drywall, so the wet area is usually bigger than it looks."
+            "text": "It can be. Connection work can stress or expose old drain lines under the slab. Have a plumber inspect it, and photograph the damage before cleanup."
           }
         },
         {
@@ -126,31 +129,7 @@
           "name": "My canal-front home flooded. Will homeowners insurance pay?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Rising water and storm surge are flood damage, which a standard homeowners policy generally excludes and a flood policy covers. Wind-driven rain through a damaged roof is usually a homeowners claim. Photograph the water line before cleanup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "We just connected to city sewer and now have a leak. Is it related?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It can be. Connection work can stress or expose old drain lines under the slab. Have a plumber inspect it and photograph the damage before cleanup."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My north Cape home is on a well. How do I shut the water off?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Turn off the well pump at its breaker and close the main valve near the pressure tank. That stops the pump from pushing more water into a broken line."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you also cover North Fort Myers, Pine Island and Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Help is available across Lee County, including North Fort Myers, Pine Island, Fort Myers, Lehigh Acres, Estero and Bonita Springs. Call 239-356-3708."
+            "text": "Rising water and storm surge are flood damage, which a standard homeowners policy generally excludes and a flood policy covers. Wind-driven rain through a damaged roof is usually a homeowners claim. Photograph the waterline before cleanup."
           }
         }
       ]
