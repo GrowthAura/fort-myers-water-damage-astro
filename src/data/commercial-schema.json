@@ -6,6 +6,8 @@
       "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
       "name": "Commercial Water Damage Restoration in Fort Myers, FL | 24/7",
+      "headline": "Commercial Water Damage Restoration in Fort Myers, FL",
+      "description": "Water in your Fort Myers shop, office or restaurant? Call 239-356-3708, 24/7. Drying planned around open hours, with records for landlord and adjuster.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -38,9 +40,10 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/commercial/#service",
-      "name": "Commercial Water Damage Restoration in Fort Myers, FL",
-      "serviceType": "Commercial water damage restoration",
       "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
+      "name": "Commercial Water Damage Restoration in Fort Myers, FL",
+      "description": "Water in your Fort Myers shop, office or restaurant? Call 239-356-3708, 24/7. Drying planned around open hours, with records for landlord and adjuster.",
+      "serviceType": "Commercial water damage restoration",
       "provider": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
       },
@@ -113,26 +116,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is commercial water damage restoration?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is the removal of water, the mapping and drying of wet walls, ceilings and floors, the removal of materials that cannot be dried, and the records that support the repair and the claim. It differs from a home job because the areas are larger, building systems are shared, and tenants and operating hours have to be worked around."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who is responsible for water damage in a commercial building?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The lease decides. In many leases the landlord handles the structure, roof, common areas and main building systems, while the tenant handles its own space, improvements and contents. Read the lease, and report the damage to the landlord or manager in writing right away."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Should I wait for the landlord or the insurance company before drying starts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Leases and policies generally expect reasonable steps to stop further damage, and wet materials get worse by the hour. Drying can start while the question of who pays is still being sorted out, as long as the person who controls the space authorizes it and everything is documented."
+            "text": "No. Leases and policies generally expect reasonable steps to stop further damage, and wet materials get worse by the hour. Drying can start while who pays is still being sorted out, as long as whoever controls the space authorizes it and everything is documented."
           }
         },
         {
@@ -140,23 +127,15 @@
           "name": "Can my business stay open while the building is dried?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sometimes. It depends on how far the water spread, whether electrical and air handling are safe, and how much noise and equipment the work needs. Work is often done in sections, and some businesses, such as restaurants, need an inspector's approval before they reopen."
+            "text": "Sometimes. It depends on how far the water spread, whether the electrical and air handling are safe, and how much noise and equipment the work needs. Work is often done in sections."
           }
         },
         {
           "@type": "Question",
-          "name": "How long will my business be affected?",
+          "name": "Can a restaurant water damage job in Fort Myers be done without closing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on how much of the building got wet, which materials are involved and whether walls or ceilings have to be opened. Readings, not a calendar date, decide when drying is finished, and the plan is shared with you as it develops."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does business interruption insurance cover the time I am closed?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Often, but only if your policy has it and the loss is a covered one. Many commercial policies require direct physical damage and apply a waiting period, commonly 72 hours, before lost income is covered, while extra expenses may start right away. Check the exact terms with your agent."
+            "text": "Rarely, if water reached the kitchen. Food and packaging that touched it are thrown out, surfaces and equipment are sanitized, and the state may need to inspect after flooding or a sewage backup. Dining rooms that stayed dry can sometimes reopen sooner than the kitchen."
           }
         },
         {
@@ -164,31 +143,23 @@
           "name": "Do wet ceiling tiles and insulation have to be replaced?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually. Fiberboard ceiling tiles lose strength when wet and can fall, and wet insulation holds water against the structure. The space above the ceiling is checked and dried, and mold risk rises if materials stay wet for more than a day or two."
+            "text": "Usually. Fiberboard ceiling tiles lose strength when wet and can fall, and wet insulation holds water against the structure. The space above the ceiling is checked and dried too."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens when water spreads to neighboring suites?",
+          "name": "What happens when water spreads to the suite next door?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Water can travel through ceilings, wall cavities and utility chases before it shows. The work includes checking adjoining spaces, keeping shared air handling from carrying moisture or odor to unaffected suites, and keeping the property manager and tenants informed in writing."
+            "text": "Adjoining spaces are checked, shared air handling is kept from carrying moisture or odor to dry suites, and the property manager and tenants are kept informed in writing."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a restaurant reopen right after water damage?",
+          "name": "How long will my business be affected?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not automatically. Food and packaging that touched water are discarded, floors, walls and equipment are cleaned and sanitized, and in Florida an inspector may need to clear the kitchen after flooding or a sewage backup. Confirm the requirements with the state Division of Hotels and Restaurants."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who handles commercial water damage restoration in Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call 239-356-3708, answered 24/7, for commercial water damage restoration in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+            "text": "It depends on how much of the building got wet, which materials are involved and whether walls or ceilings have to be opened. Readings, not a calendar date, decide when drying is done, and the plan is shared with you as it develops."
           }
         }
       ]
