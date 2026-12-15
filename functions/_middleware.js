@@ -6,7 +6,7 @@
 // ever resolves (www is NOT attached today, so it returns no route at all).
 // The canonical apex passes through untouched to the static asset.
 //
-// Consolidation 301s (owner decision 2026-12-15): 6 merged pages redirect
+// Consolidation 301s (owner decision 2026-12-15): 7 merged pages redirect
 // permanently to their merge target. The path check runs FIRST and redirects
 // straight to the canonical apex target, so a pages.dev or www hit on an old
 // URL is a single hop. Slash and no-slash variants both match (trailing slash
@@ -26,6 +26,7 @@ const MERGED_PAGES = {
   '/floors': '/drying/',
   '/cabinets': '/drying/',
   '/how-it-works': '/about/',
+  '/cost': '/insurance/',
 };
 
 export async function onRequest(context) {

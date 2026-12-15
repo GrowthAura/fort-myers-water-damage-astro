@@ -79,7 +79,7 @@ check('word-diff SET inserted = 0', not set_inserted, str(set_inserted))
 check('word-diff SET removed = 0', not set_removed, str(set_removed))
 check('word-diff MULTISET removed = 0', not multi_removed, str(multi_removed))
 check('word-diff MULTISET inserted are repeats only', all(w in expected_minus_condos for w in multi_inserted), str(multi_inserted))
-check('no removed-page links on homepage', not any(x in raw for x in ['/appliance-leak/','/water-heater-leak/','/cast-iron-pipe/','/floors/','/cabinets/','/how-it-works/']))
+check('no removed-page links on homepage', not any(x in raw for x in ['/appliance-leak/','/water-heater-leak/','/cast-iron-pipe/','/floors/','/cabinets/','/how-it-works/','/cost/']))
 check('no illustration image on homepage (owner 2026-12-15)', 'crew-work' not in raw and 'Illustration of' not in raw)
 check('0 em/en dashes in dist html', '\u2014' not in raw and '\u2013' not in raw)
 
@@ -109,7 +109,7 @@ check('schema org phone + 24/7 contactPoint', org.get('telephone') == '+1-239-35
 catalog = org.get('hasOfferCatalog', {}).get('itemListElement', [])
 check('schema service catalog == 12 kept services', len(catalog) == 12, f'{len(catalog)} offers')
 check('schema no ratings/reviews invented', 'aggregateRating' not in str(schema) and 'review' not in str(schema).lower().replace('reviews',''))
-check('schema no removed URLs', not any(x in str(schema) for x in ['/appliance-leak/','/water-heater-leak/','/cast-iron-pipe/','/floors/','/cabinets/','/how-it-works/']))
+check('schema no removed URLs', not any(x in str(schema) for x in ['/appliance-leak/','/water-heater-leak/','/cast-iron-pipe/','/floors/','/cabinets/','/how-it-works/','/cost/']))
 # visible FAQ Q+A == schema Q+A (exact strings)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
 faq_ok = True
@@ -126,7 +126,7 @@ check('visible FAQ text == schema text (6/6)', faq_ok and len(faq_html) == 6, f'
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
  '/cape-coral/', '/lehigh-acres/', '/areas/', 
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',

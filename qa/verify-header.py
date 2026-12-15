@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Header verifier: Services menu 10 + Resources menu 3 (consolidation 2026-12-15).
+"""Header verifier: Services menu 10 + Resources menu 2 (consolidation + /cost/→/insurance/ merge 2026-12-15).
 Owner-confirmed 2026-11-30 ~05:00 PKT (his tap "Haan, yehi 10 rakh lo").
 Run: python3 qa/verify-header.py  (from ~/workspace/fort-myers-astro)
 Exit 0 = all gates pass, 1 = defect found. No network needed.
 
-Gates: desktop header Services == 10 exact links in order; Resources == 3 exact
+Gates: desktop header Services == 10 exact links in order; Resources == 2 exact
 links in order; "Areas" is a PLAIN top-level link to /areas/ (owner order H,
 2026-11-30 ~13:01 PKT — NO Areas dropdown, no area list inside the menu);
 top-level order Services / Areas / About / Resources / Contact; mobile menu same
-counts (Services 10, Resources 3, Company 3) with "Areas" as a single link inside
+counts (Services 10, Resources 2, Company 3) with "Areas" as a single link inside
 its h3, no area list; mobile header Call button beside the hamburger (owner
 order F, 2026-11-30 ~12:56 PKT — small, number embedded); mobile Resources label
 is a <p class="menu-label">, NOT an h3 (an extra h3 would change the chrome H3
-count on every page); footer Services == 12, Areas == 7, Company == 6; footer
+count on every page); footer Services == 12, Areas == 7, Company == 5; footer
 block byte-identical to the consolidation footer (sha256 below, captured
 2026-12-15); the 2 services out of the header menu appear
 NOWHERE in header/mobile nav but DO appear in the footer; H3 totals unchanged
@@ -51,7 +51,6 @@ AREAS = [
     ('/areas/', 'All Service Areas'),
 ]
 RESOURCES = [
-    ('/cost/', 'Cost Guide'),
     ('/insurance/', 'Insurance Claims'),
     ('/first-hour-checklist/', 'First-Hour Checklist'),
 ]
@@ -76,7 +75,9 @@ DROPPED = [
 # only that label restores the previous hash f9a0cbf1... exactly). The
 # footer must be byte-identical — any future footer change must update
 # this hash deliberately, with an owner order behind it.
-FOOTER_SHA256 = 'd9add98a80f106cc543b0ae53a82c13791d3582d279c71b1b86ec8e8cd2d2c70'  # +Photo credits link 2026-12-15 all-real round (CC attribution)
+FOOTER_SHA256 = 'e6319cb896c0533570d08d8fabef721f14e58a7467ac4f0463458f2688d5688b'  # +Photo credits link 2026-12-15 all-real round; Cost Guide footer entry
+# removed 2026-12-15 (/cost/ merged into /insurance/, owner order) — hash
+# recaptured deliberately from the rebuilt footer.
 
 def links_in(ul_html):
     return re.findall(r'<li><a href="([^"]+)">([^<]+)</a></li>', ul_html)
@@ -109,7 +110,7 @@ drops = re.findall(r'<ul class="nav-drop">(.*?)</ul>', nav, re.S)
 check('desktop has exactly 2 dropdowns (Services/Resources — Areas is a plain link now)', len(drops) == 2, f'found {len(drops)}')
 if len(drops) == 2:
     check('desktop Services dropdown == 10 exact links in order', links_in(drops[0]) == HEADER_SERVICES, f'found {links_in(drops[0])}')
-    check('desktop Resources dropdown == 3 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
+    check('desktop Resources dropdown == 2 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
 buttons = re.findall(r'<button class="nav-top"[^>]*>([^<]+)', nav)
 check('desktop dropdown buttons in order Services/Resources', [b.strip() for b in buttons] == ['Services', 'Resources'], f'found {buttons}')
 check('desktop Areas is a plain link to /areas/ (NOT a dropdown, no area list)',
@@ -149,7 +150,7 @@ _mobi = mob.find('<h3><a href="/areas/">Areas</a></h3>')
 _mres = mob.find('<p class="menu-label">Resources</p>')
 check('mobile Areas has NO <ul> list under it (areas not written inside the menu)',
       _mobi >= 0 and _mres > _mobi and '<ul' not in mob[_mobi:_mres])
-check('mobile Resources == 3 exact links in order', m_resources == RESOURCES, f'found {m_resources}')
+check('mobile Resources == 2 exact links in order', m_resources == RESOURCES, f'found {m_resources}')
 check('mobile Company == About/Contact/FAQ only (no Resources duplicates)', m_company == MOBILE_COMPANY, f'found {m_company}')
 
 # ---------- dropped services: out of header/nav, in footer ----------
@@ -175,7 +176,7 @@ for name, r in raws.items():
         f_company = section_links(f, '<h3>Company</h3>')
         f_areas = section_links(f, 'Areas We Serve</h3>')  # h3 carries style="margin-top:28px;"
         check(f'footer Services == 12 on {name}', f_services is not None and len(f_services) == 12, f'found {len(f_services) if f_services else 0}')
-        check(f'footer Company == 6 on {name}', f_company is not None and len(f_company) == 6, f'found {len(f_company) if f_company else 0}')
+        check(f'footer Company == 5 on {name}', f_company is not None and len(f_company) == 5, f'found {len(f_company) if f_company else 0}')
         check(f'footer Areas == 7 on {name}', f_areas == AREAS, f'found {f_areas}')
         for href in DROPPED:
             check(f'dropped {href} still in footer on {name}', f'href="{href}"' in f)
