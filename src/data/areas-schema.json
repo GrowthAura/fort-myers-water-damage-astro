@@ -5,7 +5,7 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/areas/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/areas/",
-      "name": "Water Damage Help Across Lee County, FL | 24/7 Service Areas",
+      "name": "Water Damage Restoration Across Lee County, FL | Service Areas",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -15,7 +15,9 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "headline": "Water Damage Restoration Across Lee County, FL",
+      "description": "Find your Lee County area and ZIP, see which building department permits your repair, and call 239-356-3708 at any hour for water damage help."
     },
     {
       "@type": "BreadcrumbList",
@@ -30,7 +32,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Water Damage Help Across Lee County, FL",
+          "name": "Water Damage Restoration Across Lee County, FL",
           "item": "https://fortmyerswaterdamagerestoration.us/areas/"
         }
       ]
@@ -38,7 +40,7 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/areas/#service",
-      "name": "Water Damage Help Across Lee County, FL",
+      "name": "Water Damage Restoration Across Lee County, FL",
       "serviceType": "Water damage restoration service areas",
       "url": "https://fortmyerswaterdamagerestoration.us/areas/",
       "provider": {
@@ -115,7 +117,8 @@
           "telephone": "+1-239-356-3708",
           "contactType": "customer service"
         }
-      }
+      },
+      "description": "Find your Lee County area and ZIP, see which building department permits your repair, and call 239-356-3708 at any hour for water damage help."
     },
     {
       "@type": "FAQPage",
@@ -126,18 +129,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do you cover my area of Lee County?",
+          "name": "Do you cover my part of Lee County?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Sanibel, Captiva, Pine Island, Estero, Bonita Springs, San Carlos Park, Gateway and Iona are covered. If you are nearby and not sure, call and ask."
+            "text": "The areas above are covered. If you're nearby and not sure, call 239-356-3708 with your ZIP code and you'll get a straight answer before anyone is sent."
           }
         },
         {
           "@type": "Question",
-          "name": "Is water damage help available at night and on weekends?",
+          "name": "My address says Fort Myers. Which building department handles my repair?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Call 239-356-3708. It is answered 24/7, including nights, weekends and holidays."
+            "text": "It depends on whether the home is inside the City of Fort Myers or in unincorporated Lee County. Check your property tax bill or the Lee County Property Appraiser's record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which parts of Lee County have the highest flood risk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The barrier islands face the most storm surge, followed by canal-front homes and areas along the Caloosahatchee and Imperial rivers. Even inland lots can flood from heavy rain, so no part of the county is fully clear of flood risk."
           }
         },
         {
@@ -150,42 +161,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is water damage different on the coast than inland?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The drying process is the same, but the causes differ: surge and condos on the coast, wells, septic and street flooding inland, cast iron and slab leaks in older neighborhoods."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How soon can someone come out?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on where you are, the time of day and how many calls are coming in. After a hurricane or major flood, waits across Lee County can be longer, so call early and start the first-hour steps while you wait."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which parts of Lee County have the highest flood risk?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Barrier islands such as Fort Myers Beach, Sanibel, Captiva and Pine Island face the most storm surge, followed by canal-front homes in Cape Coral, Iona and areas along the Caloosahatchee and Imperial rivers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My address says Fort Myers. Which building department handles my repairs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on whether the home is inside the City of Fort Myers limits or in unincorporated Lee County. Check your property tax bill or the Lee County Property Appraiser's record."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Do you serve Collier or Charlotte County?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This service focuses on Lee County. If you are just outside it, call and ask."
+            "text": "The focus is Lee County. If you're just over the line, call and ask."
           }
         }
       ]
