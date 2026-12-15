@@ -5,7 +5,9 @@
       "@type": "AboutPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/about/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/about/",
-      "name": "About Fort Myers Water Damage Restoration Pros | 24/7",
+      "name": "About Our Fort Myers Water Damage Company | How We Work",
+      "headline": "About Fort Myers Water Damage Restoration Pros",
+      "description": "Who answers 239-356-3708, how a Fort Myers water damage job runs from the first call to dry readings, what we leave to other trades, and how our guides are checked.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -45,10 +47,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do you fix the leak itself?",
+          "name": "What happens when I call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The source is fixed by a plumber, roofer or HVAC technician. The work here is getting the water out, drying the structure and documenting it."
+            "text": "You describe the water and are asked what it is, where it came from and which rooms are wet. You're walked through making the area safe, and timing is confirmed on the call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you know when a home is dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By moisture readings. Wet areas are compared with the dry reference for the same material, and drying ends when the readings match, not when a surface feels dry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I get the plan in writing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You get the scope in writing before any work beyond emergency water removal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you fix the leak too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A plumber, roofer or HVAC technician fixes the source. Drying can start as soon as the water to that line is shut off, even before the repair."
           }
         },
         {
@@ -56,39 +82,15 @@
           "name": "Do you remove mold?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not mold that has already grown. A qualified Florida mold remediation company should remove it. Drying quickly is how water damage jobs try to keep it from starting."
+            "text": "Mold that has already grown is removed by a qualified mold remediation company. Drying the structure quickly is what keeps it from starting or spreading."
           }
         },
         {
           "@type": "Question",
-          "name": "Is the information on this site advice about my insurance policy?",
+          "name": "Which parts of Lee County do you cover for water damage help?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is general information about how Florida water damage claims usually work. Your policy, your insurer and, if you need one, a professional you hire are the places to get advice about your claim."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I report something out of date on this site?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call 239-356-3708 and say which page and what has changed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you cover my city?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs are covered. If you are nearby and not sure, call and ask."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I contact you?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call 239-356-3708 or see the contact page."
+            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs. Nearby and not sure? Call and give your ZIP code."
           }
         }
       ]
