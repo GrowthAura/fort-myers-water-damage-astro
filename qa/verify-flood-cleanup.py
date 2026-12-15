@@ -130,7 +130,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/flood-cleanup-hero.jpg', 'Overturned furniture and debris across the floor of a bright flood-damaged living room with orange walls'), ('/images/flood-cleanup-reentry.jpg', 'An open front door with glass panels and a floor mat at the threshold, looking into a bright home entryway'), ('/images/flood-cleanup-drying.jpg', 'Illustration of a flood cut room with a coiled hose, a wet vacuum and a dehumidifier')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/flood-cleanup-hero.jpg', 'Overturned furniture and debris across the floor of a bright flood-damaged living room with orange walls'), ('/images/flood-cleanup-reentry.jpg', 'An open front door with glass panels and a floor mat at the threshold, looking into a bright home entryway'), ('/images/flood-cleanup-drying.jpg', 'Air movers and black floor drying mats with hoses in a flood-cut room with exposed wall studs')], str(imgs))
 check('menu/footer drying label = "Water mitigation & structural drying" (header+mobile+footer)',
       raw.count('Water mitigation &amp; structural drying') == 3
       and 'Drying and dehumidification' not in raw)

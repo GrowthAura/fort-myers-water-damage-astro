@@ -155,7 +155,7 @@ imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].
 check('image slots/alts unchanged (hero/pipes/drying)', imgs == [
     ('/images/burst-pipe-hero.jpg', 'Standing water across a kitchen floor with a mop and bucket after a burst pipe'),
     ('/images/burst-pipe-pipes.jpg', 'White PVC drain pipes with red PEX pipe behind them in an opened ceiling'),
-    ('/images/burst-pipe-drying.jpg', 'Illustration of clear floor drying mats laid out in a kitchen with blue air movers and a dehumidifier'),
+    ('/images/burst-pipe-drying.jpg', 'Clear floor drying mats with yellow hoses connected to a blue drying unit on a wood floor'),
 ], str(imgs))
 check('menu/footer label = "Burst pipe & water heater cleanup" (header+mobile+footer)',
       raw.count('Burst pipe &amp; water heater cleanup') == 3

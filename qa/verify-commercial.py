@@ -136,7 +136,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/commercial-hero.jpg', 'An office with plastic containment taped over a doorway'), ('/images/commercial-buildings.jpg', 'An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left'), ('/images/commercial-arrival.jpg', 'Illustration of an office hallway with plastic containment, stacked cut drywall and a grey air mover')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/commercial-hero.jpg', 'An office with plastic containment taped over a doorway'), ('/images/commercial-buildings.jpg', 'An office room with a plastic containment barrier taped over a doorway, a dark wet floor and debris at the left'), ('/images/commercial-arrival.jpg', 'Plastic containment sheeting taped over doorways in a carpeted office with covered furniture')], str(imgs))
 check('menu label = "Commercial water damage" (footer link only)',
       raw.count('href="/commercial/">Commercial water damage</a>') == 1)
 
