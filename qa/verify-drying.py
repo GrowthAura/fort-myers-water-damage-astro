@@ -2,14 +2,34 @@
 """Drying verifier: word-diff vs paste, schema, structure, contrast, links.
 Run: python3 qa/verify-drying.py  (from ~/workspace/fort-myers-astro)
 Exit 0 = all gates pass, 1 = defect found. No network needed.
+
+Source: paste-drying-2026-12-15.md (owner paste, replaces the previous page).
+Chrome exclusions (documented, exact): the paste's first line
+"301 redirects: ..." is an instruction note and is NOT rendered; the
+Title/Meta lines are head metadata, gated separately below; paste labels
+(H1:/H2:/H3:/Trust strip:) are structure markers, not copy; each
+"Button: Call 239-356-3708" renders as a number-only call button
+(standing rule), so the word "Call" is dropped twice.
+COST DELETION ALLOWANCE (owner order 2026-12-15): the entire H2
+"What does structural drying cost?" section of the paste (heading + both
+paragraphs, incl. the $3 to $7.50 per-square-foot figures) is deleted and
+its tokens are subtracted from expected below, extracted from the paste
+programmatically. Rendered chrome added to expected: breadcrumb ("Home" +
+current-page H1 label) and the hero badge ("Answered 24/7 Call
+239-356-3708"). With those, the word multiset must match EXACTLY
+(inserted = removed = {}).
 """
 import json, re, sys, html as H
 from collections import Counter
 from html.parser import HTMLParser
 
+import re
 ROOT = __file__.rsplit('/qa/', 1)[0]
-PASTE = f'{ROOT}/paste-drying-2026-11-30.md'
+PASTE = f'{ROOT}/paste-drying-2026-12-15.md'
 DIST = f'{ROOT}/dist/drying/index.html'
+TITLE = 'Water Mitigation & Structural Drying in Fort Myers, FL'
+META = 'Water mitigation in Fort Myers: walls, slab, floors and cabinets dried to measured readings, logged daily. Call 239-356-3708, 24/7.'
+H1 = 'Water Mitigation and Structural Drying in Fort Myers, FL'
 failures = []
 
 def check(name, ok, detail=''):
@@ -31,24 +51,24 @@ def tokens(text):
 
 # ---------- expected words from paste ----------
 paste = open(PASTE, encoding='utf-8').read()
-content = paste.split('## H1:', 1)[1].split('## 6. JSON-LD and link map', 1)[0]
-content = content.replace('## H1:', '')
-content = re.sub(r'(?m)^## H2: ', ' ', content)
-content = re.sub(r'(?m)^## (FAQ|Final CTA|\d+\..*)$', ' ', content)  # paste-structure markers, not copy
-content = re.sub(r'(?m)^Buttons:.*$', ' ', content)
-content = content.replace('The FAQ text below is the exact text used in the FAQPage schema in section 6. No links inside answers.', ' ')
-content = re.sub(r'\[link \u2192 (/[a-z0-9\-/]+/)\]', ' ', content)
-content = content.replace('|', ' ').replace('\u2022', ' ')
-content = re.sub(r'(?m)^\s*\d+\.\s*', ' ', content)
+check('paste Title line exact', f'Title: {TITLE}' in paste)
+check('paste Meta line exact', f'Meta Description: {META}' in paste)
+check('paste H1 line exact', f'H1: {H1}' in paste)
+assert paste.startswith('301 redirects:'), 'paste first line must be the 301 note'
+content = paste.split('H1:', 1)[1]                      # body starts at H1
+content = re.sub(r'(?m)^H[23]: ', ' ', content)          # structure labels
+content = re.sub(r'(?m)^Trust strip:$', ' ', content)
+content = content.replace('Button: Call 239-356-3708', '239-356-3708')  # number-only button
+content = re.sub(r'\[https://fortmyerswaterdamagerestoration\.us[^\]]*\]', ' ', content)
 expected = Counter(tokens(content))
-# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
-# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
-# line was removed from every hero. Its words are paste words, so subtract
-# the eyebrow's tokens from expected once — the rendered page no longer
-# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
-# as the breadcrumb exclusions).
-EYEBROW_TOKENS = Counter(tokens("Water mitigation and structural drying in Fort Myers"))
-
+# COST DELETION ALLOWANCE: subtract the deleted cost section's tokens
+cost_sec = re.search(r'(?ms)^H2: What does structural drying cost\?\n(.*?)(?=^H2: )', paste)
+assert cost_sec, 'cost section must exist in paste (allowance source)'
+check('paste cost section carries the deleted $ figures', '$3 to $7.50' in cost_sec.group(0))
+expected -= Counter(tokens('What does structural drying cost? ' + cost_sec.group(1)))
+# rendered chrome (exact): breadcrumb + hero badge
+expected += Counter(tokens(f'Home {H1}'))
+expected += Counter(tokens('Answered 24/7 Call 239-356-3708'))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
@@ -73,92 +93,98 @@ class MainText(HTMLParser):
 
 p = MainText(); p.feed(raw)
 page = Counter(tokens(' '.join(p.out)))
-# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
-# eyebrow's tokens, but never drop a word to zero while the rendered page
-# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
-# report it as inserted. (First version subtracted outright and zeroed
-# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
-for _w, _c in EYEBROW_TOKENS.items():
-    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
-        expected[_w] = 1
-    else:
-        expected -= Counter({_w: _c})
-
-
-set_inserted = sorted(set(page) - set(expected))
-set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
 multi_removed = {w: c for w, c in (expected - page).items()}
-print(f"page words: {sum(page.values())} | paste words: {sum(expected.values())}")
-print(f"SET inserted (must be []): {set_inserted}")
-print(f"SET removed (must be []): {set_removed}")
-print(f"MULTISET inserted repeats (all must be paste words): {multi_inserted}")
+print(f"page words: {sum(page.values())} | paste+chrome words: {sum(expected.values())}")
+print(f"MULTISET inserted (must be {{}}): {multi_inserted}")
 print(f"MULTISET removed (must be {{}}): {multi_removed}")
-check('word-diff SET inserted = 0', not set_inserted, str(set_inserted))
-check('word-diff SET removed = 0', not set_removed, str(set_removed))
-check('word-diff MULTISET removed = 0', not multi_removed, str(multi_removed))
-check('word-diff MULTISET inserted are repeats only', all(w in expected for w in multi_inserted), str(multi_inserted))
+check('word-diff EXACT (inserted = {})', not multi_inserted, str(multi_inserted))
+check('word-diff EXACT (removed = {})', not multi_removed, str(multi_removed))
+check('301 instruction note NOT rendered', '301 redirects' not in raw and ' aur ' not in raw.lower())
+check('cost section deleted (heading + figures gone)',
+      'What does structural drying cost?' not in raw and 'per square foot' not in raw)
+check('old page copy gone', all(x not in raw for x in (
+    'Water Mitigation &amp; Structural Drying in Fort Myers | 24/7',
+    'How structural drying works in a Fort Myers home',
+    'Structural drying questions from Fort Myers homeowners',
+    'Water in your Fort Myers home?</h2>')))
 check('0 em/en dashes in dist page', '\u2014' not in raw and '\u2013' not in raw)
 check('no byline words: no "sheza" anywhere', 'sheza' not in raw.lower())
+check('no price figures ($ amounts) on page', not re.search(r'\$[0-9]', raw))
 
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
-check('H2 == 13 (11 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 13, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 18 (10 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 18, f"found {len(re.findall(r'<h3[ >]', raw))}")
-check('title 57 chars', '<title>Water Mitigation &amp; Structural Drying in Fort Myers | 24/7</title>' in raw)
-check('meta description present', 'Water mitigation and structural drying in Fort Myers: dehumidifiers, air movers, daily moisture readings. Call 239-356-3708, answered 24/7.' in raw)
+h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
+check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
+check('H2 == 13 (paste H2s incl. FAQ + closing, cost H2 deleted)', len(re.findall(r'<h2[ >]', raw)) == 13,
+      f"found {len(re.findall(r'<h2[ >]', raw))}")
+check('H3 == 14 (6 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 14,
+      f"found {len(re.findall(r'<h3[ >]', raw))}")
+check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE.replace("&", "&amp;")}</title>' in raw)
+check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
 check('canonical /drying/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/drying/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
-check('FAQ items visible == 10', len(re.findall(r'class="faq-item"', raw)) == 10)
-check('no <details> accordion anywhere', '<details' not in raw)
+check('FAQ items visible == 6', len(re.findall(r'class="faq-item"', raw)) == 6)
+check('no <details> accordion anywhere (FAQs open)', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-check('no links inside FAQ answers', len(faq_html) == 10 and not any('<a ' in a for _, a in faq_html))
-check('tables == 3', len(re.findall(r'<table>', raw)) == 3, f"found {len(re.findall(r'<table>', raw))}")
-check('numbered lists == 2 (process steps + rebuild checklist)', len(re.findall(r'<ol class="steps">', raw)) == 2, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
-check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in raw and 'Water Mitigation and Structural Drying</span>' in raw)
-check('breadcrumb current NOT a link', 'href="/drying/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
-check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
+check('breadcrumb visible (Home link, current = H1, plain)',
+      '<a href="/">Home</a>' in raw and f'<span class="crumb-current">{H1}</span>' in raw)
+check('breadcrumb current NOT a link',
+      'href="/drying/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
+check('address NOT in schema (lives on homepage #org only)',
+      '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
-check('closing CTA H2 present', '<h2>Water in your Fort Myers home?</h2>' in raw)
+check('closing CTA H2 present', '<h2>Floor still lifting, or a cabinet smelling musty?</h2>' in raw)
+check('trust strip exactly 4 items (paste)', raw.count('class="trust-item"') == 4)
+for frag in ('<strong>Answered 24/7</strong>', '<strong>Readings logged every day,</strong><span>on both wet and dry materials</span>', '<strong>Drying ends</strong><span>when the numbers say dry</span>', '<strong>Floors and cabinets saved</strong><span>wherever the readings allow</span>'):
+    check(f'trust item: {frag[:52]}', frag in raw)
+main_only = raw.split('<main', 1)[1].split('</main>', 1)[0]
+btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', main_only, re.S)
+btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
+check('call buttons in <main> == 2, number only', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
+imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
+check('image slots/alts unchanged', imgs == [('/images/drying-hero.jpg', 'Two blue air movers and a black dehumidifier drying a room with flood cut walls'), ('/images/drying-moisture.jpg', 'Cracked, water-damaged drywall with peeling paint'), ('/images/drying-equipment.jpg', 'A dehumidifier and a yellow hose beside a flood cut wall in a room being dried')], str(imgs))
+check('menu/footer drying label = "Water mitigation & structural drying" (header+mobile+footer)',
+      raw.count('Water mitigation &amp; structural drying') == 3
+      and 'Drying and dehumidification' not in raw)
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
 check('exactly 1 JSON-LD block', len(re.findall(r'application/ld\+json', raw)) == 1)
 schema = json.loads(m.group(1))
-_sec = paste.split('## 6. JSON-LD and link map', 1)[1]
-_json = _sec[_sec.index('{'):].rstrip()
-if _json.endswith('```'):
-    _json = _json[:-3].rstrip()
-expected_schema = json.loads(_json)
-
-# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
-# must be preserved verbatim as a subset; only documented additions allowed.
-def _subset(exp, got):
-    if isinstance(exp, dict):
-        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
-    if isinstance(exp, list):
-        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
-    return exp == got
-_schema_preserved = _subset(expected_schema, schema)
-check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
+nodes = {n.get('@type'): n for n in schema['@graph']}
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
-check('schema FAQ 10 == visible 10', len(schema['@graph'][3]['mainEntity']) == 10)
-check('schema BreadcrumbList has item on both ListItems',
-      all('item' in li for li in schema['@graph'][1]['itemListElement']))
+check('schema WebPage name = title', nodes['WebPage'].get('name') == TITLE)
+check('schema WebPage headline = H1', nodes['WebPage'].get('headline') == H1)
+check('schema WebPage description = meta', nodes['WebPage'].get('description') == META)
+check('schema Service name = H1', nodes['Service'].get('name') == H1)
+check('schema Service description = meta', nodes['Service'].get('description') == META)
+check('schema breadcrumb label = H1',
+      nodes['BreadcrumbList']['itemListElement'][1]['name'] == H1
+      and all('item' in li for li in nodes['BreadcrumbList']['itemListElement']))
 check('schema references homepage #org and #website',
-      schema['@graph'][2]['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
-      and schema['@graph'][0]['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
-cities = [c['name'] for c in schema['@graph'][2]['areaServed']]
-check('FLAG: schema areaServed has 6 cities, NO Fort Myers Beach (verbatim as pasted)',
-      len(cities) == 6 and 'Fort Myers Beach' not in cities, str(cities))
+      nodes['Service']['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
+      and nodes['WebPage']['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
+check('schema Service url', nodes['Service'].get('url') == 'https://fortmyerswaterdamagerestoration.us/drying/')
+cities = [c['name'] for c in nodes['Service']['areaServed']]
+check('schema areaServed has all 7 cities incl. Fort Myers Beach',
+      len(cities) == 7 and 'Fort Myers Beach' in cities, str(cities))
+check('schema FAQ == 6', len(nodes['FAQPage']['mainEntity']) == 6)
 def norm(s):
     return H.unescape(s).replace('\u2019', "'").replace('\u2018', "'").strip()
-faq_ok = len(faq_html) == 10
-for q, a in zip(schema['@graph'][3]['mainEntity'], faq_html):
-    if norm(re.sub(r'<[^>]+>', '', q['name'])) != norm(q['name']) or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
+faq_ok = len(faq_html) == 6
+for q, a in zip(nodes['FAQPage']['mainEntity'], faq_html):
+    if norm(re.sub(r'<[^>]+>', '', a[0])) != norm(q['name']) \
+       or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
         faq_ok = False; print('  FAQ mismatch:', q['name'][:40])
-check('visible FAQ text == schema text (10/10)', faq_ok, f'{len(faq_html)} items')
+check('visible FAQ text == schema text word-for-word (6/6)', faq_ok, f'{len(faq_html)} items')
+home_schema = open(f'{ROOT}/src/data/home-schema.json', encoding='utf-8').read()
+check('homepage hasOfferCatalog drying name unchanged (x2 copies)',
+      home_schema.count('"name": "Water Mitigation and Structural Drying"') == 2)
+llms = open(f'{ROOT}/public/llms.txt', encoding='utf-8').read()
+check('llms.txt drying line = title + meta',
+      f'- [{TITLE}](https://fortmyerswaterdamagerestoration.us/drying/): {META}' in llms)
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
@@ -166,18 +192,18 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
  '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg'}
+ '/favicon.svg', '/photo-credits.txt'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/drying/")', 'href="/drying/"' not in main_html)
-missing = [s for s in ['/water-removal/', '/slab-leak/', '/vacant-home/', '/sewage-cleanup/',
-   '/ceiling-leak/', '/ac-leak/', '/condo-leak/', '/mobile-home/',
- '/insurance/'] if f'href="{s}"' not in main_html]
-check('all 9 paste-annotated slugs linked in <main> (floors/cabinets merged into this page; self-links dropped)', not missing, str(missing))
+anchors = re.findall(r'<a href="(/[^"]*)">([^<]+)</a>', main_html)
+check('body links exactly 3 paste annotations + breadcrumb, anchors exact', anchors == [('/', 'Home'), ('/water-removal/', 'emergency water removal'), ('/sewage-cleanup/', 'sewage backup cleanup'), ('/insurance/', 'water damage insurance claims in Florida')], str(anchors))
+removed = ['/appliance-leak/', '/water-heater-leak/', '/cast-iron-pipe/', '/floors/', '/cabinets/', '/how-it-works/']
+check('no removed-URL links in <main>', not any(x in main_html for x in removed))
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

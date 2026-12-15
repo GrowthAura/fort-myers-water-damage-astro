@@ -5,7 +5,9 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/",
-      "name": "Flood Cleanup in Fort Myers, FL | 24/7 Flood Water Removal",
+      "name": "Flood Cleanup in Fort Myers, FL | Surge, Canal & Rain Water",
+      "headline": "Flood Cleanup in Fort Myers, FL",
+      "description": "Water came in from outside your Fort Myers home? Call 239-356-3708, 24/7. Safe re-entry, mud and floodwater out, flood cuts and drying to readings.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -15,7 +17,8 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",
@@ -38,7 +41,7 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/#service",
-      "name": "Flood Cleanup and Flood Damage Restoration in Fort Myers, FL",
+      "name": "Flood Cleanup in Fort Myers, FL",
       "serviceType": "Flood cleanup, drying and restoration",
       "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/",
       "provider": {
@@ -102,7 +105,8 @@
           "telephone": "+1-239-356-3708",
           "contactType": "customer service"
         }
-      }
+      },
+      "description": "Water came in from outside your Fort Myers home? Call 239-356-3708, 24/7. Safe re-entry, mud and floodwater out, flood cuts and drying to readings."
     },
     {
       "@type": "FAQPage",
@@ -116,31 +120,7 @@
           "name": "How soon should flood cleanup start?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As soon as it is safe to enter. If the house and its contents are not drying within about 24 to 48 hours, assume mold has started, so removal and drying should begin the same day if possible."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it safe to go back into a flooded house?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Only after officials say the area is safe, the power is off at the main, and you smell no gas. Wear boots, waterproof gloves, eye protection and an N95 mask, and have a wet electrical panel checked before power returns."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does homeowners insurance cover flood damage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most standard homeowners policies exclude flood, meaning water that rises or flows in from outside. That usually takes a separate flood policy, so read your declarations page and call your agent before you start tearing out."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between flood damage and water damage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Water damage usually starts inside the home, like a leak or a burst pipe, and often begins as clean water. Flood damage comes from outside, so it is treated as contaminated and more of the material is discarded."
+            "text": "As soon as it is safe to go in. If the house and its contents aren't drying within 24 to 48 hours, assume mold has started, so get the water out and the walls open the same day if you can."
           }
         },
         {
@@ -148,47 +128,39 @@
           "name": "Can drywall be saved after a flood?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Drywall and insulation that touched floodwater are usually cut out and discarded. Walls are opened so the studs and cavity can dry before new drywall goes in."
+            "text": "Drywall and insulation that touched floodwater are usually cut out and thrown away. The walls are opened above the waterline so the studs and cavity can dry before new drywall goes in."
           }
         },
         {
           "@type": "Question",
-          "name": "Can carpet be saved after a flood?",
+          "name": "Is storm surge cleanup in Fort Myers different from cleaning up rain water?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not usually. Carpet and pad that sat in floodwater are discarded because they cannot be reliably cleaned of what the water carried in."
+            "text": "Yes. Surge is saltwater mixed with sewage and silt, so porous materials it touched come out instead of being dried, every surface is rinsed of salt before drying, and the wiring, AC and appliances it reached are checked before power comes back."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does a flooded house take to dry?",
+          "name": "What's the difference between flood damage and water damage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on how high the water got, how long it stayed and what the house is built from. Moisture readings, not the calendar, decide when it is dry."
+            "text": "Water damage usually starts inside, like a burst pipe or an AC overflow, and often begins as clean water. Flood damage comes from outside, is treated as contaminated, and usually falls under a separate flood policy."
           }
         },
         {
           "@type": "Question",
-          "name": "Should I run the A/C after a flood?",
+          "name": "Should I run the AC after a flood?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, not until the system has been checked. A flooded air handler or ducts can spread contaminated air and moisture through the house."
+            "text": "Not until the system has been checked. If the air handler or ducts took water, running it spreads contaminated air and moisture through the house."
           }
         },
         {
           "@type": "Question",
-          "name": "What can I do with flood-damaged belongings?",
+          "name": "Can I live in the house while it is being dried?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Photograph everything first. Hard, nonporous items can be cleaned and disinfected, washable fabrics can be hot-washed, and papers and photos can be frozen to dry later. Soft porous items are discarded."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who does flood cleanup in Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call 239-356-3708, answered 24/7, for flood cleanup, drying and restoration in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+            "text": "Usually not right after a flood, especially while walls are open, contaminated materials are coming out and the power or AC isn't working. Stay out of the work area until cleaning and disinfection are done, and keep children and anyone with asthma or a weak immune system away."
           }
         }
       ]

@@ -213,7 +213,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/', 
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/disclaimer/', '/privacy-policy/', '/#faq',
- '/favicon.svg'}
+ '/favicon.svg', '/photo-credits.txt'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/disclaimer/")', 'href="/disclaimer/"' not in main_html)

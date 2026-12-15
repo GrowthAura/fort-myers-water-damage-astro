@@ -127,6 +127,13 @@ check('breadcrumb current NOT a link', 'href="/sewage-cleanup/"' not in raw.spli
 check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
 check('closing CTA H2 present', '<h2>Sewage in your Fort Myers home right now?</h2>' in raw)
+# Cost removal 2026-12-15 (owner order): this page carried NO cost H2
+# section and NO cost FAQ to delete (checked heading-by-heading); these
+# gates keep it that way. Schema FAQ unchanged at 14.
+check('no cost section/FAQ/price figures (cost-removal order 2026-12-15)',
+      'What does sewage cleanup cost?' not in raw
+      and not re.search(r'cost over the phone', raw, re.I)
+      and not re.search(r'\$[0-9]', raw))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -176,7 +183,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/', 
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg'}
+ '/favicon.svg', '/photo-credits.txt'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

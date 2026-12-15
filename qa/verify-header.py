@@ -31,9 +31,9 @@ def check(name, ok, detail=''):
 # Expected lists (href, label) — labels verbatim from Layout.astro.
 HEADER_SERVICES = [
     ('/water-removal/', 'Emergency water removal'),
-    ('/drying/', 'Drying and dehumidification'),
+    ('/drying/', 'Water mitigation &amp; structural drying'),
     ('/sewage-cleanup/', 'Sewage backup cleanup'),
-    ('/burst-pipe/', 'Burst pipe &amp; water heater leaks'),
+    ('/burst-pipe/', 'Burst pipe &amp; water heater cleanup'),  # label updated 2026-12-15 with burst-pipe paste
     ('/flood-cleanup/', 'Flood and storm cleanup'),
     ('/slab-leak/', 'Slab leak water damage'),
     ('/ac-leak/', 'AC leak water damage'),
@@ -67,10 +67,16 @@ DROPPED = [
     '/vacant-home/', '/commercial/',
 ]
 # Footer block sha256 captured from dist/index.html AFTER the 2026-12-15
-# consolidation Layout edit (owner order). The footer must be byte-identical —
-# any future footer change must update this hash deliberately, with an owner
-# order behind it.
-FOOTER_SHA256 = 'ee322c807ebbc584ac793ed2ac48c18e4ccf9feb8cfcd780533bfdbc72a6791c'
+# consolidation Layout edit (owner order), then deliberately updated the
+# same day for the burst-pipe paste label change ("Burst pipe & water
+# heater leaks" -> "Burst pipe & water heater cleanup"; reverting only
+# that label restores the consolidation hash ee322c80... exactly), and
+# again the same day for the drying paste menu label ("Drying and
+# dehumidification" -> "Water mitigation & structural drying"; reverting
+# only that label restores the previous hash f9a0cbf1... exactly). The
+# footer must be byte-identical — any future footer change must update
+# this hash deliberately, with an owner order behind it.
+FOOTER_SHA256 = 'd9add98a80f106cc543b0ae53a82c13791d3582d279c71b1b86ec8e8cd2d2c70'  # +Photo credits link 2026-12-15 all-real round (CC attribution)
 
 def links_in(ul_html):
     return re.findall(r'<li><a href="([^"]+)">([^<]+)</a></li>', ul_html)

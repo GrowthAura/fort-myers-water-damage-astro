@@ -130,7 +130,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Flood and Storm Cleanup",
+              "name": "Flood Cleanup",
               "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/",
               "provider": {
                 "@id": "https://fortmyerswaterdamagerestoration.us/#org"
@@ -163,7 +163,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Burst Pipe, Supply Line, Washer Hose and Water Heater Cleanup",
+              "name": "Burst Pipe and Water Heater Leak Cleanup",
               "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
               "provider": {
                 "@id": "https://fortmyerswaterdamagerestoration.us/#org"
@@ -357,7 +357,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Flood and Storm Cleanup",
+              "name": "Flood Cleanup",
               "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/"
             }
           },
@@ -381,7 +381,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Burst Pipe, Supply Line, Washer Hose and Water Heater Cleanup",
+              "name": "Burst Pipe and Water Heater Leak Cleanup",
               "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
             }
           },
