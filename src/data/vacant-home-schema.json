@@ -5,6 +5,9 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
+      "name": "Vacant & Seasonal Home Water Damage in Fort Myers, FL",
+      "headline": "Vacant and Seasonal Home Water Damage in Fort Myers, FL",
+      "description": "Back to a musty smell, soft floor or ceiling stain in your Fort Myers seasonal home? Call 239-356-3708, 24/7. Moisture mapping and drying.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -29,7 +32,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Vacant Home Water Damage in Fort Myers, FL",
+          "name": "Vacant and Seasonal Home Water Damage in Fort Myers, FL",
           "item": "https://fortmyerswaterdamagerestoration.us/vacant-home/"
         }
       ]
@@ -37,8 +40,9 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/vacant-home/#service",
-      "name": "Vacant and Seasonal Home Water Damage Restoration in Fort Myers, FL",
+      "name": "Vacant and Seasonal Home Water Damage in Fort Myers, FL",
       "serviceType": "Water damage restoration for vacant and seasonal homes",
+      "description": "Back to a musty smell, soft floor or ceiling stain in your Fort Myers seasonal home? Call 239-356-3708, 24/7. Moisture mapping and drying.",
       "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
       "provider": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
@@ -115,15 +119,7 @@
           "name": "I came back to a wet floor. Can I just dry it with fans?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only if it's a small, recent spill on a hard floor. If water sat for days or reached under flooring, cabinets or walls, it needs moisture mapping and commercial drying, or it will keep feeding mold."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will insurance cover water damage if my house was empty?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on your policy's vacancy or unoccupancy wording and whether the leak was sudden or gradual. Read the policy and document everything before cleanup."
+            "text": "Only if it is a small, recent spill on a hard floor. If water sat for days or got under the flooring, cabinets or walls, it needs moisture mapping and commercial drying, or it will keep feeding mold."
           }
         },
         {
@@ -131,7 +127,7 @@
           "name": "The AC was off when I got back and there's mold. What now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Don't run the AC hard until it's checked, keep windows closed and photograph the mold. Bring in a qualified Florida mold remediation company for removal. Drying and humidity control stop it from getting worse."
+            "text": "Don't run the AC hard until it has been checked, keep the windows closed and photograph the mold. Bring in a qualified mold remediation company for removal. Drying and humidity control stop it from getting worse."
           }
         },
         {
@@ -144,42 +140,26 @@
         },
         {
           "@type": "Question",
-          "name": "How long does drying take after a long leak?",
+          "name": "Will insurance cover water damage if my house was empty?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Longer than after a recent spill. Long-running leaks usually need tear-out first, concrete slabs dry slowest, and daily moisture readings decide when drying is done."
+            "text": "It depends on your policy's vacancy or unoccupancy wording, and on whether the leak was sudden or gradual. Read the policy and document everything before cleanup starts."
           }
         },
         {
           "@type": "Question",
-          "name": "Can home watch prevent this?",
+          "name": "Can you start if I'm still out of state?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It can't stop a pipe from failing, but regular visits catch leaks early, and documented visits help with insurance questions."
+            "text": "Yes, as long as someone can let the crew in and you can approve the written scope by phone or email. Have the access details ready when you call."
           }
         },
         {
           "@type": "Question",
-          "name": "What if a hurricane hits while I'm away?",
+          "name": "Who helps with snowbird home water damage in Fort Myers right after I get back?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Have someone check the house as soon as it's safe and again a few days later, confirm the AC restarted after the power came back, and report any damage to your insurer right away."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the first thing to check when I get back?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Smell the air, then check the AC closet, under the kitchen sink, around toilets and at the water heater. That is where most leaks in empty homes start."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there help for snowbirds returning to Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Call 239-356-3708, answered 24/7, for homes found wet or musty after time away in Fort Myers, Estero, Bonita Springs, Fort Myers Beach and the rest of Lee County."
+            "text": "Call 239-356-3708 any hour. Say how long the house was empty, where you found water or smelled must, and whether the AC was running when you walked in."
           }
         }
       ]
