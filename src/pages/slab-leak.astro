@@ -3,21 +3,17 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/slab-leak-schema.json?raw';
 import { existsSync } from 'node:fs';
 
+// Page content replaced 2026-12-15 with the owner's new paste
+// (paste-slab-leak-2026-12-15.md), verbatim. Links are exactly the
+// paste's 2 bracket annotations (sewage-cleanup, drying), anchored
+// on the phrases before the brackets. Call buttons carry the phone
+// number only (standing rule). Image slots/alts unchanged.
 const title = 'Slab Leak Water Damage in Fort Myers, FL | Dry the Slab';
-const description = 'Slab leak under your Fort Myers home? Call 239-356-3708, 24/7. Moisture mapping, slab and wall drying and flooring decisions after the plumber\'s repair.';
+const description = "Warm tile, a meter that won't stop or water under the floor in Fort Myers? Call 239-356-3708, 24/7. Slab, wall and flooring dried after the repair.";
 const canonical = 'https://fortmyerswaterdamagerestoration.us/slab-leak/';
 
 // Image slots render only when the real frame file exists; otherwise honestly empty.
-// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
-// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
-// NOTE: this paste carries NO trust line at all, so this page has NO trust strip
-// section — nothing invented (same as cast-iron-pipe). It also has NO "At a glance"
-// table — nothing invented. The intro is TWO lede paragraphs. The closing CTA has
-// NO heading: the "Call-to-Action" line in the paste is a structure label, not
-// visible copy (owner order 2026-11-30). The CTA is ONE paragraph with the phone
-// inside — there is NO separate "Call 239-356-3708 · Answered 24/7..." closing line.
-// FLAG: ZERO internal body links — this paste carries NO [link → ...] annotations;
-// all "see X" / "the ... page" mentions stay PLAIN TEXT per the standing rule.
+// NO geo-tagging on this page: zero geo-tags on inner pages.
 const hasHero = existsSync('public/images/slab-leak-hero.jpg');
 const hasSigns = existsSync('public/images/slab-leak-signs.jpg');
 const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
@@ -28,7 +24,6 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
     <script type="application/ld+json" set:html={schemaRaw}></script>
   </Fragment>
 
-  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
   <section class="hero hero--inner-page">
     <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
       <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
@@ -39,13 +34,12 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Slab Leak Water Damage in Fort Myers, FL</span></p>
         <h1>Slab Leak Water Damage <span class="accent">in Fort Myers, FL</span></h1>
-        <p class="lede">A warm patch on the tile, running water somewhere with every fixture off, a bill that suddenly doubled? That is the pattern of a slab leak: a supply line failing under or inside the concrete. Slab leak water damage in Fort Myers spreads sideways under the floors of a home that has no crawlspace to catch it, and the plumber&rsquo;s repair only fixes the pipe. What happens to the slab, the flooring and the walls afterward is a drying job.</p>
+        <p class="lede">A warm patch on the tile, water you can hear with every tap off, or a bill that suddenly doubled in your Fort Myers home? Shut off the main and call 239-356-3708.</p>
         <div class="hero-cta">
           <a class="btn-call" href="tel:+12393563708">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Call 239-356-3708
+            239-356-3708
           </a>
-          <p class="hero-note">Answered 24/7.</p>
         </div>
       </div>
       <figure class="hero-photo">
@@ -68,27 +62,45 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
     <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
   </div>
 
-  <!-- ============ INTRO (paste lede paragraph 2 — no trust strip, no "At a glance" table) ============ -->
-  <section class="section section--paper">
+  <section class="trust-strip" aria-label="What you get">
     <div class="container">
-      <p>Slab leak restoration in Fort Myers starts once the plumber has stopped the water. Meters and a thermal camera map how far it spread, flooring that traps water comes up, and the slab and walls are dried to readings before anything new goes down. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7.</p>
-      <!-- Call button after intro - owner's standing rule (2026-11-30): a Call button follows every intro -->
-      <div class="hero-cta">
-        <a class="btn-call" href="tel:+12393563708">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          Call 239-356-3708
-        </a>
-      </div>
+      <div class="trust-item"><strong>Answered 24/7</strong></div>
+      <div class="trust-item"><strong>Wet area mapped across the slab,</strong><span>not just the warm spot</span></div>
+      <div class="trust-item"><strong>Tile kept</strong><span>wherever it is still bonded</span></div>
+      <div class="trust-item"><strong>Slab tested</strong><span>before any new flooring goes down</span></div>
     </div>
   </section>
 
-  <!-- ============ METER TEST ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <p>Fort Myers Water Damage Restoration Pros dries concrete slabs, walls, baseboards and flooring after supply-line leaks under the floor, working alongside the plumber&rsquo;s repair, in homes and condos across Lee County. Phone: 239-356-3708.</p>
+      <div class="section-head">
+        <h2>What does slab leak water damage in Fort Myers look like?</h2>
+      </div>
+      <p>A slab leak is a water line failing under or inside the concrete floor. Most homes here are slab-on-grade with no crawlspace, so the water spreads sideways under tile and vinyl plank, wicks into baseboards and up the drywall, and soaks the concrete. The plumber&rsquo;s repair fixes the pipe. The slab, flooring and walls it soaked still have to be found with meters, opened where water is trapped, and dried to readings.</p>
+    </div>
+  </section>
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Slab Leak Signs in a Fort Myers Home: Run the Meter Test First</h2>
+        <h2>Confirm it first: the 30-minute meter test</h2>
       </div>
-      <p>Before anyone breaks a floor, confirm the leak and narrow it down. Twenty minutes at the meter tells a plumber where to start.</p>
+      <p>Before anyone breaks a floor, make sure it is a leak and narrow down where it is.</p>
+        <ol class="steps">
+          <li>Turn everything off: every faucet, the dishwasher, the washer, the ice maker and the irrigation. Sprinklers are the most common false alarm.</li>
+          <li>Read the meter. Many have a small low-flow dial or triangle that spins when any water moves. Note the reading, wait 30 to 60 minutes without using water, and read it again.</li>
+          <li>If it moved, the leak is on your side of the meter. Close the main valve at the house. If the meter still moves, the leak is in the line between the meter and the house. If it stops, the leak is inside the house or under the slab.</li>
+          <li>Close the cold-water valve at the water heater. If the meter slows or stops, the leak is on a hot line, which is the one that warms the floor.</li>
+          <li>On a private well, listen at the pressure tank. A pump that kicks on with nothing running is the same signal.</li>
+        </ol>
+      <p>Then shut off the main, photograph the wet and warm spots, and call a plumber for leak detection.</p>
+    </div>
+  </section>
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>What each sign usually points to</h2>
+      </div>
       <div class="split">
         {hasSigns && (
           <figure class="figure">
@@ -96,143 +108,86 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
           </figure>
         )}
         <div class="split-text">
-          <ol class="steps">
-            <li><strong>Turn everything off.</strong> Every faucet, the dishwasher, the washer, the ice maker and the irrigation system. Sprinklers are the most common false alarm.</li>
-            <li><strong>Read the meter.</strong> Many meters have a small low-flow dial or triangle that spins when any water moves. Note the register reading, wait 30 to 60 minutes without using water, then read it again.</li>
-            <li>Moving means a leak on your side of the meter. To split it, close the main valve at the house. If the meter still moves, the leak is in the line between the meter and the house. If it stops, the leak is inside the house or under the slab.</li>
-            <li><strong>Test the hot side.</strong> Close the cold-water valve at the water heater. If the meter slows or stops, the leak is on a hot line, which is the one that warms the floor.</li>
-            <li>On a private well, common in parts of Lehigh Acres, listen at the pressure tank. A pump that kicks on with nothing running is the same signal.</li>
-          </ol>
-          <p>Then shut off the main, photograph the wet areas and warm spots, and call a plumber for leak detection. Every other first step is in the first-hour water damage checklist.</p>
+        <ul>
+          <li>A warm or hot spot on the tile or plank: a hot water line leaking under that spot.</li>
+          <li>The sound of running water with every fixture off: a pressurized line leaking under the floor or in a wall.</li>
+          <li>A meter or well pump running with everything off: a leak somewhere on the property.</li>
+          <li>A water or electric bill that jumps: water escaping, or a water heater refilling nonstop.</li>
+          <li>Damp or swollen baseboards with nothing leaking above: water coming up at the slab edge.</li>
+          <li>Dark grout lines, hollow or loose tile, or vinyl plank lifting at the seams: water under the flooring, trapped against the concrete.</li>
+          <li>A musty smell or mold at the bottom of walls: water that has been there a while.</li>
+          <li>Low pressure at several fixtures: a line losing water before it reaches them.</li>
+          <li>Wet ground outside the foundation with no rain: a leak near the slab edge or in the yard line.</li>
+        </ul>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ WHAT EACH SIGN USUALLY MEANS ============ -->
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head">
-        <h2>What Each Sign Usually Means</h2>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">What you notice</th><th scope="col">What it usually points to</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>A warm or hot spot on tile or plank</td><td>A leaking hot water line under that spot</td></tr>
-            <tr><td>The sound of water with every fixture off</td><td>A pressurized line leaking, often under or in a wall</td></tr>
-            <tr><td>Meter or well pump running with everything off</td><td>A leak somewhere on the property</td></tr>
-            <tr><td>Bill or electric bill jumps</td><td>Water escaping, or a water heater that never stops refilling</td></tr>
-            <tr><td>Damp or swollen baseboards, no source above</td><td>Water coming up through the slab edge</td></tr>
-            <tr><td>Dark grout lines, loose or hollow tile, lifting vinyl plank</td><td>Water under the flooring, trapped against the concrete</td></tr>
-            <tr><td>Musty smell or mold at the bottom of walls</td><td>Water that has been there for a while</td></tr>
-            <tr><td>Low pressure at several fixtures</td><td>A line losing flow before it reaches them</td></tr>
-            <tr><td>Wet ground outside the foundation with no rain</td><td>A leak near the slab edge or in the yard line</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WHY SUPPLY LINES FAIL ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Why Supply Lines Fail Under Lee County Slabs</h2>
+        <h2>Why water lines fail under slabs here</h2>
       </div>
-      <p>Most homes here are slab-on-grade, so the supply lines were laid in the ground and the concrete poured over them. When a line fails, the water has nowhere to go but sideways. The usual causes:</p>
-      <ul>
-        <li><strong>Pinholes in older copper,</strong> worn through from the outside by soil and water chemistry or from the inside by flow.</li>
-        <li><strong>Abrasion.</strong> A pipe that expands and contracts with hot water can rub against concrete, gravel or a neighboring pipe until the wall wears thin.</li>
-        <li><strong>High water pressure,</strong> which strains every joint under the floor.</li>
-        <li><strong>Settling in sandy soil,</strong> which can shift a line that was poorly bedded.</li>
-        <li>Installation damage from the original build.</li>
-      </ul>
-      <p>Not every leak under a slab is a supply line. A cracked drain carries wastewater instead; see <a href="/sewage-cleanup/">cast iron pipe water damage</a>. A leak you can see above the floor is a different job; see burst pipe water damage.</p>
+      <p>When these homes were built, the supply lines were laid in the ground and the concrete was poured over them. When one fails, the water has nowhere to go but sideways.</p>
+        <ul>
+          <li>Pinholes in older copper, eaten from outside by soil and water chemistry or from inside by flow.</li>
+          <li>Abrasion: a hot line expands and contracts, rubbing against concrete, gravel or another pipe until the wall wears through.</li>
+          <li>Water pressure above 80 psi, which strains every joint under the floor.</li>
+          <li>Settling in sandy soil, which can shift a line that was poorly bedded.</li>
+          <li>Damage from the original build.</li>
+        </ul>
+      <p>Not every leak under a slab is a supply line. A cracked drain carries wastewater instead, and that is a contaminated cleanup: <a href="/sewage-cleanup/">sewage and cast iron drain cleanup</a></p>
     </div>
   </section>
-
-  <!-- ============ HOW A PLUMBER PINPOINTS A SLAB LEAK ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>How a Plumber Pinpoints a Slab Leak</h2>
+        <h2>How the plumber finds the leak</h2>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Method</th><th scope="col">What it tells the plumber</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Pressure test</td><td>Which line is leaking: hot, cold or the main</td></tr>
-            <tr><td>Acoustic listening</td><td>Where the water hisses under the floor</td></tr>
-            <tr><td>Thermal imaging</td><td>Where a hot water leak is warming the slab</td></tr>
-            <tr><td>Tracer gas</td><td>Where a harmless gas pushed through the line comes up, for hard-to-find leaks</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Ask for a written leak detection report showing which line failed and where. Your insurer will want it, and so will the drying crew.</p>
+        <ul>
+          <li>A pressure test shows which line is leaking: hot, cold or the main.</li>
+          <li>Acoustic listening finds where the water hisses under the floor.</li>
+          <li>Thermal imaging shows where a hot line is warming the concrete.</li>
+          <li>Tracer gas, a harmless gas pushed through the line, finds the spot when the others can&rsquo;t.</li>
+        </ul>
+      <p>Ask for a written leak detection report showing which line failed and where. Your insurer will want it, and so will the drying crew, because it tells them where the wet area starts.</p>
     </div>
   </section>
-
-  <!-- ============ SPOT REPAIR, REROUTE OR REPIPE ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Spot Repair, Reroute or Repipe: What Each Does to Your Floor</h2>
+        <h2>Spot repair, reroute or repipe: what each does to your floor</h2>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Option</th><th scope="col">What it means</th><th scope="col">What happens to your floors</th><th scope="col">When it usually fits</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Spot repair</td><td>Breaking out a small section of slab, fixing the pipe and patching the concrete</td><td>A hole in the floor where the leak is; flooring there is replaced</td><td>One leak in an otherwise sound line</td></tr>
-            <tr><td>Reroute</td><td>Abandoning the leaking line and running a new one through the walls or attic</td><td>Little or no slab work; small wall openings</td><td>Hard-to-reach leaks, or a line likely to leak again</td></tr>
-            <tr><td>Repipe</td><td>Replacing the home&rsquo;s supply lines</td><td>Wall and ceiling openings instead of slab work</td><td>Repeat leaks or aging copper throughout the house</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>A pinhole in copper is often not the last one. If you have already had a second leak, ask the plumber about a reroute or repipe instead of opening the floor each time. Which option fits is the plumber&rsquo;s call, and repairs of this size often need a permit from your city or Lee County.</p>
+        <ul>
+          <li>Spot repair: a small section of slab is broken out, the pipe is fixed and the concrete is patched. You get a hole in the floor where the leak is, and the flooring there is replaced. It fits one leak in an otherwise sound line.</li>
+          <li>Reroute: the leaking line is abandoned and a new one runs through the walls or attic. Little or no slab work, just small wall openings. It fits hard-to-reach leaks or a line likely to leak again.</li>
+          <li>Repipe: the home&rsquo;s supply lines are replaced through walls and ceilings instead of the slab. It fits repeat leaks or old copper throughout.</li>
+        </ul>
+      <p>A pinhole in copper is often not the last one. If you have already had a second leak, ask about a reroute or repipe instead of opening the floor each time. Which option fits is the plumber&rsquo;s call, and work of this size often needs a permit.</p>
     </div>
   </section>
-
-  <!-- ============ WHAT A SLAB LEAK DOES TO EACH MATERIAL ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>What a Slab Leak Does to Each Material</h2>
+        <h2>What the water does to each part of the room</h2>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Material</th><th scope="col">What usually happens</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Concrete slab</td><td>Soaks up water and releases it slowly; needs extended drying</td></tr>
-            <tr><td>Tile</td><td>Often stays if still bonded; grout and slab dry through the joints. Loose or hollow tile is replaced</td></tr>
-            <tr><td>Terrazzo or tile in a mortar bed (some older homes)</td><td>Usually handles clean water well and dries with the slab</td></tr>
-            <tr><td>Luxury vinyl plank and laminate</td><td>Usually lifted, because they trap water against the slab</td></tr>
-            <tr><td>Carpet and pad</td><td>Pad usually replaced; carpet may be saved if clean water was caught fast</td></tr>
-            <tr><td>Baseboards</td><td>Swell and are often replaced</td></tr>
-            <tr><td>Drywall</td><td>Wicks water upward; lower drywall is dried or cut out</td></tr>
-            <tr><td>Cabinets</td><td>Particle board bases swell; toe kicks come off to dry underneath</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Floor by floor, see <a href="/drying/">water damaged floors</a> and <a href="/drying/">water damaged kitchen cabinets</a>.</p>
+        <ul>
+          <li>The slab soaks up water and gives it back slowly, so it needs the longest drying of anything in the room.</li>
+          <li>Tile often stays if it is still firmly bonded; the grout and slab dry through the joints. Loose, hollow or cracked tile is replaced.</li>
+          <li>Terrazzo and tile set in a thick mortar bed, found in some older homes, usually handle clean water well and dry along with the slab.</li>
+          <li>Vinyl plank and laminate are usually lifted, because they trap water against the concrete.</li>
+          <li>Carpet pad is replaced. The carpet may be saved if clean water was caught quickly.</li>
+          <li>Baseboards swell and are often replaced.</li>
+          <li>Drywall wicks water upward. The lower part is dried in place or cut out, depending on the readings.</li>
+          <li>Particle board cabinet bases swell. The toe kicks come off so the floor underneath can dry.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ HOW SLAB LEAK WATER DAMAGE IS DRIED ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>How Slab Leak Water Damage Is Dried</h2>
+        <h2>How slab leak water damage is dried</h2>
       </div>
-      <p>Supply-line water starts as Category 1, clean water. Left under flooring for days or weeks it can degrade to Category 2, and mold often follows under vinyl plank or carpet. The longer the leak ran, the more material comes out.</p>
       <div class="split">
         {hasDrying && (
           <figure class="figure">
@@ -240,131 +195,98 @@ const hasDrying = existsSync('public/images/slab-leak-drying.jpg');
           </figure>
         )}
         <div class="split-text">
-          <ol class="steps">
-            <li><strong>Repair the line.</strong> The plumber fixes it and confirms it holds pressure.</li>
-            <li>Extract surface water from carpet and the floor surface. See emergency water removal.</li>
-            <li><strong>Map the moisture.</strong> Meters and a thermal camera show how far water spread across the slab and up the walls. The wet area is usually much bigger than the warm spot.</li>
-            <li><strong>Open what traps water.</strong> Vinyl plank or laminate is lifted, baseboards are pulled and drywall is opened where needed.</li>
-            <li><strong>Dry the slab and walls.</strong> Dehumidifiers, air movers and sometimes specialty equipment for concrete run with readings logged daily. See structural drying.</li>
-            <li>Test the slab, then repair flooring, baseboards, drywall and cabinets once everything reads dry.</li>
-          </ol>
-          <p>A slab dries slower than drywall or carpet. How long depends on how long it was wet, how thick it is and what was covering it, so readings decide, not the calendar.</p>
+      <p>Supply-line water starts clean. Left under flooring for days or weeks it can turn gray, and mold often grows under vinyl plank or carpet, so the longer the leak ran, the more comes out.</p>
+        <ol class="steps">
+          <li>The plumber repairs the line and confirms it holds pressure.</li>
+          <li>Surface water is extracted from carpet and the floor.</li>
+          <li>Meters and a thermal camera map how far the water spread across the slab and up the walls. The wet area is almost always much bigger than the warm spot.</li>
+          <li>Vinyl plank or laminate is lifted, baseboards come off, and drywall is opened where it holds water.</li>
+          <li>Dehumidifiers, air movers and, where needed, equipment made for concrete run with readings logged daily. How the drying target is set is on <a href="/drying/">structural drying</a>.</li>
+          <li>The slab is tested, then the flooring, baseboards, drywall and cabinets go back.</li>
+        </ol>
+      <p>How long it takes depends on how long the slab was wet, how thick it is and what covered it. The readings decide, not the calendar.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ WHEN CAN NEW FLOORING GO DOWN ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>When Can New Flooring Go Down on the Slab?</h2>
+        <h2>When can new flooring go down on the slab?</h2>
       </div>
-      <p>Not when the surface feels dry. Concrete keeps releasing water from the inside, and Fort Myers humidity slows it. Vinyl plank, laminate and wood laid over a slab that is still wet can cup, lift, debond or grow mold underneath.</p>
-      <p>Flooring makers usually require a slab moisture test first, most often in-slab relative humidity probes set in drilled holes under ASTM F2170. The result only describes that moment and those spots, so ask your installer to compare it with the limit for the specific flooring.</p>
+      <p>Not when the surface feels dry. Concrete keeps releasing water from the inside, and the humidity here slows that down. Vinyl plank, laminate and wood laid over a wet slab can cup, lift, come unglued or grow mold underneath.</p>
+      <p>Flooring makers usually require a slab moisture test before installation, most often in-slab relative humidity probes set in drilled holes (ASTM F2170). The result is only good for that day and those spots, so ask your installer to check it against the limit for the exact flooring you&rsquo;re putting down.</p>
     </div>
   </section>
-
-  <!-- ============ INSURANCE AND THE SLAB TEAR-OUT ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Insurance and the Slab Tear-Out</h2>
+        <h2>Insurance and opening the floor</h2>
       </div>
-      <p>This is general information, not advice about your policy.</p>
-      <ul>
-        <li>The resulting damage to floors, walls and cabinets is often covered when the leak was sudden.</li>
-        <li>The pipe repair itself may not be covered.</li>
-        <li><strong>Access and tear-out is where policies differ.</strong> Some pay to break out the slab or open walls to reach the leak, some exclude it, and some cap it inside a limited water damage endorsement, which is common on older Florida homes. Before the floor is opened, ask your adjuster in writing how tear-out is handled.</li>
-        <li>Long-running leaks may be excluded as continuous or repeated seepage.</li>
-      </ul>
-      <p>Keep the leak detection report, photos, water bills and the plumber&rsquo;s invoice. More on how claims work: water damage insurance in Florida.</p>
+        <ul>
+          <li>The resulting damage to floors, walls and cabinets is often covered when the leak was sudden.</li>
+          <li>The pipe repair itself may not be covered.</li>
+          <li>Opening the floor to reach the leak is where policies differ most. Some pay for it, some exclude it, and some cap it inside a limited water damage endorsement, common on older Florida homes. Ask your adjuster in writing how tear-out is handled before the floor is opened.</li>
+          <li>A leak that ran for a long time may be excluded as continuous or repeated seepage.</li>
+        </ul>
+      <p>Keep the leak detection report, photos, water bills and the plumber&rsquo;s invoice. Some water utilities also offer a bill adjustment once the repair is done, usually with proof of the repair, so ask yours.</p>
     </div>
   </section>
-
-  <!-- ============ YOUR WATER BILL AFTER A SLAB LEAK ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Your Water Bill After a Slab Leak</h2>
+        <h2>Lowering the odds of a second leak</h2>
       </div>
-      <p>A slab leak often shows up first on the bill. Some water utilities offer a leak adjustment once the repair is done, usually with proof of the repair. Ask yours, and keep the plumber&rsquo;s invoice and the detection report for both the utility and the insurer.</p>
+        <ul>
+          <li>Have the static water pressure checked. Plumbing codes call for a pressure-reducing valve above 80 psi.</li>
+          <li>Read the meter once a month with everything off.</li>
+          <li>Fit a leak-detecting shut-off valve that closes the main when it senses continuous flow.</li>
+          <li>After one slab leak, ask the plumber whether the rest of the copper is worth rerouting.</li>
+        </ul>
     </div>
   </section>
-
-  <!-- ============ LOWERING THE ODDS OF A SECOND LEAK ============ -->
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head">
-        <h2>Lowering the Odds of a Second Leak</h2>
-      </div>
-      <ul>
-        <li><strong>Have static water pressure checked;</strong> plumbing codes call for a pressure-reducing valve above 80 psi.</li>
-        <li>Read the meter once a month with everything off.</li>
-        <li>Install a leak-detecting shut-off valve that closes the main when it senses continuous flow.</li>
-        <li>After one slab leak, ask the plumber whether the rest of the copper is worth rerouting.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ FAQ — ALWAYS OPEN, never collapsed ============ -->
   <section class="section section--white" id="faq">
     <div class="container">
       <div class="section-head">
-        <h2>Common Questions About Slab Leak Water Damage</h2>
+        <h2>Questions about slab leaks</h2>
       </div>
       <div class="faq-list">
         <div class="faq-item">
-          <h3>How do I know if I have a slab leak?</h3>
-          <p>Turn off every fixture and the irrigation, then watch the water meter for 30 to 60 minutes. If it moves, look for warm spots on the floor, damp baseboards or the sound of running water, and call a plumber for leak detection.</p>
-        </div>
-        <div class="faq-item">
-          <h3>How do I check for a slab leak if my home is on a well?</h3>
-          <p>Turn off every fixture and listen at the pressure tank. If the pump kicks on with no water running, water is escaping somewhere. Call a plumber to test the lines.</p>
-        </div>
-        <div class="faq-item">
           <h3>Is a slab leak an emergency?</h3>
-          <p>Yes, if water is surfacing on the floor or the meter is spinning fast. Shut off the main water and start drying. A slow leak still needs prompt attention before it damages flooring and grows mold.</p>
+          <p>Yes, if water is coming up on the floor or the meter is spinning fast. Shut off the main and start drying. A slow leak still needs prompt attention before it ruins the flooring and starts mold.</p>
         </div>
         <div class="faq-item">
-          <h3>Can tile be saved after a slab leak?</h3>
-          <p>Often, if it&rsquo;s still firmly bonded. The grout lines and slab are dried in place. Loose, hollow or cracked tile is replaced.</p>
+          <h3>Who does slab leak detection in Fort Myers?</h3>
+          <p>A plumber with leak detection equipment finds and repairs the line. Once it holds pressure, the slab, walls and flooring around it are measured and dried. Call 239-356-3708 any hour for the drying side.</p>
         </div>
         <div class="faq-item">
-          <h3>How long does it take to dry a slab after a leak?</h3>
-          <p>Longer than drywall or carpet. Concrete releases water slowly, so daily readings, not the calendar, decide when the slab is dry.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Should I reroute or repair the leaking line?</h3>
-          <p>That&rsquo;s the plumber&rsquo;s call. One leak in an otherwise sound line is often spot-repaired; repeat leaks or old copper often lead to rerouting or repiping.</p>
+          <h3>Can the tile be saved?</h3>
+          <p>Often, if it is still firmly bonded. The grout and slab dry in place, and only loose, hollow or cracked tiles are replaced.</p>
         </div>
         <div class="faq-item">
           <h3>Can a slab leak damage my foundation?</h3>
-          <p>Most slab leaks that are found and fixed promptly don&rsquo;t. A leak that runs for a long time can wash out sandy soil under the slab in some cases, so if new cracks or settling appear, have the plumber and a structural engineer look.</p>
+          <p>Most leaks found and fixed promptly don&rsquo;t. A leak that runs a long time can wash sandy soil out from under the slab in some cases, so if new cracks or settling appear, have the plumber and a structural engineer look.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why is the wet area so much bigger than the warm spot?</h3>
+          <p>The warm spot only marks where hot water sits closest to the surface. Water spreads along the top of the slab, under the flooring and into the wall bases well beyond it, which is why the whole room is mapped with meters.</p>
         </div>
         <div class="faq-item">
           <h3>Can a slab leak cause mold?</h3>
-          <p>Yes. Moisture trapped under vinyl plank, carpet or baseboards for days or weeks can grow mold in Florida humidity. Drying should start as soon as the line is repaired.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Can my water bill be reduced after a slab leak?</h3>
-          <p>Some water utilities offer a leak adjustment after the repair. Ask yours, and keep the plumber&rsquo;s invoice and the leak detection report.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Who dries slab leak water damage in Fort Myers?</h3>
-          <p>After the plumber repairs the line, call 239-356-3708, answered 24/7, to dry the slab, walls and flooring in Fort Myers, <a href="/north-fort-myers/">North Fort Myers</a>, <a href="/lehigh-acres/">Lehigh Acres</a>, Estero and Bonita Springs.</p>
+          <p>Yes. Moisture trapped under vinyl plank, carpet or baseboards for days or weeks grows mold quickly in this humidity, so drying should start as soon as the line is repaired.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ============ CLOSING CTA (no heading - paste-structure label removed per owner order 2026-11-30) ============ -->
   <section class="section section--dark closing">
     <div class="container">
-      <p>Pipe fixed but the floor still warm, damp or lifting? Call 239-356-3708, answered 24/7, and we&rsquo;ll map the moisture, dry the slab and walls, and tell you which flooring can stay.</p>
+      <div class="section-head section-head--center">
+        <h2>Pipe fixed, but the floor still warm, damp or lifting?</h2>
+      </div>
+      <p>That is water still sitting in the slab and under the flooring. Call 239-356-3708 any hour. Have the leak detection report handy if you got one, and the first visit maps the moisture and tells you which flooring can stay.</p>
       <a class="btn-call" href="tel:+12393563708">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Call 239-356-3708
+        239-356-3708
       </a>
     </div>
   </section>

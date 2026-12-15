@@ -15,7 +15,9 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "description": "Warm tile, a meter that won't stop or water under the floor in Fort Myers? Call 239-356-3708, 24/7. Slab, wall and flooring dried after the repair.",
+      "headline": "Slab Leak Water Damage in Fort Myers, FL"
     },
     {
       "@type": "BreadcrumbList",
@@ -38,7 +40,7 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/slab-leak/#service",
-      "name": "Slab Leak Water Damage Restoration in Fort Myers, FL",
+      "name": "Slab Leak Water Damage in Fort Myers, FL",
       "serviceType": "Slab leak water damage drying and restoration",
       "url": "https://fortmyerswaterdamagerestoration.us/slab-leak/",
       "provider": {
@@ -102,7 +104,8 @@
           "telephone": "+1-239-356-3708",
           "contactType": "customer service"
         }
-      }
+      },
+      "description": "Warm tile, a meter that won't stop or water under the floor in Fort Myers? Call 239-356-3708, 24/7. Slab, wall and flooring dried after the repair."
     },
     {
       "@type": "FAQPage",
@@ -113,50 +116,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I know if I have a slab leak?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Turn off every fixture and the irrigation, then watch the water meter for 30 to 60 minutes. If it moves, look for warm spots on the floor, damp baseboards or the sound of running water, and call a plumber for leak detection."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I check for a slab leak if my home is on a well?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Turn off every fixture and listen at the pressure tank. If the pump kicks on with no water running, water is escaping somewhere. Call a plumber to test the lines."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is a slab leak an emergency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if water is surfacing on the floor or the meter is spinning fast. Shut off the main water and start drying. A slow leak still needs prompt attention before it damages flooring and grows mold."
+            "text": "Yes, if water is coming up on the floor or the meter is spinning fast. Shut off the main and start drying. A slow leak still needs prompt attention before it ruins the flooring and starts mold."
           }
         },
         {
           "@type": "Question",
-          "name": "Can tile be saved after a slab leak?",
+          "name": "Who does slab leak detection in Fort Myers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Often, if it's still firmly bonded. The grout lines and slab are dried in place. Loose, hollow or cracked tile is replaced."
+            "text": "A plumber with leak detection equipment finds and repairs the line. Once it holds pressure, the slab, walls and flooring around it are measured and dried. Call 239-356-3708 any hour for the drying side."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does it take to dry a slab after a leak?",
+          "name": "Can the tile be saved?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Longer than drywall or carpet. Concrete releases water slowly, so daily readings, not the calendar, decide when the slab is dry."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I reroute or repair the leaking line?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "That's the plumber's call. One leak in an otherwise sound line is often spot-repaired; repeat leaks or old copper often lead to rerouting or repiping."
+            "text": "Often, if it is still firmly bonded. The grout and slab dry in place, and only loose, hollow or cracked tiles are replaced."
           }
         },
         {
@@ -164,7 +143,15 @@
           "name": "Can a slab leak damage my foundation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most slab leaks that are found and fixed promptly don't. A leak that runs for a long time can wash out sandy soil under the slab in some cases, so if new cracks or settling appear, have the plumber and a structural engineer look."
+            "text": "Most leaks found and fixed promptly don't. A leak that runs a long time can wash sandy soil out from under the slab in some cases, so if new cracks or settling appear, have the plumber and a structural engineer look."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the wet area so much bigger than the warm spot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The warm spot only marks where hot water sits closest to the surface. Water spreads along the top of the slab, under the flooring and into the wall bases well beyond it, which is why the whole room is mapped with meters."
           }
         },
         {
@@ -172,23 +159,7 @@
           "name": "Can a slab leak cause mold?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Moisture trapped under vinyl plank, carpet or baseboards for days or weeks can grow mold in Florida humidity. Drying should start as soon as the line is repaired."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can my water bill be reduced after a slab leak?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Some water utilities offer a leak adjustment after the repair. Ask yours, and keep the plumber's invoice and the leak detection report."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who dries slab leak water damage in Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "After the plumber repairs the line, call 239-356-3708, answered 24/7, to dry the slab, walls and flooring in Fort Myers, North Fort Myers, Lehigh Acres, Estero and Bonita Springs."
+            "text": "Yes. Moisture trapped under vinyl plank, carpet or baseboards for days or weeks grows mold quickly in this humidity, so drying should start as soon as the line is repaired."
           }
         }
       ]
