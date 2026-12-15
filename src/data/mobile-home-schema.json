@@ -15,7 +15,9 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "headline": "Mobile Home Water Damage in Fort Myers, FL",
+      "description": "Soft floor or a sagging belly under your Fort Myers mobile home? Call 239-356-3708, 24/7. Belly opened, wet insulation out, floor system dried."
     },
     {
       "@type": "BreadcrumbList",
@@ -38,7 +40,7 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/mobile-home/#service",
-      "name": "Mobile and Manufactured Home Water Damage Restoration in Fort Myers, FL",
+      "name": "Mobile Home Water Damage in Fort Myers, FL",
       "serviceType": "Mobile and manufactured home water damage restoration",
       "url": "https://fortmyerswaterdamagerestoration.us/mobile-home/",
       "provider": {
@@ -102,7 +104,8 @@
           "telephone": "+1-239-356-3708",
           "contactType": "customer service"
         }
-      }
+      },
+      "description": "Soft floor or a sagging belly under your Fort Myers mobile home? Call 239-356-3708, 24/7. Belly opened, wet insulation out, floor system dried."
     },
     {
       "@type": "FAQPage",
@@ -116,15 +119,15 @@
           "name": "Why is my mobile home floor soft?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually because water has soaked the particle board or OSB decking, most often around a toilet, tub, sink or water heater. Once it softens, it has lost strength and typically needs replacing."
+            "text": "Usually because water has soaked the particle board or OSB decking, most often around a toilet, tub, sink or water heater. Once it goes soft it has lost strength and typically needs replacing."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I know if there's water in my mobile home's belly?",
+          "name": "How do I know if there is water in the belly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Look under the home for a sagging, bulging or dripping bottom board, and check for a musty smell from floor vents. A rising water bill with no visible leak is another sign."
+            "text": "Look under the home for a sagging, bulging or dripping bottom board, and check for a musty smell from the floor vents. A water bill that rises with no visible leak is another sign."
           }
         },
         {
@@ -132,15 +135,7 @@
           "name": "Can water in the belly wrap cause mold?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Wet insulation trapped in the belly stays damp in Florida humidity, which can lead to mold and odors. Opening the belly and drying it quickly prevents that."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can a water-damaged mobile home floor be repaired?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Particle board that has swelled or gone soft usually has to be cut out and replaced. Plywood caught early can often be dried in place."
+            "text": "Yes. Wet insulation trapped in the belly stays damp in this humidity, which leads to mold and odors. Opening the belly and drying it quickly prevents that."
           }
         },
         {
@@ -148,23 +143,15 @@
           "name": "Is standing water under my mobile home a problem?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Water under the home raises humidity in the belly and floor system and invites mold and rot. Find the source, whether a leaking line, an AC drain or poor drainage, and get the belly area dried."
+            "text": "Yes. It raises humidity in the belly and floor system and invites mold and rot. Find the source, whether a leaking line, an AC drain or poor drainage, and get the belly dried."
           }
         },
         {
           "@type": "Question",
-          "name": "Does insurance cover a rotted mobile home floor?",
+          "name": "Who handles manufactured home water damage in Fort Myers when the leak is in the belly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends. A sudden leak is often covered; rot from a slow leak over months is often excluded."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my mobile home covered by flood insurance?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Only if you have a flood policy. Under the NFIP, a manufactured home is covered as a building when it is affixed to a permanent foundation, so check how yours is installed and what your policy says."
+            "text": "A plumber fixes the line. Opening the belly, removing wet insulation and drying the floor system is restoration work. Call 239-356-3708 any hour and say whether the bottom board is sagging."
           }
         },
         {
@@ -172,23 +159,7 @@
           "name": "Who repairs the bottom board and skirting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The bottom board is opened and patched or replaced as part of the drying and repair. Skirting is taken off for access and put back afterward; check whether your community has rules for it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take to fix water damage in a mobile home?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Drying usually takes several days once the belly is opened. Replacing decking, insulation and the bottom board adds time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who handles mobile home water damage in Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call 239-356-3708, answered 24/7, for mobile and manufactured homes in Fort Myers, North Fort Myers, Pine Island, Lehigh Acres, Estero and Bonita Springs."
+            "text": "The bottom board is opened and patched or replaced as part of the drying and repair. The skirting is taken off for access and put back afterward. Check whether your community has rules for it."
           }
         }
       ]
