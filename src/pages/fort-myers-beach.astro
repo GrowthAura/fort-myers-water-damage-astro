@@ -3,53 +3,14 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/fort-myers-beach-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-const title = 'Water Damage Restoration on Fort Myers Beach, FL | 24/7';
-const description = 'Storm surge, elevated homes, condo leaks and rentals between guests: Fort Myers Beach water damage help, answered 24/7.';
+// Page content replaced 2026-12-15 with the owner's new paste
+// (paste-fort-myers-beach-2026-12-15.md), verbatim, generated programmatically
+// from the paste. Trust strip rendered. Links are exactly the paste's
+// 7 bracket annotations. Call buttons number only.
+// Images/alts unchanged (real photos). No geo-tags on this inner page.
+const title = 'Water Damage Restoration on Fort Myers Beach, FL | Surge & Rentals';
+const description = 'Surge in the enclosure, a condo leak or a rental found wet on Fort Myers Beach? Call 239-356-3708 at any hour. Re-entry steps, salt washed out, dried to readings.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/fort-myers-beach/';
-
-// Image slots render only when the real frame file exists; otherwise honestly empty.
-// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
-// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
-// NOTE: this paste carries NO trust line at all, so this page has NO trust strip
-// section - nothing invented (same as commercial/cabinets/floors/appliance-leak/cost/insurance/cape-coral/lehigh-acres/north-fort-myers).
-// It also has NO "At a glance" table - nothing invented.
-// NOTE (ONE intro paragraph, not two): the single intro paragraph goes in the
-// HERO as the lede, with the hero-cta Call button directly after it - the same
-// as pages 1-6, 20, 21, 22, 23 and 24. That satisfies the owner's Call-button-after-intro
-// rule (the button directly follows the intro); there is NO separate intro section
-// and NO second intro-cta button on this page.
-// NOTE (KEYWORD PLAN - SEO metadata only): the paste opens with Primary / Secondary /
-// Tertiary keywords. Like the keyword plan on pages 15, 21, 22, 23 and 24, they are NOT
-// rendered, NOT in schema, and their words are EXCLUDED from the word-diff
-// (documented in qa/verify-fort-myers-beach.py). Do NOT render the keyword words anywhere.
-// NOTE ("Call-to-Action" heading - paste-structure marker, NOT visible copy, owner's
-// order 2026-11-30 ~03:13 PKT: "esi intro ctr final ct esi cheezye jo hisa na ho
-// nikal do simple"): the closing CTA is JUST the paragraph inside the closing band
-// with the Call button - NO "Call-to-Action" heading above it, and NO separate
-// "Call 239-356-3708 · Answered 24/7..." closing line. The word-diff excludes that
-// label (documented in qa/verify-fort-myers-beach.py). There is NO closing H2 on this
-// page; H2 count is 8 (7 content + FAQ).
-// NOTE (FAQ heading): the FAQ heading is the single word "FAQ" as pasted - NOT
-// "Frequently Asked Questions". Render it as pasted.
-// NOTE (BREADCRUMB - 3 levels): the schema BreadcrumbList is
-// Home (/) > Service Areas (/areas/) > Fort Myers Beach (/fort-myers-beach/). All three items
-// render visibly. The /areas/ page IS built, so the "Service Areas" breadcrumb item
-// is a LINK to /areas/ (retrofit 2026-11-30, owner's order "breadcrumb toota howa
-// na ho" - the pending link recorded in qa/FINDINGS-fort-myers-beach.md is now CONNECTED).
-// The schema breadcrumb stays VERBATIM (it is schema, not a visible link).
-// The current item is plain as usual.
-// FLAG: ZERO internal body links - this paste carries NO [link → ...] annotations;
-// all mentions stay PLAIN TEXT per the standing rule.
-// WORD-DIFF NOTE: the breadcrumb paragraph is stripped from the word-diff input
-// ONLY (same pattern as pages 14 and 20 - documented in
-// qa/verify-fort-myers-beach.py): the paste body DOES contain standalone "home" (6x
-// by the verifier's tokenizer) and "areas" (1x, "ground-level areas"), but NO
-// standalone "service" (only "Services" in the H2 "Water Damage Services on Fort
-// Myers Beach"), so the breadcrumb's "Service" nav label is site chrome, not paste
-// copy. The breadcrumb itself is still verified visible with the current item plain.
-// NOTE (ZIP section is a PARAGRAPH, not a table, like Lehigh Acres and North Fort
-// Myers): "ZIP Codes and Where the Town Ends" is one paragraph about ZIP code 33931
-// (33932 for PO boxes). Render it as a paragraph - do NOT turn it into a table.
 const hasHero = existsSync('public/images/fort-myers-beach-hero.jpg');
 const hasReentry = existsSync('public/images/fort-myers-beach-reentry.jpg');
 const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg');
@@ -60,7 +21,6 @@ const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg'
     <script type="application/ld+json" set:html={schemaRaw}></script>
   </Fragment>
 
-  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
   <section class="hero hero--inner-page">
     <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
       <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
@@ -70,14 +30,13 @@ const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg'
     <div class="container hero-inner">
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/areas/">Service Areas</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration on Fort Myers Beach, FL</span></p>
-        <h1>Water Damage Restoration <span class="accent">on Fort Myers Beach, FL</span>: Surge, Condos and Rentals</h1>
-        <p class="lede">Water damage restoration on Fort Myers Beach follows the island&rsquo;s rules: wait for re-entry, keep the power off, and photograph the water line before anything moves. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7, and we start with moisture readings, not guesses.</p>
+        <h1>Water Damage Restoration <span class="accent">on Fort Myers Beach, FL</span></h1>
+        <p class="lede">Surge in the enclosure, a condo ceiling dripping, or a rental found wet between guests on Fort Myers Beach? Follow re-entry rules, keep the power off, and call 239-356-3708.</p>
         <div class="hero-cta">
           <a class="btn-call" href="tel:+12393563708">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Call 239-356-3708
+            239-356-3708
           </a>
-          <p class="hero-note">Answered 24/7.</p>
         </div>
       </div>
       <figure class="hero-photo">
@@ -100,188 +59,171 @@ const hasEnclosures = existsSync('public/images/fort-myers-beach-enclosures.jpg'
     <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
   </div>
 
-  <!-- ============ CAN YOU GO BACK AFTER WATER DAMAGE ON FORT MYERS BEACH? THE RE-ENTRY ORDER ============ -->
-  <section class="section section--white">
+  <section class="trust-strip" aria-label="What you get">
     <div class="container">
-      <div class="section-head">
-        <h2>Can You Go Back After Water Damage on Fort Myers Beach? The Re-entry Order</h2>
-      </div>
-      <p>After a storm the order matters as much as the speed.</p>
-      <div class="split">
-        {hasReentry && (
-          <figure class="figure">
-            <img src="/images/fort-myers-beach-reentry.jpg" alt="Storm debris piled in a yard with damaged homes behind it" width="640" height="360" loading="lazy" />
-          </figure>
-        )}
-        <div class="split-text">
-          <ol class="steps">
-            <li>Wait for the all-clear from the Town of Fort Myers Beach or Lee County before you return.</li>
-            <li>Keep the power off if water reached outlets or the panel, until an electrician says the panel and wiring are safe.</li>
-            <li>Gear up: boots, gloves, N95 masks, a flashlight and a phone charger.</li>
-            <li>Shut off the water at the fixture or the main.</li>
-            <li>Photograph the water line inside and out, plus the ground-level enclosure, before anything is mucked out.</li>
-            <li>Start removal the same day once re-entry is allowed and the power is safe. Surge is Category 3: saltwater mixed with sewage, sand and debris, so porous materials it touched usually come out before drying.</li>
-            <li>Keep receipts for supplies, hotels and emergency work, and call early; demand across the island and the county is high after a major storm.</li>
-          </ol>
-        </div>
-      </div>
+      <div class="trust-item"><strong>Answered 24/7</strong><span>storm weeks included</span></div>
+      <div class="trust-item"><strong>Waterline photographed before anything</strong><span>is cut</span></div>
+      <div class="trust-item"><strong>Salt and sand washed</strong><span>out before drying starts</span></div>
+      <div class="trust-item"><strong>Town or county permit</strong><span>rules explained for your side of the pass</span></div>
     </div>
   </section>
 
-  <!-- ============ WHO HANDLES WHAT ON THE ISLAND ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Who Handles What on the Island</h2>
+        <h2>Water damage restoration on Fort Myers Beach: what comes first after a storm?</h2>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Problem</th><th scope="col">Who to call</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>A leak at the meter or in the street</td><td>The Town of Fort Myers Beach utilities department; the Town runs the water lines and buys its treated water in bulk from Lee County Utilities</td></tr>
-            <tr><td>A backup in the public sewer main</td><td>Lee County, which owns and runs the sewer system</td></tr>
-            <tr><td>Pipes and drains inside your home</td><td>You</td></tr>
-            <tr><td>Permits and the 50% rule on Estero Island</td><td>The Town of Fort Myers Beach</td></tr>
-            <tr><td>Permits and flood decisions on San Carlos Island, which shares the mailing address but is not part of the Town</td><td>Lee County</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p>Fort Myers Beach water damage restoration from Fort Myers Water Damage Restoration Pros covers surge cleanup, condo leaks, sewage and vacation rental water damage on Estero Island and San Carlos Island, ZIP code 33931. Phone: 239-356-3708.</p>
+      <p>The order matters as much as the speed. Wait for re-entry, keep the power off until an electrician clears it, and photograph the waterline before anything moves. Surge here is saltwater mixed with sewage, sand and debris, so it&rsquo;s Category 3: porous materials it touched come out, and every surface is washed of salt before drying, because salt left behind keeps pulling moisture from the air.</p>
     </div>
   </section>
 
-  <!-- ============ WATER DAMAGE SERVICES ON FORT MYERS BEACH ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>Water Damage Services on Fort Myers Beach</h2>
+        <h2>The re-entry order</h2>
       </div>
+      {hasReentry && (
+        <figure class="figure">
+          <img src="/images/fort-myers-beach-reentry.jpg" alt="Storm debris piled in a yard with damaged homes behind it" width="640" height="360" loading="lazy" />
+        </figure>
+      )}
       <ul>
-        <li>Storm surge cleanup on Fort Myers Beach: flood-cut drywall, insulation, carpet and particle board, then clean, wash off salt residue and dry.</li>
-        <li>Sewage cleanup on Fort Myers Beach: backups and post-storm sewage treated as contaminated water.</li>
-        <li>Condo water damage on Fort Myers Beach: a leak in one unit that reaches several floors below.</li>
-        <li>Vacation rental water damage on Fort Myers Beach: AC drains, water heaters, toilets and washers that leaked between bookings.</li>
-        <li>AC leak cleanup on Fort Myers Beach: air handlers working hard in salt air.</li>
-        <li>Roof and window leak damage on Fort Myers Beach: wind-driven rain in storms.</li>
-        <li>Water heater leak cleanup on Fort Myers Beach: salt air corrodes tanks and fittings faster than it does inland.</li>
-        <li>Emergency water removal on Fort Myers Beach and structural drying on Fort Myers Beach: extraction, then readings logged daily in the elevated home.</li>
-        <li>Commercial water damage on Fort Myers Beach: rentals run as a business, shops and restaurants.</li>
+        <li>Wait for the all-clear from the Town of Fort Myers Beach or Lee County before you return.</li>
+        <li>Keep the power off if water reached outlets or the panel, until an electrician says the panel and wiring are safe.</li>
+        <li>Bring boots, waterproof gloves, N95 masks, a flashlight and a phone charger.</li>
+        <li>Shut off the water at the fixture or the main.</li>
+        <li>Photograph the waterline inside and out, and the ground-level enclosure, before anything is mucked out.</li>
+        <li>Start removal the same day once re-entry is allowed and the power is safe.</li>
+        <li>Keep receipts for supplies, hotels and emergency work. Demand across the island and the county is high after a major storm, so call early.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ ZIP CODES AND WHERE THE TOWN ENDS ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>ZIP Codes and Where the Town Ends</h2>
+        <h2>Who handles what on the island</h2>
       </div>
-      <p>Fort Myers Beach is ZIP code 33931, covering Estero Island from the north end near the Matanzas Pass Bridge to the south end near Big Carlos Pass; 33932 is used for post office boxes. San Carlos Island, across Matanzas Pass, shares the mailing address but is not part of the Town.</p>
-    </div>
-  </section>
-
-  <!-- ============ ENCLOSURES UNDER ELEVATED HOMES ============ -->
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head">
-        <h2>Enclosures Under Elevated Homes</h2>
-      </div>
-      <p>Many rebuilt island homes sit above ground-level enclosures for parking, storage and entry that are built to flood. For an elevated, newer home in a high-risk flood zone, federal flood coverage below the lowest elevated floor is limited to a short list of items, such as:</p>
-      <div class="split">
-        {hasEnclosures && (
-          <figure class="figure">
-            <img src="/images/fort-myers-beach-enclosures.jpg" alt="An elevated Florida beach house on tall pilings with open space underneath" width="950" height="534" loading="lazy" />
-          </figure>
-        )}
-        <div class="split-text">
-          <ul>
-            <li>foundation walls, anchorage and staircases attached to the building;</li>
-            <li>central air conditioners, water heaters and heat pumps, with the utility connections they need;</li>
-            <li>as contents, clothes washers and dryers, and food freezers with the food in them.</li>
-          </ul>
-          <p>Finished walls, flooring and most stored belongings are not on that list. Keep valuables and electronics out of these spaces and read what your flood policy says about the area below the lowest elevated floor.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ THE 50% RULE AND YOUR PAPER TRAIL ============ -->
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head">
-        <h2>The 50% Rule and Your Paper Trail</h2>
-      </div>
-      <p>The Town decides when the 50% rule applies on Estero Island. If repairs reach half of the building&rsquo;s market value before the damage, the building has to be brought up to current floodplain standards, which often means elevation. The Town asks for a repair or improvement form listing the work on jobs above a set value. Keep detailed photos and invoices, talk to the Town&rsquo;s building services staff before major work starts, and use the insurance page for the claim clock.</p>
-    </div>
-  </section>
-
-  <!-- ============ CONDOS AND RENTALS ON THE ISLAND ============ -->
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head">
-        <h2>Condos and Rentals on the Island</h2>
-      </div>
-      <p>In island condos, Florida Statute 718.111(11) generally puts the building and common elements on the association&rsquo;s policy and the finishes inside each unit on the owner&rsquo;s own unit policy. Report every leak to management right away, and ask the association how the building&rsquo;s flood policy treats ground-level areas. For rentals:</p>
       <ul>
-        <li>Have the cleaner or manager check under sinks, around the water heater and in the AC closet at every turnover.</li>
-        <li>Keep the AC on and set to control humidity between bookings.</li>
+        <li>A leak at the meter or in the street: the Town of Fort Myers Beach utilities department. The Town runs the water lines and buys treated water from Lee County Utilities.</li>
+        <li>A backup in the public sewer main: Lee County, which owns and runs the sewer system.</li>
+        <li>Pipes and drains inside your home: you.</li>
+        <li>Permits and the 50% rule on Estero Island: the Town of Fort Myers Beach.</li>
+        <li>Permits and flood decisions on San Carlos Island: Lee County. San Carlos Island shares the mailing address, but it isn&rsquo;t part of the Town.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>The enclosure under an elevated home</h2>
+      </div>
+      {hasEnclosures && (
+        <figure class="figure">
+          <img src="/images/fort-myers-beach-enclosures.jpg" alt="An elevated Florida beach house on tall pilings with open space underneath" width="950" height="534" loading="lazy" />
+        </figure>
+      )}
+      <p>Many rebuilt island homes sit above ground-level enclosures for parking, storage and entry, built to flood. For an elevated, newer home in a high-risk flood zone, federal flood coverage below the lowest elevated floor is limited to a short list, such as:</p>
+      <ul>
+        <li>Foundation walls, anchorage and staircases attached to the building.</li>
+        <li>Central air conditioners, water heaters and heat pumps, with the utility connections they need.</li>
+        <li>As contents: clothes washers and dryers, and food freezers with the food in them.</li>
+      </ul>
+      <p>Finished walls, flooring and most stored belongings aren&rsquo;t on that list. Keep valuables and electronics out of these spaces, and read what your flood policy says about the area below the lowest elevated floor.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Water damage services on Fort Myers Beach</h2>
+      </div>
+      <ul>
+        <li><a href="/flood-cleanup/">Storm surge cleanup on Fort Myers Beach</a>: flood cuts in drywall, insulation and carpet out, salt washed off, then dried.</li>
+        <li><a href="/condo-leak/">Condo water damage on Fort Myers Beach</a>: one unit&rsquo;s leak traced through the floors below, with separate records for each owner.</li>
+        <li><a href="/sewage-cleanup/">Sewage cleanup on Fort Myers Beach</a>: backups and post-storm sewage handled as contaminated water.</li>
+        <li><a href="/vacant-home/">Vacation rental water damage on Fort Myers Beach</a>: AC drains, water heaters, toilets and washers that leaked between bookings.</li>
+        <li><a href="/commercial/">Restaurant and shop water damage on Fort Myers Beach</a>: businesses dried in sections so part of the space can reopen sooner.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Where the Town ends</h2>
+      </div>
+      <p>Fort Myers Beach is ZIP code 33931, covering Estero Island from the north end near the Matanzas Pass Bridge to the south end near Big Carlos Pass. 33932 is used for post office boxes. San Carlos Island, across Matanzas Pass, shares the mailing address but sits in unincorporated Lee County.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>The 50% rule and your paper trail</h2>
+      </div>
+      <p>On Estero Island, the Town decides when the 50% rule applies. If repairs reach half of the building&rsquo;s market value before the damage, the building has to be brought up to current floodplain standards, which often means elevation. The Town asks for a repair or improvement form listing the work on jobs above a set value. Keep detailed photos and invoices, and talk to the Town&rsquo;s building services staff before major work starts.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Condos and rentals on the island</h2>
+      </div>
+      <p>In island condos, Florida Statute 718.111(11) generally puts the building and common elements on the association&rsquo;s policy and the finishes inside each unit on the owner&rsquo;s own unit policy. Report every leak to management right away, and ask the association how the building&rsquo;s flood policy treats ground-level areas.</p>
+      <p>For rentals:</p>
+      <ul>
+        <li>Have the cleaner or manager check under the sinks, around the water heater and in the AC closet at every turnover.</li>
+        <li>Keep the AC on and set to control humidity between bookings. Salt air works AC equipment and water heater fittings harder than inland.</li>
         <li>Install leak alarms or automatic shut-off valves where practical.</li>
-        <li>Document everything before cleanup if you need to file a claim.</li>
+        <li>If guests find water, move them if the unit isn&rsquo;t safe or usable, photograph everything before cleanup, and tell your insurer.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ FAQ - ALWAYS OPEN, never collapsed ============ -->
   <section class="section section--paper" id="faq">
     <div class="container">
       <div class="section-head">
-        <h2>FAQ</h2>
+        <h2>Questions from Fort Myers Beach owners</h2>
       </div>
       <div class="faq-list">
-        <div class="faq-item">
-          <h3>Is there 24-hour water damage help on Fort Myers Beach?</h3>
-          <p>Yes. Call 239-356-3708, answered 24/7, for water damage anywhere on Fort Myers Beach and San Carlos Island.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Does flood insurance cover the enclosure under my elevated home?</h3>
-          <p>Only partly. For an elevated, newer home in a high-risk flood zone, federal flood coverage below the lowest elevated floor is limited to a short list of items such as the foundation, attached stairs, central AC, water heaters, washers, dryers and food freezers. Finished walls, flooring and most stored belongings are not covered there.</p>
-        </div>
-        <div class="faq-item">
-          <h3>What is the 50% rule on Fort Myers Beach?</h3>
-          <p>If repairs to a damaged building in a flood zone reach half or more of its market value, it usually has to meet current flood rules, often meaning elevation. The Town makes that decision on Estero Island and asks for a repair or improvement form on jobs above a set value.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Is San Carlos Island part of the Town of Fort Myers Beach?</h3>
-          <p>No. San Carlos Island uses a Fort Myers Beach address, but it is in unincorporated Lee County, so permits and flood decisions go through Lee County, not the Town.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Who handles a sewer backup on Fort Myers Beach?</h3>
-          <p>Lee County runs the public sewer, so a backup in the main line goes to Lee County Utilities. Drain lines inside your home are yours. Either way, sewage inside is Category 3 and needs cleanup.</p>
-        </div>
-        <div class="faq-item">
-          <h3>My rental guests found water in the unit. What now?</h3>
-          <p>Shut off the water, move guests if the unit is not safe or usable, photograph everything and call. Let your manager and your insurer know.</p>
-        </div>
         <div class="faq-item">
           <h3>Can I go back to the island right after a hurricane?</h3>
           <p>Only after officials allow re-entry. Keep the power off until an electrician checks it, and wear protective gear around floodwater.</p>
         </div>
         <div class="faq-item">
-          <h3>Do you also cover Estero and Fort Myers?</h3>
-          <p>Yes. Help is available across Lee County, including Estero, Fort Myers, <a href="/bonita-springs/">Bonita Springs</a>, <a href="/cape-coral/">Cape Coral</a> and Lehigh Acres. Call 239-356-3708.</p>
+          <h3>Does flood insurance cover the enclosure under my elevated home?</h3>
+          <p>Only partly. For an elevated, newer home in a high-risk flood zone, coverage below the lowest elevated floor is limited to a short list, such as the foundation, attached stairs, central AC, water heaters, washers, dryers and freezers. Finished walls, flooring and most stored belongings aren&rsquo;t covered there.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is San Carlos Island part of the Town of Fort Myers Beach?</h3>
+          <p>No. It uses a Fort Myers Beach address, but it&rsquo;s in unincorporated Lee County, so permits and flood decisions go through the county.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who handles a sewer backup on the island?</h3>
+          <p>Lee County runs the public sewer, so a backup in the main goes to Lee County Utilities. Drain lines inside your home are yours. Either way, sewage inside is Category 3 and needs cleanup.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can vacation rental water damage on Fort Myers Beach be fixed between bookings?</h3>
+          <p>Sometimes, for a small clean-water leak caught at turnover. If water reached the walls, under the flooring or into the unit below, drying takes days, so block the next booking until readings say dry.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ CLOSING CTA (no heading: "Call-to-Action" is a paste-structure label, NOT visible copy - owner's order 2026-11-30 ~03:13 PKT) ============ -->
   <section class="section section--dark closing">
     <div class="container">
-      <p>Surge in the enclosure, a condo ceiling dripping or a rental found wet? Call 239-356-3708, answered 24/7. Follow re-entry rules, keep the power off, photograph the water line, and we start with readings.</p>
+      <div class="section-head">
+        <h2>Surge in the enclosure or a rental found wet?</h2>
+      </div>
+      <p>Follow the re-entry rules, keep the power off, photograph the waterline and call 239-356-3708 at any hour. Tell us whether you&rsquo;re on Estero Island or San Carlos Island.</p>
+      <p>Nearby: <a href="/estero/">water damage restoration in Estero</a> and every Lee County area on <a href="/areas/">service areas</a>.</p>
       <a class="btn-call" href="tel:+12393563708">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Call 239-356-3708
+        239-356-3708
       </a>
     </div>
   </section>
