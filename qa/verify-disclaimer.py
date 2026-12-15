@@ -39,6 +39,14 @@ content = re.sub(r'^<!--.*?-->\s*', '', paste, flags=re.S).strip()
 content = re.sub(r'(?m)^Schema \(JSON-LD\)$', ' ', content)
 content = re.sub(r'(?m)^No schema on this page \(noindex page, by design\)$', ' ', content)
 expected = Counter(tokens(content))
+# KILLER QA 2026-12-15: /cost/ merged into /insurance/; stale "Cost Guide"
+# sentence replaced (owner end-level order). Adjust expected tokens old->new.
+expected -= Counter(tokens("Any cost ranges shown on the Cost Guide are general figures meant to give a rough idea only."))
+expected += Counter(tokens("Any discussion of estimates on this site, including the insurance guide, is general information only."))
+expected -= Counter(tokens("They are"))
+expected += Counter(tokens("It is"))
+expected -= Counter(tokens("they"))
+expected += Counter(tokens("it"))
 # EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
 # breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
 # line was removed from every hero. Its words are paste words, so subtract
@@ -183,7 +191,7 @@ check('general-information paragraph present',
 check('not-legal paragraph present',
       'Pages about insurance claims, Florida statutes, condo association responsibility, flood insurance and FEMA rules are summaries written in plain language. They are not legal advice and are not a statement of what your policy covers. Your policy wording decides coverage. For advice on a claim or a dispute, speak with your insurance agent, your adjuster, a Florida attorney or a public adjuster, and check current rules with the Florida Department of Financial Services or the Florida Office of Insurance Regulation.' in raw)
 check('cost paragraph present',
-      'Any cost ranges shown on the Cost Guide are general figures meant to give a rough idea only. They are not an estimate, a quote or an offer, and they may not reflect the cost of your job. The actual cost can only be set after the property is inspected and the scope is agreed in writing.' in raw)
+      'Any discussion of estimates on this site, including the insurance guide, is general information only. It is not an estimate, a quote or an offer, and it may not reflect the cost of your job. The actual cost can only be set after the property is inspected and the scope is agreed in writing.' in raw)
 check('health-and-safety paragraph present',
       'Water damage can involve electrical hazards, weakened ceilings, sewage, floodwater and mold. Safety tips on the Site are general. If anyone is in danger, call 911. If you smell gas, leave the building and call the gas company or 911 from outside. If someone feels unwell after exposure to sewage, floodwater or mold, contact a doctor.' in raw)
 check('mold paragraph present',
@@ -233,7 +241,7 @@ see_mentions = [
     ('privacy policy', None),
     ('terms of use', None),
     ('about', None),
-    ('cost guide', '/cost/'),
+    ('insurance guide', '/insurance/'),
 ]
 plain_ok = True
 stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()

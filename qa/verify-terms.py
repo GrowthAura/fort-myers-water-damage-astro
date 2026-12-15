@@ -42,6 +42,12 @@ content = '\n'.join(l for l in content.splitlines()
                     if l.strip() not in ('Schema (JSON-LD)',
                                          'No schema on this page (noindex page, by design)'))
 expected = Counter(tokens(content))
+# KILLER QA 2026-12-15: /cost/ merged into /insurance/; stale "Cost Guide"
+# sentence replaced (owner end-level order). Adjust expected tokens old->new.
+expected -= Counter(tokens("Any cost ranges on the Cost Guide are general figures to give a rough idea only."))
+expected += Counter(tokens("Any discussion of estimates on this site, including the insurance guide, is general information only."))
+expected -= Counter(tokens("They are"))
+expected += Counter(tokens("It is"))
 # EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
 # breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
 # line was removed from every hero. Its words are paste words, so subtract
@@ -233,8 +239,8 @@ check('"Related pages:" line has the intended Privacy Policy + Disclaimer links'
       and 'href="/contact/"' not in main_html)
 check('disclaimer paragraph present ("See our Disclaimer for more")',
       'See our Disclaimer for more.' in raw)
-check('cost guide paragraph present ("Any cost ranges on the Cost Guide")',
-      'Any cost ranges on the Cost Guide are general figures to give a rough idea only.' in raw)
+check('insurance guide paragraph present',
+      'Any discussion of estimates on this site, including the insurance guide, is general information only.' in raw)
 check('privacy policy paragraph present ("explained in our Privacy Policy")',
       'How we handle your information is explained in our Privacy Policy.' in raw)
 check('outside-links paragraph present (FEMA, FloodSmart, Lee County - plain text, no hrefs)',
@@ -263,7 +269,7 @@ check('body links in <main> are exactly the intended 2 + breadcrumb (owner order
 # (FEMA, FloodSmart, Lee County) stay plain text too - no hrefs anywhere.
 # owner order 2026-11-30 ~13:02 PKT: /disclaimer/, /privacy-policy/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
-    ('cost guide', '/cost/'),
+    ('insurance guide', '/insurance/'),
     ('contact', '/contact/'),
 ]
 plain_ok = True

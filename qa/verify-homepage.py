@@ -41,6 +41,9 @@ content = re.sub(r'\[https://fortmyerswaterdamagerestoration\.us[^\]]*\]', ' ', 
 expected = Counter(tokens(content))
 # hero badge chrome words (not paste copy)
 expected += Counter(tokens("Answered 24/7 Call 239-356-3708"))
+# KILLER QA 2026-12-15: call buttons number-only sitewide (standing rule);
+# paste button "Call 239-356-3708" x2 renders as number only.
+expected -= Counter(tokens("Call Call"))
 expected_minus_condos = expected
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------

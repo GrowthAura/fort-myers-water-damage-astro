@@ -451,8 +451,8 @@ td:first-child { font-weight: 600; color: #111827; }
   .footer-inner > div:nth-child(2) ul { column-count: 1; }
   .float-call { right: 12px; bottom: 12px; font-size: 17px; padding: 12px 18px; }
   .btn-call { font-size: 19px; padding: 15px 24px; }
-  table { font-size: 18px; }
-  th, td { padding: 12px 14px; }
+  table { font-size: 16px; table-layout: fixed; }
+  th, td { padding: 10px 8px; overflow-wrap: break-word; }
 }
 /* Below 400px the full wordmark cannot fit beside the 48px menu button, so the
    brand is allowed to shrink and the name wraps to two lines; the tagline hides.
