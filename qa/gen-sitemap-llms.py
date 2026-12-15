@@ -3,13 +3,14 @@
 (title / description / canonical) — no hand-transcription, no invented text:
   public/sitemap.xml            (sitemapindex, 4 children)
   public/sitemap-pages.xml      (3 URLs)
-  public/sitemap-services.xml   (17 URLs)
-  public/sitemap-guides.xml     (4 URLs)
+  public/sitemap-services.xml   (12 URLs)
+  public/sitemap-guides.xml     (3 URLs)
   public/sitemap-areas.xml      (7 URLs)
   public/robots.txt             (allow all + explicit AI-crawler Allows + Sitemap)
-  public/llms.txt               (brand header + 31 indexed pages + Legal section)
+  public/llms.txt               (brand header + 25 indexed pages + Legal section)
 Sitemap rule (owner standing): loc + lastmod ONLY — no priority, no changefreq,
-no images. lastmod 2026-11-30. Legal pages (privacy-policy, terms, disclaimer)
+no images. lastmod 2026-11-30, except pages whose content changed in the
+2026-12-15 consolidation (burst-pipe, sewage-cleanup, drying, about). Legal pages (privacy-policy, terms, disclaimer)
 are EXCLUDED from every sitemap file (noindex). URLs are the APEX canonicals
 taken from each page's own frontmatter.
 """
@@ -21,15 +22,18 @@ PAGES = ROOT / "src" / "pages"
 PUBLIC = ROOT / "public"
 APEX = "https://fortmyerswaterdamagerestoration.us"
 LASTMOD = "2026-11-30"
+CHANGED = {"home", "burst-pipe", "sewage-cleanup", "drying", "about"}  # 2026-12-15 consolidation
+CHANGED_LASTMOD = "2026-12-15"
+INDEX_LASTMOD = {"pages": CHANGED_LASTMOD, "services": CHANGED_LASTMOD,
+                 "guides": CHANGED_LASTMOD, "areas": LASTMOD}
 
 GROUPS = {
     "pages": ["home", "about", "contact"],
     "services": ["water-removal", "drying", "sewage-cleanup", "ac-leak",
-                 "ceiling-leak", "condo-leak", "cast-iron-pipe", "vacant-home",
+                 "ceiling-leak", "condo-leak", "vacant-home",
                  "burst-pipe", "mobile-home", "slab-leak", "flood-cleanup",
-                 "water-heater-leak", "appliance-leak", "floors", "cabinets",
                  "commercial"],
-    "guides": ["first-hour-checklist", "cost", "insurance", "how-it-works"],
+    "guides": ["first-hour-checklist", "cost", "insurance"],
     "areas": ["cape-coral", "lehigh-acres", "areas", "north-fort-myers",
               "fort-myers-beach", "estero", "bonita-springs"],
 }
@@ -65,7 +69,7 @@ def main():
         for slug in slugs:
             lines += ["  <url>",
                       f"    <loc>{meta[slug][2]}</loc>",
-                      f"    <lastmod>{LASTMOD}</lastmod>",
+                      f"    <lastmod>{CHANGED_LASTMOD if slug in CHANGED else LASTMOD}</lastmod>",
                       "  </url>"]
         lines.append("</urlset>")
         (PUBLIC / f"sitemap-{group}.xml").write_text("\n".join(lines) + "\n")
@@ -75,7 +79,7 @@ def main():
     for group in ("pages", "services", "guides", "areas"):
         index += ["  <sitemap>",
                   f"    <loc>{APEX}/sitemap-{group}.xml</loc>",
-                  f"    <lastmod>{LASTMOD}</lastmod>",
+                  f"    <lastmod>{INDEX_LASTMOD[group]}</lastmod>",
                   "  </sitemap>"]
     index.append("</sitemapindex>")
     (PUBLIC / "sitemap.xml").write_text("\n".join(index) + "\n")

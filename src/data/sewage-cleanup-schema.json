@@ -13,7 +13,11 @@
       "breadcrumb": {
         "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#breadcrumb"
       },
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",
@@ -80,6 +84,28 @@
       ],
       "mainEntityOfPage": {
         "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#webpage"
+      },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
+        }
       }
     },
     {
@@ -198,7 +224,10 @@
             "text": "Call 239-356-3708. The line is answered 24/7 for sewage backups in Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs."
           }
         }
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/#webpage"
+      }
     }
   ]
 }

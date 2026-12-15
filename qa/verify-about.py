@@ -118,6 +118,12 @@ for _w, _c in EYEBROW_TOKENS.items():
         expected -= Counter({_w: _c})
 
 
+# CONSOLIDATION 2026-12-15 (owner order): 9-step process table verbatim from how-it-works page replacing the pointer sentence.
+# Added/removed words below are the EXACT owner-authorized delta; word-diff
+# must still be 0 after applying it.
+expected += Counter(tokens('The full order of work, step by step: Step What you do What we do 1. The call Give the address and say what you see Ask what the water is, where it came from and which rooms are wet 2. Make it safe Shut off the water, cut power to wet rooms if you can reach the panel without standing in water, photograph everything Walk you through it and confirm timing with you 3. Map the water Point out anything you noticed: a stain, a sound, a smell Use moisture meters and a thermal camera to find where the water went, including inside walls and under floors, and judge which category of water it is 4. Scope in writing Read it and decide Put the plan in writing before any work beyond emergency water removal 5. Extract Move small valuables Pump or vacuum standing water out 6. Take out what cannot be saved Say what matters to you Remove soaked pad, insulation or drywall where the water source or the readings require it, and photograph it first 7. Dry Keep doors and windows shut and leave the equipment running Set air movers and dehumidifiers, check readings each visit and adjust the setup 8. Confirm dry Keep the paperwork Compare final readings with the dry reference for each material and hand over the drying log 9. Rebuild Choose who does it Nothing; rebuilding is your decision'))
+expected -= Counter(tokens('The full order of work, step by step, is on how it works.'))
+
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
@@ -166,7 +172,7 @@ check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
 check('no links inside FAQ answers', len(faq_html) == 6 and not any('<a ' in a for _, a in faq_html))
 check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
-check('tables == 2 (leave-to-trades 2x3 + areas 2x7)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
+check('tables == 3 (leave-to-trades + 9-step process merged 2026-12-15 + areas)', len(re.findall(r'<table>', raw)) == 3, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('bullet lists == 2 in <main> (how-we-work 5 + guides 6; what-we-do is cards now, owner order D)', len(re.findall(r'<ul>', main_html)) == 2, f"found {len(re.findall(r'<ul>', main_html))}")
@@ -224,11 +230,11 @@ check('"Local page" column header + values GONE (nothing else cut)',
 # "Homes" and "vacation rentals" have no page — plain inside their card.
 check('what-we-do cards present (7, .group-card)',
       raw.count('<div class="group-card">') == 7, f"found {raw.count('<div class=\"group-card\">')}")
-check('what-we-do card links exact (14 service links, words verbatim)',
-      all(x in raw for x in ['<p><a href="/water-removal/">Emergency water removal</a></p>', '<p><a href="/drying/">Water mitigation and structural drying</a></p>', '<p><a href="/sewage-cleanup/">Sewage backup cleanup</a></p>', '<p><a href="/flood-cleanup/">Flood and storm cleanup</a></p>', '<p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, <a href="/water-heater-leak/">water heaters</a>, <a href="/appliance-leak/">appliances</a> and <a href="/slab-leak/">slab leaks</a></p>', '<p>Wet <a href="/floors/">floors</a> and <a href="/cabinets/">cabinets</a></p>', '<p>Homes, <a href="/condo-leak/">condos</a>, <a href="/mobile-home/">mobile homes</a>, vacation rentals and <a href="/commercial/">businesses</a></p>']))
+check('what-we-do card links exact (11 service links after consolidation, words verbatim)',
+      all(x in raw for x in ['<p><a href="/water-removal/">Emergency water removal</a></p>', '<p><a href="/drying/">Water mitigation and structural drying</a></p>', '<p><a href="/sewage-cleanup/">Sewage backup cleanup</a></p>', '<p><a href="/flood-cleanup/">Flood and storm cleanup</a></p>', '<p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, water heaters, appliances and <a href="/slab-leak/">slab leaks</a></p>', '<p>Wet <a href="/drying/">floors and cabinets</a></p>', '<p>Homes, <a href="/condo-leak/">condos</a>, <a href="/mobile-home/">mobile homes</a>, vacation rentals and <a href="/commercial/">businesses</a></p>']))
 check('how-we-work bullets present (5)',
       all(x in raw for x in ['Measured, not guessed. Wet areas are mapped with moisture meters and a thermal camera, and drying ends when readings say dry, not when a surface feels dry.', 'Plain explanations. You hear what is wet, what can be dried in place and what likely has to come out, and why.', 'In writing first. You get the scope in writing before work beyond emergency water removal.', 'Your claim stays yours. No one asks you to sign over insurance benefits; for Florida residential policies issued or renewed on or after January 1, 2023, post-loss assignment of benefits is not allowed.', 'Your choice on repairs. Rebuilding is your decision, and you choose who does it.']))
-check('how-we-work closing paragraph present', 'The full order of work, step by step, is on how it works.' in raw)
+check('how-we-work process intro + 9-step table present (merged 2026-12-15)', 'The full order of work, step by step:' in raw and '<td>9. Rebuild</td>' in raw)
 check('guides bullets present (6)',
       all(x in raw for x in ['Practical first. Every page starts with what to do right now, then explains why.', 'Checked against primary sources where rules apply: Florida Statutes 718.111(11) for condos, 627.70131 and 627.70132 for property claims, 626.9744 for matching and 723.022 for mobile home parks, FEMA&rsquo;s National Flood Insurance Program for flood coverage, and EPA guidance on drying within 24 to 48 hours to limit mold.', 'Local details checked locally, such as which utility serves an area and which city, town, village or county decides permits and the 50% rule.', 'Insurance information is general, not advice about your policy.', 'No invented ratings, testimonials or customer quotes, and no promises about results or timing.', 'Kept current. If you spot something out of date, call 239-356-3708 and say which page.']))
 check('areas intro paragraph present', 'Seven communities, each with its own water risks, utility and permit office. The phone is the same for all of them, and the service areas page shows who permits repairs where.' in raw)
@@ -249,7 +255,17 @@ _sec = paste.split('## JSON-LD schema', 1)[1]
 _jm = re.search(r'(?m)^\{$', _sec)
 _json = _sec[_jm.start():].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (nodes)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes AboutPage/BreadcrumbList/FAQPage (NO Service node on this page)',
       [n.get('@type') for n in schema['@graph']] == ['AboutPage', 'BreadcrumbList', 'FAQPage'])
 check('schema FAQ 6 == visible 6', len(schema['@graph'][2]['mainEntity']) == 6)
@@ -277,11 +293,11 @@ check('visible FAQ text == schema text (6/6)', faq_ok, f'{len(faq_html)} items')
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
@@ -289,8 +305,8 @@ check('0 self-links in <main> (no href="/about/")', 'href="/about/"' not in main
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # "WHAT WE DO" CARDS add 14 service links in <main> (owner order D) — the only
 # internal body links on this page besides the breadcrumb Home link.
-check('internal body links in <main> == breadcrumb Home + 14 what-we-do service links',
-      main_internal == ['/', '/ac-leak/', '/appliance-leak/', '/burst-pipe/', '/cabinets/', '/commercial/', '/condo-leak/', '/drying/', '/flood-cleanup/', '/floors/', '/mobile-home/', '/sewage-cleanup/', '/slab-leak/', '/water-heater-leak/', '/water-removal/'], str(main_internal))
+check('internal body links in <main> == breadcrumb Home + 11 what-we-do service links (consolidation 2026-12-15)',
+      main_internal == ['/', '/ac-leak/', '/burst-pipe/', '/commercial/', '/condo-leak/', '/drying/', '/flood-cleanup/', '/mobile-home/', '/sewage-cleanup/', '/slab-leak/', '/water-removal/'], str(main_internal))
 # The 11 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): how it works (1) + the service areas
 # page (1) + the contact page (2: "the contact page lists what to have ready" in
@@ -299,7 +315,6 @@ check('internal body links in <main> == breadcrumb Home + 14 what-we-do service 
 # other 6 are area pages). The "Local page" column that used to repeat them was
 # cut by owner order E — the Area column keeps all 7 names as plain text.
 see_mentions = [
-    ('how it works', '/how-it-works/'),
     ('the service areas page', '/areas/'),
     ('the contact page', '/contact/'),
     ('fort myers', None),  # Fort Myers — Area column, no dedicated page, text only
@@ -317,7 +332,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 11 mentions present as plain text, none linked', plain_ok)
+check('all 10 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

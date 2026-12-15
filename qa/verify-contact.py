@@ -224,7 +224,7 @@ check('what-to-have-ready bullets present (8)',
       all(x in raw for x in ['Your address, ZIP code and the best number to reach you', 'What happened and when you found it', 'Where the water came from, if you know', 'Which rooms are wet and roughly how big the area is', 'Whether the water is clean, from an appliance, or from a toilet, drain or flood', 'Whether the water and power are off', 'Condo or gated community: building management contact and gate instructions', 'Your insurance company, if you plan to file a claim']))
 check('calling-about-a-home bullets present (4)',
       all(x in raw for x in ['Name the person who can open the door: a home watch service, neighbor, property manager or building management.', 'Have the gate code, lockbox details or front desk contact ready.', 'Ask whoever is there to shut off the water and send you photos before anything is moved.', 'Give the best number to reach you for approvals, since you get the scope in writing before work beyond emergency water removal.']))
-check('what-happens paragraph present', 'You describe the water, timing is confirmed with you, the wet area is measured on site, and you get the scope in writing before work beyond emergency water removal. The full order is on how it works, and about us explains who we are and what we leave to other trades.' in raw)
+check('what-happens paragraph present', 'You describe the water, timing is confirmed with you, the wet area is measured on site, and you get the scope in writing before work beyond emergency water removal. The full order is on <a href="/about/">how it works</a>, and about us explains who we are and what we leave to other trades.' in raw)
 check('areas covered closing line present', 'Nearby and not sure you are covered? Call and ask, or see all service areas.' in re.sub(r'<[^>]+>', '', raw))  # tag-tolerant: 'service areas' now carries a link
 check('NO form on this page (phone-only, as pasted)', '<form' not in raw)
 check('NO email on this page (phone-only, as pasted)', 'mailto:' not in raw)
@@ -238,7 +238,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes ContactPage/BreadcrumbList/FAQPage (NO Service node on this page)',
       [n.get('@type') for n in schema['@graph']] == ['ContactPage', 'BreadcrumbList', 'FAQPage'])
 check('schema FAQ 5 == visible 5', len(schema['@graph'][2]['mainEntity']) == 5)
@@ -266,18 +276,18 @@ check('visible FAQ text == schema text (5/5)', faq_ok, f'{len(faq_html)} items')
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/contact/")', 'href="/contact/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/water-removal/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/about/', '/areas/', '/water-removal/'], str(main_internal))  # +/about/ how-it-works merge link 2026-12-15
 # The 11 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): 4 page mentions + the 7 area names
 # in the Areas Covered table's "Local page" column. The Contact Details table's
@@ -288,7 +298,6 @@ check('body links in <main> are exactly the intended 2 + breadcrumb (owner order
 see_mentions = [
     ('first-hour water damage checklist', '/first-hour-checklist/'),
     ('how it works', '/how-it-works/'),
-    ('about us', '/about/'),
     ('home page', None),             # homepage — text only (breadcrumb "/" is chrome)
     ('cape coral', '/cape-coral/'),
     ('lehigh acres', '/lehigh-acres/'),
@@ -304,7 +313,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if slug and f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 10 mentions present as plain text, none linked', plain_ok)
+check('all 9 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

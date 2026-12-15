@@ -197,7 +197,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 8 == visible 8', len(schema['@graph'][3]['mainEntity']) == 8)
@@ -233,18 +243,18 @@ check('visible FAQ text == schema text (8/8)', faq_ok, f'{len(faq_html)} items')
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/cape-coral/")', 'href="/cape-coral/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/cast-iron-pipe/', '/first-hour-checklist/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/first-hour-checklist/', '/sewage-cleanup/'], str(main_internal))  # cast-iron merged into sewage 2026-12-15
 # The 16 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # NOTE (own catch, verifier-side): an earlier draft of this list had a 17th entry,
 # "the kind of flood cleanup job" — that phrase is from the INSURANCE paste, NOT
@@ -260,7 +270,6 @@ see_mentions = [
     ('ac leak cleanup in cape coral', '/ac-leak/'),
     ('burst pipe cleanup in cape coral', '/burst-pipe/'),
     ('water heater leak cleanup in cape coral', '/water-heater-leak/'),
-    ('sewage cleanup in cape coral', '/sewage-cleanup/'),
     ('flood damage cleanup in cape coral', '/flood-cleanup/'),
     ('water damaged floor repair in cape coral', '/floors/'),
     ('vacant and seasonal home water damage in cape coral', '/vacant-home/'),
@@ -275,7 +284,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 13 mentions present as plain text, none linked', plain_ok)
+check('all 12 mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

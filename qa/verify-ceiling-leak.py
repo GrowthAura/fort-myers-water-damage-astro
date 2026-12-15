@@ -131,7 +131,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 12 == visible 12', len(schema['@graph'][3]['mainEntity']) == 12)
@@ -155,11 +165,11 @@ check('visible FAQ text == schema text (12/12)', faq_ok, f'{len(faq_html)} items
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))

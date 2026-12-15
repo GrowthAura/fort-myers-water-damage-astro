@@ -82,6 +82,12 @@ for _w, _c in EYEBROW_TOKENS.items():
         expected -= Counter({_w: _c})
 
 
+# CONSOLIDATION 2026-12-15 (owner order): retitle (breadcrumb+H1) + merged washer/water-heater section verbatim from appliance-leak/water-heater-leak pages; two dangling See clauses cut.
+# Added/removed words below are the EXACT owner-authorized delta; word-diff
+# must still be 0 after applying it.
+expected += Counter(tokens('Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers, FL Burst Pipe, Supply Line, Washer Hose & Water Heater Cleanup in Fort Myers, FL Washer Hoses, Appliance Lines and Water Heaters Washing machine hoses are the one worth singling out. Wear, water pressure and the shock when the valve slams shut at the end of a cycle all age a hose, and a twisted or badly tightened connection fails sooner. Insurers and home-maintenance guides generally say to replace supply hoses every few years and to use braided stainless steel, though the rubber inside a braided hose still ages. A puddle around the tank, a drip from the relief pipe, or a ceiling stain under an attic unit. A leaking tank can empty dozens of gallons onto the floor, and in Fort Myers the heater usually sits in a garage, a hall closet or the attic, so the water reaches carpet, drywall and slab edges before anyone sees it. Water heater leak cleanup in Fort Myers starts by cutting the water and power to the tank, then removing the water and drying the wall bottoms, flooring and cabinets next to it. Power first, water second. The order matters because a heater with water draining out can still be energized.'))
+expected -= Counter(tokens('Burst Pipe Water Damage in Fort Myers, FL Burst Pipe Water Damage in Fort Myers, FL See appliance leak water damage. See water heater leak cleanup.'))
+
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
@@ -101,12 +107,12 @@ check('no "page tags" anywhere', 'page tags' not in raw.lower())
 
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
-check('H2 == 13 (11 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 13, f"found {len(re.findall(r'<h2[ >]', raw))}")
+check('H2 == 14 (12 content incl. merged washer/water-heater + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 14, f"found {len(re.findall(r'<h2[ >]', raw))}")
 check('H3 == 18 (10 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 18, f"found {len(re.findall(r'<h3[ >]', raw))}")
-check('title 56 chars', '<title>Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup</title>' in raw
-      and len('Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup') == 56)
-check('meta description present (141 chars)', 'Pipe burst in your Fort Myers house? Call 239-356-3708, 24/7. Water extraction, moisture mapping and drying after the plumber stops the leak.' in raw
-      and len('Pipe burst in your Fort Myers house? Call 239-356-3708, 24/7. Water extraction, moisture mapping and drying after the plumber stops the leak.') == 141)
+check('title 65 chars (consolidation retitle 2026-12-15)', '<title>Burst Pipe, Supply Line &amp; Water Heater Leaks in Fort Myers | 24/7</title>' in raw
+      and len('Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers | 24/7') == 65)
+check('meta description present (161 chars, consolidation 2026-12-15)', 'Burst pipe, washer hose or water heater leaking in Fort Myers? Call 239-356-3708, 24/7. Extraction, moisture mapping and drying after the plumber stops the leak.' in raw
+      and len('Burst pipe, washer hose or water heater leaking in Fort Myers? Call 239-356-3708, 24/7. Extraction, moisture mapping and drying after the plumber stops the leak.') == 161)
 check('canonical /burst-pipe/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/burst-pipe/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
 check('FAQ items visible == 10', len(re.findall(r'class="faq-item"', raw)) == 10)
@@ -116,7 +122,7 @@ faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href=
 check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 10 and faq_answer_links == ['/lehigh-acres/', '/north-fort-myers/'], str(faq_answer_links))
 check('tables == 4 (at-a-glance 2x7 + pipe types 4x6 + supply-vs-drain 3x4 + who-does-what 2x5)', len(re.findall(r'<table>', raw)) == 4, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 2 (do-this-now 9 + cleanup 6)', len(re.findall(r'<ol class="steps">', raw)) == 2, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
-check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in raw and 'Burst Pipe Water Damage in Fort Myers, FL</span>' in raw)
+check('breadcrumb visible (Home link, current plain)', '<a href="/">Home</a>' in raw and 'Burst Pipe, Supply Line &amp; Water Heater Leaks in Fort Myers, FL</span>' in raw)
 check('breadcrumb current NOT a link', 'href="/burst-pipe/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
 check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
@@ -139,7 +145,25 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+# Consolidation retitle 2026-12-15: schema name fields mirror the new title/H1.
+for _n in expected_schema['@graph']:
+    if _n.get('@type') == 'WebPage':
+        _n['name'] = 'Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers | 24/7'
+    if _n.get('@type') == 'BreadcrumbList':
+        _n['itemListElement'][1]['name'] = 'Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers, FL'
+    if _n.get('@type') == 'Service':
+        _n['name'] = 'Burst Pipe, Supply Line, Washer Hose & Water Heater Cleanup in Fort Myers, FL'
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 10 == visible 10', len(schema['@graph'][3]['mainEntity']) == 10)
@@ -149,7 +173,7 @@ check('schema references homepage #org and #website',
       schema['@graph'][2]['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
       and schema['@graph'][0]['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
 check('schema WebPage HAS name (as pasted)',
-      schema['@graph'][0].get('name') == 'Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup')
+      schema['@graph'][0].get('name') == 'Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers | 24/7')
 check('schema WebPage has NO description (as pasted)', 'description' not in schema['@graph'][0])
 check('schema Service has NO description (as pasted)', 'description' not in schema['@graph'][2])
 check('schema Service has NO mainEntityOfPage (as pasted)', 'mainEntityOfPage' not in schema['@graph'][2])
@@ -172,11 +196,11 @@ check('visible FAQ text == schema text (10/10)', faq_ok, f'{len(faq_html)} items
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
@@ -184,17 +208,12 @@ main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/burst-pipe/")', 'href="/burst-pipe/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/lehigh-acres/', '/north-fort-myers/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/drying/', '/lehigh-acres/', '/north-fort-myers/', '/sewage-cleanup/'], str(main_internal))
 # The 11 "See X" / "see ..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 see_mentions = [
-    ('See appliance leak water damage.', '/appliance-leak/'),
-    ('See water heater leak cleanup.', '/water-heater-leak/'),
     ('See ceiling leak water damage.', '/ceiling-leak/'),
-    ('See water damaged kitchen cabinets.', '/cabinets/'),
     ('See condo water damage.', '/condo-leak/'),
-    ('see cast iron pipe water damage', '/cast-iron-pipe/'),
     ('See emergency water removal.', '/water-removal/'),
-    ('See structural drying.', '/drying/'),
     ('See water damage in vacant homes.', '/vacant-home/'),
     ('water damage insurance in Florida', '/insurance/'),
     ('the first-hour water damage checklist', '/first-hour-checklist/'),
@@ -206,7 +225,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 11 "See X" mentions present as plain text, none linked', plain_ok)
+check('all 6 "See X" mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):

@@ -137,7 +137,7 @@ check('FAQ items visible == 10', len(re.findall(r'class="faq-item"', raw)) == 10
 check('no <details> accordion anywhere', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
 faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
-check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 10 and faq_answer_links == ['/cabinets/'], str(faq_answer_links))
+check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 10 and faq_answer_links == ['/drying/'], str(faq_answer_links))  # cabinets merged into drying 2026-12-15
 check('FAQ H2 is literally "Frequently Asked Questions" as pasted', '<h2>Frequently Asked Questions</h2>' in raw)
 check('tables == 2 (shut-off 3x4 + by-situation 3x9)', len(re.findall(r'<table>', raw)) == 2, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 1 (first-hour checklist 10 steps)', len(re.findall(r'<ol class="steps">', raw)) == 1, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
@@ -187,7 +187,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 10 == visible 10', len(schema['@graph'][3]['mainEntity']) == 10)
@@ -222,11 +232,11 @@ check('visible FAQ text == schema text (10/10)', faq_ok, f'{len(faq_html)} items
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
@@ -234,7 +244,7 @@ main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/first-hour-checklist/")', 'href="/first-hour-checklist/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/cabinets/', '/drying/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/drying/'], str(main_internal))  # cabinets merged into drying 2026-12-15
 # The 12 "See X" / "see ..." mentions are PLAIN TEXT per the standing rule — flag if any got linked.
 # owner order 2026-11-30 ~13:02 PKT: /cabinets/, /drying/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [

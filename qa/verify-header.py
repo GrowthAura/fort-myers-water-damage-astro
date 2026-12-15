@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Header restructure verifier: Services menu 10 + Resources menu 4, footer untouched.
+"""Header verifier: Services menu 10 + Resources menu 3 (consolidation 2026-12-15).
 Owner-confirmed 2026-11-30 ~05:00 PKT (his tap "Haan, yehi 10 rakh lo").
 Run: python3 qa/verify-header.py  (from ~/workspace/fort-myers-astro)
 Exit 0 = all gates pass, 1 = defect found. No network needed.
 
-Gates: desktop header Services == 10 exact links in order; Resources == 4 exact
+Gates: desktop header Services == 10 exact links in order; Resources == 3 exact
 links in order; "Areas" is a PLAIN top-level link to /areas/ (owner order H,
 2026-11-30 ~13:01 PKT — NO Areas dropdown, no area list inside the menu);
 top-level order Services / Areas / About / Resources / Contact; mobile menu same
-counts (Services 10, Resources 4, Company 3) with "Areas" as a single link inside
+counts (Services 10, Resources 3, Company 3) with "Areas" as a single link inside
 its h3, no area list; mobile header Call button beside the hamburger (owner
 order F, 2026-11-30 ~12:56 PKT — small, number embedded); mobile Resources label
 is a <p class="menu-label">, NOT an h3 (an extra h3 would change the chrome H3
-count on every page); footer Services == 17, Areas == 7, Company == 7; footer
-block byte-identical to the pre-change footer (sha256 below, captured 2026-11-30
-before the Layout edit); the 7 services dropped from the header menu appear
+count on every page); footer Services == 12, Areas == 7, Company == 6; footer
+block byte-identical to the consolidation footer (sha256 below, captured
+2026-12-15); the 2 services out of the header menu appear
 NOWHERE in header/mobile nav but DO appear in the footer; H3 totals unchanged
-(homepage 22, legal pages 8 chrome-only); header phone pill + brand unchanged.
+(homepage 16, legal pages 8 chrome-only); header phone pill + brand unchanged.
 """
 import hashlib, re, sys
 
@@ -33,13 +33,13 @@ HEADER_SERVICES = [
     ('/water-removal/', 'Emergency water removal'),
     ('/drying/', 'Drying and dehumidification'),
     ('/sewage-cleanup/', 'Sewage backup cleanup'),
-    ('/burst-pipe/', 'Burst pipe water damage'),
+    ('/burst-pipe/', 'Burst pipe &amp; water heater leaks'),
     ('/flood-cleanup/', 'Flood and storm cleanup'),
     ('/slab-leak/', 'Slab leak water damage'),
     ('/ac-leak/', 'AC leak water damage'),
     ('/ceiling-leak/', 'Ceiling leak water damage'),
-    ('/water-heater-leak/', 'Water heater leak cleanup'),
-    ('/appliance-leak/', 'Appliance leak water damage'),
+    ('/condo-leak/', 'Condo water damage'),
+    ('/mobile-home/', 'Mobile home water damage'),
 ]
 AREAS = [
     ('/cape-coral/', 'Cape Coral'),
@@ -51,7 +51,6 @@ AREAS = [
     ('/areas/', 'All Service Areas'),
 ]
 RESOURCES = [
-    ('/how-it-works/', 'How It Works'),
     ('/cost/', 'Cost Guide'),
     ('/insurance/', 'Insurance Claims'),
     ('/first-hour-checklist/', 'First-Hour Checklist'),
@@ -61,15 +60,17 @@ MOBILE_COMPANY = [
     ('/contact/', 'Contact'),
     ('/#faq', 'FAQ'),
 ]
-# The 7 services out of the header menu only (footer keeps all 17).
+# The 2 kept services out of the header menu only (footer keeps all 12).
+# Consolidation 2026-12-15: condo-leak + mobile-home took the freed header
+# slots; appliance/water-heater/cast-iron/floors/cabinets pages merged away.
 DROPPED = [
-    '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/mobile-home/',
-    '/floors/', '/cabinets/', '/commercial/',
+    '/vacant-home/', '/commercial/',
 ]
-# Footer block sha256 captured from dist/index.html BEFORE the Layout edit
-# (2026-11-30). The footer must be byte-identical — any future footer change
-# must update this hash deliberately, with an owner order behind it.
-FOOTER_SHA256 = 'cf74091040feae2e627821bfac564a8ae70bfbeb18e8814f9f0f614bcb8a0424'
+# Footer block sha256 captured from dist/index.html AFTER the 2026-12-15
+# consolidation Layout edit (owner order). The footer must be byte-identical —
+# any future footer change must update this hash deliberately, with an owner
+# order behind it.
+FOOTER_SHA256 = 'ee322c807ebbc584ac793ed2ac48c18e4ccf9feb8cfcd780533bfdbc72a6791c'
 
 def links_in(ul_html):
     return re.findall(r'<li><a href="([^"]+)">([^<]+)</a></li>', ul_html)
@@ -102,7 +103,7 @@ drops = re.findall(r'<ul class="nav-drop">(.*?)</ul>', nav, re.S)
 check('desktop has exactly 2 dropdowns (Services/Resources — Areas is a plain link now)', len(drops) == 2, f'found {len(drops)}')
 if len(drops) == 2:
     check('desktop Services dropdown == 10 exact links in order', links_in(drops[0]) == HEADER_SERVICES, f'found {links_in(drops[0])}')
-    check('desktop Resources dropdown == 4 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
+    check('desktop Resources dropdown == 3 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
 buttons = re.findall(r'<button class="nav-top"[^>]*>([^<]+)', nav)
 check('desktop dropdown buttons in order Services/Resources', [b.strip() for b in buttons] == ['Services', 'Resources'], f'found {buttons}')
 check('desktop Areas is a plain link to /areas/ (NOT a dropdown, no area list)',
@@ -142,7 +143,7 @@ _mobi = mob.find('<h3><a href="/areas/">Areas</a></h3>')
 _mres = mob.find('<p class="menu-label">Resources</p>')
 check('mobile Areas has NO <ul> list under it (areas not written inside the menu)',
       _mobi >= 0 and _mres > _mobi and '<ul' not in mob[_mobi:_mres])
-check('mobile Resources == 4 exact links in order', m_resources == RESOURCES, f'found {m_resources}')
+check('mobile Resources == 3 exact links in order', m_resources == RESOURCES, f'found {m_resources}')
 check('mobile Company == About/Contact/FAQ only (no Resources duplicates)', m_company == MOBILE_COMPANY, f'found {m_company}')
 
 # ---------- dropped services: out of header/nav, in footer ----------
@@ -163,12 +164,12 @@ for name, r in raws.items():
     if foot:
         f = foot.group(0)
         h = hashlib.sha256(f.encode()).hexdigest()
-        check(f'footer byte-identical on {name} (pre-change sha256)', h == FOOTER_SHA256, f'found {h[:16]}...')
+        check(f'footer byte-identical on {name} (consolidation sha256)', h == FOOTER_SHA256, f'found {h[:16]}...')
         f_services = section_links(f, '<h3>Services</h3>')
         f_company = section_links(f, '<h3>Company</h3>')
         f_areas = section_links(f, 'Areas We Serve</h3>')  # h3 carries style="margin-top:28px;"
-        check(f'footer Services == 17 on {name}', f_services is not None and len(f_services) == 17, f'found {len(f_services) if f_services else 0}')
-        check(f'footer Company == 7 on {name}', f_company is not None and len(f_company) == 7, f'found {len(f_company) if f_company else 0}')
+        check(f'footer Services == 12 on {name}', f_services is not None and len(f_services) == 12, f'found {len(f_services) if f_services else 0}')
+        check(f'footer Company == 6 on {name}', f_company is not None and len(f_company) == 6, f'found {len(f_company) if f_company else 0}')
         check(f'footer Areas == 7 on {name}', f_areas == AREAS, f'found {f_areas}')
         for href in DROPPED:
             check(f'dropped {href} still in footer on {name}', f'href="{href}"' in f)
@@ -176,7 +177,7 @@ for name, r in raws.items():
     check(f'footer phone present on {name}', '239-356-3708' in r)
 
 # ---------- heading counts unchanged (no new h3 anywhere) ----------
-check('homepage H3 total == 22 (unchanged)', len(re.findall(r'<h3[ >]', raws['home'])) == 22, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
+check('homepage H3 total == 16 (new homepage paste 2026-12-15)', len(re.findall(r'<h3[ >]', raws['home'])) == 16, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
 for slug in ['privacy-policy']:
     check(f'{slug} H3 total == 8 chrome-only (unchanged)', len(re.findall(r'<h3[ >]', raws[slug])) == 8, f"found {len(re.findall(r'<h3[ >]', raws[slug]))}")
 

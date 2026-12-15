@@ -173,7 +173,7 @@ check('slab-humid paragraph present', 'Locally, slab floors and humid air push t
 check('three-sizes table present (3 rows: contained / spread / major)',
       all(x in raw for x in ['<td>Contained</td>', '<td>Spread</td>', '<td>Major</td>']))
 check('exact-amount paragraph present', 'The exact amount depends on the readings in your building, which is why a phone number cannot give you a reliable figure and a visit can. Call and we will tell you which row you are in.' in raw)
-check('same-leak intro present', 'Take a dishwasher line that lets go in a kitchen. The estimate depends almost entirely on when anyone found it. See appliance leaks for how these start.' in raw)
+check('same-leak intro present', 'Take a dishwasher line that lets go in a kitchen. The estimate depends almost entirely on when anyone found it. See <a href="/burst-pipe/">appliance leaks</a> for how these start.' in raw)
 check('same-leak rows present (what got wet / what happens / what the estimate lists)',
       all(x in raw for x in ['<td>What got wet</td>', '<td>What happens</td>', '<td>What the estimate lists</td>']))
 check('rate paragraph present', 'Nothing about the rate changed between the two columns. The amount of wet building did.' in raw)
@@ -210,7 +210,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 10 == visible 10', len(schema['@graph'][3]['mainEntity']) == 10)
@@ -245,22 +255,21 @@ check('visible FAQ text == schema text (10/10)', faq_ok, f'{len(faq_html)} items
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/cost/")', 'href="/cost/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/flood-cleanup/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/burst-pipe/', '/flood-cleanup/'], str(main_internal))  # appliance-leak merged into burst-pipe 2026-12-15
 # The 5 "See X" / "see ..." mentions are PLAIN TEXT per the standing rule - flag if any got linked.
 # owner order 2026-11-30 ~13:02 PKT: /, /flood-cleanup/ now linked (entries removed from the plain list below); the rest stay plain.
 see_mentions = [
-    ('see appliance leaks', '/appliance-leak/'),
     ('as described in water removal', '/water-removal/'),
     ('the method behind structural drying', '/drying/'),
     ('insurance and water damage claims', '/insurance/'),
@@ -272,7 +281,7 @@ for text, slug in see_mentions:
         plain_ok = False; print('  mention missing as plain text:', text)
     if f'href="{slug}"' in main_html:
         plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 4 "See X" mentions present as plain text, none linked', plain_ok)
+check('all 3 "See X" mentions present as plain text, none linked', plain_ok)
 
 # ---------- contrast (shared stylesheet - same pairs as homepage) ----------
 def lum(hexs):

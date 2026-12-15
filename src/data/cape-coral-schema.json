@@ -11,6 +11,10 @@
       },
       "breadcrumb": {
         "@id": "https://fortmyerswaterdamagerestoration.us/cape-coral/#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
       }
     },
     {
@@ -53,6 +57,28 @@
         "containedInPlace": {
           "@type": "AdministrativeArea",
           "name": "Lee County, Florida"
+        }
+      },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
         }
       }
     },

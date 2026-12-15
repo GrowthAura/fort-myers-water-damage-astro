@@ -7,12 +7,10 @@ from playwright.sync_api import sync_playwright
 
 BASE = "http://127.0.0.1:8901"
 PAGES = ["/", "/water-removal/", "/drying/", "/sewage-cleanup/", "/ac-leak/", "/ceiling-leak/",
-         "/condo-leak/", "/cast-iron-pipe/", "/vacant-home/", "/burst-pipe/", "/mobile-home/",
-         "/slab-leak/", "/flood-cleanup/", "/water-heater-leak/", "/appliance-leak/", "/floors/",
-         "/cabinets/", "/commercial/", "/about/", "/contact/", "/areas/", "/cape-coral/",
+         "/condo-leak/", "/vacant-home/", "/burst-pipe/", "/mobile-home/",
+         "/slab-leak/", "/flood-cleanup/",          "/commercial/", "/about/", "/contact/", "/areas/", "/cape-coral/",
          "/lehigh-acres/", "/north-fort-myers/", "/fort-myers-beach/", "/estero/", "/bonita-springs/",
-         "/first-hour-checklist/", "/cost/", "/insurance/", "/how-it-works/",
-         "/privacy-policy/", "/terms/", "/disclaimer/"]
+         "/first-hour-checklist/", "/cost/", "/insurance/",          "/privacy-policy/", "/terms/", "/disclaimer/"]
 VIEWPORTS = [1440, 390, 320]
 
 JS = """(vw) => {

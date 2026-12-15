@@ -5,13 +5,18 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
-      "name": "Burst Pipe Water Damage in Fort Myers, FL | 24/7 Cleanup",
+      "name": "Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers | 24/7",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
       "breadcrumb": {
         "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#breadcrumb"
-      }
+      },
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",
@@ -26,7 +31,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Burst Pipe Water Damage in Fort Myers, FL",
+          "name": "Burst Pipe, Supply Line & Water Heater Leaks in Fort Myers, FL",
           "item": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
         }
       ]
@@ -34,7 +39,7 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/burst-pipe/#service",
-      "name": "Burst Pipe Water Damage Cleanup in Fort Myers, FL",
+      "name": "Burst Pipe, Supply Line, Washer Hose & Water Heater Cleanup in Fort Myers, FL",
       "serviceType": "Burst pipe water damage cleanup and drying",
       "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
       "provider": {
@@ -76,7 +81,29 @@
           "name": "Bonita Springs",
           "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
         }
-      ]
+      ],
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
+        }
+      }
     },
     {
       "@type": "FAQPage",

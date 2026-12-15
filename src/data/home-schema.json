@@ -2,19 +2,240 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "HomeAndConstructionBusiness"
+      ],
       "@id": "https://fortmyerswaterdamagerestoration.us/#org",
       "name": "Fort Myers Water Damage Restoration Pros",
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "telephone": "+1-239-356-3708",
-      "address": {"@type": "PostalAddress", "streetAddress": "3560 Work Dr", "addressLocality": "Fort Myers", "addressRegion": "FL", "postalCode": "33916", "addressCountry": "US"}
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3560 Work Dr",
+        "addressLocality": "Fort Myers",
+        "addressRegion": "FL",
+        "postalCode": "33916",
+        "addressCountry": "US"
+      },
+      "logo": "https://fortmyerswaterdamagerestoration.us/favicon.svg",
+      "image": "https://fortmyerswaterdamagerestoration.us/images/hero.jpg",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Lee County"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Estero"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-239-356-3708",
+        "contactType": "customer service",
+        "areaServed": "US",
+        "availableLanguage": "en",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water Damage Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Emergency Water Removal",
+              "url": "https://fortmyerswaterdamagerestoration.us/water-removal/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Water Mitigation and Structural Drying",
+              "url": "https://fortmyerswaterdamagerestoration.us/drying/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sewage Backup Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Flood and Storm Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AC Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/ac-leak/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ceiling Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Burst Pipe, Supply Line, Washer Hose and Water Heater Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Slab Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/slab-leak/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Condo Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile Home Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/mobile-home/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Commercial Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vacant Home Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "WebSite",
       "@id": "https://fortmyerswaterdamagerestoration.us/#website",
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "name": "Fort Myers Water Damage Restoration Pros",
-      "publisher": { "@id": "https://fortmyerswaterdamagerestoration.us/#org" },
+      "publisher": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
       "inLanguage": "en-US"
     },
     {
@@ -22,45 +243,247 @@
       "@id": "https://fortmyerswaterdamagerestoration.us/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "name": "Water Damage Restoration & Repair in Fort Myers, FL | 24/7",
-      "description": "Water in your home? Call 239-356-3708, answered 24/7. Water removal, drying, flood and sewage cleanup in Fort Myers. Moisture readings, written scope.",
-      "isPartOf": { "@id": "https://fortmyerswaterdamagerestoration.us/#website" },
-      "inLanguage": "en-US"
+      "description": "Water in your Fort Myers home? Call 239-356-3708 any hour. Water removal, drying to measured readings, sewage and flood cleanup across Lee County.",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "dateModified": "2026-12-15",
+      "primaryImageOfPage": "https://fortmyerswaterdamagerestoration.us/images/hero.jpg"
     },
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/#service",
       "name": "Water Damage Restoration in Fort Myers, FL",
       "serviceType": "Water damage restoration",
-      "provider": { "@id": "https://fortmyerswaterdamagerestoration.us/#org" },
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
       "areaServed": [
-        { "@type": "City", "name": "Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida" },
-        { "@type": "City", "name": "Cape Coral", "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida" },
-        { "@type": "City", "name": "Lehigh Acres", "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida" },
-        { "@type": "City", "name": "North Fort Myers", "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida" },
-        { "@type": "City", "name": "Fort Myers Beach", "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida" },
-        { "@type": "City", "name": "Estero", "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida" },
-        { "@type": "City", "name": "Bonita Springs", "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "Lee County"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Cape Coral",
+          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres",
+          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs",
+          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        }
       ],
       "hoursAvailable": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
         "opens": "00:00",
         "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Water Damage Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Emergency Water Removal",
+              "url": "https://fortmyerswaterdamagerestoration.us/water-removal/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Water Mitigation and Structural Drying",
+              "url": "https://fortmyerswaterdamagerestoration.us/drying/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sewage Backup Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Flood and Storm Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AC Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/ac-leak/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ceiling Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Burst Pipe, Supply Line, Washer Hose and Water Heater Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Slab Leak Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/slab-leak/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Condo Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile Home Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/mobile-home/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Commercial Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/commercial/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vacant Home Water Damage",
+              "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/"
+            }
+          }
+        ]
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "Who do I call first when water is coming into my house?", "acceptedAnswer": { "@type": "Answer", "text": "Stop the water at the fixture or main shut-off first. Then call 239-356-3708 to remove the water and dry the structure, a plumber to repair the pipe or fixture, and your insurer or agent to report the damage." } },
-        { "@type": "Question", "name": "What is the difference between water damage restoration and water damage repair?", "acceptedAnswer": { "@type": "Answer", "text": "Restoration, also called mitigation, stops the damage from spreading: removing water, drying the structure and taking out what cannot be saved. Repair rebuilds afterward: drywall, paint, baseboards, flooring and cabinets. They are separate jobs, and you choose who does the repair." } },
-        { "@type": "Question", "name": "How long does it take to dry out a house after a leak?", "acceptedAnswer": { "@type": "Answer", "text": "Most clean-water jobs take about 3 to 5 days with dehumidifiers and air movers running around the clock. Concrete slabs, hardwood and sewage jobs take longer. A house is dry when moisture readings are back to normal, not when surfaces feel dry." } },
-        { "@type": "Question", "name": "How can I tell if my walls are still wet inside?", "acceptedAnswer": { "@type": "Answer", "text": "You often can't by touch alone. Drywall can feel dry on the surface while the bottom few inches and the framing behind it are still wet. A moisture meter or a thermal camera is the reliable way to check." } },
-        { "@type": "Question", "name": "Should I turn off my AC after a leak?", "acceptedAnswer": { "@type": "Answer", "text": "If the AC itself is leaking, yes, turn it off at the thermostat until the drain line is cleared. If the leak came from somewhere else and the water is clean, running the AC helps pull moisture out of the air. After sewage or floodwater, keep it off so contaminated air is not spread through the ducts." } },
-        { "@type": "Question", "name": "Is flood damage the same as water damage for insurance?", "acceptedAnswer": { "@type": "Answer", "text": "No. Most homeowners policies cover sudden, accidental water damage such as a burst supply line or an AC overflow. Rising water and storm surge are generally covered only by a separate flood policy, either NFIP or private. Read your policy and ask your agent." } },
-        { "@type": "Question", "name": "Do I have to use the company my insurer recommends?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not. You can generally choose your own restoration company unless your policy includes a managed repair program you agreed to. Check your policy before you sign anything." } },
-        { "@type": "Question", "name": "Is there 24-hour water damage help near me in Fort Myers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. 239-356-3708 is answered 24/7, including nights, weekends and holidays, for Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs. Arrival depends on where you are, the time of day and how many calls are coming in, which climbs after a big storm. You are told the timing before anyone heads out." } }
-      ]
+        {
+          "@type": "Question",
+          "name": "Who do I call first when water is coming into the house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Close the valve first. Then call 239-356-3708 to get the water out and the structure dried, call a plumber, roofer or HVAC tech to fix the source, and call your insurer to report the loss. Drying can start before the plumber finishes, as long as the water is off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I run the AC after a leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the water was clean and came from somewhere else, because cooling pulls moisture out of the air. No, if the AC itself is leaking, until the drain line is cleared. And no after sewage or floodwater, so contaminated air doesn't move through the ducts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stay home while the house dries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, for a clean-water leak. The equipment is loud and runs warm day and night, so the AC will work harder. After sewage or floodwater, stay out of the affected rooms, and never stand under a sagging ceiling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know the walls are dry inside?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not by touch. Drywall dries on the surface first, while the bottom few inches and the framing behind it stay wet. The test is meter readings compared with dry walls in the same house, and they go into your drying log."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to use the restoration company my insurer recommends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not, unless your policy includes a managed repair program you agreed to. Check before you sign anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there 24 hour water damage service in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. 239-356-3708 is answered around the clock, nights, weekends and holidays included. Arrival depends on where you are and how many calls are coming in, which climbs after a big storm. You're told the timing before anyone heads out."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#webpage"
+      }
     }
   ]
 }

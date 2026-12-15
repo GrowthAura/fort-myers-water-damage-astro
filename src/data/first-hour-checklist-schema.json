@@ -11,6 +11,10 @@
       },
       "breadcrumb": {
         "@id": "https://fortmyerswaterdamagerestoration.us/first-hour-checklist/#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
       }
     },
     {
@@ -76,7 +80,29 @@
           "name": "Bonita Springs",
           "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
         }
-      ]
+      ],
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
+        }
+      }
     },
     {
       "@type": "FAQPage",

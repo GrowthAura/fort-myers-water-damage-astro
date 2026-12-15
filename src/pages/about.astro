@@ -122,7 +122,7 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
       <div class="split">
         {hasWork && (
           <figure class="figure">
-            <img src="/images/about-work.jpg" alt="A basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards" width="1200" height="650" loading="lazy" />
+            <img src="/images/about-work.jpg" alt="Illustration of a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards" width="1200" height="650" loading="lazy" />
           </figure>
         )}
         <div class="split-text">
@@ -148,10 +148,10 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
           <p><a href="/flood-cleanup/">Flood and storm cleanup</a></p>
         </div>
         <div class="group-card">
-          <p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, <a href="/water-heater-leak/">water heaters</a>, <a href="/appliance-leak/">appliances</a> and <a href="/slab-leak/">slab leaks</a></p>
+          <p>Leak damage from <a href="/ac-leak/">AC units</a>, <a href="/burst-pipe/">burst pipes</a>, water heaters, appliances and <a href="/slab-leak/">slab leaks</a></p>
         </div>
         <div class="group-card">
-          <p>Wet <a href="/floors/">floors</a> and <a href="/cabinets/">cabinets</a></p>
+          <p>Wet <a href="/drying/">floors and cabinets</a></p>
         </div>
         <div class="group-card">
           <p>Homes, <a href="/condo-leak/">condos</a>, <a href="/mobile-home/">mobile homes</a>, vacation rentals and <a href="/commercial/">businesses</a></p>
@@ -186,7 +186,27 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
         <li>Your claim stays yours. No one asks you to sign over insurance benefits; for Florida residential policies issued or renewed on or after January 1, 2023, post-loss assignment of benefits is not allowed.</li>
         <li>Your choice on repairs. Rebuilding is your decision, and you choose who does it.</li>
       </ul>
-      <p>The full order of work, step by step, is on how it works.</p>
+            <p>The full order of work, step by step:</p>
+      <!-- 9-step process merged 2026-12-15 from the how-it-works page's own
+           verbatim table (that page 301s here). -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Step</th><th scope="col">What you do</th><th scope="col">What we do</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. The call</td><td>Give the address and say what you see</td><td>Ask what the water is, where it came from and which rooms are wet</td></tr>
+            <tr><td>2. Make it safe</td><td>Shut off the water, cut power to wet rooms if you can reach the panel without standing in water, photograph everything</td><td>Walk you through it and confirm timing with you</td></tr>
+            <tr><td>3. Map the water</td><td>Point out anything you noticed: a stain, a sound, a smell</td><td>Use moisture meters and a thermal camera to find where the water went, including inside walls and under floors, and judge which category of water it is</td></tr>
+            <tr><td>4. Scope in writing</td><td>Read it and decide</td><td>Put the plan in writing before any work beyond emergency water removal</td></tr>
+            <tr><td>5. Extract</td><td>Move small valuables</td><td>Pump or vacuum standing water out</td></tr>
+            <tr><td>6. Take out what cannot be saved</td><td>Say what matters to you</td><td>Remove soaked pad, insulation or drywall where the water source or the readings require it, and photograph it first</td></tr>
+            <tr><td>7. Dry</td><td>Keep doors and windows shut and leave the equipment running</td><td>Set air movers and dehumidifiers, check readings each visit and adjust the setup</td></tr>
+            <tr><td>8. Confirm dry</td><td>Keep the paperwork</td><td>Compare final readings with the dry reference for each material and hand over the drying log</td></tr>
+            <tr><td>9. Rebuild</td><td>Choose who does it</td><td>Nothing; rebuilding is your decision</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -200,7 +220,7 @@ const hasGuides = existsSync('public/images/about-guides.jpg');
       <div class="split">
         {hasGuides && (
           <figure class="figure">
-            <img src="/images/about-guides.jpg" alt="A digital moisture meter showing a reading against a damp wall with a blue air mover nearby" width="1458" height="820" loading="lazy" />
+            <img src="/images/about-guides.jpg" alt="Illustration of a digital moisture meter showing a reading against a damp wall with a blue air mover nearby" width="1458" height="820" loading="lazy" />
           </figure>
         )}
         <div class="split-text">

@@ -25,35 +25,31 @@ const SERVICES = [
   ['/ac-leak/', 'AC leak water damage'],
   ['/ceiling-leak/', 'Ceiling leak water damage'],
   ['/condo-leak/', 'Condo water damage'],
-  ['/cast-iron-pipe/', 'Cast iron pipe water damage'],
   ['/vacant-home/', 'Water damage in vacant homes'],
-  ['/burst-pipe/', 'Burst pipe water damage'],
+  ['/burst-pipe/', 'Burst pipe & water heater leaks'],
   ['/mobile-home/', 'Mobile home water damage'],
   ['/slab-leak/', 'Slab leak water damage'],
   ['/flood-cleanup/', 'Flood and storm cleanup'],
-  ['/water-heater-leak/', 'Water heater leak cleanup'],
-  ['/appliance-leak/', 'Appliance leak water damage'],
-  ['/floors/', 'Water damaged floors'],
-  ['/cabinets/', 'Water damaged kitchen cabinets'],
   ['/commercial/', 'Commercial water damage'],
 ];
 
-// Header Services menu: EXACTLY these 10, owner-confirmed 2026-11-30 ~05:00 PKT
-// (his tap "Haan, yehi 10 rakh lo"). The FOOTER keeps all 17 SERVICES above —
-// do NOT truncate SERVICES. The 7 services out of the header menu (condo-leak,
-// cast-iron-pipe, vacant-home, mobile-home, floors, cabinets, commercial) stay
-// live pages, linked from the footer + body + sitemap.
+// Header Services menu: EXACTLY 10. Owner consolidation 2026-12-15: 17 service
+// pages cut to 12 (appliance-leak + water-heater-leak merged into burst-pipe,
+// cast-iron-pipe into sewage-cleanup, floors + cabinets into drying; 301s in
+// functions/_middleware.js). The two freed header slots went to condo-leak and
+// mobile-home. The FOOTER lists all 12 SERVICES above. The 2 services out of
+// the header menu (vacant-home, commercial) stay live, linked from footer+body.
 const HEADER_SERVICES = [
   ['/water-removal/', 'Emergency water removal'],
   ['/drying/', 'Drying and dehumidification'],
   ['/sewage-cleanup/', 'Sewage backup cleanup'],
-  ['/burst-pipe/', 'Burst pipe water damage'],
+  ['/burst-pipe/', 'Burst pipe & water heater leaks'],
   ['/flood-cleanup/', 'Flood and storm cleanup'],
   ['/slab-leak/', 'Slab leak water damage'],
   ['/ac-leak/', 'AC leak water damage'],
   ['/ceiling-leak/', 'Ceiling leak water damage'],
-  ['/water-heater-leak/', 'Water heater leak cleanup'],
-  ['/appliance-leak/', 'Appliance leak water damage'],
+  ['/condo-leak/', 'Condo water damage'],
+  ['/mobile-home/', 'Mobile home water damage'],
 ];
 
 const AREAS = [
@@ -73,16 +69,15 @@ const AREAS = [
 const COMPANY = [
   ['/about/', 'About'],
   ['/contact/', 'Contact'],
-  ['/how-it-works/', 'How It Works'],
   ['/cost/', 'Cost Guide'],
   ['/insurance/', 'Insurance Claims'],
   ['/first-hour-checklist/', 'First-Hour Checklist'],
   ['/#faq', 'FAQ'],
 ];
 
-// Header Resources menu: owner-confirmed 2026-11-30 ~05:00 PKT, same order as here.
+// Header Resources menu: 3 guides (how-it-works merged into /about/ with a 301
+// on 2026-12-15; About is already in the main nav + Company, not duplicated here).
 const RESOURCES = [
-  ['/how-it-works/', 'How It Works'],
   ['/cost/', 'Cost Guide'],
   ['/insurance/', 'Insurance Claims'],
   ['/first-hour-checklist/', 'First-Hour Checklist'],

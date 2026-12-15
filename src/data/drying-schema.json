@@ -13,7 +13,11 @@
       "breadcrumb": {
         "@id": "https://fortmyerswaterdamagerestoration.us/drying/#breadcrumb"
       },
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+      },
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",
@@ -75,6 +79,28 @@
       ],
       "mainEntityOfPage": {
         "@id": "https://fortmyerswaterdamagerestoration.us/drying/#webpage"
+      },
+      "hoursAvailable": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+1-239-356-3708",
+          "contactType": "customer service"
+        }
       }
     },
     {
@@ -161,7 +187,10 @@
             "text": "Keep the daily moisture readings with dates, the humidity logs, photos of wet areas and removed materials, and the equipment record showing what ran and for how long."
           }
         }
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/drying/#webpage"
+      }
     }
   ]
 }

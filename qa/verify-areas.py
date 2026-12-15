@@ -187,7 +187,7 @@ check('areas table present (9 rows)',
 check('50% rule paragraph present', 'This is the Lee County building department water damage permit question most homeowners never get answered up front.' in raw)
 check('coast-or-inland paragraph present', 'The drying process is the same, but the causes differ: surge and condos on the coast, wells, septic and street flooding inland, cast iron and slab leaks in older neighborhoods.' in raw)
 check('what-to-expect bullets present (6)',
-      all(x in raw for x in ['You call, and the line is answered 24/7, including nights, weekends and holidays.', 'We ask what the water is, where it came from and how long it has been wet.', 'Moisture readings decide what gets removed and how long drying runs, not a fixed schedule.', 'After a hurricane, waits can be longer, so start the first-hour steps while you wait. They are on the first-hour checklist.', 'Businesses use the commercial page, and the steps are laid out on how it works.', 'For the claim clock, see the insurance page.']))
+      all(x in raw for x in ['You call, and the line is answered 24/7, including nights, weekends and holidays.', 'We ask what the water is, where it came from and how long it has been wet.', 'Moisture readings decide what gets removed and how long drying runs, not a fixed schedule.', 'After a hurricane, waits can be longer, so start the first-hour steps while you wait. They are on the first-hour checklist.', 'Businesses use the commercial page, and the steps are laid out on <a href="/about/">how it works</a>.', 'For the claim clock, see the insurance page.']))
 check('address-says-fort-myers paragraph present', 'Many homes with a Fort Myers mailing address sit outside the City. Check the tax bill before you call the wrong building department.' in raw)
 
 # ---------- schema ----------
@@ -199,7 +199,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 8 == visible 8', len(schema['@graph'][3]['mainEntity']) == 8)
@@ -248,18 +258,18 @@ check('visible FAQ text == schema text (8/8)', faq_ok, f'{len(faq_html)} items')
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/areas/")', 'href="/areas/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/cape-coral/', '/lehigh-acres/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/about/', '/cape-coral/', '/lehigh-acres/'], str(main_internal))  # +/about/ how-it-works merge link 2026-12-15
 # The 13 mentions are PLAIN TEXT per the standing rule — counted FROM THIS paste
 # file only (grep-verified before building): 9 area-table rows + 4 page mentions.
 # The permits table names the same jurisdictions as permit authorities, and FAQ

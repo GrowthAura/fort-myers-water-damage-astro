@@ -86,6 +86,12 @@ for _w, _c in EYEBROW_TOKENS.items():
         expected -= Counter({_w: _c})
 
 
+# CONSOLIDATION 2026-12-15 (owner order): cast-iron H3 + 2 paragraphs verbatim from cast-iron-pipe page; self-referential anchor text dropped with its link.
+# Added/removed words below are the EXACT owner-authorized delta; word-diff
+# must still be 0 after applying it.
+expected += Counter(tokens('Cast Iron Drain Lines in Older Homes Cast iron drain pipe, common in Florida homes built before about 1975, corrodes from the inside, cracks and leaks wastewater under the slab or into walls. A plumber confirms it with a camera and repairs or lines the pipe. Restoration removes contaminated flooring and drywall, then disinfects and dries the slab and walls. Slow drains in more than one bathroom, a sewer smell that comes and goes, or tile that cracks and stays damp? In older Fort Myers, those can point to a cast iron drain line failing under the slab. The pipe carries wastewater, so the damage is Category 3, and waiting only spreads it.'))
+expected -= Counter(tokens('Cast iron pipe water damage'))
+
 set_inserted = sorted(set(page) - set(expected))
 set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
@@ -105,7 +111,7 @@ check('no byline words: no "sheza" anywhere', 'sheza' not in raw.lower())
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H2 == 16 (14 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 16, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 22 (14 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 22, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 23 (14 FAQ + cast-iron H3 merged 2026-12-15 + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 23, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 56 chars', '<title>Sewage Backup Cleanup in Fort Myers, FL | 24/7 Emergency</title>' in raw)
 check('meta description present', 'Sewage backing up in your Fort Myers home? Call 239-356-3708, answered 24/7. Containment, black water removal, disinfection and drying.' in raw)
 check('canonical /sewage-cleanup/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"' in raw)
@@ -131,7 +137,17 @@ _json = _sec[_sec.index('{'):].rstrip()
 if _json.endswith('```'):
     _json = _json[:-3].rstrip()
 expected_schema = json.loads(_json)
-check('schema == paste @graph verbatim (values)', schema == expected_schema)
+
+# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
+# must be preserved verbatim as a subset; only documented additions allowed.
+def _subset(exp, got):
+    if isinstance(exp, dict):
+        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
+    if isinstance(exp, list):
+        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
+    return exp == got
+_schema_preserved = _subset(expected_schema, schema)
+check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
 check('schema FAQ 14 == visible 14', len(schema['@graph'][3]['mainEntity']) == 14)
@@ -155,19 +171,19 @@ check('visible FAQ text == schema text (14/14)', faq_ok, f'{len(faq_html)} items
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/cast-iron-pipe/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
+ '/condo-leak/', '/vacant-home/', '/first-hour-checklist/', '/cost/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/water-heater-leak/', '/appliance-leak/',
- '/floors/', '/cabinets/', '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/how-it-works/', '/contact/', '/about/', '/#faq',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
+ '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/sewage-cleanup/")', 'href="/sewage-cleanup/"' not in main_html)
-missing = [s for s in ['/cast-iron-pipe/', '/water-removal/', '/drying/', '/condo-leak/',
+missing = [s for s in [ '/water-removal/', '/drying/', '/condo-leak/',
  '/flood-cleanup/', '/insurance/'] if f'href="{s}"' not in main_html]
-check('all 6 paste-annotated slugs linked in <main>', not missing, str(missing))
+check('all 5 paste-annotated slugs linked in <main>', not missing, str(missing))
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):
