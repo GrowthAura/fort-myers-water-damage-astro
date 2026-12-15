@@ -5,8 +5,8 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/condo-leak/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/",
-      "name": "Condo Water Damage in Fort Myers, FL | Leak From Above",
-      "description": "Water coming through your condo ceiling or wall in Fort Myers? Call 239-356-3708, 24/7. Drying for every wet unit and separate records for each owner.",
+      "name": "Condo Water Damage in Fort Myers, FL | Leak From the Unit Above",
+      "description": "Water coming through your Fort Myers condo ceiling or shared wall? Call 239-356-3708, 24/7. Every wet unit dried, with separate records for each owner.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -16,7 +16,8 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "headline": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above"
     },
     {
       "@type": "BreadcrumbList",
@@ -39,10 +40,10 @@
     {
       "@type": "Service",
       "@id": "https://fortmyerswaterdamagerestoration.us/condo-leak/#service",
-      "name": "Condo Water Damage Drying and Documentation in Fort Myers, FL",
+      "name": "Condo Water Damage in Fort Myers, FL: Leak From the Unit Above",
       "serviceType": "Condo water damage restoration",
       "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/",
-      "description": "24/7 help for condo leaks from the unit above or next door: moisture mapping across units, water removal, drying and separate records for each owner, in Fort Myers and Lee County, Florida.",
+      "description": "Water coming through your Fort Myers condo ceiling or shared wall? Call 239-356-3708, 24/7. Every wet unit dried, with separate records for each owner.",
       "provider": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
       },
@@ -115,10 +116,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Who pays for water damage from the condo above me in Florida?",
+          "name": "Who pays for condo water damage in Fort Myers when the leak came from upstairs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the source. The association generally repairs the building as originally installed, as a common expense, unless an owner's negligence caused the damage. Your finishes and belongings are generally yours under your HO-6 policy. If the owner above was negligent, your insurer may seek repayment from theirs. Your declaration and the insurers decide the details."
+            "text": "It depends on the source. The association generally repairs the building as originally installed, unless an owner's negligence caused the damage. Your finishes and belongings are generally yours under your HO-6. If the owner above was negligent, your insurer may seek repayment from theirs."
           }
         },
         {
@@ -126,36 +127,12 @@
           "name": "Should I call my insurance or the association first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Call the unit above and building management first to stop the water. Then report the loss to your HO-6 insurer and start drying the same day."
+            "text": "Call the unit above and building management first, to stop the water. Then report the loss to your HO-6 insurer and start drying the same day."
           }
         },
         {
           "@type": "Question",
-          "name": "Can the association enter my unit to stop a leak?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually, yes. Florida law gives the association a right of access to units during reasonable hours when needed to prevent damage to the common elements or to another unit. Keep a key or code on file with management."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I have to tell the association in writing?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You should. Send an email or text the day you find the water, with your unit number, the time and photos. Florida's rules treat losses an owner knew about and reported late differently, and the message puts the date on record."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use my own restoration company in a condo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually yes for your unit's interior, but coordinate with the association, especially when it has sent its own vendor for common elements or several units."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "My unit is below and the upstairs owner isn't home. What now?",
+          "name": "My unit is below and the owner upstairs isn't home. What now?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Call building management or the association. Many buildings can shut off a unit's water or the riser in an emergency. Keep documenting while you wait."
@@ -166,7 +143,7 @@
           "name": "I rent my condo. Who do I call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tell your landlord and building management right away, then photograph your belongings. The owner's HO-6 and the association handle the building; your renters policy, if you have one, covers your belongings."
+            "text": "Tell your landlord and building management right away, then photograph your belongings. The owner's HO-6 and the association handle the building. Your renters policy, if you have one, covers your belongings."
           }
         },
         {
@@ -174,15 +151,7 @@
           "name": "Does the association have to pay for my flooring and cabinets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Generally no. Under Florida's condo law, floor coverings and built-in cabinets are usually the unit owner's to cover."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does condo drying take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Clean-water drying usually takes a few days per unit, and moisture readings decide when it is done. Several wet units, sewage or wet concrete take longer."
+            "text": "Generally no. Under Florida's condo law, floor coverings and built-in cabinets are usually the owner's to cover."
           }
         },
         {
@@ -190,23 +159,7 @@
           "name": "What if the leak keeps coming back?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Report repeat leaks from a common element, such as a roof, riser or association-maintained line, to the association in writing each time, with dates and photos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does each wet unit need its own records?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Each owner's claim is separate, so each unit gets its own photos, moisture readings and removed-material list."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there condo leak help in Estero, Bonita Springs and Fort Myers Beach?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Condo water damage help covers Fort Myers, Estero, Bonita Springs, Fort Myers Beach, Cape Coral and the rest of Lee County. Call 239-356-3708, answered 24/7."
+            "text": "If it comes from a common element, such as a roof, riser or association-maintained line, report it to the association in writing every time, with dates and photos."
           }
         }
       ]
