@@ -3,59 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/bonita-springs-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-const title = 'Water Damage Restoration in Bonita Springs, FL | 24/7';
-const description = 'Imperial River flooding, coastal condo leaks and seasonal homes: Bonita Springs water damage help, answered 24/7.';
+// Page content replaced 2026-12-15 with owner paste paste-bonita-springs-2026-12-15.md verbatim, generated programmatically.
+// Trust strip rendered. Exactly 7 bracket links. Call buttons number only. Images/alts unchanged (hero/river real, services illustration stays). No geo-tags inner page.
+const title = 'Water Damage Restoration in Bonita Springs, FL | River & Condos';
+const description = "Imperial River water in the house, a condo leak or a seasonal home found wet in Bonita Springs? Call 239-356-3708 at any hour. Safe start, dried to readings.";
 const canonical = 'https://fortmyerswaterdamagerestoration.us/bonita-springs/';
-
-// Image slots render only when the real frame file exists; otherwise honestly empty.
-// NO geo-tagging on this page: the owner's sitewide rule is EXACTLY 5 geo-tagged
-// images overall, all 5 on the homepage. Zero geo-tags on inner pages.
-// NOTE: this paste carries NO trust line at all, so this page has NO trust strip
-// section - nothing invented (same as commercial/cabinets/floors/appliance-leak/cost/
-// insurance/cape-coral/lehigh-acres/north-fort-myers/fort-myers-beach/estero).
-// It also has NO "At a glance" table - nothing invented.
-// NOTE (ONE intro paragraph, not two): the single intro paragraph goes in the
-// HERO as the lede, with the hero-cta Call button directly after it - the same
-// as pages 1-6, 20, 21, 22, 23, 24, 25 and 26. That satisfies the owner's
-// Call-button-after-intro rule (the button directly follows the intro); there is
-// NO separate intro section and NO second intro-cta button on this page.
-// NOTE (KEYWORD PLAN - SEO metadata only): the paste opens with Primary / Secondary /
-// Tertiary keywords. Like the keyword plan on pages 15, 21, 22, 23, 24, 25 and 26,
-// they are NOT rendered, NOT in schema, and their words are EXCLUDED from the word-diff
-// (documented in qa/verify-bonita-springs.py). Do NOT render the keyword words anywhere.
-// NOTE ("Call-to-Action" heading - paste-structure marker, NOT visible copy, owner's
-// order 2026-11-30 ~03:13 PKT: "esi intro ctr final ct esi cheezye jo hisa na ho
-// nikal do simple"): the closing CTA is JUST the paragraph inside the closing band
-// with the Call button - NO "Call-to-Action" heading above it, and NO separate
-// "Call 239-356-3708 · Answered 24/7..." closing line. The word-diff excludes that
-// label (documented in qa/verify-bonita-springs.py). There is NO closing H2 on this
-// page; H2 count is 7 (6 content + FAQ).
-// NOTE (FAQ heading): the FAQ heading is the single word "FAQ" as pasted - NOT
-// "Frequently Asked Questions". Render it as pasted.
-// NOTE (BREADCRUMB - 3 levels): the schema BreadcrumbList is
-// Home (/) > Service Areas (/areas/) > Bonita Springs (/bonita-springs/). All three items
-// render visibly. The /areas/ page IS built, so the "Service Areas" breadcrumb item
-// is a LINK to /areas/ (retrofit 2026-11-30, owner's order "breadcrumb toota howa
-// na ho" - the pending link recorded in qa/FINDINGS-bonita-springs.md is now CONNECTED).
-// The schema breadcrumb stays VERBATIM (it is schema, not a visible link).
-// The current item is plain as usual.
-// NOTE (BREADCRUMB WORD-DIFF - no exclusion needed, like Cape Coral, unlike
-// Lehigh Acres): the paste body DOES contain standalone "home" (7x by the verifier's
-// tokenizer), "service" (2x) and "areas" (2x), so every breadcrumb word is a paste
-// word. The middle crumb is now a link to /areas/ (retrofit 2026-11-30); no data-chrome needed.
-// NOTE ("Why the river keeps rising after the rain stops" sub-label): inside the
-// first H2 section, after the 3 numbered steps, the paste has that standalone line
-// followed by its paragraph. It is rendered as a BOLD LABEL (<p><strong>...</strong></p>),
-// NOT a heading tag - following the "At a glance" precedent on pages 9-11 and the
-// "Coach home" label on page 26. The paste gives no heading marker. Recorded in
-// qa/FINDINGS-bonita-springs.md. The parenthetical annotation after the line in the
-// paste file ("(bold label, not a heading — see header note)") is a file note, NOT
-// copy - it is stripped in the verifier's expected words.
-// NOTE (ZIP section is a PARAGRAPH, not a table, on this page - like Lehigh Acres,
-// North Fort Myers, Fort Myers Beach and Estero): "ZIP Codes" is one paragraph
-// listing 34134 and 34135. Render it as a paragraph - do NOT turn it into a table.
-// FLAG: ZERO internal body links - this paste carries NO [link → ...] annotations;
-// all mentions stay PLAIN TEXT per the standing rule.
 const hasHero = existsSync('public/images/bonita-springs-hero.jpg');
 const hasRiver = existsSync('public/images/bonita-springs-river.jpg');
 const hasServices = existsSync('public/images/bonita-springs-services.jpg');
@@ -66,7 +18,6 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
     <script type="application/ld+json" set:html={schemaRaw}></script>
   </Fragment>
 
-  <!-- ============ HERO (Everett inner pattern: breadcrumb + split photo card) ============ -->
   <section class="hero hero--inner-page">
     <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
       <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
@@ -76,14 +27,13 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
     <div class="container hero-inner">
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><a href="/areas/">Service Areas</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Damage Restoration in Bonita Springs, FL</span></p>
-        <h1>Water Damage Restoration <span class="accent">in Bonita Springs, FL</span>: River Flooding, Condos and Seasonal Homes</h1>
-        <p class="lede">Water damage restoration in Bonita Springs often means waiting for the Imperial River to drop before anyone can safely start. Call <a href="tel:+12393563708">239-356-3708</a>, answered 24/7, and we start with moisture readings, not guesses.</p>
+        <h1>Water Damage Restoration <span class="accent">in Bonita Springs, FL</span></h1>
+        <p class="lede">River water in the house, a condo leak from above, or your Bonita Springs home found wet after the summer? Stay out until it&#x27;s safe, photograph the waterline, and call 239-356-3708.</p>
         <div class="hero-cta">
           <a class="btn-call" href="tel:+12393563708">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Call 239-356-3708
+            239-356-3708
           </a>
-          <p class="hero-note">Answered 24/7.</p>
         </div>
       </div>
       <figure class="hero-photo">
@@ -106,171 +56,155 @@ const hasServices = existsSync('public/images/bonita-springs-services.jpg');
     <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
   </div>
 
-  <!-- ============ IMPERIAL RIVER FLOODING IN BONITA SPRINGS: WHEN IS IT SAFE TO START CLEANUP? ============ -->
-  <section class="section section--white">
+  <section class="trust-strip" aria-label="What you get">
     <div class="container">
-      <div class="section-head">
-        <h2>Imperial River Flooding in Bonita Springs: When Is It Safe to Start Cleanup?</h2>
-      </div>
-      <div class="split">
-        <div class="split-text">
-          <p>Not while the water is still up. The order is:</p>
-          <ol class="steps">
-            <li><strong>While the river is high:</strong> stay out of the water, keep the power off at wet areas and photograph the waterline from a safe spot.</li>
-            <li>Once it has receded and officials say it is safe: go in with boots, gloves and an N95 mask, and photograph every room before moving anything.</li>
-            <li><strong>Start removal right away:</strong> floodwater is Category 3 even when it looks clear, and mold can start within 24 to 48 hours. Wet drywall, insulation, carpet and pad usually come out before drying.</li>
-          </ol>
-          <p><strong>Why the river keeps rising after the rain stops</strong></p>
-          <p>The Imperial River carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes. A clear sky does not mean the water has peaked.</p>
-        </div>
-        {hasRiver && (
-          <figure class="figure">
-            <img src="/images/bonita-springs-river.jpg" alt="A flooded residential street with a 20 mile per hour sign standing in the floodwater in front of Florida homes" width="1200" height="866" loading="lazy" />
-          </figure>
-        )}
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">What the water touched</th><th scope="col">Usual call</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Drywall, insulation, carpet and pad</td><td>Remove</td></tr>
-            <tr><td>Particle board and soft furniture cabinets</td><td>Usually remove</td></tr>
-            <tr><td>Solid wood furniture and hard surfaces</td><td>Often cleaned and dried</td></tr>
-            <tr><td>Electronics and appliances that were in the water</td><td>Do not power on; have a technician look</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Rising river water is a flood-policy matter, not a standard homeowners one, and new flood policies usually have a waiting period.</p>
+      <div class="trust-item"><strong>Answered 24/7, storm weeks included</strong></div>
+      <div class="trust-item"><strong>Cleanup timed to the river, not just the rain</strong></div>
+      <div class="trust-item"><strong>Waterline photographed before anything is cut</strong></div>
+      <div class="trust-item"><strong>Home watch and managers can call for owners up north</strong></div>
     </div>
   </section>
 
-  <!-- ============ WATER DAMAGE SERVICES IN BONITA SPRINGS ============ -->
   <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>Water Damage Services in Bonita Springs</h2>
+        <h2>Water damage restoration in Bonita Springs: when is it safe to start?</h2>
       </div>
-      <div class="split">
-        {hasServices && (
-          <figure class="figure">
-            <img src="/images/bonita-springs-services.jpg" alt="Illustration of a living room being dried with a blue air mover and furniture covered in plastic sheeting" width="917" height="470" loading="lazy" />
-          </figure>
-        )}
-        <div class="split-text">
-          <ul>
-            <li>Imperial River flooding cleanup in Bonita Springs: flood-cut, clean and dry after the water has gone down.</li>
-            <li>Coastal condo water damage in Bonita Springs: leaks between units and from shared risers.</li>
-            <li>Seasonal home water damage in Bonita Springs: leaks that ran while owners were away for the summer.</li>
-            <li>AC leak cleanup in Bonita Springs: condensate drains that clog in humid weather.</li>
-            <li>Water heater leak cleanup in Bonita Springs: tanks and fittings aging in salt air.</li>
-            <li>Water damaged floor repair in Bonita Springs: tile and wood after flooding or a slow leak.</li>
-            <li>Emergency water removal in Bonita Springs and structural drying in Bonita Springs: extraction first, then readings logged daily.</li>
-            <li>Sewage cleanup in Bonita Springs: backups and flood-related contamination.</li>
-            <li>Burst pipe cleanup in Bonita Springs: failed supply lines.</li>
-          </ul>
-        </div>
-      </div>
+      <p>Fort Myers Water Damage Restoration Pros handles Imperial River flood cleanup, condo leaks and seasonal home water damage in Bonita Springs, ZIP codes 34134 and 34135, from Bonita Bay to the neighborhoods along the river. Phone: 239-356-3708.</p>
+      <p>After a storm, often later than people expect. The Imperial River can keep rising for a while after the rain stops, so cleanup starts once the water has gone down and officials say it&#x27;s safe, not when the sky clears. Then it has to start fast. River water is Category 3 even when it looks clear, and mold can start within 24 to 48 hours, so wet drywall, insulation, carpet and pad usually come out before drying.</p>
     </div>
   </section>
 
-  <!-- ============ ZIP CODES ============ -->
   <section class="section section--white">
     <div class="container">
       <div class="section-head">
-        <h2>ZIP Codes</h2>
+        <h2>Why the river keeps rising after the rain stops</h2>
       </div>
-      <p>34134 and 34135, from the coast and Bonita Bay to neighborhoods along the Imperial River.</p>
-    </div>
-  </section>
-
-  <!-- ============ AWAY FOR THE SUMMER? WHO CHECKS THE HOUSE ============ -->
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head">
-        <h2>Away for the Summer? Who Checks the House</h2>
-      </div>
-      <p>Ask a neighbor, home watch service or property manager to photograph each room, check ceilings and floors, and call 239-356-3708 if they find water. Shut off the main water and set the AC to control humidity before you leave. After any storm, have someone look as soon as it is safe.</p>
-    </div>
-  </section>
-
-  <!-- ============ UTILITIES AND PERMITS ============ -->
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head">
-        <h2>Utilities and Permits</h2>
-      </div>
-      <p>Bonita Springs Utilities, a member-owned cooperative, supplies water and sewer; call them about a leak at the meter or a backup in the public line. Pipes inside the home are yours. Bonita Springs is an incorporated city, so repair permits and the 50% rule for flood-zone homes go through the City&rsquo;s building department. Keep photos and invoices for every repair. The insurance page covers the claim clock.</p>
-    </div>
-  </section>
-
-  <!-- ============ THE FIRST HOUR AFTER A LEAK ============ -->
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head">
-        <h2>The First Hour After a Leak</h2>
-      </div>
+      {hasRiver && (
+        <figure class="figure">
+          <img src="/images/bonita-springs-river.jpg" alt="A flooded residential street with a 20 mile per hour sign standing in the floodwater in front of Florida homes" width="1200" height="866" loading="lazy" />
+        </figure>
+      )}
+      <p>The Imperial River carries water from a large inland watershed that starts east of I-75. Rain that fell far from town keeps draining toward the river for a while after the storm has passed, so the water in low neighborhoods near the river and its creeks can peak a day or more later. A clear sky doesn&#x27;t mean the water has peaked.</p>
+      <p>The order:</p>
       <ul>
-        <li>Shut off the water at the main and cut power to wet areas.</li>
-        <li>Photograph everything before moving it.</li>
-        <li>Call management if you are in a condo.</li>
-        <li>Start drying the same day. The order is on the <a href="/first-hour-checklist/">first-hour checklist</a>.</li>
+        <li>While the river is high: stay out of the water, keep the power off in wet areas, and photograph the waterline from somewhere safe.</li>
+        <li>Once it has gone down and officials say it&#x27;s safe: go in with boots, gloves and an N95 mask, and photograph every room before you move anything.</li>
+        <li>Then start removal right away, the same day if you can.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ FAQ - ALWAYS OPEN, never collapsed ============ -->
-  <section class="section section--paper" id="faq">
+  <section class="section section--paper">
     <div class="container">
       <div class="section-head">
-        <h2>FAQ</h2>
+        <h2>What river water usually means for what&#x27;s inside</h2>
+      </div>
+      <ul>
+        <li>Drywall, insulation, carpet and pad: removed.</li>
+        <li>Particle board cabinets and upholstered furniture: usually removed.</li>
+        <li>Solid wood furniture and hard surfaces: often cleaned, disinfected and dried.</li>
+        <li>Electronics and appliances that sat in the water: don&#x27;t power them on; have a technician look first.</li>
+      </ul>
+      <p>Rising river water is a flood-policy matter, not a standard homeowners one, and new flood policies usually have a waiting period, so check your coverage before storm season.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Water damage services in Bonita Springs</h2>
+      </div>
+      {hasServices && (
+        <figure class="figure">
+          <img src="/images/bonita-springs-services.jpg" alt="Illustration of a living room being dried with a blue air mover and furniture covered in plastic sheeting" width="917" height="470" loading="lazy" />
+        </figure>
+      )}
+      <ul>
+        <li><a href="/flood-cleanup/">Imperial River flood cleanup in Bonita Springs</a>: flood cuts, washing and disinfection, then drying after the water has gone down.</li>
+        <li><a href="/condo-leak/">Coastal condo water damage in Bonita Springs</a>: leaks between units and from shared risers, with separate records for each owner.</li>
+        <li><a href="/vacant-home/">Seasonal home water damage in Bonita Springs</a>: leaks that ran while owners were away for the summer.</li>
+        <li><a href="/ac-leak/">AC leak cleanup in Bonita Springs</a>: condensate drains that clog in humid weather.</li>
+        <li><a href="/burst-pipe/">Water heater and supply line cleanup in Bonita Springs</a>: tanks and fittings aging faster in salt air near the coast.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>Away for the summer? Who checks the house</h2>
+      </div>
+      <p>Ask a neighbor, a home watch service or your property manager to photograph each room and check the ceilings and floors on a schedule, and to call 239-356-3708 if they find water. Before you leave, shut off the main water and set the AC to control humidity. After any storm, have someone look as soon as it&#x27;s safe, and again a few days later, because wind-driven rain often shows up late along a window wall.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head">
+        <h2>Utilities and permits</h2>
+      </div>
+      <p>Bonita Springs Utilities, a member-owned cooperative, supplies water and sewer. Call them about a leak at the meter or a backup in the public line; pipes inside the home are yours.</p>
+      <p>Bonita Springs is an incorporated city, so repair permits, and the 50% rule for flood-zone homes, go through the City&#x27;s building department. Keep photos and invoices for every repair.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head">
+        <h2>The first hour after an indoor leak</h2>
+      </div>
+      <ul>
+        <li>Shut off the water at the main, and cut power to wet areas.</li>
+        <li>Photograph everything before you move it.</li>
+        <li>In a condo, call management.</li>
+        <li>Start drying the same day.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Questions from Bonita Springs homeowners</h2>
       </div>
       <div class="faq-list">
         <div class="faq-item">
-          <h3>Is there 24-hour water damage help in Bonita Springs?</h3>
-          <p>Yes. Call 239-356-3708, answered 24/7, for water damage anywhere in Bonita Springs, including nights, weekends and holidays.</p>
-        </div>
-        <div class="faq-item">
           <h3>Does the Imperial River flood homes?</h3>
-          <p>It can, especially in low-lying neighborhoods near the river and its creeks after heavy rain or a hurricane. Check your flood zone and flood coverage before storm season.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Why does the Imperial River keep rising after the rain stops?</h3>
-          <p>The river carries water from a large inland watershed that starts east of I-75, so rain that fell far from town keeps reaching it for a while after the storm passes.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Is Imperial River flooding covered by homeowners insurance?</h3>
-          <p>No. Rising river water is flood damage, which a flood policy covers and a standard homeowners policy generally does not.</p>
+          <p>It can, especially low-lying neighborhoods near the river and its creeks after heavy rain or a hurricane. Check your flood zone and flood coverage before storm season.</p>
         </div>
         <div class="faq-item">
           <h3>Should I wait for the river to go down before cleanup?</h3>
-          <p>Yes. Wait until the water has receded and officials say it is safe. Then photograph everything and start removing wet materials right away, because mold can start within 24 to 48 hours.</p>
+          <p>Yes. Wait until the water has receded and officials say it&#x27;s safe. Then photograph everything and start removing wet materials right away.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is Imperial River flooding cleanup in Bonita Springs covered by homeowners insurance?</h3>
+          <p>No. Rising river water is flood damage, which a flood policy covers and a standard homeowners policy generally doesn&#x27;t. Wind-driven rain through a damaged roof in the same storm is usually a separate homeowners claim.</p>
         </div>
         <div class="faq-item">
           <h3>Who supplies water and sewer in Bonita Springs?</h3>
-          <p>Bonita Springs Utilities, a member-owned cooperative. Call them about a leak at the meter or a backup in the public sewer line; pipes inside the home are yours.</p>
+          <p>Bonita Springs Utilities, a member-owned cooperative. Call them about a leak at the meter or a backup in the public sewer.</p>
         </div>
         <div class="faq-item">
-          <h3>Who can check my Bonita Springs home after a storm while I am away?</h3>
-          <p>A neighbor, home watch service or property manager. Ask them to photograph each room, check ceilings and floors, and call 239-356-3708 if they find water.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Do you also cover <a href="/estero/">Estero</a> and Fort Myers?</h3>
-          <p>Yes. Help is available across Lee County, including Estero, Fort Myers, Cape Coral, Lehigh Acres and Fort Myers Beach. Call 239-356-3708.</p>
+          <h3>Can my home watch service call for me while I&#x27;m up north?</h3>
+          <p>Yes. Have them call 239-356-3708 with the address and photos, and keep your phone handy to approve the written scope.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ CLOSING CTA (no heading: "Call-to-Action" is a paste-structure label, NOT visible copy - owner's order 2026-11-30 ~03:13 PKT) ============ -->
   <section class="section section--dark closing">
     <div class="container">
-      <p>River water in the house or a seasonal home found wet? Call 239-356-3708, answered 24/7. Stay out until it is safe, photograph the waterline, and we start with readings.</p>
+      <div class="section-head">
+        <h2>River water in the house or a seasonal home found wet?</h2>
+      </div>
+      <p>Stay out until it&#x27;s safe, photograph the waterline and call 239-356-3708 at any hour. Tell us how high the water rose and whether it has gone down.</p>
+      <p>Nearby: <a href="/estero/">water damage restoration in Estero</a> and every Lee County area on <a href="/areas/">service areas</a>.</p>
       <a class="btn-call" href="tel:+12393563708">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Call 239-356-3708
+        239-356-3708
       </a>
     </div>
   </section>
+
 </Layout>
