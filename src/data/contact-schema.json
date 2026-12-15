@@ -5,7 +5,7 @@
       "@type": "ContactPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/contact/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/contact/",
-      "name": "Contact Fort Myers Water Damage Restoration Pros | 24/7",
+      "name": "Contact Fort Myers Water Damage Restoration Pros | 239-356-3708",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -18,7 +18,9 @@
       "inLanguage": "en-US",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-      }
+      },
+      "headline": "Contact Fort Myers Water Damage Restoration Pros",
+      "description": "Call 239-356-3708 at any hour for water damage in Fort Myers and Lee County. What to have ready, what happens next, and how to call for a home you're away from."
     },
     {
       "@type": "BreadcrumbList",
@@ -47,18 +49,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can you tell me the total over the phone?",
+          "name": "Can you tell me what it will cost over the phone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not an exact total. It depends on how far water spread inside walls and under flooring, which has to be measured on site. You get the scope in writing before any work beyond emergency water removal."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you cover my city?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fort Myers, Cape Coral, Lehigh Acres, North Fort Myers, Fort Myers Beach, Estero and Bonita Springs are covered. If you are nearby and not sure, call and ask."
+            "text": "Not an exact amount. It depends on how far the water spread inside walls and under flooring, which has to be measured on site. You get the scope in writing before any work beyond emergency water removal."
           }
         },
         {
@@ -66,15 +60,7 @@
           "name": "Should I call my insurer first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Stop the water and make it safe first, then report the loss to your insurer as soon as you can."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I call for a home I am not at right now?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Owners, landlords, property managers and family members call for homes all the time. Have someone ready to open the door, and the gate or building access details on hand."
+            "text": "Stop the water and make it safe first, then report the loss to your insurer yourself as soon as you can."
           }
         },
         {
@@ -82,7 +68,15 @@
           "name": "I rent my home. Should I call you or my landlord?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tell your landlord or property manager right away, because Florida law generally makes the landlord responsible for keeping the plumbing in working order and repairs are usually theirs to arrange. Your renters policy covers your belongings."
+            "text": "Tell your landlord or property manager right away. Florida law generally makes the landlord responsible for keeping the plumbing in working order, so repairs are usually theirs to arrange. Your renters policy covers your belongings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work on businesses as well as homes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: offices, shops, restaurants, plazas and vacation rentals. Have the property manager's contact ready when you call."
           }
         }
       ]
