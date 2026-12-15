@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Estero verifier: word-diff vs paste, schema, structure, contrast, links.
-Run: python3 qa/verify-estero.py  (from ~/workspace/fort-myers-astro)
-Exit 0 = all gates pass, 1 = defect found. No network needed.
+"""estero verifier: word-diff vs paste, schema, structure, contrast, links.
+Source: paste-estero-2026-12-15.md verbatim; trust strip rendered.
+Links exactly 7 bracket annotations. Chrome: breadcrumb + hero badge.
 """
+
 import json, re, sys, html as H
 from collections import Counter
 from html.parser import HTMLParser
 
 ROOT = __file__.rsplit('/qa/', 1)[0]
-PASTE = f'{ROOT}/paste-estero-2026-11-30.md'
+PASTE = f'{ROOT}/paste-estero-2026-12-15.md'
 DIST = f'{ROOT}/dist/estero/index.html'
+TITLE = 'Water Damage Restoration in Estero, FL | Condos & Coach Homes'
+META = 'Condo leak from above, an AC closet overflow or a seasonal home found wet in Estero? Call 239-356-3708 at any hour. Gate access arranged, dried to readings.'
+H1 = 'Water Damage Restoration in Estero, FL'
 failures = []
 
 def check(name, ok, detail=''):
@@ -24,62 +28,30 @@ def tokens(text):
     text = text.lower()
     out = []
     for t in text.split():
-        # '*' is stripped too: the paste file marks the "Coach home: condo or
-        # HOA?" label in markdown bold (**...**), which the page renders as
-        # plain bold text without asterisks. Without this, "**coach" and
-        # "hoa?**" would read as removed words (own catch, first run: SET
-        # removed ['**coach', 'hoa?**'] — page correct, tokenizer wrong).
-        t = t.strip('.,;:!?()[]{}"\'*')
+        t = t.strip('.,;:!?()[]{}"\'')
         if t:
             out.append(t)
     return out
 
 # ---------- expected words from paste ----------
 paste = open(PASTE, encoding='utf-8').read()
-# Content starts at the "## H1:" section. Everything before it is excluded:
-# the header notes, the SEO fields table AND the KEYWORD PLAN (Primary /
-# Secondary / Tertiary) — SEO metadata only, NOT rendered, NOT in schema,
-# words EXCLUDED from the word-diff (documented exclusion, same as the
-# keyword plan on pages 15, 21, 22, 23, 24 and 25).
-content = paste.split('## H1:', 1)[1].split('## JSON-LD schema', 1)[0]
-# LABEL EXCLUSION — "Call-to-Action": the closing heading is a paste-structure
-# marker, NOT visible copy (owner's order 2026-11-30 ~03:13 PKT: remove the labels,
-# keep it simple). In this paste the heading line is "## Final CTA (heading label
-# only — do NOT render; see header note)" and the words "Call-to-Action" themselves
-# live only in the header notes (already excluded above). Strip the whole heading
-# line so none of its label words ("Final", "CTA", "heading", "label") enter
-# expected words. Remove it BEFORE the generic H2-strip below.
-content = re.sub(r'(?m)^## Final CTA \(heading label only.*$', ' ', content)
-# ANNOTATION EXCLUSION — "(bold label, not a heading — see header note)": a
-# save-time annotation on the "Coach home: condo or HOA?" line in the paste file,
-# NOT paste content. Strip the whole parenthetical so its words ("bold", "label",
-# "not", "a", "heading", "see", "header", "note") never enter expected words.
-content = re.sub(r'\(bold label, not a heading \u2014 see header note\)', ' ', content)
-content = re.sub(r'(?m)^## H2: ', ' ', content)
-content = re.sub(r'(?m)^## FAQ$', ' ', content)  # paste-structure marker, not copy
-content = content.replace('|', ' ').replace('\u2022', ' ')
-content = re.sub(r'(?m)^\s*\d+\.\s*', ' ', content)
+check('paste Title line exact', f'Title: {TITLE}' in paste or f'title: {TITLE}' in paste)
+check('paste Meta line exact', f'Meta Description: {META}' in paste)
+check('paste H1 line exact', f'H1: {H1}' in paste)
+check('paste has exactly 7 bracket link annotations',
+      re.findall(r'\[(https://[^\]]+)\]', paste) == ['https://fortmyerswaterdamagerestoration.us/condo-leak/', 'https://fortmyerswaterdamagerestoration.us/ac-leak/', 'https://fortmyerswaterdamagerestoration.us/vacant-home/', 'https://fortmyerswaterdamagerestoration.us/burst-pipe/', 'https://fortmyerswaterdamagerestoration.us/flood-cleanup/', 'https://fortmyerswaterdamagerestoration.us/bonita-springs/', 'https://fortmyerswaterdamagerestoration.us/areas/'])
+content = paste.split('H1:', 1)[1]                      # body starts at H1
+content = re.sub(r'(?m)^H[23]: ', ' ', content)          # structure labels
+content = re.sub(r'(?m)^Trust strip:$', ' ', content)
+content = content.replace('Button: Call 239-356-3708', '239-356-3708')  # number-only button
+content = re.sub(r'\[https://fortmyerswaterdamagerestoration\.us[^\]]*\]', ' ', content)
 expected = Counter(tokens(content))
-# EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
-# breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
-# line was removed from every hero. Its words are paste words, so subtract
-# the eyebrow's tokens from expected once — the rendered page no longer
-# carries them, and word-diff must stay 0 (chrome exclusion, same pattern
-# as the breadcrumb exclusions).
-EYEBROW_TOKENS = Counter(tokens("Water damage restoration in Estero"))
-
+# rendered chrome (exact): breadcrumb + hero badge
+expected += Counter(tokens(f'Home Service Areas {H1}'))
+expected += Counter(tokens('Answered 24/7 Call 239-356-3708'))
 
 # ---------- page words from <main> (excluding [data-chrome]) ----------
 raw = open(DIST, encoding='utf-8').read()
-
-# BREADCRUMB CHROME EXCLUSION (documented, page-14 precedent): the paste body
-# DOES contain standalone "home" (7x by the verifier's tokenizer) and "areas"
-# (4x), but NOT singular "service" — the H2 says "Services" (plural). So the
-# breadcrumb's "Service Areas" nav label would inject the non-paste word
-# "service" into the word-diff. The breadcrumb paragraph is stripped from the
-# word-diff input ONLY; the breadcrumb itself is still verified visible (gates
-# below) and its current-item text is paste words.
-raw_nobc = re.sub(r'<p class="breadcrumb">.*?</p>', '', raw, flags=re.S)
 
 class MainText(HTMLParser):
     def __init__(self):
@@ -99,167 +71,88 @@ class MainText(HTMLParser):
         if self.in_main and not self.skip and self.chrome_depth == 0:
             self.out.append(data)
 
-p = MainText(); p.feed(raw_nobc)
+p = MainText(); p.feed(raw)
 page = Counter(tokens(' '.join(p.out)))
-# Apply the eyebrow exclusion AFTER the page tokens are known: subtract the
-# eyebrow's tokens, but never drop a word to zero while the rendered page
-# still carries it elsewhere (e.g. the H1) — otherwise the word-diff would
-# report it as inserted. (First version subtracted outright and zeroed
-# homepage 'fl' + disclaimer 'disclaimer'; fixed 2026-11-30.)
-for _w, _c in EYEBROW_TOKENS.items():
-    if page.get(_w, 0) > 0 and expected.get(_w, 0) - _c < 1:
-        expected[_w] = 1
-    else:
-        expected -= Counter({_w: _c})
-
-
-set_inserted = sorted(set(page) - set(expected))
-set_removed = sorted(set(expected) - set(page))
 multi_inserted = {w: c for w, c in (page - expected).items()}
 multi_removed = {w: c for w, c in (expected - page).items()}
-print(f"page words: {sum(page.values())} | paste words: {sum(expected.values())}")
-print(f"SET inserted (must be []): {set_inserted}")
-print(f"SET removed (must be []): {set_removed}")
-print(f"MULTISET inserted repeats (all must be paste words): {multi_inserted}")
+print(f"page words: {sum(page.values())} | paste+chrome words: {sum(expected.values())}")
+print(f"MULTISET inserted (must be {{}}): {multi_inserted}")
 print(f"MULTISET removed (must be {{}}): {multi_removed}")
-check('word-diff SET inserted = 0', not set_inserted, str(set_inserted))
-check('word-diff SET removed = 0', not set_removed, str(set_removed))
-check('word-diff MULTISET removed = 0', not multi_removed, str(multi_removed))
-check('word-diff MULTISET inserted are repeats only', all(w in expected for w in multi_inserted), str(multi_inserted))
-check('breadcrumb "Home" is a paste word ("home" in expected tokens)', expected.get('home', 0) >= 1, f"count {expected.get('home', 0)}")
-check('breadcrumb "areas" is a paste word ("areas" in expected tokens)', expected.get('areas', 0) >= 1, f"count {expected.get('areas', 0)}")
-check('breadcrumb "service" is NOT a paste word (H2 says "Services" plural) — hence the chrome exclusion above',
-      expected.get('service', 0) == 0, f"count {expected.get('service', 0)}")
-check('"Call-to-Action" label NOT rendered as a heading', '<h2>Call-to-Action</h2>' not in raw)
-check('keyword plan NOT rendered (no "Primary keyword" / "Secondary keyword" / "Tertiary keyword" labels)',
-      'Primary keyword' not in raw and 'Secondary keyword' not in raw and 'Tertiary keyword' not in raw)
-check('keyword phrases NOT rendered contiguously ("water damage restoration Estero" / "condo water damage Estero" / "AC closet overflow Estero")',
-      'water damage restoration Estero' not in raw and 'condo water damage Estero' not in raw and 'AC closet overflow Estero' not in raw)
+check('word-diff EXACT (inserted = {})', not multi_inserted, str(multi_inserted))
+check('word-diff EXACT (removed = {})', not multi_removed, str(multi_removed))
+check('old page copy gone', all(x not in raw for x in ('Who Pays When Water Damages an Estero Condo', 'ZIP Code and Access', 'Utilities: Who Do You Call?', 'The First Hour in a Condo', 'Call 24/7')))
 check('0 em/en dashes in dist page', '\u2014' not in raw and '\u2013' not in raw)
 check('no byline words: no "sheza" anywhere', 'sheza' not in raw.lower())
-check('no "page tags" anywhere', 'page tags' not in raw.lower())
-check('no date line "nov 30, 2026" anywhere', 'nov 30, 2026' not in raw.lower())
+check('no price figures ($ amounts) on page', not re.search(r'\$[0-9]', raw))
 
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
-check('H2 == 8 (7 content + FAQ; NO closing H2 — "Call-to-Action" is a label, not a heading)', len(re.findall(r'<h2[ >]', raw)) == 8, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 16 (8 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 16, f"found {len(re.findall(r'<h3[ >]', raw))}")
-check('title 50 chars', '<title>Water Damage Restoration in Estero, FL | 24/7 Help</title>' in raw
-      and len('Water Damage Restoration in Estero, FL | 24/7 Help') == 50)
-check('meta description present (134 chars)', "Condo leak from above or an AC closet overflow? Estero water damage help for coach homes, villas and gated communities, answered 24/7." in raw
-      and len("Condo leak from above or an AC closet overflow? Estero water damage help for coach homes, villas and gated communities, answered 24/7.") == 134)
+h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
+check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
+check('H2 == 10 (paste H2s incl. FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 10,
+      f"found {len(re.findall(r'<h2[ >]', raw))}")
+check('H3 == 13 (5 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 13,
+      f"found {len(re.findall(r'<h3[ >]', raw))}")
+check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE.replace(chr(38), chr(38)+"amp;")}</title>' in raw)
+check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
 check('canonical /estero/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/estero/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
-check('FAQ items visible == 8', len(re.findall(r'class="faq-item"', raw)) == 8)
-check('no <details> accordion anywhere', '<details' not in raw)
+check('FAQ items visible == 5', len(re.findall(r'class="faq-item"', raw)) == 5)
+check('no <details> accordion anywhere (FAQs open)', '<details' not in raw)
 faq_html = re.findall(r'<div class="faq-item">\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>', raw, re.S)
-faq_answer_links = sorted(set(h for _, a in faq_html for h in re.findall(r'href="([^"]+)"', a)))
-check('FAQ answers contain only the intended links (owner order 2026-11-30 ~13:02 PKT)', len(faq_html) == 8 and faq_answer_links == ['/cape-coral/'], str(faq_answer_links))
-check('FAQ H2 is literally "FAQ" as pasted (NOT "Frequently Asked Questions")', '<h2>FAQ</h2>' in raw)
-check('tables == 1 (who pays 3x4)', len(re.findall(r'<table>', raw)) == 1, f"found {len(re.findall(r'<table>', raw))}")
-check('numbered lists == 0 (no <ol class="steps"> on this page)', len(re.findall(r'<ol class="steps">', raw)) == 0, f"found {len(re.findall(r'<ol class=\"steps\">', raw))}")
-main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
-check('bullet lists == 3 in <main> (services 8 + back-for-season 5 + first-hour 4)', len(re.findall(r'<ul>', main_html)) == 3, f"found {len(re.findall(r'<ul>', main_html))}")
-# Breadcrumb: 3 levels, visible. Home is a link; "Service Areas" is a LINK to
-# /areas/ (the /areas/ page is built - retrofit 2026-11-30, owner's order);
-# the current item is plain as usual.
-_crumb = raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0]
-check('breadcrumb visible (Home link, Service Areas linked, current plain)',
-      '<a href="/">Home</a>' in _crumb and '>Service Areas<' in _crumb and 'Water Damage Restoration in Estero, FL</span>' in _crumb)
-check('breadcrumb "Service Areas" IS a link to /areas/ (retrofit 2026-11-30)',
-      'href="/areas/"' in _crumb)
-check('breadcrumb current NOT a link', 'href="/estero/"' not in _crumb)
-check('address NOT in schema (lives on homepage #org only)', '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
+check('breadcrumb visible (Home + Service Areas links, current = H1, plain)',
+      '<a href="/">Home</a>' in raw and '<a href="/areas/">Service Areas</a>' in raw and f'<span class="crumb-current">{H1}</span>' in raw)
+check('breadcrumb current NOT a link',
+      'href="/estero/"' not in raw.split('<p class="breadcrumb">', 1)[1].split('</p>', 1)[0])
+check('address NOT in schema (lives on homepage #org only)',
+      '"address"' not in raw.split('application/ld+json')[1].split('</script>')[0])
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
-check('closing CTA paragraph present verbatim (phone inside, one paragraph, NO heading above it)',
-      'Condo ceiling dripping or the AC closet floor wet? Call 239-356-3708, answered 24/7. Shut off the water, photograph it, tell management, and we start with readings.' in raw)
-check('NO separate "Call 239-356-3708 \u00b7 Answered 24/7..." closing line (none in paste)',
-      'Call 239-356-3708 \u00b7 Answered 24/7' not in raw)
-check('NO trust strip (paste has no trust line — nothing invented)',
-      'trust-strip' not in raw and 'class="trust-item"' not in raw)
-check('NO "At a glance" table (none in paste — nothing invented)',
-      'At a glance' not in raw)
-check('NO separate intro section (single intro paragraph lives in the hero lede, like pages 1-6, 20, 21, 22, 23, 24 and 25)',
-      'intro-cta' not in raw)
-# CALL-BUTTON-AFTER-INTRO RULE (owner's standing order 2026-11-30 ~02:54 PKT): a real
-# Call button must appear right after the intro. On this page the intro is ONE
-# paragraph and lives in the HERO as the lede, so the hero-cta button directly
-# after it satisfies the rule (same as pages 1-6, 20, 21, 22, 23, 24 and 25).
-_hero = raw.split('<p class="lede">', 1)[1].split('</section>', 1)[0]
-check('intro Call button present right after intro paragraph in hero (btn-call, tel link, "Call 239-356-3708")',
-      '<div class="hero-cta">' in _hero and '<a class="btn-call" href="tel:+12393563708">' in _hero
-      and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
-check('intro paragraph is the lede (starts "Water damage restoration in Estero often starts with a paperwork question")',
-      'Water damage restoration in Estero often starts with a paperwork question: whose pipe, whose policy, whose gate.' in raw)
-check('"Coach home: condo or HOA?" rendered as a BOLD LABEL, not a heading tag (paste gives no heading marker)',
-      '<p><strong>Coach home: condo or HOA?</strong></p>' in raw)
-check('no H2/H3 carries "Coach home: condo or HOA?"',
-      '<h2>Coach home' not in raw and '<h3>Coach home' not in raw)
-check('who-pays table present (4 rows)',
-      all(x in raw for x in ['<td>Leak from a unit above, from a shared riser or from the roof</td>', '<td>Your own water heater, AC closet drain or appliance</td>', '<td>Flood from outside, such as river or heavy rain water</td>', '<td>Water in a villa or coach home</td>']))
-check('718.111(11) paragraph present', 'Florida Statute 718.111(11) generally puts the building and common elements on the association&rsquo;s policy' in raw)
-check('services bullets present (8)',
-      all(x in raw for x in ['Condo water damage in Estero: leaks from the unit above, shared risers and neighbors&rsquo; units, with moisture mapped across the walls and ceilings below.', 'AC closet overflow in Estero: clogged condensate drains in air handler closets, a regular problem when the system runs most of the year.', 'Seasonal home water damage in Estero: leaks that ran while owners were up north.', 'Water heater leak cleanup in Estero and appliance leak cleanup in Estero: tanks, washer hoses, dishwashers and ice makers.', 'Emergency water removal in Estero: standing water out first.', 'Structural drying in Estero: walls, floors and cabinet bases dried with daily readings.', 'Ceiling leak water damage in Estero: leaks from above and roof intrusion.', 'Flood damage cleanup in Estero: rain and river water.']))
-check('ZIP paragraph present (33928, gated communities — NOT a table)',
-      'Estero is ZIP code 33928. Many communities are gated, so have the gate code or the guard&rsquo;s number ready' in raw)
-check('back-for-season bullets present (5)',
-      all(x in raw for x in ['Walk every room and look at ceilings, baseboards and under sinks.', 'Open the AC closet and look for a wet floor or a full drain pan.', 'Check the water heater base and washer hoses.', 'Smell for musty areas, especially closets and cabinets.', 'If anything is wet, photograph it and call. A leak that ran for months needs readings, not a quick wipe.']))
-check('permits paragraph present', 'Estero is an incorporated Village, so repair permits and flood-zone decisions go through the Village of Estero&rsquo;s building department.' in raw)
-check('utilities paragraph present', 'Water and sewer come from Lee County Utilities or Bonita Springs Utilities depending on the neighborhood, and some older areas near the river are still on septic.' in raw)
-# tag-tolerant: the linked phrase below now carries an <a> tag (owner order 2026-11-30)
-check('first-hour bullets present (4)',
-      all(x in re.sub(r'<[^>]+>', '', raw) for x in ['Shut off the water at the unit&rsquo;s shutoff or main, and the water heater.', 'Cut power to wet areas and turn the AC off if its closet is flooded.', 'Photograph the damage and any ceiling stains, then contact management.', 'Start drying the same day. The order is on the first-hour checklist.']))
+check('closing CTA H2 present', '<h2>Condo ceiling dripping or the AC closet floor wet?</h2>' in raw)
+check('trust strip == 4 items', raw.count('class="trust-item"') == 4)
+check('no area cards', 'area-card' not in raw)
+main_only = raw.split('<main', 1)[1].split('</main>', 1)[0]
+btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', main_only, re.S)
+btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
+check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
+imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
+check('image slots/alts unchanged', imgs == [('/images/estero-hero.jpg', 'A damaged apartment ceiling with a hole, water stains, peeling paint and a bucket hanging to catch drips'), ('/images/estero-pays.jpg', 'An opened ceiling cavity with wet framing, mineral wool insulation and a copper pipe after a pipe burst'), ('/images/estero-season.jpg', 'A large brown water stain spread across a white acoustic ceiling tile')], str(imgs))
+check('menu label = "Estero" present', raw.count('href="/estero/">Estero</a>') >= 1, str(raw.count('href="/estero/">Estero</a>')))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
 check('exactly 1 JSON-LD block', len(re.findall(r'application/ld\+json', raw)) == 1)
 schema = json.loads(m.group(1))
-_sec = paste.split('## JSON-LD schema', 1)[1]
-_json = _sec[_sec.index('{'):].rstrip()
-if _json.endswith('```'):
-    _json = _json[:-3].rstrip()
-expected_schema = json.loads(_json)
-
-# Schema upgrade 2026-12-15 (owner: killer-level, schema is ours): paste nodes
-# must be preserved verbatim as a subset; only documented additions allowed.
-def _subset(exp, got):
-    if isinstance(exp, dict):
-        return isinstance(got, dict) and all(k in got and _subset(v, got[k]) for k, v in exp.items())
-    if isinstance(exp, list):
-        return isinstance(got, list) and len(exp) == len(got) and all(_subset(a, b) for a, b in zip(exp, got))
-    return exp == got
-_schema_preserved = _subset(expected_schema, schema)
-check('schema paste nodes preserved + 2026-12-15 upgrade additions', _schema_preserved)
+nodes = {n.get('@type'): n for n in schema['@graph']}
 check('schema nodes WebPage/BreadcrumbList/Service/FAQPage',
       [n.get('@type') for n in schema['@graph']] == ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'])
-check('schema FAQ 8 == visible 8', len(schema['@graph'][3]['mainEntity']) == 8)
-check('schema BreadcrumbList has THREE items (Home > Service Areas > Estero)',
-      len(schema['@graph'][1]['itemListElement']) == 3
-      and [li['name'] for li in schema['@graph'][1]['itemListElement']] == ['Home', 'Service Areas', 'Water Damage Restoration in Estero, FL'])
+check('schema WebPage name = title', nodes['WebPage'].get('name') == TITLE)
+check('schema WebPage headline = H1', nodes['WebPage'].get('headline') == H1)
+check('schema WebPage description = meta', nodes['WebPage'].get('description') == META)
+check('schema Service name = H1, description = meta',
+      nodes['Service'].get('name') == H1 and nodes['Service'].get('description') == META)
+check('schema breadcrumb label = H1',
+      nodes['BreadcrumbList']['itemListElement'][2]['name'] == H1
+      and all('item' in li for li in nodes['BreadcrumbList']['itemListElement']))
 check('schema references homepage #org and #website',
-      schema['@graph'][2]['provider'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
-      and schema['@graph'][0]['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
-check('schema WebPage HAS name (as pasted)',
-      schema['@graph'][0].get('name') == 'Water Damage Restoration in Estero, FL | 24/7 Help')
-check('schema WebPage has NO description (as pasted)', 'description' not in schema['@graph'][0])
-check('schema Service has NO description (as pasted)', 'description' not in schema['@graph'][2])
-check('schema Service serviceType is "Water damage restoration" (as pasted)',
-      schema['@graph'][2].get('serviceType') == 'Water damage restoration')
-check('schema FAQPage isPartOf #webpage (as pasted)',
-      schema['@graph'][3].get('isPartOf') == {"@id": "https://fortmyerswaterdamagerestoration.us/estero/#webpage"})
-# areaServed is a SINGLE OBJECT here, NOT an array of 7 cities (area-page schema).
-_as = schema['@graph'][2]['areaServed']
-check('schema areaServed is a single City object "Estero" (NOT a 7-city array)',
-      isinstance(_as, dict) and _as.get('@type') == 'City' and _as.get('name') == 'Estero', str(_as))
-check('schema areaServed containedInPlace is AdministrativeArea "Lee County, Florida"',
-      _as.get('containedInPlace') == {"@type": "AdministrativeArea", "name": "Lee County, Florida"})
+      nodes['WebPage']['about'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#org"}
+      and nodes['WebPage']['isPartOf'] == {"@id": "https://fortmyerswaterdamagerestoration.us/#website"})
+check('schema FAQ == 5', len(nodes['FAQPage']['mainEntity']) == 5)
 def norm(s):
     return H.unescape(s).replace('\u2019', "'").replace('\u2018', "'").strip()
-faq_ok = len(faq_html) == 8
-for q, a in zip(schema['@graph'][3]['mainEntity'], faq_html):
-    if norm(re.sub(r'<[^>]+>', '', q['name'])) != norm(q['name']) or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
+faq_ok = len(faq_html) == 5
+for q, a in zip(nodes['FAQPage']['mainEntity'], faq_html):
+    if norm(re.sub(r'<[^>]+>', '', a[0])) != norm(q['name']) \
+       or norm(re.sub(r'<[^>]+>', '', a[1])) != norm(q['acceptedAnswer']['text']):
         faq_ok = False; print('  FAQ mismatch:', q['name'][:40])
-check('visible FAQ text == schema text (8/8)', faq_ok, f'{len(faq_html)} items')
+check('visible FAQ text == schema text word-for-word (5/5)', faq_ok, f'{len(faq_html)} items')
+faq_paste = paste.split('H2: Questions from Estero owners', 1)[1].split('H2: Condo ceiling dripping or the AC closet floor wet?', 1)[0]
+paste_faq = re.findall(r'(?m)^H3: (.+)\n(.+)$', faq_paste)
+check('schema FAQ == paste FAQ word-for-word (5/5)',
+      [(q['name'], q['acceptedAnswer']['text']) for q in nodes['FAQPage']['mainEntity']]
+      == [(q.strip(), a.strip()) for q, a in paste_faq], f'{len(paste_faq)} paste FAQs')
+llms = open(f'{ROOT}/public/llms.txt', encoding='utf-8').read()
+check('llms.txt estero line = title + meta',
+      f'- [{TITLE}](https://fortmyerswaterdamagerestoration.us/estero/): {META}' in llms)
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
@@ -267,44 +160,18 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
  '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', 
+ '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg', '/photo-credits.txt'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
+main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/estero/")', 'href="/estero/"' not in main_html)
-main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
-# owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/areas/', '/cape-coral/', '/first-hour-checklist/'], str(main_internal))
-# The 11 mentions are PLAIN TEXT per the standing rule — flag if any got linked.
-# Counted FROM THIS PASTE ONLY (grep-verified): 9 service names in the services
-# section (8 bullets, one bullet carries two) + the insurance page + the
-# first-hour checklist. "AC closet overflow in Estero" has NO page on this site
-# (no route for it) — it stays plain like every other mention; do NOT invent a
-# link or a page for it (same as "Septic backup cleanup" on lehigh-acres).
-# owner order 2026-11-30 ~13:02 PKT: /cape-coral/, /first-hour-checklist/ now linked (entries removed from the plain list below); the rest stay plain.
-see_mentions = [
-    ('condo water damage in estero', '/condo-leak/'),
-    ('seasonal home water damage in estero', '/vacant-home/'),
-    ('water heater leak cleanup in estero', '/water-heater-leak/'),
-    ('appliance leak cleanup in estero', '/appliance-leak/'),
-    ('emergency water removal in estero', '/water-removal/'),
-    ('structural drying in estero', '/drying/'),
-    ('ceiling leak water damage in estero', '/ceiling-leak/'),
-    ('flood damage cleanup in estero', '/flood-cleanup/'),
-    ('the insurance page', '/insurance/'),
-]
-plain_ok = True
-stripped_main = re.sub(r'<[^>]+>', '', main_html).lower()
-for text, slug in see_mentions:
-    if text not in stripped_main:
-        plain_ok = False; print('  mention missing as plain text:', text)
-    if f'href="{slug}"' in main_html:
-        plain_ok = False; print('  mention LINKED (must stay plain):', text, slug)
-check('all 9 linked-target mentions present as plain text, none linked', plain_ok)
-check('"AC closet overflow in Estero" present as plain text (NO page exists for it — no link invented)',
-      'ac closet overflow in estero' in stripped_main)
+anchors = re.findall(r'<a href="(/[^"]*)">([^<]+)</a>', main_html)
+check('body links exactly 7 paste annotations + breadcrumb, anchors exact', anchors == [('/', 'Home'), ('/areas/', 'Service Areas'), ('/condo-leak/', 'condo water damage in Estero'), ('/ac-leak/', 'AC closet overflow in Estero'), ('/vacant-home/', 'Seasonal home water damage in Estero'), ('/burst-pipe/', 'Water heater and supply line cleanup in Estero'), ('/flood-cleanup/', 'River and rain flood cleanup in Estero'), ('/bonita-springs/', 'water damage restoration in Bonita Springs'), ('/areas/', 'service areas')], str(anchors))
+removed = ['/appliance-leak/', '/water-heater-leak/', '/cast-iron-pipe/', '/floors/', '/cabinets/', '/how-it-works/', '/cost/']
+check('no removed-URL links in <main>', not any(x in main_html for x in removed))
 
 # ---------- contrast (shared stylesheet — same pairs as homepage) ----------
 def lum(hexs):
