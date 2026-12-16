@@ -75,7 +75,7 @@ DROPPED = [
 # only that label restores the previous hash f9a0cbf1... exactly). The
 # footer must be byte-identical — any future footer change must update
 # this hash deliberately, with an owner order behind it.
-FOOTER_SHA256 = '14ec8035bf5f23f43ea8453d29855136a868be586dd3e07407bc3764b0282553'  # +Photo credits link 2026-12-15 all-real round; Cost Guide footer entry
+FOOTER_SHA256 = '4178122f143ca471a0f9eaa6927a34f599613c59c0aaf4ec2bec3a909f7c87b8'  # Photo credits link CUT 2026-12-17 owner order, hash recaptured deliberately
 # removed 2026-12-15 (/cost/ merged into /insurance/, owner order) — hash
 # recaptured deliberately from the rebuilt footer.
 

@@ -137,7 +137,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/ceiling-leak-hero.jpg', 'A beige ceiling with a dark square hole and brown water stains around it'), ('/images/ceiling-leak-sagging.jpg', 'A water-stained textured ceiling with peeling paint at the wall junction'), ('/images/ceiling-leak-drying.jpg', 'A blue air mover on a tile floor against a wall')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/ceiling-leak-hero.jpg', 'A beige ceiling with a dark square hole and brown water stains around it'), ('/images/ceiling-leak-sagging.jpg', 'Water-stained ceiling panel sagging at the seam with insulation exposed'), ('/images/ceiling-leak-drying.jpg', 'A blue air mover on a tile floor against a wall')], str(imgs))
 check('menu label = "Ceiling leak water damage" (header+mobile+footer links)',
       raw.count('href="/ceiling-leak/">Ceiling leak water damage</a>') == 3)
 
@@ -193,7 +193,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

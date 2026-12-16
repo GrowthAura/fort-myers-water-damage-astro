@@ -134,7 +134,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/condo-leak-hero.jpg', 'A wet ceiling bulge with a water droplet forming and running down'), ('/images/condo-leak-units.jpg', 'An opened wall cavity with a black cast iron drain pipe and wet stained studs'), ('/images/condo-leak-drying.jpg', 'A blue dehumidifier in a bathroom with a toilet and bathtub behind it')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/condo-leak-hero.jpg', 'White beachfront condominium towers with palm trees and the ocean behind them in Florida'), ('/images/condo-leak-units.jpg', 'An opened wall cavity with a black cast iron drain pipe and wet stained studs'), ('/images/condo-leak-drying.jpg', 'A blue dehumidifier in a bathroom with a toilet and bathtub behind it')], str(imgs))
 check('menu label = "Condo water damage" (header+mobile+footer links)',
       raw.count('href="/condo-leak/">Condo water damage</a>') == 3)
 
@@ -190,7 +190,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

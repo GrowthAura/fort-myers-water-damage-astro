@@ -137,7 +137,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/insurance-hero.jpg', 'Mold patches on the walls of a flood-damaged laundry room with a toppled appliance and hanging clothes'), ('/images/insurance-coverage.jpg', 'The inside of an opened ceiling with a black pipe, white PVC pipe and standing brown water below'), ('/images/insurance-adjuster.jpg', 'A mold-damaged room with stained walls and ruined furniture and debris')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/insurance-hero.jpg', 'Mold and a flood tide-line on the wall behind hanging clothes and a laundry basket'), ('/images/insurance-coverage.jpg', 'The inside of an opened ceiling with a black pipe, white PVC pipe and standing brown water below'), ('/images/insurance-adjuster.jpg', 'Damaged empty room with a torn-open ceiling and debris across the floor')], str(imgs))
 check('menu label = "Insurance Claims" (header + mobile + footer)',
       raw.count('href="/insurance/">Insurance Claims</a>') == 3)
 check('0 hrefs to merged /cost/ anywhere on page', 'href="/cost/"' not in raw)
@@ -196,7 +196,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

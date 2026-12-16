@@ -115,7 +115,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/fort-myers-beach-hero.jpg', 'An elevated white home with a ground level enclosure below, seen from the driveway'), ('/images/fort-myers-beach-reentry.jpg', 'Storm debris piled in a yard with damaged homes behind it'), ('/images/fort-myers-beach-enclosures.jpg', 'An elevated Florida beach house on tall pilings with open space underneath')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/fort-myers-beach-hero.jpg', 'An elevated white home with a ground level enclosure below, seen from the driveway'), ('/images/fort-myers-beach-reentry.jpg', 'Storm debris piled in a yard with damaged homes behind it'), ('/images/fort-myers-beach-enclosures.jpg', 'Elevated coastal house on timber pilings over the water with a wraparound deck')], str(imgs))
 check('menu label = "Fort Myers Beach" present', raw.count('href="/fort-myers-beach/">Fort Myers Beach</a>') >= 1, str(raw.count('href="/fort-myers-beach/">Fort Myers Beach</a>')))
 
 # ---------- schema ----------
@@ -163,7 +163,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

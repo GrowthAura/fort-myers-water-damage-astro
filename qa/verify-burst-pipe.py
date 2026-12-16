@@ -153,7 +153,7 @@ check('call buttons in <main> == 2, number only', btn_texts == ['239-356-3708'] 
 # existing image slots/alts unchanged
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
 check('image slots/alts unchanged (hero/pipes/drying)', imgs == [
-    ('/images/burst-pipe-hero.jpg', 'Standing water across a kitchen floor with a mop and bucket after a burst pipe'),
+    ('/images/burst-pipe-hero.jpg', 'A flooded bathroom floor under an open vanity cabinet with water spraying across it'),
     ('/images/burst-pipe-pipes.jpg', 'White PVC drain pipes with red PEX pipe behind them in an opened ceiling'),
     ('/images/burst-pipe-drying.jpg', 'Clear floor drying mats with yellow hoses connected to a blue drying unit on a wood floor'),
 ], str(imgs))
@@ -210,7 +210,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

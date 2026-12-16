@@ -47,6 +47,10 @@ expected -= Counter(tokens("They are"))
 expected += Counter(tokens("It is"))
 expected -= Counter(tokens("they"))
 expected += Counter(tokens("it"))
+# CREDIT ROUND 2026-12-17: illustrations all replaced with real photos;
+# stale admission updated deliberately (owner all-real order).
+expected -= Counter(tokens("illustrations"))
+expected += Counter(tokens("stock photographs"))
 # EYEBROW CUT (owner order 2026-11-30 ~12:57 PKT: cut the line below the
 # breadcrumbs and above the H1, all over the site): the <p class="eyebrow">
 # line was removed from every hero. Its words are paste words, so subtract
@@ -203,7 +207,7 @@ check('no-promise paragraph present',
 check('outside-links paragraph present',
       'The Site links to government and other outside websites for reference. We are not responsible for their content, and a link does not mean we endorse the other site.' in raw)
 check('images paragraph present',
-      'Some images on the Site are illustrations and may not show work done by our team.' in raw)
+      'Some images on the Site are stock photographs and may not show work done by our team.' in raw)
 check('questions paragraph present',
       'If you have questions about anything on the Site, call 239-356-3708 (answered 24/7) or see our Contact page.' in re.sub(r'<[^>]+>', '', raw))  # tag-tolerant: 'Contact page' now carries a link
 # owner order 2026-11-30 ~13:02 PKT: the Related pages line now carries the intended Privacy Policy link.
@@ -221,7 +225,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/', 
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/disclaimer/', '/privacy-policy/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/disclaimer/")', 'href="/disclaimer/"' not in main_html)

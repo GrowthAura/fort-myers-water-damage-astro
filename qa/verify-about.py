@@ -138,7 +138,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/about-hero.jpg', 'An orange air mover on a concrete slab floor'), ('/images/about-work.jpg', 'Illustration of a basement room with an orange wet vacuum and a green dehumidifier and flood cut baseboards'), ('/images/about-guides.jpg', 'Mold speckling a wall beside a torn-open section with exposed studs')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/about-hero.jpg', 'An orange air mover on a concrete slab floor'), ('/images/about-work.jpg', 'An opened wall section with exposed pipes beside a red dehumidifier and a black air mover on carpet'), ('/images/about-guides.jpg', 'Mold speckling a wall beside a torn-open section with exposed studs')], str(imgs))
 check('menu label = "About" (header + footer; mobile via layout data)',
       raw.count('href="/about/">About</a>') >= 2, str(raw.count('href="/about/">About</a>')))
 check('/how-it-works/ 301 to /about/ in middleware, not duplicated',
@@ -187,7 +187,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

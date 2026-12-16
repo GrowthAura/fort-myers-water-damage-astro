@@ -128,7 +128,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/lehigh-acres-hero.jpg', 'A blue pressure tank with a pump and pressure switch against a brick wall'), ('/images/lehigh-acres-well.jpg', 'Outdoor well pump equipment with pipes, valves and hoses under a tarp shelter in a yard'), ('/images/lehigh-acres-services.jpg', 'Two orange air movers and a blue dehumidifier drying a concrete slab floor')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/lehigh-acres-hero.jpg', 'Galvanized well pressure tank with gauge and control wiring in a utility room'), ('/images/lehigh-acres-well.jpg', 'Blue well pressure tanks with jet pumps and hoses lined up outdoors'), ('/images/lehigh-acres-services.jpg', 'Two orange air movers and a blue dehumidifier drying a concrete slab floor')], str(imgs))
 check('menu label Lehigh Acres present', 'href="/lehigh-acres/"' in raw)
 
 # ---------- schema ----------
@@ -176,7 +176,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

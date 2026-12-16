@@ -133,7 +133,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/slab-leak-hero.jpg', 'A hole cut in a concrete slab with muddy water at the bottom and a pipe fitting visible'), ('/images/slab-leak-signs.jpg', 'Cracked slate tiles across a bathroom floor'), ('/images/slab-leak-drying.jpg', 'A flood-cut wall with exposed studs and insulation, with a blue dehumidifier drying the tile floor')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/slab-leak-hero.jpg', 'A hole cut in a concrete slab with muddy water at the bottom and a pipe fitting visible'), ('/images/slab-leak-signs.jpg', 'Water-rotted bathroom floor beside a bathtub with exposed pipes and damaged tile'), ('/images/slab-leak-drying.jpg', 'A flood-cut wall with exposed studs and insulation, with a blue dehumidifier drying the tile floor')], str(imgs))
 check('menu label = "Slab leak water damage" (header+mobile+footer links)',
       raw.count('href="/slab-leak/">Slab leak water damage</a>') == 3)
 
@@ -189,7 +189,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

@@ -136,7 +136,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/water-removal-hero.jpg', 'A flooded commercial space with a red wall, debris, standing water and a wet vacuum'), ('/images/water-removal-equipment.jpg', 'Close-up of an extraction nozzle resting on striped carpet'), ('/images/water-removal-surge.jpg', 'Cars submerged in brown floodwater under palm trees on a flooded Florida street')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/water-removal-hero.jpg', 'A carpet extractor pulling standing water from a flooded hallway carpet'), ('/images/water-removal-equipment.jpg', 'Drying equipment in a room with peeling water-damaged floor tiles'), ('/images/water-removal-surge.jpg', 'Pickup trucks driving through deep floodwater covering a street lined with palm trees')], str(imgs))
 check('menu label = "Emergency water removal" (header + mobile + footer)',
       raw.count('href="/water-removal/">Emergency water removal</a>') == 3)
 
@@ -194,7 +194,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

@@ -133,7 +133,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/contact-hero.jpg', 'A single-story Florida home with a palm tree, front lawn and concrete driveway'), ('/images/contact-ready.jpg', 'An empty apartment room with light wood flooring, large windows and a glass door'), ('/images/contact-areas.jpg', 'A flooded deck and lounge chair at a home in North Fort Myers')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/contact-hero.jpg', 'Single-story Florida beach house with palm trees behind a seawall on a sandy shore'), ('/images/contact-ready.jpg', 'An empty living room with hardwood floors, pale blue walls, a chandelier and a ceiling fan'), ('/images/contact-areas.jpg', 'A flooded deck and lounge chair at a home in North Fort Myers')], str(imgs))
 check('menu label = "Contact" present', raw.count('href="/contact/">Contact</a>') >= 1, str(raw.count('href="/contact/">Contact</a>')))
 
 # ---------- schema ----------
@@ -179,7 +179,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]

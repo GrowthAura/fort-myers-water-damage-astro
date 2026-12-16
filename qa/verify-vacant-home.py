@@ -136,7 +136,7 @@ btns = re.findall(r'<a class="btn-call" href="tel:\+12393563708">(.*?)</a>', mai
 btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
-check('image slots/alts unchanged', imgs == [('/images/vacant-home-hero.jpg', 'A muddy living room with a blue futon and debris on the floor after a flood'), ('/images/vacant-home-rooms.jpg', 'An empty open-plan living room and kitchen with dark wood floors in a vacant home'), ('/images/vacant-home-drying.jpg', 'An empty stripped room under renovation with exposed brick walls, tall windows, and a broom and tools on the floor')], str(imgs))
+check('image slots/alts unchanged', imgs == [('/images/vacant-home-hero.jpg', 'Empty vacant home interior with wood flooring, grey walls and white doors'), ('/images/vacant-home-rooms.jpg', 'An empty open-plan living room and kitchen with dark wood floors in a vacant home'), ('/images/vacant-home-drying.jpg', 'An empty stripped room under renovation with exposed brick walls, tall windows, and a broom and tools on the floor')], str(imgs))
 check('menu label = "Water damage in vacant homes" (footer link only)',
       raw.count('href="/vacant-home/">Water damage in vacant homes</a>') == 1)
 
@@ -192,7 +192,7 @@ known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/
  '/cape-coral/', '/lehigh-acres/', '/areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/favicon.svg', '/photo-credits.txt'}
+ '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
