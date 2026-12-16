@@ -112,7 +112,7 @@ h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
 check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
 check('H2 == 14 (paste H2s incl. FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 14,
       f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 14 (6 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 14,
+check('H3 == 13 (6 FAQ + 7 chrome)', len(re.findall(r'<h3[ >]', raw)) == 13,
       f"found {len(re.findall(r'<h3[ >]', raw))}")
 check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE}</title>' in raw)
 check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
@@ -138,8 +138,8 @@ btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
 check('image slots/alts unchanged', imgs == [('/images/ceiling-leak-hero.jpg', 'A beige ceiling with a dark square hole and brown water stains around it'), ('/images/ceiling-leak-sagging.jpg', 'Water-stained ceiling panel sagging at the seam with insulation exposed'), ('/images/ceiling-leak-drying.jpg', 'A blue air mover on a tile floor against a wall')], str(imgs))
-check('menu label = "Ceiling leak water damage" (header+mobile+footer links)',
-      raw.count('href="/ceiling-leak/">Ceiling leak water damage</a>') == 3)
+check('menu label = "Ceiling leak water damage" (chrome count header5/footer8 2026-12-17)',
+      raw.count('href="/ceiling-leak/">Ceiling leak water damage</a>') == 1)
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)

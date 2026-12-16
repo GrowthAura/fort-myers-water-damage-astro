@@ -162,8 +162,8 @@ check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(
 check('H1 is exactly "Terms of Use"', '<h1>Terms of Use</h1>' in raw)
 check('H2 == 13 (content sections; NO closing H2, NO FAQ H2 on this page)',
       len(re.findall(r'<h2[ >]', raw)) == 13, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 8 (chrome only: 3 mobile-menu + 5 footer; NO content H3, NO FAQ on this page)',
-      len(re.findall(r'<h3[ >]', raw)) == 8, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 7 (chrome only: 3 mobile-menu + 4 footer; NO content H3, NO FAQ on this page)',
+      len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('all 13 section H2s present verbatim',
       all(f'<h2>{h}</h2>' in raw for h in [
           'What the Site is for', 'Services are agreed separately',

@@ -127,7 +127,7 @@ check('NO "Last updated" line on this page (paste has none - none added)', 'Last
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H1 is exactly "Disclaimer"', '<h1>Disclaimer</h1>' in raw)
 check('H2 == 10 (content sections, NO FAQ H2, NO closing H2)', len(re.findall(r'<h2[ >]', raw)) == 10, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 8 (chrome only: 3 mobile menu + 5 footer)', len(re.findall(r'<h3[ >]', raw)) == 8, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 7 (chrome only: 3 mobile menu + 4 footer)', len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 53 chars (DERIVED chrome, not paste words)', '<title>Disclaimer | Fort Myers Water Damage Restoration Pros</title>' in raw
       and len('Disclaimer | Fort Myers Water Damage Restoration Pros') == 53)
 check('meta description present (DERIVED chrome, 140 chars, from first paragraph trimmed to one sentence)',

@@ -91,7 +91,7 @@ h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
 check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
 check('H2 == 10 (paste H2s incl. FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 10,
       f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 13 (5 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 13,
+check('H3 == 12 (5 FAQ + 7 chrome)', len(re.findall(r'<h3[ >]', raw)) == 12,
       f"found {len(re.findall(r'<h3[ >]', raw))}")
 check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE.replace(chr(38), chr(38)+"amp;")}</title>' in raw)
 check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
@@ -116,7 +116,7 @@ btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
 check('image slots/alts unchanged', imgs == [('/images/estero-hero.jpg', 'A damaged apartment ceiling with a hole, water stains, peeling paint and a bucket hanging to catch drips'), ('/images/estero-pays.jpg', 'Opened wall cavity with insulation pulled out and mold along the drywall base'), ('/images/estero-season.jpg', 'Peeling paint and brown water stains spreading across a ceiling')], str(imgs))
-check('menu label = "Estero" present', raw.count('href="/estero/">Estero</a>') >= 1, str(raw.count('href="/estero/">Estero</a>')))
+check('footer area link absent (owner 2026-12-17)', 'href="/estero/">' not in raw.split('<footer')[1] if '<footer' in raw else False)
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)

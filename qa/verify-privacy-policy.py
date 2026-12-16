@@ -118,7 +118,7 @@ check('no "page tags" anywhere', 'page tags' not in raw.lower())
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H1 is exactly "Privacy Policy"', '<h1>Privacy Policy</h1>' in raw)
 check('H2 == 14 (all section headings, NO FAQ, NO closing H2)', len(re.findall(r'<h2[ >]', raw)) == 14, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 8 (chrome only: 3 mobile-menu + 5 footer, NO FAQ)', len(re.findall(r'<h3[ >]', raw)) == 8, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 7 (chrome only: 3 mobile-menu + 4 footer, NO FAQ)', len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 57 chars (derived chrome)', '<title>Privacy Policy | Fort Myers Water Damage Restoration Pros</title>' in raw
       and len('Privacy Policy | Fort Myers Water Damage Restoration Pros') == 57)
 check('meta description present (141 chars, derived from first paragraph)',

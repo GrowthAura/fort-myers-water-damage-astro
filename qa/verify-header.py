@@ -32,15 +32,10 @@ def check(name, ok, detail=''):
 HEADER_SERVICES = [
     ('/water-removal/', 'Emergency water removal'),
     ('/drying/', 'Water mitigation &amp; structural drying'),
-    ('/sewage-cleanup/', 'Sewage backup cleanup'),
-    ('/burst-pipe/', 'Burst pipe &amp; water heater cleanup'),  # label updated 2026-12-15 with burst-pipe paste
     ('/flood-cleanup/', 'Flood and storm cleanup'),
-    ('/slab-leak/', 'Slab leak water damage'),
-    ('/ac-leak/', 'AC leak water damage'),
-    ('/ceiling-leak/', 'Ceiling leak water damage'),
-    ('/condo-leak/', 'Condo water damage'),
-    ('/mobile-home/', 'Mobile home water damage'),
-]
+    ('/burst-pipe/', 'Burst pipe &amp; water heater cleanup'),
+    ('/sewage-cleanup/', 'Sewage backup cleanup'),
+]  # ONLY 5 hot services, owner order 2026-12-17
 AREAS = [
     ('/cape-coral/', 'Cape Coral'),
     ('/lehigh-acres/', 'Lehigh Acres'),
@@ -75,7 +70,7 @@ DROPPED = [
 # only that label restores the previous hash f9a0cbf1... exactly). The
 # footer must be byte-identical — any future footer change must update
 # this hash deliberately, with an owner order behind it.
-FOOTER_SHA256 = '4178122f143ca471a0f9eaa6927a34f599613c59c0aaf4ec2bec3a909f7c87b8'  # Photo credits link CUT 2026-12-17 owner order, hash recaptured deliberately
+FOOTER_SHA256 = 'fc06725f55056bbe457e7d2748eb339b2ca07897f6d9d5148753de2d14bce9ec'  # Footer Areas removed + Services 8 core, owner 2026-12-17, recaptured deliberately
 # removed 2026-12-15 (/cost/ merged into /insurance/, owner order) — hash
 # recaptured deliberately from the rebuilt footer.
 
@@ -109,7 +104,7 @@ nav = nav.group(1) if nav else ''
 drops = re.findall(r'<ul class="nav-drop">(.*?)</ul>', nav, re.S)
 check('desktop has exactly 2 dropdowns (Services/Resources — Areas is a plain link now)', len(drops) == 2, f'found {len(drops)}')
 if len(drops) == 2:
-    check('desktop Services dropdown == 10 exact links in order', links_in(drops[0]) == HEADER_SERVICES, f'found {links_in(drops[0])}')
+    check('desktop Services dropdown == 5 exact links in order', links_in(drops[0]) == HEADER_SERVICES, f'found {links_in(drops[0])}')
     check('desktop Resources dropdown == 2 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
 buttons = re.findall(r'<button class="nav-top"[^>]*>([^<]+)', nav)
 check('desktop dropdown buttons in order Services/Resources', [b.strip() for b in buttons] == ['Services', 'Resources'], f'found {buttons}')
@@ -142,7 +137,7 @@ check('mobile menu Resources label is <p class="menu-label">', mob.count('<p cla
 m_services = section_links(mob, '<h3>Services</h3>')
 m_resources = section_links(mob, '<p class="menu-label">Resources</p>')
 m_company = section_links(mob, '<h3>Company</h3>')
-check('mobile Services == 10 exact links in order', m_services == HEADER_SERVICES, f'found {m_services}')
+check('mobile Services == 5 exact links in order', m_services == HEADER_SERVICES, f'found {m_services}')
 # Mobile "Areas" (owner order H): the word itself is ONE link to /areas/ inside
 # its h3 — NO list of areas under it (the areas are not written inside the menu).
 check('mobile Areas is a single link to /areas/ inside its h3', '<h3><a href="/areas/">Areas</a></h3>' in mob)
@@ -174,19 +169,18 @@ for name, r in raws.items():
         check(f'footer byte-identical on {name} (consolidation sha256)', h == FOOTER_SHA256, f'found {h[:16]}...')
         f_services = section_links(f, '<h3>Services</h3>')
         f_company = section_links(f, '<h3>Company</h3>')
-        f_areas = section_links(f, 'Areas We Serve</h3>')  # h3 carries style="margin-top:28px;"
-        check(f'footer Services == 12 on {name}', f_services is not None and len(f_services) == 12, f'found {len(f_services) if f_services else 0}')
+        check(f'footer Services == 8 on {name}', f_services is not None and len(f_services) == 8, f'found {len(f_services) if f_services else 0}')
         check(f'footer Company == 5 on {name}', f_company is not None and len(f_company) == 5, f'found {len(f_company) if f_company else 0}')
-        check(f'footer Areas == 7 on {name}', f_areas == AREAS, f'found {f_areas}')
+        check(f'footer Areas absent on {name} (owner 2026-12-17)', 'Areas We Serve' not in f and all(f'href="{h}"' not in f for h in AREA_HREFS + ['/areas/']))
         for href in DROPPED:
-            check(f'dropped {href} still in footer on {name}', f'href="{href}"' in f)
+            check(f'dropped {href} NOT in footer on {name} (footer 8 core 2026-12-17)', f'href="{href}"' not in f)
     check(f'footer address exactly once on {name}', r.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1, f"found {r.count('3560 Work Dr, Fort Myers, FL 33916, USA')}")
     check(f'footer phone present on {name}', '239-356-3708' in r)
 
 # ---------- heading counts unchanged (no new h3 anywhere) ----------
-check('homepage H3 total == 16 (new homepage paste 2026-12-15)', len(re.findall(r'<h3[ >]', raws['home'])) == 16, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
+check('homepage H3 total == 15 (footer Areas h3 removed 2026-12-17)', len(re.findall(r'<h3[ >]', raws['home'])) == 15, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
 for slug in ['privacy-policy']:
-    check(f'{slug} H3 total == 8 chrome-only (unchanged)', len(re.findall(r'<h3[ >]', raws[slug])) == 8, f"found {len(re.findall(r'<h3[ >]', raws[slug]))}")
+    check(f'{slug} H3 total == 7 chrome-only (footer Areas removed 2026-12-17)', len(re.findall(r'<h3[ >]', raws[slug])) == 7, f"found {len(re.findall(r'<h3[ >]', raws[slug]))}")
 
 print()
 print(f'FAILURES: {", ".join(failures) if failures else "none"}')

@@ -111,7 +111,7 @@ check('no byline words: no "sheza" anywhere', 'sheza' not in raw.lower())
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H2 == 16 (14 content + FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 16, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 23 (14 FAQ + cast-iron H3 merged 2026-12-15 + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 23, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 22 (14 FAQ + cast-iron H3 merged 2026-12-15 + 7 chrome)', len(re.findall(r'<h3[ >]', raw)) == 22, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 56 chars', '<title>Sewage Backup Cleanup in Fort Myers, FL | 24/7 Emergency</title>' in raw)
 check('meta description present', 'Sewage backing up in your Fort Myers home? Call 239-356-3708, answered 24/7. Containment, black water removal, disinfection and drying.' in raw)
 check('canonical /sewage-cleanup/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"' in raw)

@@ -104,7 +104,7 @@ h1_html = re.search(r'<h1>(.*?)</h1>', raw, re.S).group(1)
 check('H1 text exact', H.unescape(re.sub(r'<[^>]+>', '', h1_html)).strip() == H1, h1_html)
 check('H2 == 7 (paste H2s incl. FAQ + closing)', len(re.findall(r'<h2[ >]', raw)) == 7,
       f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 12 (4 FAQ + 8 chrome)', len(re.findall(r'<h3[ >]', raw)) == 12,
+check('H3 == 11 (4 FAQ + 7 chrome)', len(re.findall(r'<h3[ >]', raw)) == 11,
       f"found {len(re.findall(r'<h3[ >]', raw))}")
 check(f'title exact ({len(TITLE)} chars)', f'<title>{TITLE.replace(chr(38), chr(38)+"amp;")}</title>' in raw)
 check(f'meta description exact ({len(META)} chars)', f'content="{META}"' in raw)
