@@ -32,6 +32,7 @@ SLUG2DIST = {
     "sewage-cleanup-fm": "sewage-cleanup-fort-myers",
     "cost-insurance-fm": "water-damage-cost-insurance-fort-myers",
     "mold-remediation-fm": "mold-remediation-fort-myers",
+    "about-contact-fm": "about-contact",
 }
 
 
@@ -45,8 +46,12 @@ def types_of(doc):
         elif isinstance(t, list):
             out.update(t)
         for item in doc.get("@graph", []) or []:
-            if isinstance(item, dict) and isinstance(item.get("@type"), str):
-                out.add(item["@type"])
+            if isinstance(item, dict):
+                it = item.get("@type")
+                if isinstance(it, str):
+                    out.add(it)
+                elif isinstance(it, list):
+                    out.update(it)
     return out
 
 

@@ -1,0 +1,173 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/about-contact-fm-schema.json?raw';
+
+// New page 2026-12-22, owner paste paste-about-contact-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708. Links: home /, services real new
+// URLs, flood -> /flood-cleanup/, emergency -> /first-hour-checklist/,
+// areas -> /areas/. Form wired to FormSubmit (activation is owner's step).
+const title = 'Contact a Fort Myers Water Damage Company | Open 24/7';
+const description = 'Call 239-356-3708 day or night for water damage in Fort Myers, FL. See how we work, what we’ll ask you and what happens after you call.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/about-contact/';
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+    <style>
+      .contact-form { display: grid; gap: 16px; max-width: 640px; }
+      .contact-form label { display: grid; gap: 6px; font-weight: 600; }
+      .contact-form input, .contact-form textarea { font: inherit; padding: 12px 14px; border: 1.5px solid #b9c4be; border-radius: 10px; background: #fff; color: inherit; width: 100%; box-sizing: border-box; }
+      .contact-form input:focus, .contact-form textarea:focus { outline: 3px solid #046a4a; outline-offset: 1px; }
+      .btn-send { justify-self: start; font: inherit; font-weight: 700; padding: 14px 28px; border: 0; border-radius: 12px; background: #046a4a; color: #fff; cursor: pointer; min-height: 48px; }
+      .btn-send:hover { background: #035c40; }
+    </style>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">About and Contact</span></p>
+        <h1>Contact Our Fort Myers <span class="accent">Water Damage Company</span></h1>
+        <p class="lede">If there’s water in your house, call. Don’t fill in a form and wait. For anything that isn’t urgent, send us a message below. You can also read about our <a href="/">water damage restoration services</a> first.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="/images/branded-vehicle.jpg" alt="Fort Myers Water Damage Restoration Pros branded service vehicle with phone number 239-356-3708" width="1280" height="720" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>Phone</td><td><a href="tel:+12393563708">239-356-3708</a></td></tr>
+            <tr><td>Hours</td><td>Open 24 hours, 7 days a week</td></tr>
+            <tr><td>Based in</td><td>Fort Myers, Florida</td></tr>
+            <tr><td>We work in</td><td>Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="map-wrap" data-chrome="true">
+        <iframe title="Map: 3560 Work Dr, Fort Myers, FL 33916" src="https://www.google.com/maps?q=3560+Work+Dr,+Fort+Myers,+FL+33916&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="section-head"><h2>What Should I Have Ready When I Call?</h2></div>
+      <p>Whatever you know is enough. These help us the most:</p>
+      <ul>
+        <li>Your address and gate code</li>
+        <li>Where the water is coming from, if you can tell</li>
+        <li>Whether it’s still running</li>
+        <li>Which rooms are wet</li>
+        <li>When you found it</li>
+        <li>Whether you own, rent or manage the place</li>
+      </ul>
+      <p>If the water is still running, tell us that first. We’ll help you look for the valve before we ask anything else. The <a href="/first-hour-checklist/">first steps for a water emergency</a> are on one page if you’d like to keep them open.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Send Us a Message</h2></div>
+      <form class="contact-form" action="https://formsubmit.co/noorullahchhachher3@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Fort Myers Water Damage Restoration Pros — website message" />
+        <input type="hidden" name="_captcha" value="true" />
+        <label>Name <input type="text" name="Name" autocomplete="name" required /></label>
+        <label>Phone <input type="tel" name="Phone" autocomplete="tel" required /></label>
+        <label>Address or neighborhood <input type="text" name="Address or neighborhood" autocomplete="street-address" /></label>
+        <label>What happened? <textarea name="What happened?" rows="5"></textarea></label>
+        <label>Best time to call <input type="text" name="Best time to call" /></label>
+        <button class="btn-send" type="submit">Send Message</button>
+      </form>
+      <p>Is water running right now? Call <a href="tel:+12393563708">239-356-3708</a> instead.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Who We Are</h2></div>
+      <p>We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.</p>
+      <p>You may never have had to do this before. You’re standing in a wet hallway trying to work out if the floor can be saved and what to tell the insurance company. So we explain things in normal words, show you the wet spots on the meter and give you time to ask questions.</p>
+      <p>We also know how homes are used here. Some are lived in all year. Some sit empty until the owners come back for the winter. Some belong to a landlord in another state, or are part of a building with an association and a manager. We’ll deal with whoever needs to be involved, and you’ll be kept informed wherever you are.</p>
+      <div class="section-head"><h2>How We Work</h2></div>
+      <ul>
+        <li>We look before we cut. We test the walls and floors first, so nothing dry gets torn out.</li>
+        <li>We tell you what we’d do and why. If something can be saved, we say so. If it can’t, we show you the reason.</li>
+        <li>You get it in writing. What’s coming out, what’s staying and what we’ll put back.</li>
+        <li>We take photos as we go. You’ll have them for your insurance company and your own records.</li>
+        <li>We don’t close a wet wall. It gets tested again before new drywall goes up.</li>
+        <li>We protect the rest of the house. Floors are covered and the work area is kept separate from the rooms you’re using.</li>
+        <li>We clean up at the end of the day, and we tell you when we’ll be back.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>What Happens After I Call?</h2></div>
+      <ol class="steps">
+        <li>We talk. You tell us what happened, and we tell you what to shut off or move.</li>
+        <li>We give you a time. If something holds us up, you’ll hear from us.</li>
+        <li>We inspect. We find where the water went, including the places you can’t see.</li>
+        <li>You decide. We go over the work with you before it starts.</li>
+        <li>We dry it. We come back to check the readings until it’s dry.</li>
+        <li>We repair it. Drywall, baseboard, paint, floors and cabinets.</li>
+        <li>We walk through it with you. If something isn’t right, tell us then and we’ll fix it.</li>
+      </ol>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <div class="section-head"><h2>What We Can Help With</h2></div>
+      <ul>
+        <li><a href="/water-removal-drying-fort-myers/">Water removal and drying</a></li>
+        <li><a href="/leak-water-damage-fort-myers/">Burst pipe and leak damage</a></li>
+        <li><a href="/sewage-cleanup-fort-myers/">Sewage backup cleanup</a></li>
+        <li><a href="/mold-remediation-fort-myers/">Mold remediation</a></li>
+        <li><a href="/flood-cleanup/">Flood and storm damage</a></li>
+      </ul>
+      <div class="section-head"><h2>What We Don’t Do</h2></div>
+      <p>It’s better to know this before you call:</p>
+      <ul>
+        <li>We’re not plumbers or roofers. They fix the pipe or the roof, and we fix what the water did.</li>
+        <li>We can’t tell you what your insurance policy covers. We can give you the photos, readings and lists they ask for. More on that in our <a href="/water-damage-cost-insurance-fort-myers/">guide to water damage claims</a>.</li>
+        <li>We don’t do mold testing. If you need a test, a separate mold assessor should do it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Calling About a House You Don’t Live In</h2></div>
+      <p>Seasonal owners: give us the name of someone with a key. You approve the work by phone, and we send photos while it’s being done.</p>
+      <p>Landlords and property managers: tell us who can approve the work and who should get the reports. We’ll arrange the visits with the tenant.</p>
+      <p>Condo owners: tell the association too, especially if the water came from above you or went to the unit below.</p>
+      <p>Business owners: tell us your opening hours and which areas you need back first.</p>
+    </div>
+  </section>
+
+  <section class="section section--white" id="faq">
+    <div class="container">
+      <div class="section-head"><h2>Questions People Ask Before They Call</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3>Are you really open 24 hours?</h3><p>Yes. Nights, weekends and holidays. Call 239-356-3708.</p></div>
+        <div class="faq-item"><h3>Should I call you or my insurance company first?</h3><p>Stop the water, take photos and call us so the drying can start. Then call your insurance company the same day.</p></div>
+        <div class="faq-item"><h3>Do I have to decide on the phone?</h3><p>No. Tell us what’s going on and ask what you want to ask. If it’s something you can dry yourself, we’ll say so.</p></div>
+        <div class="faq-item"><h3>Can I ask for your paperwork?</h3><p>Yes, please do. Ask for our credentials and proof of insurance before we start. You should ask any company that comes to your house.</p></div>
+        <div class="faq-item"><h3>Do you cover my neighborhood?</h3><p>We cover nine communities in and around Fort Myers. They’re all on our <a href="/areas/">areas we serve</a> page.</p></div>
+        <div class="faq-item"><h3>Can you talk to my insurance adjuster?</h3><p>We can show the adjuster the damage and answer questions about our work, photos and readings. The claim itself is between you and your insurance company.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Call Us</h2></div>
+      <p>You don’t need to know what’s wrong. Tell us what you see, and we’ll take it from there.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+    </div>
+  </section>
+</Layout>
