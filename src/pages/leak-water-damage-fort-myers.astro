@@ -3,9 +3,9 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/leak-water-damage-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-// Leak page, owner paste paste-leak-water-damage-2026-12-22.md verbatim,
-// [PHONE] = 239-356-3708. Body links go to the other pages of the final
-// 10-page site; the retired leak URLs 301 here (functions/_middleware.js).
+// Leak page, owner paste v2 paste-leak-water-damage-v2-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708. No FAQ section in v2, so no FAQPage
+// schema. The retired leak URLs 301 here (functions/_middleware.js).
 const title = 'Burst Pipe Water Damage Cleanup Fort Myers, FL | Open 24/7';
 const description = 'Burst pipe, slab leak or water heater leak in Fort Myers? We remove the water, dry the walls and floors, and repair the damage. Call 239-356-3708, 24 hours a day.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/';
@@ -23,7 +23,8 @@ const hasHoses = existsSync('public/images/leak-water-damage-hoses.jpg');
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Leak Water Damage</span></p>
         <h1>Burst Pipe Water Damage Cleanup <span class="accent">in Fort Myers, FL</span></h1>
-        <p class="lede">If a pipe broke in your house, shut off the main valve and call us. We come out day and night to pump out the water, dry the walls and floors, and repair what the leak damaged.</p>
+        <p class="lede">Shut off the main water valve, then call us. On many Fort Myers houses it’s on an outside wall, low to the ground. If you can’t find it, call anyway and we’ll help you look.</p>
+        <p class="lede">Once the water has stopped, we pump out what’s on the floor, dry the walls and the slab, and repair what the leak ruined. Your plumber fixes the pipe. We fix the house.</p>
         <div class="hero-cta">
           <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
         </div>
@@ -34,146 +35,93 @@ const hasHoses = existsSync('public/images/leak-water-damage-hoses.jpg');
     </div>
   </section>
 
-  <section class="trust-strip" aria-label="What you get">
-    <div class="container">
-      <div class="trust-item"><strong>Open 24 hours, 7 days a week</strong></div>
-      <div class="trust-item"><strong>Burst pipes, slab leaks, water heaters and washer hoses</strong></div>
-      <div class="trust-item"><strong>Water removal, drying and repairs from one company</strong></div>
-      <div class="trust-item"><strong>Photos and moisture readings for your insurance claim</strong></div>
-    </div>
-  </section>
-
   <section class="section section--paper">
     <div class="container">
-      <div class="section-head"><h2>Burst Pipe and Leak Cleanup for Fort Myers Homes</h2></div>
-      <p>We clean up after plumbing leaks in houses, condos and businesses. It’s part of our <a href="/">water damage restoration in Fort Myers</a>. Winter is a common time to find a leak here, when seasonal owners come back and turn the water on again.</p>
-      <p>Your plumber repairs the pipe. We handle the water, the wet building materials and the repairs to the house.</p>
-      <p>What’s included:</p>
-      <ul>
-        <li>Pumping out standing water</li>
-        <li>Checking walls, floors and cabinets with a moisture meter</li>
-        <li>Removing carpet pad, drywall or flooring that can’t be saved</li>
-        <li>Fans and dehumidifiers, with a visit every day to check them</li>
-        <li>Cleaning the areas the water touched</li>
-        <li>New drywall, baseboard, paint and flooring</li>
-        <li>A record of the damage for your insurance company</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head"><h2>Water Leak Cleanup in Fort Myers</h2></div>
-      <h3>Burst Pipe and Supply Line Cleanup</h3>
-      <p>Water from a broken supply line runs under tile and baseboard into the next room. We check every room next to the leak, dry the walls that can be dried, and cut out only the drywall that’s too far gone.</p>
+      <div class="section-head"><h2>Who Cleans Up Water Damage From a Burst Pipe in Fort Myers, FL?</h2></div>
+      <p>We do, 24 hours a day. We’re a Fort Myers water damage company that removes the water, dries the walls and floors and makes the repairs. A plumber fixes the pipe itself, and you’ll need both of us. Call 239-356-3708.</p>
+      <div class="section-head"><h2>Our Leak Cleanup Services in Fort Myers</h2></div>
+      <h3>Burst Pipe Cleanup</h3>
+      <p>Water from a supply line keeps coming until somebody closes the valve, so it can cross a whole house. We pump it out, check every room beside the leak and dry the walls that can be saved.</p>
       <h3>Slab Leak Water Damage</h3>
-      <p>In a slab leak the pipe is broken under the concrete floor. A plumber finds it and repairs or reroutes the line. We dry the slab and the lower walls, and we test the concrete before new flooring goes down.</p>
+      <p>Most Fort Myers homes sit on a concrete slab, and some have water pipes under it. Once the plumber has repaired or rerouted the line, we dry the slab and the lower walls and test the concrete before new flooring goes down.</p>
       <h3>Water Heater Leak Cleanup</h3>
-      <p>Most of the water ends up on the garage floor, but it also soaks the wall the garage shares with the house. We check both sides of that wall and dry it.</p>
-      <h3>Washing Machine, Dishwasher and Refrigerator Leaks</h3>
-      <p>A slow leak behind an appliance can wet the cabinets and the wall for weeks. We move the appliance, dry behind the cabinets and replace the parts that have swollen.</p>
+      <p>In many homes here the heater is in the garage. The water soaks the wall the garage shares with the house, so we check both sides of it.</p>
+      <h3>Washing Machine and Dishwasher Leaks</h3>
+      <p>We move the machine, dry behind it and take out the cabinet or baseboard that has swollen. If your laundry is upstairs, we check the ceiling below it too.</p>
       {hasHoses && (
         <figure class="figure">
           <img src="/images/leak-water-damage-hoses.jpg" alt="Black washing machine supply hoses connected to red and blue shutoff valves in a wall box" width="1200" height="675" loading="lazy" />
         </figure>
       )}
-      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Signs You Have Water Damage From a Leak</h2></div>
-      <ul>
-        <li>A warm spot on a tile floor</li>
-        <li>A water bill that went up for no reason</li>
-        <li>Baseboard that’s swollen or pulling off the wall</li>
-        <li>Bubbling paint, or a stain on the wall or ceiling</li>
-        <li>Water around the water heater, washer or toilet</li>
-        <li>A musty smell in a closet or cabinet</li>
-      </ul>
-      <p>If you smell mold or can see it, the leak has probably been there a while. We also do <a href="/mold-remediation-fort-myers/">mold remediation in Fort Myers</a>.</p>
+      <h3>Toilet and Bathroom Leaks</h3>
+      <p>A worn seal under a toilet can wet the floor for months without a puddle. We lift the damaged flooring, dry what’s under it and check the room behind the wall.</p>
+      <h3>Refrigerator and Ice Maker Leaks</h3>
+      <p>That thin line behind the fridge can ruin a kitchen floor. We dry the floor and the cabinets on both sides.</p>
+      <h3>Condo and Ceiling Leaks</h3>
+      <p>If the condo above you is leaking, call the building manager so they can shut it off, then call us. We dry your ceiling and walls and write down where the water came in. We do this in Iona, Cypress Lake, Fort Myers Beach and across the city.</p>
     </div>
   </section>
 
   <section class="section section--white">
     <div class="container">
-      <div class="section-head"><h2>Our Burst Pipe Cleanup Process</h2></div>
-      <ol class="steps">
-        <li>Call. We ask what’s leaking, if it’s shut off, and how many rooms are wet.</li>
-        <li>Inspection. We test the walls and floors and show you what’s wet.</li>
-        <li>Water removal. We pump out the water and take out what can’t be saved.</li>
-        <li>Drying. Fans and dehumidifiers run for several days, and we check the readings daily. You can read more about our <a href="/water-removal-drying-fort-myers/">water removal and drying</a>.</li>
-        <li>Repairs. Once the readings are dry and the pipe is fixed, we replace the drywall, baseboard, paint and flooring.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Why Fort Myers Homeowners Call Us for Leaks</h2></div>
+      <div class="section-head"><h2>How We Clean Up a Water Leak in a Fort Myers Home</h2></div>
+      <p>We start by finding out how far the water went. It runs under tile and baseboard, so the room next door is often wet too. We test outward from the leak until we reach dry walls, and we show you the readings.</p>
+      <p>Then we:</p>
       <ul>
-        <li>We come out at night and on weekends. You don’t have to leave wet drywall sitting until Monday.</li>
-        <li>We know how houses here are built. Concrete slabs and block walls hold water longer than wood framing, so we test them before we call a job dry.</li>
-        <li>We work with your plumber. We leave the wall open until the pipe is fixed and checked.</li>
-        <li>We help seasonal owners. If you’re not in Florida, we can meet your neighbor or property manager and send you photos.</li>
-        <li>We finish the job. You don’t need a second company for the drywall and floors.</li>
+        <li>Pump out the water and pull up any carpet pad that’s soaked</li>
+        <li>Take off wet baseboard and open the wall only where it won’t dry</li>
+        <li>Dry the drywall, cabinets, block and slab with fans and dehumidifiers</li>
+        <li>Come back every day to check the readings</li>
+        <li>Put in new drywall, baseboard, paint and flooring once the pipe is fixed and the walls are dry</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head"><h2>Condo Water Leaks in Fort Myers</h2></div>
-      <p>If water is coming from the unit upstairs, call the building manager first so they can shut it off, then call us. We dry your unit and write down where the water came in and what it reached. You can give that record to the association and to your insurance company.</p>
-      <div class="section-head"><h2>Insurance Claims for Burst Pipes</h2></div>
-      <p>Insurance often covers a pipe that breaks suddenly, and often doesn’t cover a leak that went on for months. Your policy decides. Take photos before you clean up, and ask the plumber to give you the broken piece of pipe.</p>
-      <p>We give you our photos, the daily readings and a list of what we removed. Our page on <a href="/water-damage-cost-insurance-fort-myers/">water damage insurance claims</a> explains what to ask your insurance company.</p>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Where We Clean Up Burst Pipes Around Fort Myers</h2></div>
-      <p>The age and type of house usually tells you where to look first.</p>
+      <p>You get the photos and readings to send to your insurance company.</p>
+      <div class="section-head"><h2>Where Is the Water Coming From?</h2></div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Area</th><th>ZIP code</th><th>Check this first</th></tr></thead>
+          <thead><tr><th>What you see</th><th>What it often is</th><th>Turn this off</th></tr></thead>
           <tbody>
-            <tr><td>Downtown, Edison Park</td><td>33901</td><td>Old plumbing under sinks, water under wood floors</td></tr>
-            <tr><td>McGregor, Whiskey Creek, Cypress Lake</td><td>33919</td><td>Gray plastic supply pipe in homes built from 1978 to 1995</td></tr>
-            <tr><td>Iona</td><td>33908</td><td>The unit above, if you’re in a condo</td></tr>
-            <tr><td>San Carlos Park</td><td>33967, 33912</td><td>Water heater and the garage wall</td></tr>
-            <tr><td>Gateway</td><td>33913</td><td>Washer hoses, especially with an upstairs laundry</td></tr>
-            <tr><td>Estero</td><td>33928</td><td>Supply lines in homes that were closed for the summer</td></tr>
-            <tr><td>Fort Myers Beach</td><td>33931</td><td>Shutoff valves and hoses in seasonal condos</td></tr>
+            <tr><td>Water on the garage floor</td><td>The water heater</td><td>Its breaker, if you can reach it from a dry spot, then the cold valve on top</td></tr>
+            <tr><td>Water by the laundry room</td><td>A washer hose</td><td>The two valves behind the washer</td></tr>
+            <tr><td>Swollen cabinet under the kitchen sink</td><td>A sink or dishwasher line</td><td>The valves under the sink</td></tr>
+            <tr><td>Wet floor behind the refrigerator</td><td>The ice maker line</td><td>The valve under the sink or behind the fridge</td></tr>
+            <tr><td>A warm patch on the tile</td><td>A hot water line under the slab</td><td>The main valve</td></tr>
+            <tr><td>A stain on a condo ceiling</td><td>The unit above you</td><td>Call the building manager</td></tr>
           </tbody>
         </table>
       </div>
-      <p>See all our <a href="/service-areas/">service areas</a>.</p>
     </div>
   </section>
 
-  <section class="section section--white" id="faq">
+  <section class="section section--paper">
     <div class="container">
-      <div class="section-head"><h2>Burst Pipe Questions</h2></div>
-      <div class="faq-list">
-        <div class="faq-item"><h3>Who cleans up water damage from a burst pipe in Fort Myers?</h3><p>A water damage restoration company does. We remove the water, dry the house and repair the walls and floors anywhere in Fort Myers, 24 hours a day. A plumber fixes the pipe itself.</p></div>
-        <div class="faq-item"><h3>What should I do first when a pipe bursts?</h3><p>Close the main water valve. Keep out of rooms where the water is near outlets or the electrical panel, take photos, and call us. Our <a href="/water-damage-emergency-guide/">first 24 hours guide</a> covers the rest.</p></div>
-        <div class="faq-item"><h3>Do I call a plumber or a water damage company?</h3><p>Call both. If you can’t stop the water, call the plumber first. If the water is off, call us first so the drying can start while you wait for the plumber.</p></div>
-        <div class="faq-item"><h3>How long does it take to dry a house after a burst pipe?</h3><p>Usually several days. It takes longer if the slab or block walls are wet. We’ll give you a better estimate after the first readings.</p></div>
-        <div class="faq-item"><h3>Does wet drywall have to be replaced?</h3><p>Not always. If the water was clean, the leak was recent and the drywall is still firm, it can often be dried. If it’s soft, crumbling or wet from sewage, it has to come out.</p></div>
-        <div class="faq-item"><h3>How do I check for a hidden leak?</h3><p>Turn off everything that uses water, including the ice maker and sprinklers. Read the water meter, wait an hour and read it again. If the numbers changed, you have a leak somewhere, and a toilet that keeps running is the first thing to check.</p></div>
-        <div class="faq-item"><h3>Can a slab leak damage walls?</h3><p>Yes. Water under the floor can soak into the bottom of the drywall and the baseboard. If they feel soft or look swollen, have them tested.</p></div>
-        <div class="faq-item"><h3>Do pipes freeze and burst in Fort Myers?</h3><p>Almost never. The average low in January is about 54 degrees. Pipes here usually fail because they’re old or corroded, the pressure is too high, or a hose or fitting has worn out.</p></div>
-      </div>
+      <div class="section-head"><h2>Why Is One Spot on My Tile Floor Warm?</h2></div>
+      <p>A hot water pipe may be leaking under the concrete. Check the spot at night, when the sun hasn’t been on it. If it’s still warm, look at your water meter with everything in the house turned off. If the numbers keep moving, call a plumber.</p>
+      <p>The plumber will repair the pipe or run a new one around it. After that, the slab and the bottom of the walls still have to dry. If new flooring goes down over a wet slab, it can come loose or grow mold underneath.</p>
+      <div class="section-head"><h2>Was Your Fort Myers House Built Between 1978 and 1995?</h2></div>
+      <p>Look at the pipe coming into your water heater. If it’s gray plastic, it may be polybutylene, a pipe that was used a lot in those years and is known for splitting without warning. Plenty of homes around McGregor, Whiskey Creek and Cypress Lake are from that time.</p>
+      <p>If you’ve had one leak in that pipe, ask your plumber about replacing all of it before we close the wall. Opening the same wall twice costs you twice.</p>
+      <div class="section-head"><h2>Can Wet Drywall Be Saved?</h2></div>
+      <p>Often, if the water was clean, you found it quickly and the wall is still firm. We take off the baseboard and get air moving behind it.</p>
+      <p>If the drywall is soft or crumbling, or it’s been wet for weeks, that part has to come out. You may smell it before you see it. If you do, read about <a href="/mold-remediation-fort-myers/">mold in walls</a> before you cut anything.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>I Came Back to My Fort Myers House and Found a Leak. What Now?</h2></div>
+      <p>Turn off the water and take photos before you clean. Then try to work out when it started. Your water bills can help, and so can whoever checks on the house.</p>
+      <p>The date matters. Insurance often covers a pipe that broke suddenly and often doesn’t cover one that dripped for months. Keep the broken piece of pipe, and see our page on <a href="/water-damage-cost-insurance-fort-myers/">water damage claims</a> before you call them.</p>
+      <div class="section-head"><h2>How Long Does Burst Pipe Cleanup Take?</h2></div>
+      <p>Drying usually takes several days. Block walls and slabs take longer than drywall. Repairs start after that, and how long they take depends on whether it’s one wall or a whole kitchen. You’ll get a better answer from us after the first readings than you will over the phone.</p>
+      <div class="section-head"><h2>Burst Pipe and Leak Cleanup Near You</h2></div>
+      <p>We clean up leaks in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. See the <a href="/service-areas/">areas we cover</a>.</p>
     </div>
   </section>
 
   <section class="section section--dark closing">
     <div class="container">
-      <div class="section-head section-head--center"><h2>Call for Burst Pipe Cleanup in Fort Myers</h2></div>
-      <p>Tell us what’s leaking and which part of town you’re in, and we’ll head over.</p>
+      <div class="section-head section-head--center"><h2>Got a Leak? Call Us</h2></div>
+      <p>Tell us what’s leaking, if the water is off and which rooms are wet.</p>
       <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
       <p>Phone: 239-356-3708</p>
       <p>Hours: Open 24 hours, 7 days a week</p>

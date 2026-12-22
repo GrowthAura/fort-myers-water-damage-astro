@@ -41,7 +41,7 @@ def check(name, ok, detail=''):
 
 PAGES = [  # (path, paste file or None for legal)
     ('/', 'paste-homepage-new-2026-12-22.md'),
-    ('/leak-water-damage-fort-myers/', 'paste-leak-water-damage-2026-12-22.md'),
+    ('/leak-water-damage-fort-myers/', 'paste-leak-water-damage-v2-2026-12-22.md'),
     ('/water-removal-drying-fort-myers/', 'paste-water-removal-drying-v2-2026-12-22.md'),
     ('/sewage-cleanup-fort-myers/', 'paste-sewage-cleanup-v2-2026-12-22.md'),
     ('/mold-remediation-fort-myers/', 'paste-mold-remediation-2026-12-22.md'),
@@ -172,7 +172,7 @@ valid = {p for p, _ in PAGES}
 broken = [(p, h) for p, hs in all_hrefs.items() for h in hs
           if h.split('#')[0] and h.split('#')[0] not in valid
           and not h.startswith(('/images/', '/_astro/'))
-          and h not in ('/favicon.svg',)]
+          and h not in ('/favicon.svg', '/favicon-32.png', '/favicon-16.png', '/favicon.ico', '/apple-touch-icon.png', '/site.webmanifest')]
 check('internal links resolve (0 broken)', not broken, str(broken[:6]))
 retired_linked = [(p, h) for p, hs in all_hrefs.items() for h in hs
                   if h.strip('/') in RETIRED]
