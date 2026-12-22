@@ -10,6 +10,7 @@
       "name": "Fort Myers Water Damage Restoration Pros",
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "telephone": "+1-239-356-3708",
+      "description": "Water damage restoration company in Fort Myers, Florida, open 24 hours a day.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "3560 Work Dr",
@@ -52,6 +53,26 @@
         {
           "@type": "City",
           "name": "Bonita Springs"
+        },
+        {
+          "@type": "Place",
+          "name": "McGregor"
+        },
+        {
+          "@type": "Place",
+          "name": "Whiskey Creek"
+        },
+        {
+          "@type": "Place",
+          "name": "Cypress Lake"
+        },
+        {
+          "@type": "Place",
+          "name": "Iona"
+        },
+        {
+          "@type": "Place",
+          "name": "San Carlos Park"
         }
       ],
       "openingHoursSpecification": {
@@ -226,7 +247,51 @@
             }
           }
         ]
-      }
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Water Removal and Drying"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Burst Pipe, Slab and AC Leak Damage"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Sewage Cleanup"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Mold Remediation"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Flood and Storm Damage Restoration"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Water Damage Repair"
+          }
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -242,8 +307,9 @@
       "@type": "WebPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/#webpage",
       "url": "https://fortmyerswaterdamagerestoration.us/",
-      "name": "Water Damage Restoration & Repair in Fort Myers, FL | 24/7",
-      "description": "Water in your Fort Myers home? Call 239-356-3708 any hour. Water removal, drying to measured readings, sewage and flood cleanup across Lee County.",
+      "name": "Water Damage Restoration Fort Myers, FL | Open 24/7",
+      "headline": "Water Damage Restoration in Fort Myers, FL",
+      "description": "Wet floor or ceiling in Fort Myers? We pump out the water, dry the walls and put the drywall and floors back. Call 239-356-3708, 24 hours a day.",
       "isPartOf": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#website"
       },
@@ -251,7 +317,7 @@
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#org"
       },
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-22",
       "primaryImageOfPage": "https://fortmyerswaterdamagerestoration.us/images/hero.jpg"
     },
     {
@@ -301,6 +367,26 @@
           "@type": "City",
           "name": "Bonita Springs",
           "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+        },
+        {
+          "@type": "Place",
+          "name": "McGregor"
+        },
+        {
+          "@type": "Place",
+          "name": "Whiskey Creek"
+        },
+        {
+          "@type": "Place",
+          "name": "Cypress Lake"
+        },
+        {
+          "@type": "Place",
+          "name": "Iona"
+        },
+        {
+          "@type": "Place",
+          "name": "San Carlos Park"
         }
       ],
       "hoursAvailable": {
@@ -434,50 +520,82 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Who do I call first when water is coming into the house?",
+          "name": "Who do I call for water damage in Fort Myers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Close the valve first. Then call 239-356-3708 to get the water out and the structure dried, call a plumber, roofer or HVAC tech to fix the source, and call your insurer to report the loss. Drying can start before the plumber finishes, as long as the water is off."
+            "text": "Call a water damage restoration company to remove the water and dry the house, and a plumber if the pipe is still leaking. We answer 24 hours a day at 239-356-3708."
           }
         },
         {
           "@type": "Question",
-          "name": "Should I run the AC after a leak?",
+          "name": "How fast can you get here?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the water was clean and came from somewhere else, because cooling pulls moisture out of the air. No, if the AC itself is leaking, until the drain line is cleared. And no after sewage or floodwater, so contaminated air doesn't move through the ducts."
+            "text": "We head out as soon as we have your address, at any hour. Traffic, weather and the job we’re on make a difference, so we’ll give you an honest arrival time on the phone."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I stay home while the house dries?",
+          "name": "Where is the main water shutoff in a Fort Myers house?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually, for a clean-water leak. The equipment is loud and runs warm day and night, so the AC will work harder. After sewage or floodwater, stay out of the affected rooms, and never stand under a sagging ceiling."
+            "text": "Look on the outside wall where the water line comes in, often near a hose spigot or in the garage by the water heater. If you can’t find it, there’s usually another valve in the meter box near the street. In a condo, ask the building manager."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I know the walls are dry inside?",
+          "name": "How long does it take to dry out a house?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not by touch. Drywall dries on the surface first, while the bottom few inches and the framing behind it stay wet. The test is meter readings compared with dry walls in the same house, and they go into your drying log."
+            "text": "Usually several days, and longer if block walls or the slab are soaked. We can give you a better idea after the first readings."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I have to use the restoration company my insurer recommends?",
+          "name": "How quickly does mold grow after a leak?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually not, unless your policy includes a managed repair program you agreed to. Check before you sign anything."
+            "text": "It can start within a day or two. The EPA says to dry wet materials within 24 to 48 hours. If yours have been wet longer than that, have the area checked."
           }
         },
         {
           "@type": "Question",
-          "name": "Is there 24 hour water damage service in Fort Myers?",
+          "name": "Does homeowners insurance cover water damage in Florida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. 239-356-3708 is answered around the clock, nights, weekends and holidays included. Arrival depends on where you are and how many calls are coming in, which climbs after a big storm. You're told the timing before anyone heads out."
+            "text": "It often covers a pipe that bursts without warning, and often doesn’t cover a leak that went on for months. Flood water usually needs a separate flood policy. Your own policy decides, so call your insurer early."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I dry water damage myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if it’s clean water on a tile floor and you got to it quickly. If it went under a wall or into a cabinet, or came out of a drain, have someone check it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stay in the house while you work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most people can when it’s clean water in one or two rooms. The fans are loud and run all night. If there’s sewage, or water got near the electrical panel, stay somewhere else until it’s sorted out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is responsible for a leak from the condo above?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on where the leak started and what the association’s documents say. Tell the building manager and your own insurance company the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What’s the difference between water mitigation and restoration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mitigation is stopping the damage: removing the water, drying, and taking out what’s ruined. Restoration is all of that plus the repairs."
           }
         }
       ],

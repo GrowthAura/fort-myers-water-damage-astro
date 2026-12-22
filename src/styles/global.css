@@ -1,24 +1,29 @@
-/* Fort Myers Astro - Everett design language, fresh code.
-   Tokens measured/refined in build; body 20px; lines + headings WIDE (container 1180px,
-   no narrow measure cap). H2 deep green #14532D, H3 sunset terracotta #93380E -
-   distinct from each other, both >=4.5:1 on paper + white (measured in findings). */
+/* Fort Myers Astro - Gulf-coast branding (2026-12-22, owner order: new site,
+   best branding, no AI clue, no flat black, no yellow, lean header).
+   Deep navy #0B2A4A -> teal #0E5A6D gradient hero/footer (never flat),
+   aqua #7FE3D4 accents on dark, coral #C73E18 CTA with white text (5.08:1),
+   warm sand paper #FAF6EE. H2 navy, H3 teal-dark #0A5E6E, both >=4.5:1 on
+   paper + white. Layout metrics unchanged from the Everett build (body 20px,
+   container 1180px, H1 52/40). Token names kept so no page markup changes. */
 
 :root {
-  --ink: #0a1d15;        /* hero / footer dark green-black */
-  --trust: #1b4d35;      /* trust strip mid-green */
-  --mint: #45e08a;       /* primary CTA pill */
-  --mint-soft: #7ee8a8;  /* accent word / eyebrow on dark */
-  --mint-deep: #15803d;  /* eyebrow on light */
-  --paper: #f7f5ef;      /* warm off-white body */
+  --ink: #0b2a4a;        /* deep Gulf navy (hero/footer gradient start) */
+  --ink-teal: #0e5a6d;   /* teal (hero/footer gradient end) */
+  --hero-grad: linear-gradient(135deg, #0b2a4a 0%, #0d3e5c 55%, #0e5a6d 100%);
+  --trust: #0e5a6d;      /* trust strip teal */
+  --mint: #c73e18;       /* coral CTA pill (white text 5.08:1) */
+  --mint-soft: #7fe3d4;  /* aqua accent word / eyebrow on dark */
+  --mint-deep: #0b6b7a;  /* teal eyebrow / brand sub on light */
+  --paper: #faf6ee;      /* warm sand body */
   --card: #ffffff;
-  --line: #e7e2d6;
-  --table-head: #f1efe8;
-  --h2: #14532d;         /* deep green */
-  --h3: #93380e;         /* sunset terracotta */
+  --line: #e8dfce;
+  --table-head: #f3ede0;
+  --h2: #0b2a4a;         /* deep navy */
+  --h3: #0a5e6e;         /* teal-dark */
   --body-text: #374151;
-  --link: #14532d;
-  --muted-on-dark: #d1d5db;
-  --cta-text: #0b1f17;
+  --link: #0a5e6e;
+  --muted-on-dark: #d7e6ec;
+  --cta-text: #ffffff;
   --radius: 16px;
   --container: 1180px;
 }
@@ -65,7 +70,7 @@ strong { color: #111827; }
 
 .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 
-:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--mint-deep); outline-offset: 2px; border-radius: 4px; }
 
 .skip-link {
   position: absolute; left: 16px; top: -60px; z-index: 100;
@@ -78,7 +83,7 @@ strong { color: #111827; }
 .site-header {
   position: sticky; top: 0; z-index: 60;
   background: #fff; border-bottom: 1px solid var(--line);
-  box-shadow: 0 2px 12px rgb(10 29 21 / 0.08);
+  box-shadow: 0 2px 12px rgb(11 42 74 / 0.08);
 }
 .header-inner {
   max-width: var(--container); margin: 0 auto; padding: 0 24px;
@@ -106,7 +111,7 @@ strong { color: #111827; }
 .main-nav .nav-drop {
   position: absolute; top: calc(100% + 6px); left: 0; min-width: 300px;
   background: #fff; border: 1px solid var(--line); border-radius: 12px;
-  box-shadow: 0 16px 40px rgb(10 29 21 / 0.16); padding: 10px;
+  box-shadow: 0 16px 40px rgb(11 42 74 / 0.16); padding: 10px;
   display: none; list-style: none; margin: 0; z-index: 70;
 }
 .main-nav .nav-drop li { margin: 0; }
@@ -148,7 +153,7 @@ strong { color: #111827; }
 .mobile-menu a { display: block; padding: 11px 4px; min-height: 44px; color: #1f2937; text-decoration: none; font-size: 18px; font-weight: 600; }
 .mobile-menu a:hover { color: var(--h2); }
 /* The mobile "Areas" heading IS the link to /areas/ (owner order 2026-11-30
-   ~13:01 PKT) — keep it reading as a section label (15px uppercase mint) like
+   ~13:01 PKT) — keep it reading as a section label (15px uppercase teal) like
    Services/Company, while the .mobile-menu a rules above still give it a 44px
    tap target. */
 .mobile-menu h3 a { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); font-weight: 700; line-height: 1.12; }
@@ -159,9 +164,9 @@ strong { color: #111827; }
   background: var(--mint); color: var(--cta-text);
   font-size: 20px; font-weight: 800; line-height: 1.2; text-decoration: none;
   padding: 16px 28px; min-height: 56px; border-radius: 999px;
-  box-shadow: 0 8px 24px rgb(69 224 138 / 0.35);
+  box-shadow: 0 8px 24px rgb(199 62 24 / 0.35);
 }
-.btn-call:hover { color: var(--cta-text); background: #5ce99b; }
+.btn-call:hover { color: var(--cta-text); background: #b03614; }
 .btn-call svg { flex-shrink: 0; }
 .btn-call--sm { font-size: 16px; padding: 12px 18px; min-height: 48px; box-shadow: none; }
 .btn-call--dark { background: var(--mint); }
@@ -176,7 +181,7 @@ strong { color: #111827; }
 
 /* ---------- hero ---------- */
 .hero {
-  background: var(--ink); color: #e5e7eb;
+  background: var(--hero-grad); color: #e5e7eb;
   position: relative; overflow: hidden;
 }
 .hero-rings { position: absolute; right: -140px; top: -80px; opacity: 0.5; pointer-events: none; }
@@ -219,16 +224,16 @@ strong { color: #111827; }
   box-shadow: 0 14px 34px rgb(0 0 0 / 0.35);
   padding: 14px 18px; display: flex; gap: 12px; align-items: center; max-width: calc(100% - 40px);
 }
-.hero-badge .badge-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--mint); display: flex; align-items: center; justify-content: center; }
+.hero-badge .badge-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--mint-soft); display: flex; align-items: center; justify-content: center; }
 .hero-badge strong { display: block; font-size: 17px; line-height: 1.25; }
 .hero-badge span { display: block; font-size: 15px; color: #4b5563; line-height: 1.35; }
 
 /* wavy divider hero -> trust strip */
-.wave { display: block; width: 100%; height: 48px; margin-bottom: -1px; background: var(--ink); }
+.wave { display: block; width: 100%; height: 48px; margin-bottom: -1px; background: linear-gradient(90deg, #0b2a4a 0%, #0d3e5c 55%, #0e5a6d 100%); }
 .wave svg { display: block; width: 100%; height: 48px; }
 
 /* ---------- trust strip ---------- */
-.trust-strip { background: var(--trust); color: #fff; }
+.trust-strip { background: linear-gradient(90deg, #0e5a6d 0%, #0b2a4a 100%); color: #fff; }
 .trust-strip .container {
   display: grid; grid-template-columns: repeat(4, 1fr);
   padding-top: 34px; padding-bottom: 34px;
@@ -236,19 +241,19 @@ strong { color: #111827; }
 .trust-item { padding: 6px 24px; border-left: 1px solid rgb(255 255 255 / 0.22); }
 .trust-item:first-child { border-left: 0; padding-left: 0; }
 .trust-item strong { display: block; font-size: 20px; color: #fff; line-height: 1.3; }
-.trust-item span { display: block; font-size: 16px; color: #d1d5db; line-height: 1.45; }
+.trust-item span { display: block; font-size: 16px; color: #d7e6ec; line-height: 1.45; }
 
 /* ---------- sections ---------- */
 .section { padding: 88px 0; }
 .section--white { background: #fff; }
 .section--paper { background: var(--paper); }
-.section--dark { background: var(--ink); color: #e5e7eb; }
+.section--dark { background: var(--hero-grad); color: #e5e7eb; }
 .section--dark h2 { color: #fff; }
 .section--dark p { color: var(--muted-on-dark); }
 .section-head { max-width: 1180px; margin-bottom: 36px; }
 .section-head h2::before {
   content: ""; display: block; width: 56px; height: 6px; border-radius: 3px;
-  background: var(--mint); margin-bottom: 20px;
+  background: linear-gradient(90deg, #0e5a6d, #c73e18); margin-bottom: 20px;
 }
 .section-head--center { text-align: center; margin-left: auto; margin-right: auto; }
 .section-head--center h2::before { margin-left: auto; margin-right: auto; }
@@ -262,7 +267,7 @@ strong { color: #111827; }
 .steps li::before {
   content: counter(step, decimal-leading-zero); /* 01-09, then 10 (not "010") — first-hour page has 10 steps */
   position: absolute; left: 28px; top: 24px;
-  font-size: 44px; font-weight: 800; line-height: 1; color: #5f7f6e; /* muted green, 3:1+ on white for large text */
+  font-size: 44px; font-weight: 800; line-height: 1; color: #4e7a8a; /* muted steel teal, 4.69:1 on white (large text) */
 }
 .steps li strong { font-size: 21px; color: #111827; }
 .steps li p { margin: 6px 0 0; }
@@ -320,10 +325,9 @@ td:first-child { font-weight: 600; color: #111827; }
 .map-wrap { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--ink); }
 .map-wrap iframe { display: block; width: 100%; height: 420px; border: 0; }
 .map-link { display: block; padding: 14px 20px; font-size: 17px; border-top: 1px solid var(--line); text-decoration: none; color: var(--mint-soft); }
-/* A-to-Z fix 2026-11-30 (m2): the link sits on the dark .map-wrap background
-   (var(--ink)); the inherited green #14532d measured 1.92:1. Mint-soft on ink
-   measures 11.67:1. Hover flips to a light background, so the colour flips
-   to the dark green (8.36:1 on paper) at the same time. */
+/* Map link sits on the dark .map-wrap background (var(--ink) navy).
+   Aqua #7FE3D4 on navy measures 9.58:1. Hover flips to sand paper, so the
+   colour flips to navy H2 (13.49:1 on paper) at the same time. */
 .map-link:hover { background: var(--paper); color: var(--h2); }
 
 /* FAQ - ALWAYS OPEN, never collapsed */
@@ -339,7 +343,7 @@ td:first-child { font-weight: 600; color: #111827; }
 .closing .btn-call { margin-top: 12px; }
 
 /* ---------- footer ---------- */
-.site-footer { background: var(--ink); color: var(--muted-on-dark); }
+.site-footer { background: var(--hero-grad); color: var(--muted-on-dark); }
 .footer-inner {
   display: grid; grid-template-columns: 1.35fr 1.55fr 0.95fr 1.15fr; gap: 48px;
   padding: 48px 24px 28px;
@@ -368,7 +372,7 @@ td:first-child { font-weight: 600; color: #111827; }
 .site-footer .btn-call { font-size: 19px; padding: 14px 22px; min-height: 52px; }
 .footer-bottom {
   border-top: 1px solid rgb(255 255 255 / 0.14);
-  padding: 24px; text-align: center; font-size: 16px; color: #9ca3af;
+  padding: 24px; text-align: center; font-size: 16px; color: #c4d9e2;
 }
 .footer-bottom p { margin: 0; }
 
@@ -380,7 +384,7 @@ td:first-child { font-weight: 600; color: #111827; }
   text-decoration: none; padding: 14px 22px; min-height: 56px; border-radius: 999px;
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
 }
-.float-call:hover { color: var(--cta-text); background: #5ce99b; }
+.float-call:hover { color: var(--cta-text); background: #b03614; }
 /* Hidden while any part of the hero is visible (JS IntersectionObserver in
    Layout.astro): the fixed pill otherwise covers the hero Call button / the
    "Answered 24/7" badge at narrow viewports (live-check defect ~06:02 PKT).
@@ -396,6 +400,15 @@ td:first-child { font-weight: 600; color: #111827; }
   background: var(--ink); color: var(--mint-soft); font-size: 13px; font-weight: 700;
   padding: 3px 8px; border-radius: 999px; letter-spacing: 0.04em;
 }
+
+/* Page-markup SVG colour overrides (2026-12-22 rebrand): hero rings, wave
+   fill and badge clock still carry Everett green presentation attributes in
+   page files; CSS presentation-attribute override recolours them sitewide
+   without touching any page. */
+.hero-rings circle { stroke: #7fe3d4; }
+.wave path { fill: #0e5a6d; }
+.hero-badge svg circle, .hero-badge svg path { stroke: #0b2a4a; }
+.hero :focus-visible, .site-footer :focus-visible, .trust-strip :focus-visible { outline-color: #7fe3d4; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1199px) {

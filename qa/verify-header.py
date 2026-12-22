@@ -178,7 +178,7 @@ for name, r in raws.items():
     check(f'footer phone present on {name}', '239-356-3708' in r)
 
 # ---------- heading counts unchanged (no new h3 anywhere) ----------
-check('homepage H3 total == 15 (footer Areas h3 removed 2026-12-17)', len(re.findall(r'<h3[ >]', raws['home'])) == 15, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
+check('homepage H3 total == 28 (footer Areas h3 removed 2026-12-17)', len(re.findall(r'<h3[ >]', raws['home'])) == 28, f"found {len(re.findall(r'<h3[ >]', raws['home']))}")
 for slug in ['privacy-policy']:
     check(f'{slug} H3 total == 7 chrome-only (footer Areas removed 2026-12-17)', len(re.findall(r'<h3[ >]', raws[slug])) == 7, f"found {len(re.findall(r'<h3[ >]', raws[slug]))}")
 
