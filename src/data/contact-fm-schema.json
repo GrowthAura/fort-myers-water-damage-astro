@@ -4,9 +4,9 @@
     {
       "@type": "ContactPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/contact/#webpage",
-      "name": "Contact",
+      "name": "Contact Our Fort Myers Water Damage Company",
       "url": "https://fortmyerswaterdamagerestoration.us/contact/",
-      "description": "Call 239-356-3708 day or night for water damage in Fort Myers, FL. See how we work, what we’ll ask you and what happens after you call.",
+      "description": "Call 239-356-3708 day or night for water damage in Fort Myers, FL. See what to have ready, what we’ll ask you and what happens after you call.",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
@@ -42,10 +42,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are you really open 24 hours?",
+          "name": "Are you open right now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Nights, weekends and holidays. Call 239-356-3708."
+            "text": "Yes. We’re open 24 hours, including nights, weekends and holidays."
           }
         },
         {
@@ -53,39 +53,23 @@
           "name": "Should I call you or my insurance company first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Stop the water, take photos and call us so the drying can start. Then call your insurance company the same day."
+            "text": "Shut off the water, take photos and call us. Then call your insurance company the same day."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I have to decide on the phone?",
+          "name": "Do I have to decide while I’m on the phone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Tell us what’s going on and ask what you want to ask. If it’s something you can dry yourself, we’ll say so."
+            "text": "No. Ask your questions and think about it. If it sounds like something you can dry yourself, we’ll tell you."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I ask for your paperwork?",
+          "name": "I don’t see my neighborhood. Should I still call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, please do. Ask for our credentials and proof of insurance before we start. You should ask any company that comes to your house."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you cover my neighborhood?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We cover nine communities in and around Fort Myers. They’re all on our areas we serve page."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you talk to my insurance adjuster?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We can show the adjuster the damage and answer questions about our work, photos and readings. The claim itself is between you and your insurance company."
+            "text": "Yes. If you’re near Fort Myers, give us the address and we’ll tell you if we can come."
           }
         }
       ]

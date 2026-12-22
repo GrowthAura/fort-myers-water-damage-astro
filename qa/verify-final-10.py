@@ -49,7 +49,7 @@ PAGES = [  # (path, paste file or None for legal)
     ('/water-damage-cost-insurance-fort-myers/', 'paste-cost-insurance-2026-12-22.md'),
     ('/service-areas/', 'paste-service-areas-2026-12-22.md'),
     ('/about/', 'paste-about-2026-12-22.md'),
-    ('/contact/', 'SPLIT'),
+    ('/contact/', 'paste-contact-2026-12-22.md'),
     ('/water-damage-emergency-guide/', 'paste-emergency-guide-2026-12-22.md'),
     ('/privacy-policy/', None),
     ('/terms/', None),
@@ -139,14 +139,6 @@ for path, paste_name in PAGES:
         check(f'{path} legal noindex', 'content="noindex, follow"' in html_doc)
         continue
     check(f'{path} indexable (no robots meta)', 'name="robots"' not in html_doc)
-    if paste_name == 'SPLIT':
-        exp_title, exp_desc = {
-            '/contact/': ('Contact a Fort Myers Water Damage Company | Open 24/7',
-                          f'Call {PHONE} day or night for water damage in Fort Myers, FL. See how we work, what we’ll ask you and what happens after you call.'),
-        }[path]
-        check(f'{path} title (split)', title == exp_title, title)
-        check(f'{path} meta (split)', desc == exp_desc)
-        continue
     paste = open(f'{ROOT}/{paste_name}', encoding='utf-8').read()
     p_title = re.search(r'(?m)^Title tag\t(.*)$', paste).group(1).strip()
     p_desc = re.search(r'(?m)^Meta description\t(.*)$', paste).group(1).strip() \
@@ -171,24 +163,6 @@ for path, paste_name in PAGES:
           not inserted and not removed,
           f'inserted={dict(list(inserted.items())[:8])} removed={dict(list(removed.items())[:8])}')
 
-# contact word-diff vs the original about/contact paste: contact kept its
-# half of the split verbatim, so every contact word must come from that
-# paste (0 inserted); the removed words are the old about sections, since
-# replaced by the owner's own about paste (checked above).
-_paste = open(f'{ROOT}/paste-about-contact-2026-12-22.md', encoding='utf-8').read()
-_body = _paste.split('\n', 6)[6]
-_body = re.split(r'(?m)^\s*"?@context"?\s*:', _body)[0].rstrip().rstrip('{')
-_body = _body.replace('[PHONE]', PHONE)
-_body = re.sub(r'\[Button: Call ' + PHONE + r'\]', PHONE, _body)
-_body = _body.replace('[Button: Send Message]', 'Send Message').replace('[Form]', '')
-_body = re.sub(r' \[LINK: [^\]]+\]', '', _body)
-_body = re.sub(r'(?m)^\d+\.\s+', '', _body)
-_expected = Counter(tokens(_body))
-_parser = MainText(); _parser.feed(raw['/contact/'])
-_page = Counter(tokens(' '.join(_parser.out)))
-_inserted = _page - _expected
-check('contact word-diff vs about/contact paste (0 inserted)',
-      not _inserted, f'inserted={dict(list(_inserted.items())[:8])}')
 
 # ---------- links ----------
 all_hrefs = {}
