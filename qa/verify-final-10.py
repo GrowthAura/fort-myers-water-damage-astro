@@ -48,7 +48,7 @@ PAGES = [  # (path, paste file or None for legal)
     ('/flood-storm-damage-fort-myers/', 'paste-flood-storm-2026-12-22.md'),
     ('/water-damage-cost-insurance-fort-myers/', 'paste-cost-insurance-2026-12-22.md'),
     ('/service-areas/', 'paste-service-areas-2026-12-22.md'),
-    ('/about/', 'SPLIT'),
+    ('/about/', 'paste-about-2026-12-22.md'),
     ('/contact/', 'SPLIT'),
     ('/water-damage-emergency-guide/', 'paste-emergency-guide-2026-12-22.md'),
     ('/privacy-policy/', None),
@@ -141,8 +141,6 @@ for path, paste_name in PAGES:
     check(f'{path} indexable (no robots meta)', 'name="robots"' not in html_doc)
     if paste_name == 'SPLIT':
         exp_title, exp_desc = {
-            '/about/': ('About Fort Myers Water Damage Restoration Pros | Fort Myers, FL',
-                        'We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.'),
             '/contact/': ('Contact a Fort Myers Water Damage Company | Open 24/7',
                           f'Call {PHONE} day or night for water damage in Fort Myers, FL. See how we work, what we’ll ask you and what happens after you call.'),
         }[path]
@@ -173,9 +171,10 @@ for path, paste_name in PAGES:
           not inserted and not removed,
           f'inserted={dict(list(inserted.items())[:8])} removed={dict(list(removed.items())[:8])}')
 
-# combined about+contact word-diff vs the one owner paste: the only
-# inserted words are the About H1, the About hero call button and the
-# About closing call block (documented split deltas); nothing removed.
+# contact word-diff vs the original about/contact paste: contact kept its
+# half of the split verbatim, so every contact word must come from that
+# paste (0 inserted); the removed words are the old about sections, since
+# replaced by the owner's own about paste (checked above).
 _paste = open(f'{ROOT}/paste-about-contact-2026-12-22.md', encoding='utf-8').read()
 _body = _paste.split('\n', 6)[6]
 _body = re.split(r'(?m)^\s*"?@context"?\s*:', _body)[0].rstrip().rstrip('{')
@@ -185,20 +184,11 @@ _body = _body.replace('[Button: Send Message]', 'Send Message').replace('[Form]'
 _body = re.sub(r' \[LINK: [^\]]+\]', '', _body)
 _body = re.sub(r'(?m)^\d+\.\s+', '', _body)
 _expected = Counter(tokens(_body))
-_page = Counter()
-for _p in ('/about/', '/contact/'):
-    _parser = MainText(); _parser.feed(raw[_p])
-    _page += Counter(tokens(' '.join(_parser.out)))
+_parser = MainText(); _parser.feed(raw['/contact/'])
+_page = Counter(tokens(' '.join(_parser.out)))
 _inserted = _page - _expected
-_removed = _expected - _page
-_documented = Counter(tokens(
-    'About Our Fort Myers Water Damage Company ' + PHONE +
-    ' Call Us ' + PHONE + ' Phone: ' + PHONE +
-    ' Hours: Open 24 hours, 7 days a week'
-    ' Service area: Fort Myers, Florida and nearby communities'))
-check('about+contact combined word-diff vs paste (only documented split deltas, 0 removed)',
-      _inserted == _documented and not _removed,
-      f'inserted={dict(_inserted)} removed={dict(list(_removed.items())[:8])}')
+check('contact word-diff vs about/contact paste (0 inserted)',
+      not _inserted, f'inserted={dict(list(_inserted.items())[:8])}')
 
 # ---------- links ----------
 all_hrefs = {}

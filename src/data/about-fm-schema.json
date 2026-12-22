@@ -4,9 +4,9 @@
     {
       "@type": "AboutPage",
       "@id": "https://fortmyerswaterdamagerestoration.us/about/#webpage",
-      "name": "About",
+      "name": "About Our Fort Myers Water Damage Company",
       "url": "https://fortmyerswaterdamagerestoration.us/about/",
-      "description": "We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.",
+      "description": "Meet the local Fort Myers company that dries, cleans and rebuilds homes after water damage. See how we work and what we won’t do. Call 239-356-3708.",
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
@@ -33,6 +33,51 @@
           "position": 2,
           "name": "About",
           "item": "https://fortmyerswaterdamagerestoration.us/about/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are you a local water damage company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We’re based in Fort Myers, and the homes we work on are here and in the communities around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check you out before you start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Please do. Ask us for our credentials and proof of insurance, and look us up with the state. A company that gets annoyed by that question isn’t one you want in your house."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you come for a small leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. One wet closet is worth a call. It’s a much easier job this week than it will be next month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if something isn’t right after you leave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call us. We’ll come back and look at it with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help if I’m renting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but the owner or manager has to approve the work. Send them your photos, then give us their number."
+          }
         }
       ]
     }
