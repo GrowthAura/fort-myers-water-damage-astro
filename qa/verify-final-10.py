@@ -45,7 +45,7 @@ PAGES = [  # (path, paste file or None for legal)
     ('/water-removal-drying-fort-myers/', 'paste-water-removal-drying-v2-2026-12-22.md'),
     ('/sewage-cleanup-fort-myers/', 'paste-sewage-cleanup-v2-2026-12-22.md'),
     ('/mold-remediation-fort-myers/', 'paste-mold-remediation-2026-12-22.md'),
-    ('/flood-storm-damage-fort-myers/', 'paste-flood-storm-2026-12-22.md'),
+    ('/flood-storm-damage-fort-myers/', 'paste-flood-storm-v2-2026-12-22.md'),
     ('/water-damage-cost-insurance-fort-myers/', 'paste-cost-insurance-2026-12-22.md'),
     ('/service-areas/', 'paste-service-areas-2026-12-22.md'),
     ('/about/', 'paste-about-2026-12-22.md'),
