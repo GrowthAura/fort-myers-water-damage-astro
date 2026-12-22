@@ -1,0 +1,198 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/cost-insurance-fm-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+// New page 2026-12-22, owner paste paste-cost-insurance-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708 (helpline number stays as copy, no price
+// figures in copy). Links: home /, drying -> /water-removal-drying-fort-myers/,
+// leak -> /leak-water-damage-fort-myers/, sewage -> /sewage-cleanup-fort-myers/,
+// flood -> /flood-cleanup/, mold plain text (no page), emergency ->
+// /first-hour-checklist/, areas -> /areas/, contact -> /about/.
+// Old /insurance/ stays live, no redirect.
+const title = 'Water Damage Insurance Claims Fort Myers, FL | What to Ask';
+const description = 'Water damage in your Fort Myers home? What to do before you call insurance, Florida claim deadlines, what to ask, and what changes the price of the job.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/';
+const hasHero = existsSync('public/images/cost-insurance-fm-hero.jpg');
+const hasBody = existsSync('public/images/cost-insurance-fm-drying.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Cost and Insurance</span></p>
+        <h1>Water Damage Insurance Claims and Costs <span class="accent">in Fort Myers, FL</span></h1>
+        <p class="lede">Your floor is wet, and now you’re wondering who pays for it. We do <a href="/">water damage repair in Fort Myers</a>, so we see this part of the job up close. Here’s what to do first, what to ask your insurance company, and what makes one job cost more than another.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero && <img src="/images/cost-insurance-fm-hero.jpg" alt="Drying equipment and floor mats in a room with the lower drywall cut out" width="1351" height="760" fetchpriority="high" />}
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <p>This is general information about Florida claims, last checked December 22, 2026. We can’t tell you what your own policy covers. Your insurance company or agent can.</p>
+      <div class="section-head"><h2>What Should I Do Before I Call My Insurance Company?</h2></div>
+      <ol class="steps">
+        <li>Stop the water if you can.</li>
+        <li>Take photos and video of every wet room, the source of the leak, and anything that’s ruined.</li>
+        <li>Write down when you found it and when you shut the water off.</li>
+        <li>Keep the broken pipe, hose or valve in a bag.</li>
+        <li>Find your policy number and the page that lists your coverages.</li>
+      </ol>
+      <p>Then call them. Do it the same day if you can. If water is still spreading, call us too, because the drying shouldn’t wait for paperwork.</p>
+      <div class="section-head"><h2>Should I Wait for the Adjuster Before Cleaning Up?</h2></div>
+      <p>No, not for the emergency work. Florida’s Homeowner Claims Bill of Rights tells homeowners to make the emergency repairs needed to prevent more damage and to document them. That means getting the water out and starting the drying.</p>
+      <p>Wait on the bigger things, like new floors and cabinets, until your insurance company has seen the damage or told you to go ahead. Take photos before and after, keep every receipt, and don’t throw out damaged things until they’ve been photographed. If you can store them in the garage, do that.</p>
+      <p>Some Florida policies limit how much emergency work they’ll pay for before the company approves more. When you report the claim, ask if yours does.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Does Homeowners Insurance Cover Water Damage in Florida?</h2></div>
+      <p>It depends on what caused it and what your policy says. This is how it often works:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>What happened</th><th>How policies often treat it</th></tr></thead>
+          <tbody>
+            <tr><td>A pipe or hose burst suddenly</td><td>Often covered</td></tr>
+            <tr><td>A slow leak that went on for weeks or months</td><td>Often not covered</td></tr>
+            <tr><td>Water backed up from a drain or sewer</td><td>Usually needs water backup coverage added</td></tr>
+            <tr><td>Flood, storm surge or rising water</td><td>Usually needs a separate flood policy</td></tr>
+            <tr><td>The worn-out pipe or appliance itself</td><td>Often not covered, even if the damage is</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In Florida a contractor isn’t allowed to interpret your policy for you, and that includes us. If somebody working on your house promises that “insurance will cover it,” get that answer from your insurance company.</p>
+      <div class="section-head"><h2>My House Was Empty When It Leaked. Am I Covered?</h2></div>
+      <p>Ask this one first if you’re a seasonal owner. Many policies limit water damage when a home has been empty for a certain time, often 30 to 60 days. Some have different rules for a furnished second home, or if the water was shut off.</p>
+      <p>Call your agent before you leave next spring and ask how long the house can sit empty and what they want you to do. Turning off the main valve is a good idea either way.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>How Long Do I Have to File a Water Damage Claim in Florida?</h2></div>
+      <p>One year from the date of the loss for a new claim, and 18 months for a supplemental claim, under Florida Statute 627.70132. A supplemental claim is for more damage from the same event, such as a wet wall found during repairs.</p>
+      <p>Don’t use the whole year. It gets harder to show what happened with every week that goes by, and your policy may tell you to report it promptly.</p>
+      <div class="section-head"><h2>How Long Does the Insurance Company Have to Answer?</h2></div>
+      <p>Under Florida Statute 627.70131, your insurance company generally has to:</p>
+      <ul>
+        <li>Acknowledge your claim within 7 days</li>
+        <li>Pay it or deny it, in full or in part, within 60 days of getting notice</li>
+        <li>Explain a denial in writing</li>
+      </ul>
+      <p>There are exceptions, such as delays the company can’t control. Write down the date of every call and the name of the person you spoke to.</p>
+      <div class="section-head"><h2>What Should I Ask My Insurance Company?</h2></div>
+      <p>Read them this list and write down the answers.</p>
+      <ul>
+        <li>What’s my deductible for this kind of damage?</li>
+        <li>Is there a limit on water damage in my policy?</li>
+        <li>Is there a limit on emergency drying before you approve more?</li>
+        <li>Do I have water backup coverage?</li>
+        <li>Do you have a managed repair program, and what changes if I hire my own company?</li>
+        <li>Will you pay for a place to stay if I can’t live in the house?</li>
+        <li>When will the adjuster come, and what should I leave in place?</li>
+        <li>Can you send me that by email?</li>
+      </ul>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>What Changes the Cost of Water Damage Restoration?</h2></div>
+      <p>We have to see the house before we can price it. These are the things that move the number:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>What we look at</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td>How many rooms are wet</td><td>More rooms need more equipment and more days</td></tr>
+            <tr><td>How long it’s been wet</td><td>A wall that could be dried on day one may need to come out by day five</td></tr>
+            <tr><td>Where the water came from</td><td>Sewage and flood water mean more removal and disinfecting</td></tr>
+            <tr><td>What it soaked</td><td>Block walls, slabs, wood floors and cabinets take longer</td></tr>
+            <tr><td>Mold</td><td>It adds its own work before the repairs can start</td></tr>
+            <tr><td>What has to be rebuilt</td><td>Drywall and paint are simpler than a kitchen</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The one you control is time. If it just happened, start with <a href="/water-removal-drying-fort-myers/">getting the water out</a>.</p>
+      {hasBody && (
+        <figure class="figure">
+          <img src="/images/cost-insurance-fm-drying.jpg" alt="Two blue air movers drying a tiled floor against a wall" width="940" height="705" loading="lazy" />
+        </figure>
+      )}
+      <div class="section-head"><h2>Why Are There Two Estimates?</h2></div>
+      <p>Most water damage jobs have two parts. The first is mitigation: water removal, drying and taking out what’s ruined. The second is repairs: drywall, paint, cabinets and floors.</p>
+      <p>They’re often written up separately, and your insurance company may handle them separately. Before you sign anything, check which part you’re looking at and what isn’t in it. A good estimate lists each room, the work, the equipment, and the number of days.</p>
+      <div class="section-head"><h2>Should I Sign My Claim Over to a Contractor?</h2></div>
+      <p>For most Florida homeowners, you can’t. An assignment of benefits hands your claim payment rights to someone else. State law made that void for home policies issued on or after January 1, 2023.</p>
+      <p>Watch out for these too:</p>
+      <ul>
+        <li>Someone who offers to waive or pay your deductible. That’s illegal in Florida.</li>
+        <li>Someone who wants to file or negotiate the claim for you. A contractor can’t do that. A licensed public adjuster or an attorney can.</li>
+        <li>A contract with blank spaces, or one you’re told to sign before you’ve read it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>What We Give You for Your Claim</h2></div>
+      <ul>
+        <li>Photos from before, during and after the work</li>
+        <li>Moisture readings from every day of drying</li>
+        <li>A list of what was removed, room by room</li>
+        <li>A written scope of the work we did</li>
+        <li>Someone your adjuster can call with questions about our work</li>
+      </ul>
+      <p>You file the claim and make the decisions. We make sure the record of the damage is complete.</p>
+      <div class="section-head"><h2>What if My Water Damage Claim Is Denied?</h2></div>
+      <p>Ask for the reason in writing, and ask which part of the policy they used. Then call the state’s insurance helpline at 1-877-693-5236. It’s run by the Florida Department of Financial Services, and it’s free. They can also tell you if your claim qualifies for mediation.</p>
+      <div class="section-head"><h2>Tell Them How the Water Got In</h2></div>
+      <p>When you report the claim, describe what happened plainly and don’t guess. These pages can help you explain it:</p>
+      <ul>
+        <li>A pipe, hose or water heater broke: <a href="/leak-water-damage-fort-myers/">burst pipe damage</a></li>
+        <li>It came up from a drain or toilet: <a href="/sewage-cleanup-fort-myers/">sewer backup cleanup</a></li>
+        <li>It came in from outside: <a href="/flood-cleanup/">storm and flood cleanup</a></li>
+        <li>You found mold when you opened the wall: mold remediation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white" id="faq">
+    <div class="container">
+      <div class="section-head"><h2>More Questions About Cost and Insurance</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3>How much does water damage restoration cost in Fort Myers?</h3><p>It depends on the number of wet rooms, how long they’ve been wet, how dirty the water is and what has to be rebuilt. Prices you see online cover a wide range for that reason. We look at the house and give you a written price before work starts.</p></div>
+        <div class="faq-item"><h3>Should I file a claim for a small leak?</h3><p>Compare the repair price with your deductible. If they’re close, a claim may not help you much. Ask your agent how a claim could affect your policy before you decide.</p></div>
+        <div class="faq-item"><h3>Do I have to use the company my insurance sends?</h3><p>That depends on your policy. Some Florida policies have a managed repair program, and hiring your own company can change what they’ll pay. Ask before you sign with anyone, including us.</p></div>
+        <div class="faq-item"><h3>Does insurance pay for a leak from the condo upstairs?</h3><p>It can involve your policy, your neighbor’s and the association’s. Report it to the building manager and your own insurance company the same day, and let them sort out who pays.</p></div>
+        <div class="faq-item"><h3>Can I start drying before I know if I’m covered?</h3><p>Yes, and you should. Drying early keeps the damage smaller, whoever ends up paying. If you’ve just found water, follow the <a href="/first-hour-checklist/">first-day checklist</a>.</p></div>
+        <div class="faq-item"><h3>Do you help with claims outside Fort Myers?</h3><p>We document the damage on every job we do, in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. See <a href="/areas/">where we work</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Need a Record of the Damage?</h2></div>
+      <p>Call us and tell us what happened. We’ll come out, stop it from getting worse and document what we find.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+      <p><a href="/about/">Contact us</a></p>
+    </div>
+  </section>
+</Layout>
