@@ -3,16 +3,13 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/home-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-// Homepage replaced 2026-12-22 with the owner's new paste
-// (paste-homepage-new-2026-12-22.md), verbatim, [PHONE] = 239-356-3708.
-// Link retargets per parent task; mold anchor is plain text (no mold page).
-// Images are the existing real homepage photos (hero, drying, leak-damage,
-// flood-storm) with their current alts. No people in any image.
+// Homepage, owner paste paste-homepage-new-2026-12-22.md verbatim,
+// [PHONE] = 239-356-3708. Photos are real job frames, no people; the
+// branded service vehicle sits under "Why Fort Myers Homeowners Call Us".
 const title = 'Water Damage Restoration Fort Myers, FL | Open 24/7';
 const description = 'Wet floor or ceiling in Fort Myers? We pump out the water, dry the walls and put the drywall and floors back. Call 239-356-3708, 24 hours a day.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/';
 
-const hasHero = existsSync('public/images/hero.jpg');
 const hasDrying = existsSync('public/images/drying.jpg');
 const hasLeak = existsSync('public/images/leak-damage.jpg');
 const hasFlood = existsSync('public/images/flood-storm.jpg');
@@ -24,11 +21,6 @@ const hasFlood = existsSync('public/images/flood-storm.jpg');
   </Fragment>
 
   <section class="hero">
-    <svg class="hero-rings" width="560" height="560" viewBox="0 0 560 560" fill="none" aria-hidden="true">
-      <circle cx="280" cy="280" r="120" stroke="#45E08A" stroke-opacity="0.25" stroke-width="1.5"/>
-      <circle cx="280" cy="280" r="190" stroke="#45E08A" stroke-opacity="0.16" stroke-width="1.5"/>
-      <circle cx="280" cy="280" r="260" stroke="#45E08A" stroke-opacity="0.09" stroke-width="1.5"/>
-    </svg>
     <div class="container hero-inner">
       <div>
         <h1>Water Damage Restoration <span class="accent">in Fort Myers, FL</span></h1>
@@ -41,18 +33,10 @@ const hasFlood = existsSync('public/images/flood-storm.jpg');
         </div>
       </div>
       <figure class="hero-photo">
-        {hasHero ? (
-          <img src="/images/hero.jpg" srcset="/images/hero.jpg 495w, /images/hero@2x.jpg 990w" sizes="(max-width: 360px) 272px, (max-width: 640px) 342px, 495px" alt="Dry living room with a grey sectional sofa, round ottoman, dining table and chairs, and wood floor" width="495" height="371" fetchpriority="high" />
-        ) : (
-          <div class="hero-photo--empty" data-chrome="true">Hero photo slot: real job frame being sourced</div>
-        )}
+        <img src="/images/hero.jpg" srcset="/images/hero.jpg 495w, /images/hero@2x.jpg 990w" sizes="(max-width: 360px) 272px, (max-width: 640px) 342px, 495px" alt="Dry living room with a grey sectional sofa, round ottoman, dining table and chairs, and wood floor" width="495" height="371" fetchpriority="high" />
       </figure>
     </div>
   </section>
-
-  <div class="wave" aria-hidden="true">
-    <svg viewBox="0 0 1440 48" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,12 C1200,44 960,44 720,24 C480,4 240,4 0,28 Z" fill="#1B4D35"/></svg>
-  </div>
 
   <section class="trust-strip" aria-label="What you get">
     <div class="container">

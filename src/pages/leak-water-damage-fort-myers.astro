@@ -3,11 +3,9 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/leak-water-damage-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-// New page 2026-12-22, owner paste paste-leak-water-damage-2026-12-22.md
-// verbatim, [PHONE] = 239-356-3708. Links: home /, mold plain text (no
-// mold page), water-removal-drying -> /water-removal/, cost-insurance ->
-// /insurance/, service-areas -> /areas/, emergency-guide ->
-// /water-damage-emergency-guide/, about-contact -> /about/. /burst-pipe/ stays live.
+// Leak page, owner paste paste-leak-water-damage-2026-12-22.md verbatim,
+// [PHONE] = 239-356-3708. Body links go to the other pages of the final
+// 10-page site; the retired leak URLs 301 here (functions/_middleware.js).
 const title = 'Burst Pipe Water Damage Cleanup Fort Myers, FL | Open 24/7';
 const description = 'Burst pipe, slab leak or water heater leak in Fort Myers? We remove the water, dry the walls and floors, and repair the damage. Call 239-356-3708, 24 hours a day.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/';

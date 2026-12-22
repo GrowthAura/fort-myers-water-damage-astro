@@ -3,12 +3,9 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/sewage-cleanup-fm-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-// New page 2026-12-22, owner paste paste-sewage-cleanup-2026-12-22.md
-// verbatim, [PHONE] = 239-356-3708 (utility numbers stay as copy). Links:
-// home /, drying -> /water-removal-drying-fort-myers/ (real), insurance ->
-// /insurance/, areas -> /areas/, mold plain text (no page), flood ->
-// /flood-storm-damage-fort-myers/, emergency -> /water-damage-emergency-guide/, contact -> /about/.
-// Old /sewage-cleanup/ stays live, no redirect.
+// Sewage cleanup, owner paste paste-sewage-cleanup-2026-12-22.md verbatim,
+// [PHONE] = 239-356-3708 (utility numbers in the copy stay as written).
+// The retired /sewage-cleanup/ URL 301s here.
 const title = 'Sewage Cleanup Fort Myers, FL | 24/7 Sewer Backup Cleanup';
 const description = 'Sewage backed up in your Fort Myers home? We remove it, take out what’s ruined, disinfect and dry the room. Call 239-356-3708, 24 hours a day.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/';

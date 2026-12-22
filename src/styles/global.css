@@ -1,10 +1,8 @@
-/* Fort Myers Astro - Gulf-coast branding (2026-12-22, owner order: new site,
-   best branding, no AI clue, no flat black, no yellow, lean header).
-   Deep navy #0B2A4A -> teal #0E5A6D gradient hero/footer (never flat),
-   aqua #7FE3D4 accents on dark, emerald #046A4A CTA white text 6.63:1 (2026-12-22 polish: Barlow Semi Condensed headings, compact mobile header),
-   warm sand paper #FAF6EE. H2 navy, H3 teal-dark #0A5E6E, both >=4.5:1 on
-   paper + white. Layout metrics unchanged from the Everett build (body 20px,
-   container 1180px, H1 52/40). Token names kept so no page markup changes. */
+/* Fort Myers Water Damage Restoration Pros.
+   Gulf navy #0B2A4A to teal #0E5A6D hero and footer, aqua #7FE3D4 accents
+   on dark, emerald #046A4A call buttons with white text, warm sand paper
+   #FAF6EE. Barlow Semi Condensed headings, Inter body at 20px, 1180px
+   container. H2 navy and H3 teal-dark both clear 4.5:1 on paper and white. */
 
 :root {
   --ink: #0b2a4a;        /* deep Gulf navy (hero/footer gradient start) */
@@ -147,8 +145,7 @@ strong { color: #111827; }
   padding: 12px 24px 24px; max-height: calc(100vh - 80px); overflow-y: auto;
 }
 .mobile-menu.open { display: block; }
-/* .menu-label is the Resources section label: a <p>, NOT an <h3>, so the chrome H3 count stays 8 on every page. font-weight 700 + line-height 1.12 are the values the <h3> labels already compute from the base h3 rules, so the h3 rendering is unchanged. */
-.mobile-menu h3, .mobile-menu .menu-label { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); margin: 20px 0 8px; font-weight: 700; line-height: 1.12; }
+.mobile-menu h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mint-deep); margin: 20px 0 8px; font-weight: 700; line-height: 1.12; }
 .mobile-menu ul { list-style: none; margin: 0; padding: 0; }
 .mobile-menu li { margin: 0; }
 .mobile-menu a { display: block; padding: 11px 4px; min-height: 44px; color: #1f2937; text-decoration: none; font-size: 18px; font-weight: 600; }
@@ -189,7 +186,6 @@ strong { color: #111827; }
   color: #e5e7eb; position: relative; overflow: hidden;
   border-bottom: 4px solid var(--mint);
 }
-.hero-rings { display: none; } /* decorative rings removed 2026-12-22: template tell */
 .hero-inner {
   position: relative;
   display: grid; grid-template-columns: 1.32fr 0.68fr; gap: 64px; align-items: center;
@@ -199,15 +195,6 @@ strong { color: #111827; }
    unbreakable word (e.g. the domain in the disclaimer lede) forces the text
    track wider than the viewport and .hero overflow:hidden clips it at 320px */
 .hero-inner > * { min-width: 0; }
-.eyebrow {
-  font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--mint-soft); margin: 0 0 18px; display: flex; align-items: center; gap: 10px;
-}
-/* No mint bar before the eyebrow: the 28px bar read as a stray line below the
-   breadcrumb AND above the heading (owner order 2026-11-30 ~06:02 + clarification
-   ~06:12 PKT: remove the line above the heading and below the breadcrumb — ALL
-   lines in that zone). Removed GLOBALLY (homepage eyebrow included), not just
-   inner pages, so no line remains above any heading. */
 .hero h1 .accent { color: var(--mint-soft); }
 .hero .lede { font-size: 21px; line-height: 1.65; color: var(--muted-on-dark); margin: 0 0 28px; }
 .hero .lede a { color: #fff; }
@@ -218,24 +205,6 @@ strong { color: #111827; }
   width: 100%; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover;
   border: 1px solid rgb(255 255 255 / 0.14);
 }
-.hero-photo--empty {
-  border-radius: 20px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center;
-  background: rgb(255 255 255 / 0.06); border: 1px dashed rgb(255 255 255 / 0.25);
-  color: var(--muted-on-dark); font-size: 17px; text-align: center; padding: 24px;
-}
-.hero-badge {
-  position: absolute; left: 20px; bottom: -22px;
-  background: #fff; color: #111827; border-radius: 14px;
-  box-shadow: 0 14px 34px rgb(0 0 0 / 0.35);
-  padding: 14px 18px; display: flex; gap: 12px; align-items: center; max-width: calc(100% - 40px);
-}
-.hero-badge .badge-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--mint-soft); display: flex; align-items: center; justify-content: center; }
-.hero-badge strong { display: block; font-size: 17px; line-height: 1.25; }
-.hero-badge span { display: block; font-size: 15px; color: #4b5563; line-height: 1.35; }
-
-/* wavy divider hero -> trust strip */
-.wave { display: none; } /* wavy divider removed 2026-12-22: template tell */
-.wave svg { display: block; width: 100%; height: 48px; }
 
 /* ---------- trust strip ---------- */
 .trust-strip { background: #0d3e5c; color: #fff; }
@@ -295,6 +264,7 @@ td:first-child { font-weight: 600; color: #111827; }
 .group-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 8px; }
 .group-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .group-card h3 { margin-bottom: 14px; }
+.group-card h2 { font-size: 32px; margin-bottom: 16px; }
 .group-card p { margin-bottom: 0; }
 .group-card ul { margin: 0; }
 .group-card li { margin-bottom: 8px; }
@@ -353,12 +323,6 @@ td:first-child { font-weight: 600; color: #111827; }
   display: grid; grid-template-columns: 1.35fr 1.55fr 0.95fr 1.15fr; gap: 48px;
   padding: 48px 24px 28px;
 }
-/* Services column (2nd) runs 17 links in two columns — the single column was
-   1078px tall and made the whole footer 1319px (owner order 2026-11-30 ~06:03
-   PKT: footer too big, services in 2 columns). CSS-only: the footer HTML stays
-   byte-identical (the header verifier gates its sha256). */
-.footer-inner > div:nth-child(2) ul { column-count: 2; column-gap: 36px; }
-.footer-inner > div:nth-child(2) li { break-inside: avoid; }
 .site-footer h3 { color: #fff; font-size: 15px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px; }
 /* First heading of each column gets a two-line min-height: the brand heading
    wraps to two lines, so without this the brand paragraph starts 17px lower
@@ -370,8 +334,6 @@ td:first-child { font-weight: 600; color: #111827; }
 .site-footer a:hover { color: var(--mint-soft); text-decoration: underline; }
 .footer-brand p { font-size: 17px; }
 .footer-address { color: #fff; font-size: 17px; }
-.footer-phone { font-size: 24px; font-weight: 800; color: #fff; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; margin: 8px 0; }
-.footer-phone:hover { color: var(--mint-soft); }
 /* Footer Call button is smaller than the hero one so it sits inside its
    column with room (219px wide at 20px against a 226px column). */
 .site-footer .btn-call { font-size: 19px; padding: 14px 22px; min-height: 52px; }
@@ -406,13 +368,6 @@ td:first-child { font-weight: 600; color: #111827; }
   padding: 3px 8px; border-radius: 6px; letter-spacing: 0.04em;
 }
 
-/* Page-markup SVG colour overrides (2026-12-22 rebrand): hero rings, wave
-   fill and badge clock still carry Everett green presentation attributes in
-   page files; CSS presentation-attribute override recolours them sitewide
-   without touching any page. */
-.hero-rings circle { stroke: #7fe3d4; }
-.wave path { fill: #0e5a6d; }
-.hero-badge svg circle, .hero-badge svg path { stroke: #0b2a4a; }
 .hero :focus-visible, .site-footer :focus-visible, .trust-strip :focus-visible { outline-color: #7fe3d4; }
 
 /* ---------- responsive ---------- */
@@ -460,16 +415,12 @@ td:first-child { font-weight: 600; color: #111827; }
   /* Stacked hero image is capped smaller still and centred: the H1 + lede +
      Call button dominate the first screen, the photo supports. */
   .hero-photo { max-width: 300px; }
-  .hero-badge { left: 12px; bottom: -18px; padding: 12px 14px; }
   .trust-strip .container { grid-template-columns: 1fr; }
   .trust-item { border-left: 0; padding-left: 0; border-top: 1px solid rgb(255 255 255 / 0.22); padding-top: 18px; }
   .trust-item:first-child { border-top: 0; padding-top: 6px; }
   .steps li { padding: 96px 22px 22px; }
   .steps li::before { left: 22px; top: 20px; }
   .footer-inner { grid-template-columns: 1fr; }
-  /* Single-column Services list on phones: 2 narrow columns would wrap every
-     long label (e.g. "Water damaged kitchen cabinets") into 3 lines. */
-  .footer-inner > div:nth-child(2) ul { column-count: 1; }
   .float-call { right: 12px; bottom: 12px; font-size: 17px; padding: 12px 18px; }
   .btn-call { font-size: 19px; padding: 15px 24px; }
   table { font-size: 16px; table-layout: fixed; }

@@ -6,7 +6,7 @@
         "Organization",
         "HomeAndConstructionBusiness"
       ],
-      "@id": "https://fortmyerswaterdamagerestoration.us/#org",
+      "@id": "https://fortmyerswaterdamagerestoration.us/#business",
       "name": "Fort Myers Water Damage Restoration Pros",
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "telephone": "+1-239-356-3708",
@@ -28,31 +28,8 @@
         },
         {
           "@type": "City",
-          "name": "Fort Myers"
-        },
-        {
-          "@type": "City",
-          "name": "Cape Coral"
-        },
-        {
-          "@type": "City",
-          "name": "Lehigh Acres"
-        },
-        {
-          "@type": "City",
-          "name": "North Fort Myers"
-        },
-        {
-          "@type": "City",
-          "name": "Fort Myers Beach"
-        },
-        {
-          "@type": "City",
-          "name": "Estero"
-        },
-        {
-          "@type": "City",
-          "name": "Bonita Springs"
+          "name": "Fort Myers",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
         },
         {
           "@type": "Place",
@@ -73,6 +50,20 @@
         {
           "@type": "Place",
           "name": "San Carlos Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Gateway"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
         }
       ],
       "openingHoursSpecification": {
@@ -118,10 +109,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Emergency Water Removal",
-              "url": "https://fortmyerswaterdamagerestoration.us/water-removal/",
+              "name": "Water Removal and Drying",
+              "url": "https://fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/",
               "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
               }
             }
           },
@@ -129,10 +120,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Water Mitigation and Structural Drying",
-              "url": "https://fortmyerswaterdamagerestoration.us/drying/",
+              "name": "Leak and Burst Pipe Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
               "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
               }
             }
           },
@@ -140,10 +131,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Sewage Backup Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/",
+              "name": "Sewage Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/",
               "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
               }
             }
           },
@@ -151,10 +142,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Flood Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/",
+              "name": "Mold Remediation",
+              "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
               "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
               }
             }
           },
@@ -162,87 +153,10 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "AC Leak Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/ac-leak/",
+              "name": "Flood and Storm Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/",
               "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Water Leaking Through the Ceiling",
-              "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Burst Pipe and Water Heater Leak Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Slab Leak Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/slab-leak/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Condo Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Mobile Home Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/mobile-home/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Commercial Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/commercial/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
-              }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Vacant Home Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/",
-              "provider": {
-                "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
               }
             }
           }
@@ -299,7 +213,7 @@
       "url": "https://fortmyerswaterdamagerestoration.us/",
       "name": "Fort Myers Water Damage Restoration Pros",
       "publisher": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
       "inLanguage": "en-US"
     },
@@ -315,7 +229,7 @@
       },
       "inLanguage": "en-US",
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22",
       "primaryImageOfPage": "https://fortmyerswaterdamagerestoration.us/images/hero.jpg"
@@ -326,7 +240,7 @@
       "name": "Water Damage Restoration in Fort Myers, FL",
       "serviceType": "Water damage restoration",
       "provider": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#org"
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
       "areaServed": [
         {
@@ -337,36 +251,6 @@
           "@type": "City",
           "name": "Fort Myers",
           "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "Cape Coral",
-          "sameAs": "https://en.wikipedia.org/wiki/Cape_Coral,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "Lehigh Acres",
-          "sameAs": "https://en.wikipedia.org/wiki/Lehigh_Acres,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "North Fort Myers",
-          "sameAs": "https://en.wikipedia.org/wiki/North_Fort_Myers,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "Fort Myers Beach",
-          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "Estero",
-          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
-        },
-        {
-          "@type": "City",
-          "name": "Bonita Springs",
-          "sameAs": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
         },
         {
           "@type": "Place",
@@ -387,6 +271,20 @@
         {
           "@type": "Place",
           "name": "San Carlos Park"
+        },
+        {
+          "@type": "Place",
+          "name": "Gateway"
+        },
+        {
+          "@type": "City",
+          "name": "Estero",
+          "sameAs": "https://en.wikipedia.org/wiki/Estero,_Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach",
+          "sameAs": "https://en.wikipedia.org/wiki/Fort_Myers_Beach,_Florida"
         }
       ],
       "hoursAvailable": {
@@ -419,96 +317,55 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Emergency Water Removal",
-              "url": "https://fortmyerswaterdamagerestoration.us/water-removal/"
+              "name": "Water Removal and Drying",
+              "url": "https://fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+              }
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Water Mitigation and Structural Drying",
-              "url": "https://fortmyerswaterdamagerestoration.us/drying/"
+              "name": "Leak and Burst Pipe Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+              }
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Sewage Backup Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup/"
+              "name": "Sewage Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+              }
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Flood Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/flood-cleanup/"
+              "name": "Mold Remediation",
+              "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+              }
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "AC Leak Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/ac-leak/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Water Leaking Through the Ceiling",
-              "url": "https://fortmyerswaterdamagerestoration.us/ceiling-leak/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Burst Pipe and Water Heater Leak Cleanup",
-              "url": "https://fortmyerswaterdamagerestoration.us/burst-pipe/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Slab Leak Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/slab-leak/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Condo Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/condo-leak/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Mobile Home Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/mobile-home/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Commercial Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/commercial/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Vacant Home Water Damage",
-              "url": "https://fortmyerswaterdamagerestoration.us/vacant-home/"
+              "name": "Flood and Storm Cleanup",
+              "url": "https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/",
+              "provider": {
+                "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+              }
             }
           }
         ]

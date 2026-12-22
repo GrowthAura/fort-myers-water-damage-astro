@@ -3,13 +3,10 @@ import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/cost-insurance-fm-schema.json?raw';
 import { existsSync } from 'node:fs';
 
-// New page 2026-12-22, owner paste paste-cost-insurance-2026-12-22.md
-// verbatim, [PHONE] = 239-356-3708 (helpline number stays as copy, no price
-// figures in copy). Links: home /, drying -> /water-removal-drying-fort-myers/,
-// leak -> /leak-water-damage-fort-myers/, sewage -> /sewage-cleanup-fort-myers/,
-// flood -> /flood-storm-damage-fort-myers/, mold plain text (no page), emergency ->
-// /water-damage-emergency-guide/, areas -> /areas/, contact -> /about/.
-// Old /insurance/ stays live, no redirect.
+// Cost and insurance, owner paste paste-cost-insurance-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708 (the helpline number in the copy stays
+// as written; no price figures). The retired /insurance/ and /cost/
+// URLs 301 here.
 const title = 'Water Damage Insurance Claims Fort Myers, FL | What to Ask';
 const description = 'Water damage in your Fort Myers home? What to do before you call insurance, Florida claim deadlines, what to ask, and what changes the price of the job.';
 const canonical = 'https://fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/';

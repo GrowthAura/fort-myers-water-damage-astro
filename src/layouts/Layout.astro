@@ -20,62 +20,30 @@ const PHONE_DISPLAY = '239-356-3708';
 const PHONE_HREF = 'tel:+12393563708';
 const ADDRESS = '3560 Work Dr, Fort Myers, FL 33916, USA';
 
-// Footer Services: ONLY 8 core (owner order 2026-12-17 01:44 PKT: "bus 8
-// services footer ma rkho enough hye"). Condo-leak, mobile-home, commercial,
-// vacant-home dropped from FOOTER only; pages/header/body links unchanged.
-const FOOTER_SERVICES = [
-  ['/water-removal/', 'Emergency water removal'],
-  ['/drying/', 'Water mitigation & structural drying'],
-  ['/sewage-cleanup/', 'Sewage backup cleanup'],
-  ['/flood-cleanup/', 'Flood and storm cleanup'],
-  ['/burst-pipe/', 'Burst pipe & water heater cleanup'],
-  ['/slab-leak/', 'Slab leak water damage'],
-  ['/ceiling-leak/', 'Ceiling leak water damage'],
-  ['/ac-leak/', 'AC leak water damage'],
+// Final 10-page site (owner rebuild 2026-12-22): the header Services menu
+// and the footer Services column carry the same 5 service pages. Everything
+// else the owner gave us is one plain link away: Service Areas, the
+// Emergency Guide and About/Contact in the header; the cost/insurance page
+// and the three legal pages join them in the footer Company column. The
+// business name, address and phone appear once, in the footer brand column
+// and the Emergency Line call button.
+const SERVICES = [
+  ['/water-removal-drying-fort-myers/', 'Water Removal & Drying'],
+  ['/leak-water-damage-fort-myers/', 'Leak & Burst Pipe Cleanup'],
+  ['/sewage-cleanup-fort-myers/', 'Sewage Cleanup'],
+  ['/mold-remediation-fort-myers/', 'Mold Remediation'],
+  ['/flood-storm-damage-fort-myers/', 'Flood & Storm Cleanup'],
 ];
-
-// Header Services menu: EXACTLY 10. Owner consolidation 2026-12-15: 17 service
-// pages cut to 12 (appliance-leak + water-heater-leak merged into burst-pipe,
-// cast-iron-pipe into sewage-cleanup, floors + cabinets into drying; 301s in
-// functions/_middleware.js). The two freed header slots went to condo-leak and
-// mobile-home. Footer lists 8 core services only (2026-12-17). Vacant-home +
-// commercial stay live, linked from body/sitemap.
-// Header Services menu: ONLY 5 hot services (owner order 2026-12-17 01:44 PKT:
-// "service walye menu ma 5 krdo service jo hot ho enough hye"). Desktop +
-// mobile mirror. Other service pages stay live via body/footer(8)/sitemap.
-const HEADER_SERVICES = [
-  ['/water-removal/', 'Emergency water removal'],
-  ['/drying/', 'Water mitigation & structural drying'],
-  ['/flood-cleanup/', 'Flood and storm cleanup'],
-  ['/burst-pipe/', 'Burst pipe & water heater cleanup'],
-  ['/sewage-cleanup/', 'Sewage backup cleanup'],
-];
-
-// Footer Areas list REMOVED (owner order 2026-12-17 01:43 PKT: "footer sye
-// areas niaklo"). Header "Areas" plain link to /areas/ stays (desktop + mobile),
-// area pages + sitemap untouched.
 
 const COMPANY = [
-  ['/about/', 'About'],
-  ['/contact/', 'Contact'],
-  ['/insurance/', 'Insurance Claims'],
-  ['/first-hour-checklist/', 'First-Hour Checklist'],
-  ['/#faq', 'FAQ'],
+  ['/about-contact/', 'About / Contact'],
+  ['/service-areas/', 'Service Areas'],
+  ['/water-damage-emergency-guide/', 'Emergency Guide'],
+  ['/water-damage-cost-insurance-fort-myers/', 'Cost & Insurance'],
+  ['/privacy-policy/', 'Privacy Policy'],
+  ['/terms/', 'Terms of Use'],
+  ['/disclaimer/', 'Disclaimer'],
 ];
-
-// Header Resources menu: 2 guides (how-it-works merged into /about/ and
-// /cost/ merged into /insurance/, both 301s on 2026-12-15; Cost Guide
-// menu entries removed rather than duplicated as Insurance Claims).
-const RESOURCES = [
-  ['/insurance/', 'Insurance Claims'],
-  ['/first-hour-checklist/', 'First-Hour Checklist'],
-];
-
-// Mobile menu Company list: COMPANY minus the 4 Resources links, which have
-// their own Resources section in the mobile menu — avoids listing those 4 links
-// twice. Footer COMPANY above is untouched.
-const RESOURCE_HREFS = new Set(RESOURCES.map(([href]) => href));
-const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
 ---
 
 <!doctype html>
@@ -116,18 +84,12 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
           <li class="nav-item">
             <button class="nav-top" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></button>
             <ul class="nav-drop">
-              {HEADER_SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+              {SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
             </ul>
           </li>
-          <li><a href="/service-areas/">Areas</a></li>
-          <li><a href="/about/">About</a></li>
-          <li class="nav-item">
-            <button class="nav-top" aria-haspopup="true" aria-expanded="false">Resources <span aria-hidden="true">▾</span></button>
-            <ul class="nav-drop">
-              {RESOURCES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
-            </ul>
-          </li>
-          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/service-areas/">Service Areas</a></li>
+          <li><a href="/water-damage-emergency-guide/">Emergency Guide</a></li>
+          <li><a href="/about-contact/">About / Contact</a></li>
         </ul>
       </nav>
 
@@ -136,9 +98,8 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
         {PHONE_DISPLAY}
       </a>
 
-      <!-- Mobile header Call button (owner order 2026-11-30 ~12:56 PKT: small call
-           button beside the hamburger on mobile, number embedded). Digits only,
-           no icon - the number must fit at 320px. Hidden at desktop via CSS. -->
+      <!-- Mobile header call button beside the hamburger. Digits only, no
+           icon, so the number fits at 320px. Hidden at desktop via CSS. -->
       <a class="btn-call btn-call--sm header-call--mobile" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
 
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
@@ -149,17 +110,11 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
       <h3>Services</h3>
       <ul>
-        {HEADER_SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
-      </ul>
-      <h3><a href="/service-areas/">Areas</a></h3>
-      <!-- Resources label is a p element, NOT an h3 element: an extra h3 would change the chrome H3 count on every page (verifiers gate H3 == 8 chrome). Styled identically via .mobile-menu .menu-label. -->
-      <p class="menu-label">Resources</p>
-      <ul>
-        {RESOURCES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+        {SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
       </ul>
       <h3>Company</h3>
       <ul>
-        {MOBILE_COMPANY.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+        {COMPANY.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
       </ul>
       <p style="margin-top:24px;"><a class="btn-call" href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
     </nav>
@@ -173,14 +128,13 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
     <div class="container footer-inner">
       <div class="footer-brand">
         <h3>Fort Myers Water Damage Restoration Pros</h3>
-        <p>Water damage restoration in Fort Myers, FL. Call {PHONE_DISPLAY}, answered 24/7.</p>
-        <a class="footer-phone" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+        <p>Water damage restoration in Fort Myers, FL, answered 24 hours a day.</p>
         <p class="footer-address">{ADDRESS}</p>
       </div>
       <div>
         <h3>Services</h3>
         <ul>
-          {FOOTER_SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
+          {SERVICES.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </div>
       <div>
@@ -192,7 +146,6 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
       <div>
         <h3>Emergency Line</h3>
         <p>Water in your home right now? Call and tell us what you see, and get a plan for drying it out.</p>
-        <a class="footer-phone" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
         <p><a class="btn-call" href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
       </div>
     </div>
@@ -210,9 +163,9 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
     // Mobile menu toggle + dropdown aria state (progressive enhancement only).
     const toggle = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
-    // A-to-Z fix 2026-11-30 (M1): the fixed call pill is hidden while the mobile
-    // menu is open (class .float-call--menu-open, separate from --hidden so it
-    // never fights the hero IntersectionObserver below).
+    // The fixed call pill hides while the mobile menu is open
+    // (.float-call--menu-open, kept separate from --hidden so it never
+    // fights the hero IntersectionObserver below).
     const floatCall = document.querySelector('.float-call');
     if (toggle && menu) {
       toggle.addEventListener('click', () => {
@@ -244,9 +197,8 @@ const MOBILE_COMPANY = COMPANY.filter(([href]) => !RESOURCE_HREFS.has(href));
         btn.setAttribute('aria-expanded', String(!expanded));
       });
     });
-    // Floating call pill: hide while any part of the hero is visible, so the fixed
-    // pill never covers the hero Call button or the "Answered 24/7" badge at narrow
-    // viewports (live-check defect 2026-11-30 ~06:02 PKT). No-JS default: visible.
+    // Floating call pill: hide while any part of the hero is visible, so it
+    // never covers the hero call button at narrow widths. No-JS: visible.
     const heroEl = document.querySelector('.hero');
     if (heroEl && floatCall && 'IntersectionObserver' in window) {
       new IntersectionObserver((entries) => {
