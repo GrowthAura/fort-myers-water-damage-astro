@@ -7,7 +7,7 @@
 :root {
   --ink: #0b2a4a;        /* deep Gulf navy (hero/footer gradient start) */
   --ink-teal: #0e5a6d;   /* teal (hero/footer gradient end) */
-  --hero-grad: linear-gradient(135deg, #0b2a4a 0%, #0d3e5c 55%, #0e5a6d 100%);
+  --hero-grad: #0b2a4a; /* solid Gulf navy, hand-set (polish 2026-12-22: gradient removed) */
   --trust: #0e5a6d;      /* trust strip teal */
   --mint: #046a4a;       /* emerald CTA (white text 6.63:1, owner colour change 2026-12-22) */
   --mint-hover: #035c40; /* emerald hover (white text 8.05:1) */
@@ -30,6 +30,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
+::selection { background: #7fe3d4; color: #0b2a4a; }
 
 body {
   margin: 0;
@@ -103,7 +104,9 @@ strong { color: #111827; }
   color: #1f2937; font-family: "Barlow Semi Condensed", "Inter", sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
   background: none; border: 0; cursor: pointer; font-family: inherit;
 }
-.main-nav a:hover, .main-nav .nav-top:hover { color: var(--h2); background: var(--paper); }
+.main-nav a:hover, .main-nav .nav-top:hover { color: var(--h2); background: var(--paper); box-shadow: inset 0 -3px 0 var(--mint); }
+.nav-chevron { flex-shrink: 0; transition: transform .18s ease; }
+.nav-item:hover .nav-chevron, .nav-item:focus-within .nav-chevron { transform: rotate(180deg); }
 .nav-item { position: relative; }
 /* NOTE: .main-nav ul sets display:flex on ALL nav ul's, so the dropdown hide/show
    rules MUST be scoped .main-nav .nav-drop (higher specificity) or the menu stays open. */
@@ -161,11 +164,11 @@ strong { color: #111827; }
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--mint); color: var(--cta-text);
   font-size: 20px; font-weight: 800; line-height: 1.2; text-decoration: none;
-  padding: 16px 28px; min-height: 56px; border-radius: 12px;
-  box-shadow: 0 6px 18px rgb(4 106 74 / 0.32);
+  padding: 16px 28px; min-height: 56px; border-radius: 10px;
+  box-shadow: 0 3px 0 #03402c; transition: background .15s ease, transform .15s ease, box-shadow .15s ease;
 }
-.btn-call:hover { color: var(--cta-text); background: var(--mint-hover); }
-.btn-call:active { transform: translateY(1px); }
+.btn-call:hover { color: var(--cta-text); background: var(--mint-hover); transform: translateY(-1px); box-shadow: 0 4px 0 #03402c; }
+.btn-call:active { transform: translateY(2px); box-shadow: 0 1px 0 #03402c; }
 .btn-call svg { flex-shrink: 0; }
 .btn-call--sm { font-size: 16px; padding: 12px 18px; min-height: 48px; box-shadow: none; }
 .btn-call--dark { background: var(--mint); }
@@ -180,9 +183,7 @@ strong { color: #111827; }
 
 /* ---------- hero ---------- */
 .hero {
-  background:
-    repeating-linear-gradient(115deg, rgb(255 255 255 / 0.025) 0 2px, transparent 2px 14px),
-    var(--hero-grad);
+  background: var(--hero-grad);
   color: #e5e7eb; position: relative; overflow: hidden;
   border-bottom: 4px solid var(--mint);
 }
@@ -214,7 +215,11 @@ strong { color: #111827; }
 }
 .trust-item { padding: 6px 24px; border-left: 1px solid rgb(255 255 255 / 0.22); }
 .trust-item:first-child { border-left: 0; padding-left: 0; }
-.trust-item strong { display: block; font-size: 20px; color: #fff; line-height: 1.3; }
+.trust-item strong { display: block; font-size: 20px; color: #fff; line-height: 1.3; padding-left: 34px; position: relative; }
+.trust-item strong::before {
+  content: ""; position: absolute; left: 0; top: 1px; width: 24px; height: 24px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23046A4A'/%3E%3Cpath d='m7.5 12.6 3 3 6-6.4' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 .trust-item span { display: block; font-size: 16px; color: #d7e6ec; line-height: 1.45; }
 
 /* ---------- sections ---------- */
@@ -242,7 +247,7 @@ strong { color: #111827; }
 .steps li::before {
   content: counter(step, decimal-leading-zero); /* 01-09, then 10 (not "010") — first-hour page has 10 steps */
   position: absolute; left: 28px; top: 24px;
-  font-family: "Barlow Semi Condensed", sans-serif; font-size: 48px; font-weight: 700; line-height: 1; color: var(--mint); /* muted steel teal, 4.69:1 on white (large text) */
+  font-family: "Barlow Semi Condensed", sans-serif; font-size: 48px; font-weight: 700; line-height: 1; color: #c24e2e; /* burnt coral, large numerals (polish 2026-12-22) */
 }
 .steps li strong { font-size: 21px; color: #111827; }
 .steps li p { margin: 6px 0 0; }
@@ -257,7 +262,9 @@ strong { color: #111827; }
 table { width: 100%; border-collapse: collapse; font-size: 20px; line-height: 1.5; }
 caption { text-align: left; font-weight: 700; color: var(--h2); padding: 18px 20px 0; }
 th, td { text-align: left; padding: 16px 20px; border-top: 1px solid var(--line); vertical-align: top; }
-thead th { background: var(--table-head); border-top: 0; font-weight: 700; color: #111827; }
+thead th { background: var(--ink); border-top: 0; font-weight: 700; color: #fff; }
+tbody tr:nth-child(even) { background: #fbf8f1; }
+tbody tr:hover { background: #f3ede0; }
 tbody tr:first-child td { border-top: 1px solid var(--line); }
 td:first-child { font-weight: 600; color: #111827; }
 
@@ -308,7 +315,7 @@ td:first-child { font-weight: 600; color: #111827; }
 
 /* FAQ - ALWAYS OPEN, never collapsed */
 .faq-list { display: grid; gap: 20px; }
-.faq-item { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--mint); border-radius: var(--radius); padding: 26px 28px; }
+.faq-item { background: var(--card); border: 1px solid var(--line); border-top: 3px solid #e86a4a; border-radius: 6px; padding: 26px 28px; }
 .faq-item h3 { margin-bottom: 10px; }
 .faq-item p { margin: 0; }
 
@@ -334,6 +341,7 @@ td:first-child { font-weight: 600; color: #111827; }
 .site-footer a { color: #e5e7eb; text-decoration: none; font-size: 16px; line-height: 1.5; }
 .site-footer a:hover { color: var(--mint-soft); text-decoration: underline; }
 .footer-brand p { font-size: 17px; }
+.footer-mark { width: 54px; height: 54px; margin-bottom: 14px; }
 .footer-address { color: #fff; font-size: 17px; }
 /* Footer Call button is smaller than the hero one so it sits inside its
    column with room (219px wide at 20px against a 226px column). */
@@ -350,7 +358,7 @@ td:first-child { font-weight: 600; color: #111827; }
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--mint); color: var(--cta-text); font-weight: 800; font-size: 18px;
   text-decoration: none; padding: 14px 22px; min-height: 56px; border-radius: 12px;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+  box-shadow: 0 4px 0 #03402c, 0 12px 28px rgb(0 0 0 / 0.30);
 }
 .float-call:hover { color: var(--cta-text); background: var(--mint-hover); }
 /* Hidden while any part of the hero is visible (JS IntersectionObserver in
@@ -375,9 +383,11 @@ td:first-child { font-weight: 600; color: #111827; }
 /* contact form (contact page) */
 .contact-form { display: grid; gap: 16px; max-width: 640px; }
 .contact-form label { display: grid; gap: 6px; font-weight: 600; }
-.contact-form input, .contact-form textarea { font: inherit; padding: 12px 14px; border: 1.5px solid #b9c4be; border-radius: 10px; background: #fff; color: inherit; width: 100%; box-sizing: border-box; }
+.contact-form input, .contact-form textarea { font: inherit; padding: 13px 15px; border: 1.5px solid #b9c4be; border-radius: 8px; background: #fff; color: inherit; width: 100%; box-sizing: border-box; transition: border-color .15s ease; }
+.contact-form input:hover, .contact-form textarea:hover { border-color: #8fa89c; }
 .contact-form input:focus, .contact-form textarea:focus { outline: 3px solid var(--mint); outline-offset: 1px; }
-.btn-send { justify-self: start; font: inherit; font-weight: 700; padding: 14px 28px; border: 0; border-radius: 12px; background: var(--mint); color: #fff; cursor: pointer; min-height: 48px; }
+.btn-send { justify-self: start; font: inherit; font-weight: 700; padding: 14px 30px; border: 0; border-radius: 10px; background: var(--mint); color: #fff; cursor: pointer; min-height: 52px; box-shadow: 0 3px 0 #03402c; transition: background .15s ease, transform .15s ease; }
+.btn-send:active { transform: translateY(2px); box-shadow: 0 1px 0 #03402c; }
 .btn-send:hover { background: var(--mint-hover); }
 
 /* ---------- responsive ---------- */
