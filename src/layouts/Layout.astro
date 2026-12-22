@@ -20,10 +20,10 @@ const PHONE_DISPLAY = '239-356-3708';
 const PHONE_HREF = 'tel:+12393563708';
 const ADDRESS = '3560 Work Dr, Fort Myers, FL 33916, USA';
 
-// Final 10-page site (owner rebuild 2026-12-22): the header Services menu
+// Final 11-page site (owner rebuild 2026-12-22): the header Services menu
 // and the footer Services column carry the same 5 service pages. Everything
 // else the owner gave us is one plain link away: Service Areas, the
-// Emergency Guide and About/Contact in the header; the cost/insurance page
+// Emergency Guide, About and Contact in the header; the cost/insurance page
 // and the three legal pages join them in the footer Company column. The
 // business name, address and phone appear once, in the footer brand column
 // and the Emergency Line call button.
@@ -38,7 +38,8 @@ const SERVICES = [
 // The mobile header call button sits beside the hamburger, digits only,
 // so the number fits at 320px; CSS hides it at desktop widths.
 const COMPANY = [
-  ['/about-contact/', 'About / Contact'],
+  ['/about/', 'About'],
+  ['/contact/', 'Contact'],
   ['/service-areas/', 'Service Areas'],
   ['/water-damage-emergency-guide/', 'Emergency Guide'],
   ['/water-damage-cost-insurance-fort-myers/', 'Cost & Insurance'],
@@ -91,7 +92,8 @@ const COMPANY = [
           </li>
           <li><a href="/service-areas/">Service Areas</a></li>
           <li><a href="/water-damage-emergency-guide/">Emergency Guide</a></li>
-          <li><a href="/about-contact/">About / Contact</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
         </ul>
       </nav>
 

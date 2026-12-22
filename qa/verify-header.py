@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Header/footer verifier for the final 10-page site (2026-12-22).
+"""Header/footer verifier for the final 11-page site (2026-12-22).
 
 Run after `npm run build`:  python3 qa/verify-header.py
 Exit 0 = all gates pass. No network needed.
 
-Gates, checked on every built page (10 owner + 3 legal): desktop header =
+Gates, checked on every built page (11 owner + 3 legal): desktop header =
 Services dropdown with the 5 service pages in order, then Service Areas,
-Emergency Guide, About / Contact; mobile menu mirrors it (Services 5,
-Company 7); footer Services = the same 5, Company = about-contact,
+Emergency Guide, About, Contact; mobile menu mirrors it (Services 5,
+Company 8); footer Services = the same 5, Company = about, contact,
 service-areas, emergency-guide, cost-insurance and the 3 legal pages;
 the address appears once in the footer; header call buttons carry the
 number only; no retired URL appears in header or footer.
@@ -33,7 +33,8 @@ SERVICES = [
     ('/flood-storm-damage-fort-myers/', 'Flood &amp; Storm Cleanup'),
 ]
 COMPANY = [
-    ('/about-contact/', 'About / Contact'),
+    ('/about/', 'About'),
+    ('/contact/', 'Contact'),
     ('/service-areas/', 'Service Areas'),
     ('/water-damage-emergency-guide/', 'Emergency Guide'),
     ('/water-damage-cost-insurance-fort-myers/', 'Cost &amp; Insurance'),
@@ -44,9 +45,9 @@ COMPANY = [
 PAGES = ['/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
          '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
          '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
-         '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+         '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
          '/privacy-policy/', '/terms/', '/disclaimer/']
-RETIRED = ['/about/', '/contact/', '/areas/', '/insurance/', '/first-hour-checklist/',
+RETIRED = ['/about-contact/', '/areas/', '/insurance/', '/first-hour-checklist/',
            '/water-removal/', '/drying/', '/sewage-cleanup/', '/flood-cleanup/',
            '/burst-pipe/', '/ac-leak/', '/ceiling-leak/', '/slab-leak/',
            '/condo-leak/', '/mobile-home/', '/commercial/', '/vacant-home/',
@@ -70,14 +71,14 @@ for path in PAGES:
     check(f'{path} header Services dropdown = 5 in order',
           links(drop) == SERVICES, str(links(drop)))
     top = [h for h, _ in links(desktop) if h in
-           ('/service-areas/', '/water-damage-emergency-guide/', '/about-contact/')]
-    check(f'{path} header top links Areas/Guide/About-Contact in order',
-          top == ['/service-areas/', '/water-damage-emergency-guide/', '/about-contact/'],
+           ('/service-areas/', '/water-damage-emergency-guide/', '/about/', '/contact/')]
+    check(f'{path} header top links Areas/Guide/About/Contact in order',
+          top == ['/service-areas/', '/water-damage-emergency-guide/', '/about/', '/contact/'],
           str(top))
-    check(f'{path} mobile menu Services = 5, Company = 7',
-          links(mobile)[:5] == SERVICES and links(mobile)[5:12] == COMPANY,
+    check(f'{path} mobile menu Services = 5, Company = 8',
+          links(mobile)[:5] == SERVICES and links(mobile)[5:13] == COMPANY,
           str(links(mobile)))
-    check(f'{path} footer Services = 5, Company = 7',
+    check(f'{path} footer Services = 5, Company = 8',
           links(footer) == SERVICES + COMPANY, str(links(footer)))
     check(f'{path} footer address once',
           footer.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)

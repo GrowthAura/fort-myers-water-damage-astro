@@ -209,7 +209,7 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
  '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
  '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
- '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
  '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))

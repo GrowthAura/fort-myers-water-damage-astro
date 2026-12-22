@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Final 10-page site verifier (owner rebuild 2026-12-22).
+"""Final 11-page site verifier (owner rebuild 2026-12-22, about/contact split).
 
 Run after `npm run build`:  python3 qa/verify-final-10.py
 Exit 0 = every gate passes. No network needed.
 
-Gates: dist holds exactly the 10 owner pages + 3 legal; word-diff of each
+Gates: dist holds exactly the 11 owner pages + 3 legal; word-diff of each
 owner page against its paste-*-2026-12-22.md (breadcrumb chrome excluded,
 nothing else); title/meta/canonical match the paste; internal links all
 resolve, no retired URL linked anywhere, no body self-links, no orphans;
 JSON-LD parses, FAQ schema equals visible FAQ, homepage catalog = the 5
-services, emergency guide carries Article; sitemap hierarchy = 10 locs
-with lastmod 2026-12-22; llms.txt = 13 entries; robots allows all and
-names the sitemap; middleware redirects unit-tested in Node (30 retired
+services, emergency guide carries Article; sitemap hierarchy = 11 locs
+with lastmod 2026-12-22; llms.txt = 14 entries; robots allows all and
+names the sitemap; middleware redirects unit-tested in Node (29 retired
 URLs, slash + no-slash, query preserved, host rule, passthrough); one H1
 per page; every image has alt text and the domain in EXIF; call buttons
 carry the number only; legal pages noindex, owner pages indexable; no
@@ -48,7 +48,8 @@ PAGES = [  # (path, paste file or None for legal)
     ('/flood-storm-damage-fort-myers/', 'paste-flood-storm-2026-12-22.md'),
     ('/water-damage-cost-insurance-fort-myers/', 'paste-cost-insurance-2026-12-22.md'),
     ('/service-areas/', 'paste-service-areas-2026-12-22.md'),
-    ('/about-contact/', 'paste-about-contact-2026-12-22.md'),
+    ('/about/', 'SPLIT'),
+    ('/contact/', 'SPLIT'),
     ('/water-damage-emergency-guide/', 'paste-emergency-guide-2026-12-22.md'),
     ('/privacy-policy/', None),
     ('/terms/', None),
@@ -60,7 +61,7 @@ RETIRED = ['burst-pipe', 'ac-leak', 'ceiling-leak', 'slab-leak', 'condo-leak',
            'sewage-cleanup', 'cast-iron-pipe', 'flood-cleanup', 'insurance',
            'cost', 'first-hour-checklist', 'areas', 'cape-coral',
            'lehigh-acres', 'north-fort-myers', 'fort-myers-beach', 'estero',
-           'bonita-springs', 'about', 'contact', 'how-it-works']
+           'bonita-springs', 'about-contact', 'how-it-works']
 
 
 def dist_file(path):
@@ -70,7 +71,7 @@ def dist_file(path):
 # ---------- dist shape ----------
 built = sorted('/' + os.path.relpath(os.path.join(dp, f), DIST).replace('index.html', '')
                for dp, _, fs in os.walk(DIST) for f in fs if f == 'index.html')
-check('dist pages == 13 (10 owner + 3 legal)',
+check('dist pages == 14 (11 owner + 3 legal)',
       built == sorted(p for p, _ in PAGES), f'built={len(built)}')
 
 raw = {p: open(dist_file(p), encoding='utf-8').read() for p, _ in PAGES}
@@ -138,6 +139,16 @@ for path, paste_name in PAGES:
         check(f'{path} legal noindex', 'content="noindex, follow"' in html_doc)
         continue
     check(f'{path} indexable (no robots meta)', 'name="robots"' not in html_doc)
+    if paste_name == 'SPLIT':
+        exp_title, exp_desc = {
+            '/about/': ('About Fort Myers Water Damage Restoration Pros | Fort Myers, FL',
+                        'We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.'),
+            '/contact/': ('Contact a Fort Myers Water Damage Company | Open 24/7',
+                          f'Call {PHONE} day or night for water damage in Fort Myers, FL. See how we work, what we’ll ask you and what happens after you call.'),
+        }[path]
+        check(f'{path} title (split)', title == exp_title, title)
+        check(f'{path} meta (split)', desc == exp_desc)
+        continue
     paste = open(f'{ROOT}/{paste_name}', encoding='utf-8').read()
     p_title = re.search(r'(?m)^Title tag\t(.*)$', paste).group(1).strip()
     p_desc = re.search(r'(?m)^Meta description\t(.*)$', paste).group(1).strip() \
@@ -161,6 +172,33 @@ for path, paste_name in PAGES:
     check(f'{path} word-diff vs paste (0 inserted / 0 removed)',
           not inserted and not removed,
           f'inserted={dict(list(inserted.items())[:8])} removed={dict(list(removed.items())[:8])}')
+
+# combined about+contact word-diff vs the one owner paste: the only
+# inserted words are the About H1, the About hero call button and the
+# About closing call block (documented split deltas); nothing removed.
+_paste = open(f'{ROOT}/paste-about-contact-2026-12-22.md', encoding='utf-8').read()
+_body = _paste.split('\n', 6)[6]
+_body = re.split(r'(?m)^\s*"?@context"?\s*:', _body)[0].rstrip().rstrip('{')
+_body = _body.replace('[PHONE]', PHONE)
+_body = re.sub(r'\[Button: Call ' + PHONE + r'\]', PHONE, _body)
+_body = _body.replace('[Button: Send Message]', 'Send Message').replace('[Form]', '')
+_body = re.sub(r' \[LINK: [^\]]+\]', '', _body)
+_body = re.sub(r'(?m)^\d+\.\s+', '', _body)
+_expected = Counter(tokens(_body))
+_page = Counter()
+for _p in ('/about/', '/contact/'):
+    _parser = MainText(); _parser.feed(raw[_p])
+    _page += Counter(tokens(' '.join(_parser.out)))
+_inserted = _page - _expected
+_removed = _expected - _page
+_documented = Counter(tokens(
+    'About Our Fort Myers Water Damage Company ' + PHONE +
+    ' Call Us ' + PHONE + ' Phone: ' + PHONE +
+    ' Hours: Open 24 hours, 7 days a week'
+    ' Service area: Fort Myers, Florida and nearby communities'))
+check('about+contact combined word-diff vs paste (only documented split deltas, 0 removed)',
+      _inserted == _documented and not _removed,
+      f'inserted={dict(_inserted)} removed={dict(list(_removed.items())[:8])}')
 
 # ---------- links ----------
 all_hrefs = {}
@@ -245,16 +283,16 @@ for name in ('sitemap-pages.xml', 'sitemap-services.xml', 'sitemap-guides.xml'):
     locs += re.findall(r'<loc>(.*?)</loc>', xml)
     check(f'{name} lastmod all 2026-12-22',
           set(re.findall(r'<lastmod>(.*?)</lastmod>', xml)) == {'2026-12-22'})
-check('sitemap hierarchy = 10 indexed locs',
-      sorted(locs) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES[:10]),
+check('sitemap hierarchy = 11 indexed locs',
+      sorted(locs) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES[:11]),
       f'locs={len(locs)}')
 index_xml = open(f'{DIST}/sitemap.xml', encoding='utf-8').read()
 check('sitemap index lists the 3 sub-sitemaps',
       index_xml.count('<sitemap>') == 3 and 'sitemap-areas' not in index_xml)
 llms = open(f'{DIST}/llms.txt', encoding='utf-8').read()
-check('llms.txt = 13 entries', llms.count('- [') == 13, f"count={llms.count('- [')}")
+check('llms.txt = 14 entries', llms.count('- [') == 14, f"count={llms.count('- [')}")
 llms_urls = re.findall(r'\((https://[^)]+)\)', llms)
-check('llms.txt URLs == 13 pages',
+check('llms.txt URLs == 14 pages',
       sorted(llms_urls) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES))
 robots = open(f'{DIST}/robots.txt', encoding='utf-8').read()
 check('robots allows all + sitemap line',
@@ -298,7 +336,7 @@ console.log(fails === 0 ? 'REDIRECTS-OK' : 'REDIRECTS-FAILED ' + fails);
 """
 mw = open(f'{ROOT}/functions/_middleware.js', encoding='utf-8').read()
 retired_map = dict(re.findall(r"'(/[^']+)': '(/[^']*)'", mw))
-check('middleware retired map = 30 entries', len(retired_map) == 30,
+check('middleware retired map = 29 entries', len(retired_map) == 29,
       f'count={len(retired_map)}')
 check('middleware targets are all live pages',
       all(t in valid for t in retired_map.values()))
@@ -307,7 +345,7 @@ with open('/tmp/fm-redirect-test.mjs', 'w') as f:
                               f'{ROOT}/functions/_middleware.js'))
 proc = subprocess.run(['node', '/tmp/fm-redirect-test.mjs', json.dumps(retired_map)],
                       capture_output=True, text=True)
-check('redirects unit test (30 URLs x slash/no-slash/query + host + passthrough)',
+check('redirects unit test (29 URLs x slash/no-slash/query + host + passthrough)',
       'REDIRECTS-OK' in proc.stdout, (proc.stdout + proc.stderr).strip()[:300])
 
 # ---------- images, buttons, banned copy ----------

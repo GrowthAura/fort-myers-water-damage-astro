@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/about/#webpage",
+      "name": "About",
+      "url": "https://fortmyerswaterdamagerestoration.us/about/",
+      "description": "We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.",
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "mainEntity": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://fortmyerswaterdamagerestoration.us/about/"
+        }
+      ]
+    }
+  ]
+}

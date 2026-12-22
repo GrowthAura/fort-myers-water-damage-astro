@@ -55,10 +55,10 @@ const RETIRED_PAGES = {
   '/fort-myers-beach': '/service-areas/',
   '/estero': '/service-areas/',
   '/bonita-springs': '/service-areas/',
-  // About and contact merged; how-it-works was folded into about earlier.
-  '/about': '/about-contact/',
-  '/contact': '/about-contact/',
-  '/how-it-works': '/about-contact/',
+  // About and contact split back into their own pages 2026-12-22; the
+  // merged URL lands on contact, how-it-works on about.
+  '/about-contact': '/contact/',
+  '/how-it-works': '/about/',
 };
 
 export async function onRequest(context) {

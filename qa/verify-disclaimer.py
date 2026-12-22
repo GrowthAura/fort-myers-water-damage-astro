@@ -222,14 +222,14 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
  '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
  '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
- '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
  '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/disclaimer/")', 'href="/disclaimer/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (contact retargeted to about-contact 2026-12-22)', main_internal == ['/', '/about-contact/', '/privacy-policy/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (contact page 2026-12-22)', main_internal == ['/', '/contact/', '/privacy-policy/'], str(main_internal))
 check('ZERO external hrefs in <main> (paste carries no URLs - outside names stay plain text)',
       not re.findall(r'href="https?://', main_html))
 # The 5 mentions are PLAIN TEXT per the standing rule - counted FROM THIS paste

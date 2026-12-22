@@ -17,7 +17,7 @@ os.makedirs(OUT, exist_ok=True)
 PAGES = ['/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
          '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
          '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
-         '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+         '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
          '/privacy-policy/', '/terms/', '/disclaimer/']
 
 handler = partial(SimpleHTTPRequestHandler, directory=f'{ROOT}/dist')

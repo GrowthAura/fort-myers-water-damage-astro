@@ -126,7 +126,7 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
  '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
  '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
- '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
  '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
@@ -134,7 +134,7 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/")', 'href="/"' not in main_html)
 # every paste-annotated slug present in main
-missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/water-damage-emergency-guide/','/water-damage-cost-insurance-fort-myers/','/service-areas/','/about-contact/'] if f'href="{s}"' not in main_html]
+missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/water-damage-emergency-guide/','/water-damage-cost-insurance-fort-myers/','/service-areas/','/about/'] if f'href="{s}"' not in main_html]
 check('all 9 retargeted paste slugs linked in <main>', not missing, str(missing))
 
 # ---------- contrast (WCAG relative luminance) ----------

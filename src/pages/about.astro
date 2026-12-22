@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/about-fm-schema.json?raw';
+
+// About page, split 2026-12-22 from the owner's about/contact paste
+// (paste-about-contact-2026-12-22.md) on his order; words verbatim, the
+// first Who We Are paragraph sits in the hero as the lede.
+const title = 'About Fort Myers Water Damage Restoration Pros | Fort Myers, FL';
+const description = 'We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/about/';
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">About</span></p>
+        <h1>About Our Fort Myers <span class="accent">Water Damage Company</span></h1>
+        <p class="lede">We’re a local company in Fort Myers, and water damage is what we do. We dry homes, take out what’s ruined, clean up sewage and mold, and rebuild the rooms afterward.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="/images/about-hero.jpg" alt="Coastal Florida home with palm trees and a white picket fence under a clear blue sky" width="1200" height="650" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Who We Are</h2></div>
+      <p>You may never have had to do this before. You’re standing in a wet hallway trying to work out if the floor can be saved and what to tell the insurance company. So we explain things in normal words, show you the wet spots on the meter and give you time to ask questions.</p>
+      <p>We also know how homes are used here. Some are lived in all year. Some sit empty until the owners come back for the winter. Some belong to a landlord in another state, or are part of a building with an association and a manager. We’ll deal with whoever needs to be involved, and you’ll be kept informed wherever you are.</p>
+      <div class="section-head"><h2>How We Work</h2></div>
+      <ul>
+        <li>We look before we cut. We test the walls and floors first, so nothing dry gets torn out.</li>
+        <li>We tell you what we’d do and why. If something can be saved, we say so. If it can’t, we show you the reason.</li>
+        <li>You get it in writing. What’s coming out, what’s staying and what we’ll put back.</li>
+        <li>We take photos as we go. You’ll have them for your insurance company and your own records.</li>
+        <li>We don’t close a wet wall. It gets tested again before new drywall goes up.</li>
+        <li>We protect the rest of the house. Floors are covered and the work area is kept separate from the rooms you’re using.</li>
+        <li>We clean up at the end of the day, and we tell you when we’ll be back.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>What We Can Help With</h2></div>
+      <ul>
+        <li><a href="/water-removal-drying-fort-myers/">Water removal and drying</a></li>
+        <li><a href="/leak-water-damage-fort-myers/">Burst pipe and leak damage</a></li>
+        <li><a href="/sewage-cleanup-fort-myers/">Sewage backup cleanup</a></li>
+        <li><a href="/mold-remediation-fort-myers/">Mold remediation</a></li>
+        <li><a href="/flood-storm-damage-fort-myers/">Flood and storm damage</a></li>
+      </ul>
+      <div class="section-head"><h2>What We Don’t Do</h2></div>
+      <p>It’s better to know this before you call:</p>
+      <ul>
+        <li>We’re not plumbers or roofers. They fix the pipe or the roof, and we fix what the water did.</li>
+        <li>We can’t tell you what your insurance policy covers. We can give you the photos, readings and lists they ask for. More on that in our <a href="/water-damage-cost-insurance-fort-myers/">guide to water damage claims</a>.</li>
+        <li>We don’t do mold testing. If you need a test, a separate mold assessor should do it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Calling About a House You Don’t Live In</h2></div>
+      <p>Seasonal owners: give us the name of someone with a key. You approve the work by phone, and we send photos while it’s being done.</p>
+      <p>Landlords and property managers: tell us who can approve the work and who should get the reports. We’ll arrange the visits with the tenant.</p>
+      <p>Condo owners: tell the association too, especially if the water came from above you or went to the unit below.</p>
+      <p>Business owners: tell us your opening hours and which areas you need back first.</p>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Call Us</h2></div>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+    </div>
+  </section>
+</Layout>
