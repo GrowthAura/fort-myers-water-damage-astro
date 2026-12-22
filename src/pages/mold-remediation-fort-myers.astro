@@ -1,0 +1,262 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/mold-remediation-fm-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+// New page 2026-12-22, owner paste paste-mold-remediation-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708. Links: home /, drying/leak/sewage/
+// insurance real new URLs, flood -> /flood-cleanup/, areas -> /areas/,
+// emergency -> /first-hour-checklist/, contact -> /about/.
+const title = 'Mold Remediation Fort Myers, FL | Mold Removal & Repairs';
+const description = 'Found mold or a musty smell in your Fort Myers home? We fix the moisture, seal off the area, remove the mold and rebuild. Call 239-356-3708, 24 hours a day.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/';
+const hasHero = existsSync('public/images/mold-remediation-fm-hero.jpg');
+const hasBody = existsSync('public/images/mold-remediation-fm-wall.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Mold Remediation</span></p>
+        <h1>Mold Remediation <span class="accent">in Fort Myers, FL</span></h1>
+        <p class="lede">Mold in a house means something is wet, or was. If you only clean what you can see, it grows back. We’re a <a href="/">water damage company in Fort Myers</a>, so we start with the water: find it, dry it, take the mold out and put the wall back.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero && <img src="/images/mold-remediation-fm-hero.jpg" alt="Paint peeling away from a damp, stained wall surface" width="960" height="720" fetchpriority="high" />}
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="What you get">
+    <div class="container">
+      <div class="trust-item"><strong>Open 24 hours, 7 days a week</strong></div>
+      <div class="trust-item"><strong>Mold removal, drying and repairs from one company</strong></div>
+      <div class="trust-item"><strong>The work area is sealed off from the rest of the house</strong></div>
+      <div class="trust-item"><strong>Houses, condos and businesses</strong></div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>I Just Found Mold in My House. What Should I Do?</h2></div>
+      <ol class="steps">
+        <li>Leave it alone. Scrubbing, scraping or pulling off drywall sends spores into other rooms.</li>
+        <li>Turn off any fan blowing across it, and close the door.</li>
+        <li>If you see mold on the AC vents or inside the air handler, turn the system off.</li>
+        <li>Look for the water. Check nearby pipes, windows, the ceiling above and the room behind the wall.</li>
+        <li>Stop the leak if there is one, and take photos.</li>
+        <li>Call us and tell us how big the patch is and what’s behind that wall.</li>
+      </ol>
+      <div class="section-head"><h2>Mold Removal for Fort Myers Homes</h2></div>
+      <p>What’s included:</p>
+      <ul>
+        <li>Finding the moisture that’s feeding the mold</li>
+        <li>Sealing off the work area with plastic</li>
+        <li>Filtering the air in the work area while we work</li>
+        <li>Removing moldy drywall, carpet, insulation and baseboard</li>
+        <li>Cleaning wood framing, block and concrete</li>
+        <li>Drying the area until it tests dry</li>
+        <li>Bagging the waste before it’s carried through the house</li>
+        <li>New drywall, baseboard, paint and flooring</li>
+        <li>Photos and a list of what was removed</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Why Does My House Smell Musty if I Can’t See Any Mold?</h2></div>
+      <p>Mold often grows where you don’t look. The smell gets out before anything shows on the paint. Check these places first:</p>
+      <ul>
+        <li>Inside closets on an outside wall</li>
+        <li>Under kitchen and bathroom sinks</li>
+        <li>Behind the washer, the dishwasher and the refrigerator</li>
+        <li>Behind baseboard, especially if it’s swollen or pulling away</li>
+        <li>Behind big furniture pushed against a wall</li>
+        <li>Under carpet near a window or a sliding door</li>
+        <li>Around the air handler</li>
+        <li>On the back of wallpaper and pictures</li>
+      </ul>
+      <p>If the smell is strongest in one spot, the wet place is usually close by. We test the walls and floor there with a moisture meter before anyone opens anything.</p>
+      <div class="section-head"><h2>My Florida House Sat Closed All Summer and Now It Has Mold</h2></div>
+      <p>Warm, damp air with nobody home is what mold likes best. If the thermostat was set too high, the power went out, or a small leak started in July, you may find it on closets, furniture, shoes and walls when you get back.</p>
+      <p>Before you unpack:</p>
+      <ul>
+        <li>Take photos of every room first.</li>
+        <li>Don’t run the AC if you see mold on the vents or smell it when the air comes on.</li>
+        <li>Look for a leak. Mold on one wall usually means water. A light film on everything usually means the whole house was too humid.</li>
+        <li>Keep moldy clothes, bedding and cushions in the room where you found them.</li>
+        <li>Call your insurance company if there’s a leak behind it.</li>
+      </ul>
+      <p>We can start while you’re still up north if someone can let us in.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Is Black Mold Dangerous?</h2></div>
+      <p>The color doesn’t tell you how dangerous it is. The CDC says black mold, or Stachybotrys, should be treated like any other mold in a house: take it out and fix the moisture.</p>
+      <p>Any mold can bother people. Common signs are a stuffy nose, coughing, wheezing, itchy eyes or a skin rash. Some people feel nothing at all. It can be more serious for people with asthma, mold allergies, lung disease or a weak immune system, so keep them out of the area.</p>
+      <p>If you think mold is making someone sick, see a doctor. We can remove it from the house, but we can’t tell you what’s causing the symptoms.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <div class="section-head"><h2>Do I Need a Mold Test?</h2></div>
+      <p>Usually not, if you can already see it. The EPA says sampling isn’t needed in most cases when mold is visible, because it has to come out whatever kind it is.</p>
+      <p>A test or a written assessment can make sense when:</p>
+      <ul>
+        <li>You smell mold and nobody can find it</li>
+        <li>Your insurance company, buyer or association asks for one</li>
+        <li>You want someone else to check that the job was done right</li>
+      </ul>
+      <p>In Florida, the company that assesses the mold generally can’t be the one that removes it from the same building within 12 months. That protects you. If one company offers to test your house and then remove what it finds, ask how that follows state law.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Can I Clean Mold Myself?</h2></div>
+      <p>The EPA’s rule of thumb is about 10 square feet, which is a patch roughly 3 feet by 3 feet. If it’s smaller than that, on a hard surface, and the leak is fixed, most people can handle it with detergent and water. Wear an N95 mask, long gloves and goggles without vent holes, and dry the area completely.</p>
+      <p>Call us if:</p>
+      <ul>
+        <li>It’s bigger than that, or in more than one room</li>
+        <li>It’s on drywall, insulation, carpet or ceiling tile</li>
+        <li>It’s in the AC system</li>
+        <li>It came from sewage or flood water</li>
+        <li>It came back after you cleaned it</li>
+        <li>Someone in the house has asthma, lung disease or a weak immune system</li>
+      </ul>
+      <div class="section-head"><h2>Will Bleach or Paint Get Rid of Mold?</h2></div>
+      <p>No. Bleach can take the stain off and leave the growth in the drywall. Dead mold can still cause allergic reactions, so it has to be removed. The EPA doesn’t recommend bleach as a routine way to clean up mold.</p>
+      <p>Paint only hides it, and it will probably peel. Fogging or spraying a room doesn’t remove what’s growing inside a wall either. And never mix bleach with ammonia or other cleaners, because it makes a poisonous gas.</p>
+      {hasBody && (
+        <figure class="figure">
+          <img src="/images/mold-remediation-fm-wall.jpg" alt="Cracked white wall with damp staining and plaster breaking away at the base" width="1200" height="650" loading="lazy" />
+        </figure>
+      )}
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Our Mold Remediation Process</h2></div>
+      <ol class="steps">
+        <li>You call. We ask where it is, how big it is, and if there’s been a leak.</li>
+        <li>We find the moisture. We test the wall, the floor and the rooms around it.</li>
+        <li>We write it down. You see what has to come out and what can stay before we start.</li>
+        <li>We seal off the area. Plastic goes up, vents in that area are covered, and the air is filtered.</li>
+        <li>We remove the mold. Soft materials are cut out and bagged. Wood, block and concrete are cleaned.</li>
+        <li>We dry it. Nothing gets closed up while it’s damp. It’s the same <a href="/water-removal-drying-fort-myers/">drying process</a> we use after a leak.</li>
+        <li>It gets checked. We look it over and test the moisture again. If you want an independent inspection, this is the time, before the wall is closed.</li>
+        <li>We rebuild. Drywall, baseboard, paint and flooring.</li>
+      </ol>
+      <div class="section-head"><h2>Can We Stay in the House During Mold Removal?</h2></div>
+      <p>Often yes, if it’s one room that can be sealed off and nobody in the house has asthma, lung disease or a weak immune system. Plan to leave if it’s in several rooms, in the AC system, or in the only bathroom or the kitchen.</p>
+      <p>A small job may take a few days. It takes longer when the walls are wet, the mold has spread or a kitchen has to be rebuilt.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>What Happens to My Furniture and Clothes?</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>What usually happens</th></tr></thead>
+          <tbody>
+            <tr><td>Clothes and bedding</td><td>Washed and dried completely</td></tr>
+            <tr><td>Wood, metal and glass furniture</td><td>Cleaned and dried</td></tr>
+            <tr><td>Dishes and hard plastic</td><td>Washed</td></tr>
+            <tr><td>Sofas, mattresses and pillows</td><td>Often thrown away if mold is growing in them</td></tr>
+            <tr><td>Books, papers and cardboard</td><td>Often thrown away, so photograph papers you need</td></tr>
+            <tr><td>Carpet and pad</td><td>Usually removed if they’re moldy</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Take a picture of everything before it goes.</p>
+      <div class="section-head"><h2>Where Does Mold Come From in Fort Myers Houses?</h2></div>
+      <ul>
+        <li>Old leaks. A pipe, water heater or washer hose that dripped for weeks. See <a href="/leak-water-damage-fort-myers/">leaks behind walls and floors</a>.</li>
+        <li>Water that was never dried. The floor was mopped, but the wall behind the baseboard stayed wet.</li>
+        <li>Closed houses. A home that sat empty and humid through the summer.</li>
+        <li>Windows and sliding doors. Rain gets in around a worn seal and wets the wall below.</li>
+        <li>Storms. Wet drywall or insulation that was covered up instead of replaced. See <a href="/flood-cleanup/">storm water damage</a>.</li>
+        <li>Sewage backups. They need a different kind of cleanup first. See <a href="/sewage-cleanup-fort-myers/">sewer backup cleanup</a>.</li>
+      </ul>
+      <p>Many homes here have block walls with drywall inside. The block can stay damp long after the drywall feels dry, so we test both.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Does Homeowners Insurance Cover Mold in Florida?</h2></div>
+      <p>Sometimes, and usually only up to a limit. Florida’s Department of Financial Services says mold that comes from a covered event is typically covered, but the amount can be limited. The most common limit it sees is $10,000, and some policies leave mold out completely.</p>
+      <p>Ask your insurance company if you have mold coverage, what the limit is, and if testing counts toward it. We can’t interpret your policy, but our page on <a href="/water-damage-cost-insurance-fort-myers/">mold and water damage claims</a> has a list of questions to ask.</p>
+      <div class="section-head"><h2>Buying, Selling or Renting a House With Mold</h2></div>
+      <p>Buying. Ask where the water came from and what was done about it, and get the paperwork. Fresh paint on one wall is worth a question.</p>
+      <p>Selling. Fix the moisture first and keep every record. Sellers in Florida generally have to tell buyers about serious problems they know of that a buyer couldn’t easily see. Ask your agent or attorney what applies to you.</p>
+      <p>Renting. Tell your landlord in writing, with photos and the date. If you’re the landlord, look at it soon, because a leak won’t wait for the lease to end.</p>
+      <p>Condos. Tell the association if the water came from a shared pipe, the roof or another unit. The mold may be in your wall and the leak in someone else’s.</p>
+      <div class="section-head"><h2>How to Pick a Mold Company in Fort Myers</h2></div>
+      <p>Ask every company the same questions, including us:</p>
+      <ul>
+        <li>Can I look up your state credentials for mold work?</li>
+        <li>What made it wet, and how will that be fixed?</li>
+        <li>How will you keep it out of the other rooms?</li>
+        <li>What are you removing, and what are you cleaning?</li>
+        <li>Can someone independent inspect it before you close the wall?</li>
+        <li>Will you put all of that in writing?</li>
+      </ul>
+      <p>Be careful with anyone who wants to spray and leave, scares you about “toxic” mold before they’ve looked at it, or tells you a test will show if your house is “safe.” There’s no federal limit for mold in a home.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>How to Keep Mold From Coming Back</h2></div>
+      <ul>
+        <li>Keep the humidity under 60 percent. A small meter from the hardware store will show you.</li>
+        <li>Dry anything that gets wet within 24 to 48 hours.</li>
+        <li>Run the bathroom fan and the range hood.</li>
+        <li>Pull furniture a few inches away from outside walls.</li>
+        <li>Fix window seals and small drips when you find them.</li>
+        <li>Before you go north, shut off the water, don’t set the thermostat above 85, and have someone check the house every couple of weeks. The University of Florida recommends 85 as the highest setting for an empty home.</li>
+      </ul>
+      <div class="section-head"><h2>Areas We Serve</h2></div>
+      <p>We remove mold in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. See the <a href="/areas/">communities around Fort Myers</a> we work in.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="faq">
+    <div class="container">
+      <div class="section-head"><h2>More Mold Questions</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3>Who do I call for mold in Fort Myers?</h3><p>If it’s bigger than about 3 feet by 3 feet, call a mold remediation company. We answer 24 hours a day at 239-356-3708. If a pipe is still leaking, call a plumber too.</p></div>
+        <div class="faq-item"><h3>What’s the difference between mold removal and mold remediation?</h3><p>People use both words for the same job. Remediation is the full version: fixing the moisture, sealing the area, removing the mold and drying what’s left.</p></div>
+        <div class="faq-item"><h3>How fast does mold grow after a leak?</h3><p>It can start within a day or two on wet material. If you’ve just had a leak, use our <a href="/first-hour-checklist/">checklist for the first day</a> and you may never need this page.</p></div>
+        <div class="faq-item"><h3>Can I sleep in a room with mold?</h3><p>It’s better not to, especially if you have asthma or allergies. Close the door and sleep in another room until it’s been removed.</p></div>
+        <div class="faq-item"><h3>Can mold grow on concrete block?</h3><p>Yes. It grows on the dust, paint and paper on the block when it stays damp. The block can usually be cleaned, but the drywall in front of it often has to go.</p></div>
+        <div class="faq-item"><h3>Is the white stuff on my block wall mold?</h3><p>It may be salt. Water moving through concrete leaves a white, chalky deposit that turns to powder and dissolves in water. It isn’t mold, but it means the wall is getting wet.</p></div>
+        <div class="faq-item"><h3>Will all the mold be gone when you finish?</h3><p>The growth will be gone. There are always some spores in the air, indoors and out, and no company can change that. They need moisture to grow, so a dry house is what keeps it from coming back.</p></div>
+        <div class="faq-item"><h3>Does every leak lead to mold?</h3><p>No. If it’s dried properly in the first day or two, it often doesn’t.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Found Mold? Call Us</h2></div>
+      <p>Tell us where it is, about how big it is and if anything has leaked. We’ll come and find out what’s wet.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+      <p><a href="/about/">Contact us</a></p>
+    </div>
+  </section>
+</Layout>

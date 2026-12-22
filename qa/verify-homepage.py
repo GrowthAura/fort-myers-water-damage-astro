@@ -125,7 +125,7 @@ hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
  '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
- '/insurance/', '/burst-pipe/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/', '/sewage-cleanup-fort-myers/', '/water-damage-cost-insurance-fort-myers/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
+ '/insurance/', '/burst-pipe/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/', '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/', '/water-damage-cost-insurance-fort-myers/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
  '/cape-coral/', '/lehigh-acres/', '/areas/', 
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
@@ -136,7 +136,7 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/")', 'href="/"' not in main_html)
 # every paste-annotated slug present in main
-missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/','/flood-cleanup/','/first-hour-checklist/','/water-damage-cost-insurance-fort-myers/','/areas/','/about/'] if f'href="{s}"' not in main_html]
+missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-cleanup/','/first-hour-checklist/','/water-damage-cost-insurance-fort-myers/','/areas/','/about/'] if f'href="{s}"' not in main_html]
 check('all 8 retargeted paste slugs linked in <main>', not missing, str(missing))
 
 # ---------- contrast (WCAG relative luminance) ----------

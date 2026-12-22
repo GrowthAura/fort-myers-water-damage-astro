@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Mold Remediation",
+      "serviceType": "Mold removal and remediation",
+      "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Found mold or a musty smell in your Fort Myers home? We fix the moisture, seal off the area, remove the mold and rebuild. Call 239-356-3708, 24 hours a day."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
+      "name": "Mold Remediation Fort Myers, FL | Mold Removal & Repairs",
+      "headline": "Mold Remediation in Fort Myers, FL",
+      "description": "Found mold or a musty smell in your Fort Myers home? We fix the moisture, seal off the area, remove the mold and rebuild. Call 239-356-3708, 24 hours a day.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mold Remediation"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who do I call for mold in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If it’s bigger than about 3 feet by 3 feet, call a mold remediation company. We answer 24 hours a day at 239-356-3708. If a pipe is still leaking, call a plumber too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What’s the difference between mold removal and mold remediation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People use both words for the same job. Remediation is the full version: fixing the moisture, sealing the area, removing the mold and drying what’s left."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast does mold grow after a leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can start within a day or two on wet material. If you’ve just had a leak, use our checklist for the first day and you may never need this page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I sleep in a room with mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s better not to, especially if you have asthma or allergies. Close the door and sleep in another room until it’s been removed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can mold grow on concrete block?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It grows on the dust, paint and paper on the block when it stays damp. The block can usually be cleaned, but the drywall in front of it often has to go."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the white stuff on my block wall mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may be salt. Water moving through concrete leaves a white, chalky deposit that turns to powder and dissolves in water. It isn’t mold, but it means the wall is getting wet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will all the mold be gone when you finish?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The growth will be gone. There are always some spores in the air, indoors and out, and no company can change that. They need moisture to grow, so a dry house is what keeps it from coming back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does every leak lead to mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. If it’s dried properly in the first day or two, it often doesn’t."
+          }
+        }
+      ]
+    }
+  ]
+}

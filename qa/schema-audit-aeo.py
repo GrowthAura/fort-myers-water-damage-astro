@@ -27,6 +27,11 @@ SLUG2DIST = {
     "estero": "estero", "bonita-springs": "bonita-springs",
     "first-hour-checklist": "first-hour-checklist", "cost": "cost",
     "insurance": "insurance", "how-it-works": "how-it-works",
+    "leak-water-damage": "leak-water-damage-fort-myers",
+    "water-removal-drying": "water-removal-drying-fort-myers",
+    "sewage-cleanup-fm": "sewage-cleanup-fort-myers",
+    "cost-insurance-fm": "water-damage-cost-insurance-fort-myers",
+    "mold-remediation-fm": "mold-remediation-fort-myers",
 }
 
 
