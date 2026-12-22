@@ -1,7 +1,7 @@
 /* Fort Myers Astro - Gulf-coast branding (2026-12-22, owner order: new site,
    best branding, no AI clue, no flat black, no yellow, lean header).
    Deep navy #0B2A4A -> teal #0E5A6D gradient hero/footer (never flat),
-   aqua #7FE3D4 accents on dark, coral #C73E18 CTA with white text (5.08:1),
+   aqua #7FE3D4 accents on dark, emerald #046A4A CTA white text 6.63:1 (2026-12-22 polish: Barlow Semi Condensed headings, compact mobile header),
    warm sand paper #FAF6EE. H2 navy, H3 teal-dark #0A5E6E, both >=4.5:1 on
    paper + white. Layout metrics unchanged from the Everett build (body 20px,
    container 1180px, H1 52/40). Token names kept so no page markup changes. */
@@ -11,7 +11,8 @@
   --ink-teal: #0e5a6d;   /* teal (hero/footer gradient end) */
   --hero-grad: linear-gradient(135deg, #0b2a4a 0%, #0d3e5c 55%, #0e5a6d 100%);
   --trust: #0e5a6d;      /* trust strip teal */
-  --mint: #c73e18;       /* coral CTA pill (white text 5.08:1) */
+  --mint: #046a4a;       /* emerald CTA (white text 6.63:1, owner colour change 2026-12-22) */
+  --mint-hover: #035c40; /* emerald hover (white text 8.05:1) */
   --mint-soft: #7fe3d4;  /* aqua accent word / eyebrow on dark */
   --mint-deep: #0b6b7a;  /* teal eyebrow / brand sub on light */
   --paper: #faf6ee;      /* warm sand body */
@@ -24,7 +25,7 @@
   --link: #0a5e6e;
   --muted-on-dark: #d7e6ec;
   --cta-text: #ffffff;
-  --radius: 16px;
+  --radius: 10px;
   --container: 1180px;
 }
 
@@ -53,15 +54,15 @@ p a[href^="tel:"] { text-decoration: none; }
 a[href^="tel:"] { white-space: nowrap; }
 a:hover { color: var(--ink); }
 
-h1, h2, h3 { line-height: 1.12; margin: 0 0 20px; font-weight: 800; text-wrap: balance; }
-h1 { font-size: 52px; color: #fff; max-width: 1180px; }
+h1, h2, h3 { font-family: "Barlow Semi Condensed", "Inter", system-ui, sans-serif; line-height: 1.04; margin: 0 0 20px; font-weight: 700; letter-spacing: 0.01em; text-wrap: balance; }
+h1 { font-size: 60px; color: #fff; max-width: 1180px; }
 /* H1 60px -> 52px (layout round 2026-11-30, owner order: homepage H1 must be
    exactly 2 lines at 1440px). Measured with the real Inter 800 webfont:
    "Water Damage Restoration" is 789px at 60px but 686px at 52px in the 705px
    hero text column (19px spare); at 54px it is 713px and still wraps to 3
    lines. The hero image column is untouched (363px). Mobile h1 stays 40px. */
-h2 { font-size: 40px; color: var(--h2); }
-h3 { font-size: 22px; font-weight: 700; color: var(--h3); }
+h2 { font-size: 44px; color: var(--h2); }
+h3 { font-size: 26px; font-weight: 600; letter-spacing: 0.015em; color: var(--h3); }
 p { margin: 0 0 20px; overflow-wrap: break-word; } /* break long unbreakable words (e.g. the domain in the disclaimer lede) instead of clipping them at 320px - no effect on normal text */
 ul, ol { margin: 0 0 24px; padding-left: 28px; }
 li { margin-bottom: 10px; }
@@ -87,12 +88,12 @@ strong { color: #111827; }
 }
 .header-inner {
   max-width: var(--container); margin: 0 auto; padding: 0 24px;
-  display: flex; align-items: center; gap: 20px; min-height: 80px;
+  display: flex; align-items: center; gap: 20px; min-height: 76px;
 }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; }
 .brand-mark { width: 46px; height: 46px; flex-shrink: 0; }
-.brand-name { font-size: 17px; font-weight: 800; line-height: 1.15; color: var(--ink); white-space: nowrap; }
-.brand-sub { font-size: 14px; font-weight: 600; color: var(--mint-deep); line-height: 1.2; white-space: nowrap; }
+.brand-name { font-family: "Barlow Semi Condensed", "Inter", sans-serif; font-size: 26px; font-weight: 700; line-height: 1; letter-spacing: 0.03em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.brand-sub { font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mint-deep); line-height: 1.3; white-space: nowrap; }
 .main-nav { margin-left: auto; }
 .main-nav ul {
   display: flex; align-items: center; gap: 4px; list-style: none;
@@ -101,7 +102,7 @@ strong { color: #111827; }
 .main-nav a, .main-nav .nav-top {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 12px 8px; min-height: 48px; border-radius: 8px;
-  color: #1f2937; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap;
+  color: #1f2937; font-family: "Barlow Semi Condensed", "Inter", sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
   background: none; border: 0; cursor: pointer; font-family: inherit;
 }
 .main-nav a:hover, .main-nav .nav-top:hover { color: var(--h2); background: var(--paper); }
@@ -115,7 +116,7 @@ strong { color: #111827; }
   display: none; list-style: none; margin: 0; z-index: 70;
 }
 .main-nav .nav-drop li { margin: 0; }
-.main-nav .nav-drop a { display: block; padding: 10px 12px; min-height: 44px; font-size: 16px; }
+.main-nav .nav-drop a { display: block; padding: 10px 12px; min-height: 44px; font-size: 17px; text-transform: none; letter-spacing: 0.02em; }
 .nav-item:hover .nav-drop, .nav-item:focus-within .nav-drop { display: block; }
 .header-call {
   flex-shrink: 0; margin-left: 8px;
@@ -163,10 +164,11 @@ strong { color: #111827; }
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--mint); color: var(--cta-text);
   font-size: 20px; font-weight: 800; line-height: 1.2; text-decoration: none;
-  padding: 16px 28px; min-height: 56px; border-radius: 999px;
-  box-shadow: 0 8px 24px rgb(199 62 24 / 0.35);
+  padding: 16px 28px; min-height: 56px; border-radius: 12px;
+  box-shadow: 0 6px 18px rgb(4 106 74 / 0.32);
 }
-.btn-call:hover { color: var(--cta-text); background: #b03614; }
+.btn-call:hover { color: var(--cta-text); background: var(--mint-hover); }
+.btn-call:active { transform: translateY(1px); }
 .btn-call svg { flex-shrink: 0; }
 .btn-call--sm { font-size: 16px; padding: 12px 18px; min-height: 48px; box-shadow: none; }
 .btn-call--dark { background: var(--mint); }
@@ -181,10 +183,13 @@ strong { color: #111827; }
 
 /* ---------- hero ---------- */
 .hero {
-  background: var(--hero-grad); color: #e5e7eb;
-  position: relative; overflow: hidden;
+  background:
+    repeating-linear-gradient(115deg, rgb(255 255 255 / 0.025) 0 2px, transparent 2px 14px),
+    var(--hero-grad);
+  color: #e5e7eb; position: relative; overflow: hidden;
+  border-bottom: 4px solid var(--mint);
 }
-.hero-rings { position: absolute; right: -140px; top: -80px; opacity: 0.5; pointer-events: none; }
+.hero-rings { display: none; } /* decorative rings removed 2026-12-22: template tell */
 .hero-inner {
   position: relative;
   display: grid; grid-template-columns: 1.32fr 0.68fr; gap: 64px; align-items: center;
@@ -210,7 +215,7 @@ strong { color: #111827; }
 .hero-note { font-size: 16px; color: var(--muted-on-dark); margin: 0; }
 .hero-photo { position: relative; margin: 0; max-width: 400px; }
 .hero-photo img {
-  width: 100%; border-radius: 20px; aspect-ratio: 4 / 3; object-fit: cover;
+  width: 100%; border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover;
   border: 1px solid rgb(255 255 255 / 0.14);
 }
 .hero-photo--empty {
@@ -229,11 +234,11 @@ strong { color: #111827; }
 .hero-badge span { display: block; font-size: 15px; color: #4b5563; line-height: 1.35; }
 
 /* wavy divider hero -> trust strip */
-.wave { display: block; width: 100%; height: 48px; margin-bottom: -1px; background: linear-gradient(90deg, #0b2a4a 0%, #0d3e5c 55%, #0e5a6d 100%); }
+.wave { display: none; } /* wavy divider removed 2026-12-22: template tell */
 .wave svg { display: block; width: 100%; height: 48px; }
 
 /* ---------- trust strip ---------- */
-.trust-strip { background: linear-gradient(90deg, #0e5a6d 0%, #0b2a4a 100%); color: #fff; }
+.trust-strip { background: #0d3e5c; color: #fff; }
 .trust-strip .container {
   display: grid; grid-template-columns: repeat(4, 1fr);
   padding-top: 34px; padding-bottom: 34px;
@@ -252,8 +257,8 @@ strong { color: #111827; }
 .section--dark p { color: var(--muted-on-dark); }
 .section-head { max-width: 1180px; margin-bottom: 36px; }
 .section-head h2::before {
-  content: ""; display: block; width: 56px; height: 6px; border-radius: 3px;
-  background: linear-gradient(90deg, #0e5a6d, #c73e18); margin-bottom: 20px;
+  content: ""; display: block; width: 44px; height: 4px;
+  background: var(--mint); margin-bottom: 18px;
 }
 .section-head--center { text-align: center; margin-left: auto; margin-right: auto; }
 .section-head--center h2::before { margin-left: auto; margin-right: auto; }
@@ -267,7 +272,7 @@ strong { color: #111827; }
 .steps li::before {
   content: counter(step, decimal-leading-zero); /* 01-09, then 10 (not "010") — first-hour page has 10 steps */
   position: absolute; left: 28px; top: 24px;
-  font-size: 44px; font-weight: 800; line-height: 1; color: #4e7a8a; /* muted steel teal, 4.69:1 on white (large text) */
+  font-family: "Barlow Semi Condensed", sans-serif; font-size: 48px; font-weight: 700; line-height: 1; color: var(--mint); /* muted steel teal, 4.69:1 on white (large text) */
 }
 .steps li strong { font-size: 21px; color: #111827; }
 .steps li p { margin: 6px 0 0; }
@@ -332,7 +337,7 @@ td:first-child { font-weight: 600; color: #111827; }
 
 /* FAQ - ALWAYS OPEN, never collapsed */
 .faq-list { display: grid; gap: 20px; }
-.faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+.faq-item { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--mint); border-radius: var(--radius); padding: 26px 28px; }
 .faq-item h3 { margin-bottom: 10px; }
 .faq-item p { margin: 0; }
 
@@ -381,10 +386,10 @@ td:first-child { font-weight: 600; color: #111827; }
   position: fixed; right: 20px; bottom: 20px; z-index: 80;
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--mint); color: var(--cta-text); font-weight: 800; font-size: 18px;
-  text-decoration: none; padding: 14px 22px; min-height: 56px; border-radius: 999px;
+  text-decoration: none; padding: 14px 22px; min-height: 56px; border-radius: 12px;
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
 }
-.float-call:hover { color: var(--cta-text); background: #b03614; }
+.float-call:hover { color: var(--cta-text); background: var(--mint-hover); }
 /* Hidden while any part of the hero is visible (JS IntersectionObserver in
    Layout.astro): the fixed pill otherwise covers the hero Call button / the
    "Answered 24/7" badge at narrow viewports (live-check defect ~06:02 PKT).
@@ -398,7 +403,7 @@ td:first-child { font-weight: 600; color: #111827; }
 .float-call--menu-open { display: none; }
 .float-call .pill-247 {
   background: var(--ink); color: var(--mint-soft); font-size: 13px; font-weight: 700;
-  padding: 3px 8px; border-radius: 999px; letter-spacing: 0.04em;
+  padding: 3px 8px; border-radius: 6px; letter-spacing: 0.04em;
 }
 
 /* Page-markup SVG colour overrides (2026-12-22 rebrand): hero rings, wave
@@ -435,18 +440,21 @@ td:first-child { font-weight: 600; color: #111827; }
 }
 @media (max-width: 640px) {
   body { font-size: 20px; }
-  h1 { font-size: 40px; }
-  h2 { font-size: 32px; }
-  .header-inner { gap: 12px; padding: 0 16px; }
-  .brand-name { font-size: 17px; white-space: normal; }
+  h1 { font-size: 44px; }
+  h2 { font-size: 34px; }
+  h3 { font-size: 24px; }
+  .header-inner { gap: 10px; padding: 0 14px; min-height: 64px; }
+  .brand { gap: 9px; min-width: 0; }
+  .brand-name { font-size: 21px; white-space: nowrap; }
+  .brand-sub { font-size: 10px; letter-spacing: 0.18em; }
   /* Compact mobile brand (fits the header Call button beside the hamburger):
      the logo mark + tagline hide at <=640px so the two-line wordmark, the call
      button and the hamburger fit in one row without overflow. The <br> between
      name and tagline hides too — with the tagline display:none it left a 34px
      phantom line box (the parent span inherits the body's 1.7 line-height). */
-  .brand-mark { display: none; }
-  .brand br { display: none; }
-  .brand-sub { display: none; }
+  .brand-mark { width: 38px; height: 38px; }
+  .menu-toggle { width: 48px; height: 48px; border: 1.5px solid var(--ink); border-radius: 12px; background: var(--paper); }
+  .btn-call.header-call--mobile { border-radius: 10px; font-size: 15px; padding: 10px 13px; min-height: 48px; }
   .section { padding: 64px 0; }
   .hero-inner { padding: 48px 24px 72px; }
   /* Stacked hero image is capped smaller still and centred: the H1 + lede +
@@ -471,10 +479,14 @@ td:first-child { font-weight: 600; color: #111827; }
    brand is allowed to shrink and the name wraps to two lines; the tagline hides.
    (Desktop keeps flex-shrink:0 so the nowrap wordmark never paints over the nav.) */
 @media (max-width: 400px) {
-  .brand { flex-shrink: 1; min-width: 0; }
+  .brand { flex-shrink: 0; min-width: 0; }
   .brand > span:last-child { min-width: 0; }
-  .brand-name { white-space: normal; font-size: 15px; }
+  .brand-name { white-space: nowrap; font-size: 16px; }
   .brand-sub { display: none; }
+  .brand-mark { width: 30px; height: 30px; }
+  .brand { gap: 6px; }
+  .btn-call.header-call--mobile { font-size: 12px; padding: 8px 6px; }
+  .header-inner { padding: 0 10px; gap: 6px; }
   /* Tightest widths: narrower header padding/gap so the wordmark + call button
      + hamburger still fit in one row at 320px. */
   .header-inner { padding: 0 12px; gap: 8px; }
