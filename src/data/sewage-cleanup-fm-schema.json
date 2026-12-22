@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Sewage Cleanup",
+      "serviceType": "Sewage and sewer backup cleanup",
+      "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Sewage backed up in your Fort Myers home? We remove it, take out what’s ruined, disinfect and dry the room. Call 239-356-3708, 24 hours a day."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/",
+      "name": "Sewage Cleanup Fort Myers, FL | 24/7 Sewer Backup Cleanup",
+      "headline": "Sewage Cleanup in Fort Myers, FL",
+      "description": "Sewage backed up in your Fort Myers home? We remove it, take out what’s ruined, disinfect and dry the room. Call 239-356-3708, 24 hours a day.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sewage Cleanup"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who do I call for sewage cleanup in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call a restoration company that handles sewage. We answer 24 hours a day at 239-356-3708. You’ll also need a plumber or a septic company to fix the blockage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is water from an overflowing toilet dangerous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be. If it came from the tank or was clean water from the supply line, it’s less of a problem. If it came up from the drain or had waste in it, treat it as sewage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does sewage cleanup take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The removal and disinfecting often take a day or two. Drying takes several days more, and repairs come after that. A whole-house backup takes longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the smell go away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, once everything that soaked up sewage is gone and the room is dry. If it still smells after a cleanup, something wet was left behind, and mold may be next. Read about mold after a sewage backup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my drains back up when we had company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "More people means more flushing, showers and laundry in a short time. A line that was already partly blocked, or a septic tank that was nearly full, can’t keep up. Have it checked before your next guests arrive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the dirty water came from a storm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treat it like sewage and stay out of it. See our page on flood water in the house."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do while I’m waiting for you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the door shut, keep the water off, and wash your hands if you touched anything. Our emergency steps cover the rest."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/sewage-cleanup-fm-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+// New page 2026-12-22, owner paste paste-sewage-cleanup-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708 (utility numbers stay as copy). Links:
+// home /, drying -> /water-removal-drying-fort-myers/ (real), insurance ->
+// /insurance/, areas -> /areas/, mold plain text (no page), flood ->
+// /flood-cleanup/, emergency -> /first-hour-checklist/, contact -> /about/.
+// Old /sewage-cleanup/ stays live, no redirect.
+const title = 'Sewage Cleanup Fort Myers, FL | 24/7 Sewer Backup Cleanup';
+const description = 'Sewage backed up in your Fort Myers home? We remove it, take out what’s ruined, disinfect and dry the room. Call 239-356-3708, 24 hours a day.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/sewage-cleanup-fort-myers/';
+const hasHero = existsSync('public/images/sewage-cleanup-fm-hero.jpg');
+const hasBody = existsSync('public/images/sewage-cleanup-fm-repair.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Sewage Cleanup</span></p>
+        <h1>Sewage Cleanup <span class="accent">in Fort Myers, FL</span></h1>
+        <p class="lede">Close the door to that room, stop using water in the house, and call us. We do <a href="/">water damage cleanup in Fort Myers</a> around the clock, and that includes sewer backups, septic backups and toilet overflows. You don’t have to clean this up yourself.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero && <img src="/images/sewage-cleanup-fm-hero.jpg" alt="New white PVC sewer pipe laid in an open dirt trench" width="960" height="720" fetchpriority="high" />}
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="What you get">
+    <div class="container">
+      <div class="trust-item"><strong>Open 24 hours, 7 days a week</strong></div>
+      <div class="trust-item"><strong>Sewer, septic and toilet backups</strong></div>
+      <div class="trust-item"><strong>Removal, disinfecting, drying and repairs from one company</strong></div>
+      <div class="trust-item"><strong>Houses, condos and businesses</strong></div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>What Should I Do First When Sewage Backs Up?</h2></div>
+      <ol class="steps">
+        <li>Stop using water. No flushing, showers, laundry or dishwasher. Everything that goes down a drain can come back up.</li>
+        <li>Keep kids and pets out of the room, and stay out of it yourself.</li>
+        <li>Don’t touch outlets or switches near the water.</li>
+        <li>Call a plumber to clear the line, or a septic company if you have a tank.</li>
+        <li>Call us for the cleanup. Take photos from the doorway for your insurance company.</li>
+      </ol>
+      <p>Leave the cleanout cap in your yard closed. Opening it can put sewage on the ground around your house.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Sewer Backup Cleanup in Fort Myers Homes</h2></div>
+      <p>We clean up what came out of the drain and everything it touched. The plumber or septic company fixes the reason it happened.</p>
+      <p>What’s included:</p>
+      <ul>
+        <li>Closing off the room so it doesn’t get tracked through the house</li>
+        <li>Pumping out the sewage and removing solids</li>
+        <li>Taking out carpet, pad, drywall and baseboard that soaked it up</li>
+        <li>Washing and disinfecting the slab, tile and other hard surfaces</li>
+        <li>Drying the room and testing it with a moisture meter</li>
+        <li>Bagging and removing the waste</li>
+        <li>New drywall, baseboard, paint and flooring when the room is clean and dry</li>
+        <li>Photos and a list of everything that was removed</li>
+      </ul>
+      <div class="section-head"><h2>Why Is Sewage Coming Up in My Shower?</h2></div>
+      <p>The shower or tub is usually the lowest drain in the house. When the main line is blocked, the water from your toilet, sinks and washer can’t get out, so it comes back up at the lowest opening.</p>
+      <p>That means the clog is probably not in the shower. Don’t plunge it and don’t pour drain cleaner into it. Stop using water and call a plumber to open the main line.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Is It Safe to Stay in the House After a Sewage Backup?</h2></div>
+      <p>If it stayed in one bathroom and you can close the door, you may be able to stay in the rest of the house while we work. If it reached the bedrooms, the hallway or most of the house, stay somewhere else until it’s cleaned.</p>
+      <p>The Florida Department of Health says to stay out of the affected area and keep children away, and to leave the home if all of it was affected. If someone in the house is pregnant, very young, elderly or has a weak immune system, play it safe and go. If anyone gets sick after contact with sewage, call a doctor.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>What Has to Be Thrown Away After a Sewage Backup?</h2></div>
+      <p>Anything soft that soaked it up usually has to go. Hard surfaces can usually be cleaned.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Usually goes</th><th>Can often be cleaned</th></tr></thead>
+          <tbody>
+            <tr><td>Carpet and pad</td><td>Tile and concrete</td></tr>
+            <tr><td>Wet drywall and insulation</td><td>Glass and metal</td></tr>
+            <tr><td>Mattresses and stuffed furniture</td><td>Solid plastic</td></tr>
+            <tr><td>Laminate flooring</td><td>Toilets, tubs and sinks</td></tr>
+            <tr><td>Cardboard, books and paper</td><td>Clothes and bedding, washed in hot water</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Take a picture of each thing before it goes out. Your insurance company will want to see it.</p>
+      <div class="section-head"><h2>Can I Clean Up Sewage Myself?</h2></div>
+      <p>A small overflow on a tile floor, yes. Wear waterproof gloves and boots, wash the floor with soap and water, then disinfect it. Never mix bleach with ammonia or other cleaners, because it makes a poisonous gas.</p>
+      <p>Call us if it reached carpet, drywall or cabinets, went into another room, or sat for more than a few hours. Bleach on the surface won’t clean what has soaked inside a wall.</p>
+      <div class="section-head"><h2>Why Does My Florida House Smell Like Sewage After Being Closed Up?</h2></div>
+      <p>It may only be a dry drain. Every sink, shower and floor drain has a bend in the pipe that holds a little water and blocks sewer gas. When a house sits empty for months, that water dries up and the smell comes in.</p>
+      <p>Run water in every drain for a minute, flush every toilet and open the windows. If the smell is gone the next day, that was it. If it comes back, or you find a stain around a toilet or a wet cabinet, call a plumber. If there’s sewage on the floor or in a wall, call us.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Our Sewage Cleanup Process</h2></div>
+      <ol class="steps">
+        <li>You call. We ask where it came up, how far it spread, and if the line has been cleared.</li>
+        <li>We close off the area. We cover the doorway and wear protective gear.</li>
+        <li>We remove the sewage. It’s pumped out and taken away.</li>
+        <li>We take out what’s ruined. We show you what has to go and why.</li>
+        <li>We clean and disinfect. Floors, walls and fixtures are washed first, then disinfected.</li>
+        <li>We dry the room. Fans and dehumidifiers run until the slab and walls test dry. It works the same way as our other <a href="/water-removal-drying-fort-myers/">structural drying</a> jobs.</li>
+        <li>We repair it. Drywall, baseboard, paint and flooring go back in.</li>
+      </ol>
+      {hasBody && (
+        <figure class="figure">
+          <img src="/images/sewage-cleanup-fm-repair.jpg" alt="Room with new patched drywall, a ladder and bare concrete floor during repairs" width="1200" height="650" loading="lazy" />
+        </figure>
+      )}
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Sewer or Septic? It Matters in Fort Myers</h2></div>
+      <p>Most homes inside the city are on sewer. Some older streets and a lot of homes outside the city still have septic tanks. San Carlos Park alone has thousands of them.</p>
+      <p>If you’re on sewer, call your plumber, and report it to your utility too, because the blockage could be in their line.</p>
+      <ul>
+        <li>City of Fort Myers utilities, 24 hours: 239-321-8100</li>
+        <li>Lee County Utilities, water and sewer emergencies: 239-533-8700</li>
+        <li>Gateway, Fort Myers Beach and some communities have their own provider. The number is on your bill.</li>
+      </ul>
+      <p>If you’re on septic, call a septic company. The tank may be full, or the ground around it may be too wet to take any more water.</p>
+      <p>Not sure which one you have? Look at your water bill. If there’s no sewer charge, you probably have a tank.</p>
+      <div class="section-head"><h2>Does Homeowners Insurance Cover a Sewer Backup in Florida?</h2></div>
+      <p>Usually not, unless you added water backup coverage. It’s an extra you choose when you buy the policy, so look for “water backup” on your declarations page. If you can’t find it, ask your agent.</p>
+      <p>We’ll give you photos, a list of what was removed and the drying records. Our page on <a href="/insurance/">sewer backup insurance claims</a> covers what to ask before you file.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Why Homeowners Call Us for This</h2></div>
+      <ul>
+        <li>We come at night. Nobody should have to sleep next to this.</li>
+        <li>We don’t track it through your house. The room is closed off before we start.</li>
+        <li>We don’t bleach it and leave. If the wall is wet with sewage, the wet part comes out.</li>
+        <li>We keep it private. Tell us where to park and which door to use.</li>
+        <li>We finish the room. You get a clean bathroom back, not a bare slab.</li>
+      </ul>
+      <div class="section-head"><h2>Sewage Backups in Condos</h2></div>
+      <p>When the building’s main drain clogs, the ground-floor units usually get it first, even if nobody there did anything wrong. Call the building manager right away so everyone above you stops using water, then call us. We’ll write down which drain it came from and which rooms it reached, so you and the association have a record.</p>
+      <div class="section-head"><h2>Areas We Serve</h2></div>
+      <p>We clean up sewage in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Here are the <a href="/areas/">neighborhoods we cover</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section--white" id="faq">
+    <div class="container">
+      <div class="section-head"><h2>More Sewage Cleanup Questions</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3>Who do I call for sewage cleanup in Fort Myers?</h3><p>Call a restoration company that handles sewage. We answer 24 hours a day at 239-356-3708. You’ll also need a plumber or a septic company to fix the blockage.</p></div>
+        <div class="faq-item"><h3>Is water from an overflowing toilet dangerous?</h3><p>It can be. If it came from the tank or was clean water from the supply line, it’s less of a problem. If it came up from the drain or had waste in it, treat it as sewage.</p></div>
+        <div class="faq-item"><h3>How long does sewage cleanup take?</h3><p>The removal and disinfecting often take a day or two. Drying takes several days more, and repairs come after that. A whole-house backup takes longer.</p></div>
+        <div class="faq-item"><h3>Will the smell go away?</h3><p>Yes, once everything that soaked up sewage is gone and the room is dry. If it still smells after a cleanup, something wet was left behind, and mold may be next. Read about mold after a sewage backup.</p></div>
+        <div class="faq-item"><h3>Why did my drains back up when we had company?</h3><p>More people means more flushing, showers and laundry in a short time. A line that was already partly blocked, or a septic tank that was nearly full, can’t keep up. Have it checked before your next guests arrive.</p></div>
+        <div class="faq-item"><h3>What if the dirty water came from a storm?</h3><p>Treat it like sewage and stay out of it. See our page on <a href="/flood-cleanup/">flood water in the house</a>.</p></div>
+        <div class="faq-item"><h3>What do I do while I’m waiting for you?</h3><p>Keep the door shut, keep the water off, and wash your hands if you touched anything. Our <a href="/first-hour-checklist/">emergency steps</a> cover the rest.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Call for Sewage Cleanup in Fort Myers</h2></div>
+      <p>Tell us which drain it came from, how far it went and where you are. We’ll head over.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+      <p><a href="/about/">Contact us</a></p>
+    </div>
+  </section>
+</Layout>
