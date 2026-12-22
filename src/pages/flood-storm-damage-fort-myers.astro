@@ -1,0 +1,231 @@
+---
+import Layout from '../layouts/Layout.astro';
+import schemaRaw from '../data/flood-storm-fm-schema.json?raw';
+import { existsSync } from 'node:fs';
+
+// New page 2026-12-22, owner paste paste-flood-storm-2026-12-22.md
+// verbatim, [PHONE] = 239-356-3708. Links: home /, sewage/drying/
+// insurance/mold/leak real new URLs, emergency -> /first-hour-checklist/,
+// areas -> /service-areas/, contact -> /about-contact/.
+const title = 'Flood Damage Restoration Fort Myers, FL | Storm Cleanup';
+const description = 'Rain through the roof or water in from the street? We remove it, dry your Fort Myers home and repair the damage. Call 239-356-3708, 24 hours a day.';
+const canonical = 'https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/';
+const hasHero = existsSync('public/images/flood-storm-fm-hero.jpg');
+const hasBody = existsSync('public/images/flood-storm-fm-homes.jpg');
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={schemaRaw}></script>
+  </Fragment>
+
+  <section class="hero hero--inner-page">
+    <div class="container hero-inner">
+      <div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Flood and Storm Damage</span></p>
+        <h1>Flood and Storm Damage Restoration <span class="accent">in Fort Myers, FL</span></h1>
+        <p class="lede">Water can get in through the roof, around a window or straight under the front door. We do <a href="/">Fort Myers water damage restoration</a> for all three: we get the water out, remove what can’t be saved, dry the walls and put the rooms back together.</p>
+        <div class="hero-cta">
+          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {hasHero && <img src="/images/flood-storm-fm-hero.jpg" alt="Orange traffic cones standing in a flooded residential street with homes and mailboxes in the water" width="960" height="720" fetchpriority="high" />}
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust-strip" aria-label="What you get">
+    <div class="container">
+      <div class="trust-item"><strong>Open 24 hours, 7 days a week</strong></div>
+      <div class="trust-item"><strong>Roof leaks, window leaks, street flooding and storm surge</strong></div>
+      <div class="trust-item"><strong>Cleanup, drying and repairs from one company</strong></div>
+      <div class="trust-item"><strong>Photos and a written list for your insurance company</strong></div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>Flood Damage Cleanup and Repair</h2></div>
+      <p>What’s included:</p>
+      <ul>
+        <li>Pumping out and vacuuming up the water</li>
+        <li>Clearing mud, sand and debris from inside the house</li>
+        <li>Removing wet drywall, insulation, carpet and baseboard</li>
+        <li>Cleaning and disinfecting floors, block walls and framing</li>
+        <li>Drying the house and testing it for moisture</li>
+        <li>Moving furniture and sorting what can be saved</li>
+        <li>Photos of the water line and everything we remove</li>
+        <li>New drywall, baseboard, doors, paint and flooring</li>
+      </ul>
+      <div class="section-head"><h2>My House Flooded. What Should I Do First?</h2></div>
+      <ol class="steps">
+        <li>Stay out until officials say it’s safe, and never drive through flooded streets.</li>
+        <li>Look at the house from outside. Don’t go in if a wall is leaning, the roof is sagging or a power line is down.</li>
+        <li>Turn off the main power only if you can reach it without stepping in water. If you can’t, call an electrician.</li>
+        <li>If you smell gas, leave the house and call from outside.</li>
+        <li>Take photos of the water line, inside and out, before you clean.</li>
+        <li>Call your insurance company, then call us.</li>
+        <li>Keep a generator outside, well away from doors and windows. The exhaust can kill you.</li>
+      </ol>
+      <p>Our <a href="/first-hour-checklist/">step-by-step water emergency guide</a> covers the rest.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Rain Got Into My House During a Storm. Can It Be Fixed?</h2></div>
+      <p>Yes, and it’s usually a smaller job than a flood if you catch it early. Even in the dry months a cold front can bring hard rain and wind, and that’s when a worn roof or window seal shows itself.</p>
+      <p>Look here after a storm:</p>
+      <ul>
+        <li>Ceiling stains, especially near vents, skylights and valleys in the roof</li>
+        <li>Damp insulation in the attic</li>
+        <li>The wall and floor under each window</li>
+        <li>The track and the floor beside sliding doors</li>
+        <li>Garage walls and the bottom of the garage door</li>
+        <li>Closets on the side of the house the wind hit</li>
+      </ul>
+      <p>A roofer or window company has to close the opening. We take care of the wet ceiling, insulation, walls and floor. Tell us if the roof hasn’t been covered yet, because there’s no point drying a room that’s going to get wet again.</p>
+      <div class="section-head"><h2>Water Came In From the Street or Canal. Is It Dirty?</h2></div>
+      <p>Treat it as dirty, even if it looks clear. The CDC warns that floodwater can carry sewage, chemicals and sharp objects. Keep children and pets out, wear boots and gloves, and wash your hands after touching anything it reached.</p>
+      <p>Salt water adds another problem. It leaves salt behind that keeps drawing in moisture and eats at metal, so floors, block and framing need to be rinsed before they’re dried. Don’t plug in anything it touched.</p>
+      <p>If water also came up through a toilet or shower drain, it needs <a href="/sewage-cleanup-fort-myers/">sewage backup cleaning</a> first.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>What Can Be Saved After a Flood?</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>After dirty floodwater</th></tr></thead>
+          <tbody>
+            <tr><td>Tile and concrete</td><td>Usually cleaned and kept</td></tr>
+            <tr><td>Block walls</td><td>Cleaned and dried</td></tr>
+            <tr><td>Drywall and insulation</td><td>Removed above the wet line</td></tr>
+            <tr><td>Carpet and pad</td><td>Removed</td></tr>
+            <tr><td>Laminate and vinyl plank</td><td>Usually removed, because dirty water gets underneath</td></tr>
+            <tr><td>Particleboard cabinets</td><td>Usually removed</td></tr>
+            <tr><td>Solid wood furniture</td><td>Often cleaned and dried</td></tr>
+            <tr><td>Mattresses, pillows and stuffed furniture</td><td>Thrown away</td></tr>
+            <tr><td>Clothes and bedding</td><td>Usually washed</td></tr>
+            <tr><td>Food, medicine and baby bottle nipples</td><td>Thrown away</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Rainwater that came through a window and was dried quickly is different, and more can often be kept.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <div class="section-head"><h2>Our Flood Cleanup Process</h2></div>
+      <ol class="steps">
+        <li>You call. We ask how the water came in, how deep it got and if the power is off.</li>
+        <li>We make sure it’s safe to work. Power, ceilings and floors come first.</li>
+        <li>We take photos. The water line, each room and the things that were damaged.</li>
+        <li>We take the water out, and the mud with it.</li>
+        <li>We remove what’s ruined. Walls are opened above the wet line so the inside can dry.</li>
+        <li>We clean and disinfect what’s staying.</li>
+        <li>We dry the house and test the block, wood and concrete. Here’s how our <a href="/water-removal-drying-fort-myers/">structural drying</a> works.</li>
+        <li>We rebuild after the permits are in place and everything tests dry.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>Does Homeowners Insurance Cover Flood Damage in Florida?</h2></div>
+      <p>Usually not. Flood damage normally needs a separate flood policy. How the water got in makes the difference:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>How the water came in</th><th>Policy that usually applies</th></tr></thead>
+          <tbody>
+            <tr><td>Wind opened the roof or broke a window, then rain came in</td><td>Homeowners or wind policy</td></tr>
+            <tr><td>Water rose from the street, a canal or the Gulf</td><td>Flood policy</td></tr>
+            <tr><td>Rain seeped in around an old window or worn roof</td><td>Often not covered</td></tr>
+            <tr><td>A pipe broke during the storm</td><td>Homeowners policy, in many cases</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Your own policy decides, so ask your insurance company. A storm can leave you with two claims, one for wind and one for flood. Take separate photos of each kind of damage.</p>
+      <p>New flood policies generally have a 30-day waiting period, so don’t leave it until a storm is in the Gulf. We cover the rest on our page about <a href="/water-damage-cost-insurance-fort-myers/">insurance for water damage</a>.</p>
+      {hasBody && (
+        <figure class="figure">
+          <img src="/images/flood-storm-fm-homes.jpg" alt="Single-story Florida homes with screened lanais standing in deep floodwater under dark trees" width="1200" height="650" loading="lazy" />
+        </figure>
+      )}
+      <div class="section-head"><h2>Can I Throw Out Wet Things Before the Adjuster Comes?</h2></div>
+      <p>Take photos and video first. Get the make, model and serial number of appliances. After that, FEMA says to throw out flooded things that could make someone sick, like food, pillows and cushions.</p>
+      <p>Keep a sample of the carpet, flooring and curtains, and put everything else in one pile outside if you can. If you have a federal flood policy, the signed proof of loss is normally due within 60 days of the flood. Ask your adjuster for your exact deadline.</p>
+      <p>Don’t leave the house wet while you wait. Federal flood policies generally won’t pay for mold you could have prevented.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head"><h2>What Is the 50% Rule?</h2></div>
+      <p>This one surprises people. If your house is in a flood zone and the repairs would cost 50 percent or more of what the building was worth before the damage, it may have to be brought up to today’s flood rules. That can mean raising the house. The land isn’t counted in that value.</p>
+      <p>Lee County says the rule applies even if you do the work yourself or the materials were donated. For a condo, the county looks at the whole building, not just your unit.</p>
+      <p>So before you start tearing out a kitchen, ask your building department. That’s the city in Fort Myers, the town at Fort Myers Beach, the village in Estero, and Lee County for communities outside those limits. We can give you a written list of the damage and the work to take with you.</p>
+      <div class="section-head"><h2>How Long Does It Take to Dry Out a Flooded House?</h2></div>
+      <p>Drying often takes several days, and longer if the block walls or the slab are soaked. Repairs take longer than drying. Permits, insurance and materials can add weeks, more after a storm that hits the whole county.</p>
+      <p>Don’t let anyone hang new drywall because the calendar says it’s time. Ask to see the moisture readings.</p>
+      <p>If the house sat wet for more than a day or two, have it checked for <a href="/mold-remediation-fort-myers/">mold after water damage</a> before the walls are closed.</p>
+      <div class="section-head"><h2>A Roof or Pipe Leak Isn’t a Flood</h2></div>
+      <p>If the water started inside the house, you’re on the wrong page. See <a href="/leak-water-damage-fort-myers/">burst pipes and hidden leaks</a>. Insurance treats it differently, and more of your house can often be saved.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head"><h2>How to Avoid a Bad Storm Contractor</h2></div>
+      <p>After a big storm, people you’ve never heard of will knock on the door. Before you sign anything:</p>
+      <ul>
+        <li>Look the company up with the state yourself.</li>
+        <li>Read every page. Don’t sign one with blank spaces.</li>
+        <li>Get the work and the price in writing.</li>
+        <li>Don’t pay the whole job up front.</li>
+        <li>Be careful if they say they’ll “take care of” your deductible.</li>
+        <li>Ask who is pulling the permits. If they want you to do it for them, find out why.</li>
+      </ul>
+      <p>Ask us the same questions.</p>
+      <div class="section-head"><h2>Before the Next Storm</h2></div>
+      <p>Winter and spring are the time to do this. The rainy season here usually starts around the middle of May.</p>
+      <ul>
+        <li>Have the roof looked at and loose tiles or shingles fixed.</li>
+        <li>Reseal windows and sliding doors.</li>
+        <li>Clean gutters, and make sure the ground slopes away from the house.</li>
+        <li>Clear the storm drain by your driveway.</li>
+        <li>Take a video of every room and keep it online.</li>
+        <li>Read your homeowners and flood policies while there’s still time to change them.</li>
+        <li>Save our number: 239-356-3708.</li>
+      </ul>
+      <div class="section-head"><h2>Flood Cleanup in Fort Myers and Nearby</h2></div>
+      <p>We work in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Homes near the river, the canals and the beach have surge to think about. Homes farther inland are more likely to have street flooding or rain through the roof. Find your neighborhood on our <a href="/service-areas/">service area page</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="faq">
+    <div class="container">
+      <div class="section-head"><h2>More Flood and Storm Questions</h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><h3>Who do I call to clean up a flooded house in Fort Myers?</h3><p>Call a water damage restoration company. We answer at 239-356-3708, 24 hours a day. Call an electrician first if water reached the outlets or the panel.</p></div>
+        <div class="faq-item"><h3>Do I have to remove drywall after a flood?</h3><p>If dirty floodwater touched it, yes. It soaks water up well past the line you can see. The part above that can often stay.</p></div>
+        <div class="faq-item"><h3>Can tile floors be saved after a flood?</h3><p>Often, if they’re still well stuck down. We tap them to check for loose tiles and clean the grout and the surface.</p></div>
+        <div class="faq-item"><h3>Can I turn the AC on to dry the house?</h3><p>Not if floodwater reached the air handler, the outside unit or the ducts. Have an AC company check them first.</p></div>
+        <div class="faq-item"><h3>Can I live in the house while you work?</h3><p>After rain in one room, often yes. After floodwater, usually not until the wet material is out, the house is clean and there’s safe power and a working bathroom.</p></div>
+        <div class="faq-item"><h3>Do I need a permit to replace drywall after a flood?</h3><p>You may, and flood zones have extra rules. Ask your building department before the rebuild starts.</p></div>
+        <div class="faq-item"><h3>What does a restoration company do that I can’t?</h3><p>You can carry out wet things and mop. We have pumps, commercial dehumidifiers and meters that show if the inside of a wall is dry.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark closing">
+    <div class="container">
+      <div class="section-head section-head--center"><h2>Water in the House After a Storm? Call Us</h2></div>
+      <p>Tell us how it came in and how high it got. If the power is still on and there’s water on the floor, say that first.</p>
+      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+      <p>Phone: 239-356-3708</p>
+      <p>Hours: Open 24 hours, 7 days a week</p>
+      <p>Service area: Fort Myers, Florida and nearby communities</p>
+      <p><a href="/about-contact/">Contact us</a></p>
+    </div>
+  </section>
+</Layout>

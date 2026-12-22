@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Flood and Storm Damage Restoration",
+      "serviceType": "Flood damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Rain through the roof or water in from the street? We remove it, dry your Fort Myers home and repair the damage. Call 239-356-3708, 24 hours a day."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/flood-storm-damage-fort-myers/",
+      "name": "Flood Damage Restoration Fort Myers, FL | Storm Cleanup",
+      "headline": "Flood and Storm Damage Restoration in Fort Myers, FL",
+      "description": "Rain through the roof or water in from the street? We remove it, dry your Fort Myers home and repair the damage. Call 239-356-3708, 24 hours a day.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flood and Storm Damage"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who do I call to clean up a flooded house in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call a water damage restoration company. We answer at 239-356-3708, 24 hours a day. Call an electrician first if water reached the outlets or the panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to remove drywall after a flood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If dirty floodwater touched it, yes. It soaks water up well past the line you can see. The part above that can often stay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can tile floors be saved after a flood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, if they’re still well stuck down. We tap them to check for loose tiles and clean the grout and the surface."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I turn the AC on to dry the house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not if floodwater reached the air handler, the outside unit or the ducts. Have an AC company check them first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I live in the house while you work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After rain in one room, often yes. After floodwater, usually not until the wet material is out, the house is clean and there’s safe power and a working bathroom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a permit to replace drywall after a flood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You may, and flood zones have extra rules. Ask your building department before the rebuild starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a restoration company do that I can’t?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can carry out wet things and mop. We have pumps, commercial dehumidifiers and meters that show if the inside of a wall is dry."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -32,6 +32,7 @@ SLUG2DIST = {
     "sewage-cleanup-fm": "sewage-cleanup-fort-myers",
     "cost-insurance-fm": "water-damage-cost-insurance-fort-myers",
     "mold-remediation-fm": "mold-remediation-fort-myers",
+    "flood-storm-fm": "flood-storm-damage-fort-myers",
     "about-contact-fm": "about-contact",
     "service-areas-fm": "service-areas",
 }
