@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Water Removal and Drying",
+      "serviceType": "Water extraction and structural drying",
+      "url": "https://fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Standing water in your Fort Myers home? We pump it out, find the water you can’t see, and dry the walls and floors. Call 239-356-3708, 24 hours a day."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/",
+      "name": "Water Removal Fort Myers, FL | 24/7 Extraction & Drying",
+      "headline": "Water Removal and Drying in Fort Myers, FL",
+      "description": "Standing water in your Fort Myers home? We pump it out, find the water you can’t see, and dry the walls and floors. Call 239-356-3708, 24 hours a day.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Water Removal and Drying"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who do I call to remove water from my house in Fort Myers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call a water damage restoration company. We bring the pumps and drying equipment and answer 24 hours a day at 239-356-3708. If the water is still coming in, call a plumber too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use a shop vac before you get here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the water is clean, it isn’t near any outlets, and you can plug in somewhere dry. It helps. Don’t use your regular vacuum cleaner on water."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you know when the house is dry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We test a part of the house that never got wet and use that as the target. When the wet areas match it, we’re done."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before mold starts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The EPA says to dry wet materials within 24 to 48 hours to keep mold from growing. If it has been longer than that, or you can smell it, see how we handle mold after water damage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do while I wait for you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn the water off if you can, take photos, and pick up anything that’s still dry. There’s a full list in our water damage emergency guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you give me records for my insurance claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You get photos, the daily readings and a list of what we removed. Our page on water damage cost and insurance explains how to use them."
+          }
+        }
+      ]
+    }
+  ]
+}
