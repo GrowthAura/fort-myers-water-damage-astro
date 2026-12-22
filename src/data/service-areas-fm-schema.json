@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Water Damage Restoration",
+      "serviceType": "Water damage restoration",
+      "url": "https://fortmyerswaterdamagerestoration.us/service-areas/",
+      "provider": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Water damage help in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Call 239-356-3708."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fortmyerswaterdamagerestoration.us/service-areas/#webpage",
+      "url": "https://fortmyerswaterdamagerestoration.us/service-areas/",
+      "name": "Water Damage Restoration Near Fort Myers | Areas We Serve",
+      "headline": "Water Damage Restoration in Fort Myers and Nearby Communities",
+      "description": "Water damage help in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Call 239-356-3708.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-22"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a water damage company near me that’s open now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you’re in one of the nine places on this page, yes. We’re open 24 hours a day. Call 239-356-3708."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can you get to my house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on where you are, the time of day and what we’re already working on. Call and we’ll give you an honest time. Shut off the water while you wait. Our emergency checklist shows you how."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work on my house if I’m not in Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We need someone who can let us in and your go-ahead. We’ll send photos and talk through each step by phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with condo associations and property managers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tell us who should get the photos and reports, and who can approve the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a permit for water damage repairs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the work. Replacing pipes, wiring or large sections of wall may need one. The city, Lee County, Estero and Fort Myers Beach each have their own building office, so check with the one for your address."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays for the damage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may be your insurance, a neighbor’s, the association’s or you, depending on where the water started. Our cost and coverage page explains what to ask."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ Run: python3 qa/verify-header.py  (from ~/workspace/fort-myers-astro)
 Exit 0 = all gates pass, 1 = defect found. No network needed.
 
 Gates: desktop header Services == 10 exact links in order; Resources == 2 exact
-links in order; "Areas" is a PLAIN top-level link to /areas/ (owner order H,
+links in order; "Areas" is a PLAIN top-level link to /service-areas/ (owner order H,
 2026-11-30 ~13:01 PKT — NO Areas dropdown, no area list inside the menu);
 top-level order Services / Areas / About / Resources / Contact; mobile menu same
 counts (Services 10, Resources 2, Company 3) with "Areas" as a single link inside
@@ -43,7 +43,7 @@ AREAS = [
     ('/fort-myers-beach/', 'Fort Myers Beach'),
     ('/estero/', 'Estero'),
     ('/bonita-springs/', 'Bonita Springs'),
-    ('/areas/', 'All Service Areas'),
+    ('/service-areas/', 'All Service Areas'),
 ]
 RESOURCES = [
     ('/insurance/', 'Insurance Claims'),
@@ -108,16 +108,16 @@ if len(drops) == 2:
     check('desktop Resources dropdown == 2 exact links in order', links_in(drops[1]) == RESOURCES, f'found {links_in(drops[1])}')
 buttons = re.findall(r'<button class="nav-top"[^>]*>([^<]+)', nav)
 check('desktop dropdown buttons in order Services/Resources', [b.strip() for b in buttons] == ['Services', 'Resources'], f'found {buttons}')
-check('desktop Areas is a plain link to /areas/ (NOT a dropdown, no area list)',
-      '<li><a href="/areas/">Areas</a></li>' in nav and '>Areas <span' not in nav, 'Areas button/dropdown still present')
+check('desktop Areas is a plain link to /service-areas/ (NOT a dropdown, no area list)',
+      '<li><a href="/service-areas/">Areas</a></li>' in nav and '>Areas <span' not in nav, 'Areas button/dropdown still present')
 # Strip the dropdown <ul>s first: plain top-level <li>s are Areas + About + Contact.
 nav_nodrop = re.sub(r'<ul class="nav-drop">.*?</ul>', '', nav, flags=re.S)
 plain = re.findall(r'<li><a href="([^"]+)">([^<]+)</a></li>', nav_nodrop)
-check('desktop plain top-level links == Areas/About/Contact in order', plain == [('/areas/', 'Areas'), ('/about/', 'About'), ('/contact/', 'Contact')], f'found {plain}')
+check('desktop plain top-level links == Areas/About/Contact in order', plain == [('/service-areas/', 'Areas'), ('/about/', 'About'), ('/contact/', 'Contact')], f'found {plain}')
 # Top-level order: Services btn, Areas link, About link, Resources btn, Contact link.
-order = re.findall(r'(?:<button class="nav-top"[^>]*>([^<]+)|<li><a href="/(areas|about|contact)/">)', nav)
+order = re.findall(r'(?:<button class="nav-top"[^>]*>([^<]+)|<li><a href="/(service-areas|about|contact)/">)', nav)
 order_names = [a.strip() or b for a, b in order]
-check('desktop top-level order Services/Areas/About/Resources/Contact', order_names == ['Services', 'areas', 'about', 'Resources', 'contact'], f'found {order_names}')
+check('desktop top-level order Services/Areas/About/Resources/Contact', order_names == ['Services', 'service-areas', 'about', 'Resources', 'contact'], f'found {order_names}')
 check('desktop Cost/Insurance/How-It-Works are NOT plain top-level links',
       not re.search(r'<li><a href="/(cost|insurance|how-it-works)/">', nav_nodrop))
 check('desktop header phone pill present', 'class="btn-call btn-call--sm header-call" href="tel:+12393563708"' in raw)
@@ -138,10 +138,10 @@ m_services = section_links(mob, '<h3>Services</h3>')
 m_resources = section_links(mob, '<p class="menu-label">Resources</p>')
 m_company = section_links(mob, '<h3>Company</h3>')
 check('mobile Services == 5 exact links in order', m_services == HEADER_SERVICES, f'found {m_services}')
-# Mobile "Areas" (owner order H): the word itself is ONE link to /areas/ inside
+# Mobile "Areas" (owner order H): the word itself is ONE link to /service-areas/ inside
 # its h3 — NO list of areas under it (the areas are not written inside the menu).
-check('mobile Areas is a single link to /areas/ inside its h3', '<h3><a href="/areas/">Areas</a></h3>' in mob)
-_mobi = mob.find('<h3><a href="/areas/">Areas</a></h3>')
+check('mobile Areas is a single link to /service-areas/ inside its h3', '<h3><a href="/service-areas/">Areas</a></h3>' in mob)
+_mobi = mob.find('<h3><a href="/service-areas/">Areas</a></h3>')
 _mres = mob.find('<p class="menu-label">Resources</p>')
 check('mobile Areas has NO <ul> list under it (areas not written inside the menu)',
       _mobi >= 0 and _mres > _mobi and '<ul' not in mob[_mobi:_mres])
@@ -154,7 +154,7 @@ for href in DROPPED:
     check(f'dropped {href} NOT in desktop/mobile nav', f'href="{href}"' not in nav_all)
 # Header Areas menu (owner order H): the 6 area pages appear in the FOOTER only —
 # no area link inside the desktop/mobile header menus except the single "Areas"
-# link to /areas/ itself.
+# link to /service-areas/ itself.
 AREA_HREFS = ['/cape-coral/', '/lehigh-acres/', '/north-fort-myers/', '/fort-myers-beach/', '/estero/', '/bonita-springs/']
 for href in AREA_HREFS:
     check(f'area {href} NOT in desktop/mobile nav (Areas is a single /areas/ link)', f'href="{href}"' not in nav_all)
@@ -171,7 +171,7 @@ for name, r in raws.items():
         f_company = section_links(f, '<h3>Company</h3>')
         check(f'footer Services == 8 on {name}', f_services is not None and len(f_services) == 8, f'found {len(f_services) if f_services else 0}')
         check(f'footer Company == 5 on {name}', f_company is not None and len(f_company) == 5, f'found {len(f_company) if f_company else 0}')
-        check(f'footer Areas absent on {name} (owner 2026-12-17)', 'Areas We Serve' not in f and all(f'href="{h}"' not in f for h in AREA_HREFS + ['/areas/']))
+        check(f'footer Areas absent on {name} (owner 2026-12-17)', 'Areas We Serve' not in f and all(f'href="{h}"' not in f for h in AREA_HREFS + ['/service-areas/']))
         for href in DROPPED:
             check(f'dropped {href} NOT in footer on {name} (footer 8 core 2026-12-17)', f'href="{href}"' not in f)
     check(f'footer address exactly once on {name}', r.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1, f"found {r.count('3560 Work Dr, Fort Myers, FL 33916, USA')}")

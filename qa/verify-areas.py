@@ -134,7 +134,7 @@ btn_texts = [H.unescape(re.sub(r'<[^>]+>', '', b)).strip() for b in btns]
 check('call buttons in <main> == 2, number only, tel:+12393563708', btn_texts == ['239-356-3708'] * 2, str(btn_texts))
 imgs = re.findall(r'<img src="([^"]+)" alt="([^"]+)"', raw.split('<main', 1)[1].split('</main>', 1)[0])
 check('image slots/alts unchanged', imgs == [('/images/areas-hero.jpg', 'A gutted room with flood cut walls and a bathtub in Fort Myers'), ('/images/areas-areas.jpg', 'Floodwater covering a residential street in front of a single-story Florida home with palm trees'), ('/images/areas-permits.jpg', 'Florida homes surrounded by floodwater with palm trees reflected on the surface')], str(imgs))
-check('menu label = "Areas" present', raw.count('href="/areas/">Areas</a>') >= 1, str(raw.count('href="/areas/">Areas</a>')))
+check('menu label = "Areas" present', raw.count('href="/service-areas/">Areas</a>') >= 1, str(raw.count('href="/service-areas/">Areas</a>')))
 
 # ---------- schema ----------
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
@@ -178,7 +178,7 @@ internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
 known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
  '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
  '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/',
+ '/cape-coral/', '/lehigh-acres/', '/areas/', '/service-areas/',
  '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
  '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
  '/favicon.svg'}
