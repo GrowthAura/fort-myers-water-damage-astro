@@ -370,6 +370,15 @@ td:first-child { font-weight: 600; color: #111827; }
 
 .hero :focus-visible, .site-footer :focus-visible, .trust-strip :focus-visible { outline-color: #7fe3d4; }
 
+
+/* contact form (about-contact page) */
+.contact-form { display: grid; gap: 16px; max-width: 640px; }
+.contact-form label { display: grid; gap: 6px; font-weight: 600; }
+.contact-form input, .contact-form textarea { font: inherit; padding: 12px 14px; border: 1.5px solid #b9c4be; border-radius: 10px; background: #fff; color: inherit; width: 100%; box-sizing: border-box; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 3px solid var(--mint); outline-offset: 1px; }
+.btn-send { justify-self: start; font: inherit; font-weight: 700; padding: 14px 28px; border: 0; border-radius: 12px; background: var(--mint); color: #fff; cursor: pointer; min-height: 48px; }
+.btn-send:hover { background: var(--mint-hover); }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1199px) {
   .main-nav, .header-call { display: none; }

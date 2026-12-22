@@ -35,6 +35,8 @@ const SERVICES = [
   ['/flood-storm-damage-fort-myers/', 'Flood & Storm Cleanup'],
 ];
 
+// The mobile header call button sits beside the hamburger, digits only,
+// so the number fits at 320px; CSS hides it at desktop widths.
 const COMPANY = [
   ['/about-contact/', 'About / Contact'],
   ['/service-areas/', 'Service Areas'],
@@ -98,8 +100,6 @@ const COMPANY = [
         {PHONE_DISPLAY}
       </a>
 
-      <!-- Mobile header call button beside the hamburger. Digits only, no
-           icon, so the number fits at 320px. Hidden at desktop via CSS. -->
       <a class="btn-call btn-call--sm header-call--mobile" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
 
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
