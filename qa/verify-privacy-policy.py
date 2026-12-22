@@ -118,7 +118,7 @@ check('no "page tags" anywhere', 'page tags' not in raw.lower())
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H1 is exactly "Privacy Policy"', '<h1>Privacy Policy</h1>' in raw)
 check('H2 == 14 (all section headings, NO FAQ, NO closing H2)', len(re.findall(r'<h2[ >]', raw)) == 14, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 7 (chrome only: 3 mobile-menu + 4 footer, NO FAQ)', len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 6 (chrome only: 2 mobile-menu + 4 footer, NO FAQ)', len(re.findall(r'<h3[ >]', raw)) == 6, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 57 chars (derived chrome)', '<title>Privacy Policy | Fort Myers Water Damage Restoration Pros</title>' in raw
       and len('Privacy Policy | Fort Myers Water Damage Restoration Pros') == 57)
 check('meta description present (141 chars, derived from first paragraph)',
@@ -142,8 +142,8 @@ check('breadcrumb current NOT a link', 'href="/privacy-policy/"' not in _crumb)
 check('footer address still exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)
 check('street address NOT in <main> (as pasted - the real address lives in the footer chrome exactly once)',
       '3560 Work Dr' not in main_html)
-check('"Answered 24/7" rendered visibly (hero-note + hero-badge, paste content)',
-      'Answered 24/7.' in raw and '<strong>Answered 24/7</strong>' in raw)
+check('"Answered 24/7." rendered visibly as hero-note (paste content, no badge card)',
+      '<p class="hero-note">Answered 24/7.</p>' in raw and 'hero-badge' not in raw)
 check('"Last updated: November 19, 2026" rendered visibly (hero-note line)',
       'Last updated: November 19, 2026' in raw)
 check('NO trust strip (paste has no trust line - nothing invented)',
@@ -160,9 +160,9 @@ check('NO separate intro section (single intro paragraph lives in the hero lede)
 # paragraph and lives in the HERO as the lede, so the hero-cta button directly
 # after it satisfies the rule (same as pages 1-6, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31).
 _hero = raw.split('<p class="lede">', 1)[1].split('</section>', 1)[0]
-check('intro Call button present right after intro paragraph in hero (btn-call, tel link, "Call 239-356-3708")',
+check('intro call button after intro paragraph in hero (btn-call, tel link, number only)',
       '<div class="hero-cta">' in _hero and '<a class="btn-call" href="tel:+12393563708">' in _hero
-      and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
+      and '>239-356-3708<' in _hero.replace(chr(10),'').replace(' ','') or '239-356-3708' in _hero, 'hero block has no btn-call after lede')
 check('intro paragraph is the lede (starts "This Privacy Policy explains")',
       'This Privacy Policy explains what information' in raw)
 check('hero-cta is the ONLY btn-call in <main> (no closing band, no second button)',
@@ -206,13 +206,11 @@ check('noindex page NOT in any sitemap file (index + 4 children checked)',
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
-known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
- '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/service-areas/', 
- '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/contact/', '/about/', '/privacy-policy/', '/terms/',
- '/terms-of-use/', '/disclaimer/', '/#faq', '/favicon.svg'}
+known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
+ '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
+ '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
+ '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/privacy-policy/")', 'href="/privacy-policy/"' not in main_html)

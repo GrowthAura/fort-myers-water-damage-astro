@@ -102,10 +102,10 @@ ADDRESS_NODE = {"@type": "PostalAddress", "streetAddress": "3560 Work Dr",
                 "postalCode": "33916", "addressCountry": "US"}
 org = schema['@graph'][0]
 check('schema org is Organization+HomeAndConstructionBusiness', org.get('@type') == ['Organization', 'HomeAndConstructionBusiness'])
-check('schema #org address exactly as ordered', org.get('address') == ADDRESS_NODE)
+check('schema #business address exactly as ordered', org.get('address') == ADDRESS_NODE)
 check('schema org phone + 24/7 contactPoint', org.get('telephone') == '+1-239-356-3708' and org.get('contactPoint', {}).get('telephone') == '+1-239-356-3708')
 catalog = org.get('hasOfferCatalog', {}).get('itemListElement', [])
-check('schema service catalog == 12 kept services', len(catalog) == 12, f'{len(catalog)} offers')
+check('schema service catalog == 5 services', len(catalog) == 5, f'{len(catalog)} offers')
 check('schema no ratings/reviews invented', 'aggregateRating' not in str(schema) and 'review' not in str(schema).lower().replace('reviews',''))
 check('schema no removed URLs', not any(x in str(schema) for x in ['/appliance-leak/','/water-heater-leak/','/cast-iron-pipe/','/floors/','/cabinets/','/how-it-works/','/cost/']))
 # visible FAQ Q+A == schema Q+A (exact strings)
@@ -123,21 +123,19 @@ check('visible FAQ text == schema text (10/10)', faq_ok and len(faq_html) == 10,
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
-known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
- '/insurance/', '/burst-pipe/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/', '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/', '/water-damage-cost-insurance-fort-myers/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/', '/flood-storm-damage-fort-myers/', '/about-contact/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/service-areas/', 
- '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/contact/', '/about/', '/about-contact/', '/#faq',
- '/favicon.svg'}
+known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
+ '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
+ '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
+ '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 # self-links from <main> body (header/footer exempt): no href="/" inside main
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/")', 'href="/"' not in main_html)
 # every paste-annotated slug present in main
-missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/first-hour-checklist/','/water-damage-cost-insurance-fort-myers/','/service-areas/','/about-contact/'] if f'href="{s}"' not in main_html]
-check('all 8 retargeted paste slugs linked in <main>', not missing, str(missing))
+missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/water-damage-emergency-guide/','/water-damage-cost-insurance-fort-myers/','/service-areas/','/about-contact/'] if f'href="{s}"' not in main_html]
+check('all 9 retargeted paste slugs linked in <main>', not missing, str(missing))
 
 # ---------- contrast (WCAG relative luminance) ----------
 def lum(hexs):

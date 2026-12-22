@@ -224,6 +224,7 @@ strong { color: #111827; }
 .section--dark { background: var(--hero-grad); color: #e5e7eb; }
 .section--dark h2 { color: #fff; }
 .section--dark p { color: var(--muted-on-dark); }
+.section--dark p a { color: var(--mint-soft); }
 .section-head { max-width: 1180px; margin-bottom: 36px; }
 .section-head h2::before {
   content: ""; display: block; width: 44px; height: 4px;

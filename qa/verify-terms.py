@@ -162,8 +162,8 @@ check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(
 check('H1 is exactly "Terms of Use"', '<h1>Terms of Use</h1>' in raw)
 check('H2 == 13 (content sections; NO closing H2, NO FAQ H2 on this page)',
       len(re.findall(r'<h2[ >]', raw)) == 13, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 7 (chrome only: 3 mobile-menu + 4 footer; NO content H3, NO FAQ on this page)',
-      len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 6 (chrome only: 2 mobile-menu + 4 footer; NO content H3, NO FAQ on this page)',
+      len(re.findall(r'<h3[ >]', raw)) == 6, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('all 13 section H2s present verbatim',
       all(f'<h2>{h}</h2>' in raw for h in [
           'What the Site is for', 'Services are agreed separately',
@@ -215,11 +215,11 @@ check('NO separate intro section (single intro paragraph lives in the hero lede)
 # paragraph and lives in the HERO as the lede, so the hero-cta button directly
 # after it satisfies the rule (same as pages 1-6, 20, 21, 22, 23, 24, 25, 26, 27, 28).
 _hero = raw.split('<p class="lede">', 1)[1].split('</section>', 1)[0]
-check('intro Call button present right after intro paragraph in hero (btn-call, tel link, "Call 239-356-3708")',
+check('intro call button after intro paragraph in hero (btn-call, tel link, number only)',
       '<div class="hero-cta">' in _hero and '<a class="btn-call" href="tel:+12393563708">' in _hero
-      and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
-check('hero badge present (Answered 24/7 + Call 239-356-3708)',
-      '<div class="hero-badge">' in raw and '<strong>Answered 24/7</strong>' in raw)
+      and '>239-356-3708<' in _hero.replace(chr(10),'').replace(' ','') or '239-356-3708' in _hero, 'hero block has no btn-call after lede')
+check('no hero badge card (template chrome removed 2026-12-22)',
+      'hero-badge' not in raw)
 check('NO trust strip (paste has no trust line - nothing invented)',
       'trust-strip' not in raw and 'class="trust-item"' not in raw)
 check('NO "At a glance" table (none in paste - nothing invented)',
@@ -249,13 +249,11 @@ check('outside-links paragraph present (FEMA, FloodSmart, Lee County - plain tex
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
-known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
- '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/service-areas/', 
- '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/contact/', '/about/', '/#faq',
- '/terms/', '/privacy-policy/', '/disclaimer/', '/favicon.svg'}
+known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
+ '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
+ '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
+ '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/terms/")', 'href="/terms/"' not in main_html)

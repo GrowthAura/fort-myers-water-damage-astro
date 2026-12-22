@@ -13,28 +13,16 @@ DIST = ROOT / "dist"
 
 # slug -> dist path (index.astro is home)
 SLUG2DIST = {
-    "home": "", "about": "about", "contact": "contact",
-    "water-removal": "water-removal", "drying": "drying",
-    "sewage-cleanup": "sewage-cleanup", "ac-leak": "ac-leak",
-    "ceiling-leak": "ceiling-leak", "condo-leak": "condo-leak",
-    "vacant-home": "vacant-home",
-    "burst-pipe": "burst-pipe", "mobile-home": "mobile-home",
-    "slab-leak": "slab-leak", "flood-cleanup": "flood-cleanup",
-    "appliance-leak": "appliance-leak",
-    "commercial": "commercial",
-    "areas": "areas", "cape-coral": "cape-coral", "lehigh-acres": "lehigh-acres",
-    "north-fort-myers": "north-fort-myers", "fort-myers-beach": "fort-myers-beach",
-    "estero": "estero", "bonita-springs": "bonita-springs",
-    "first-hour-checklist": "first-hour-checklist", "cost": "cost",
-    "insurance": "insurance", "how-it-works": "how-it-works",
+    "home": "",
     "leak-water-damage": "leak-water-damage-fort-myers",
     "water-removal-drying": "water-removal-drying-fort-myers",
     "sewage-cleanup-fm": "sewage-cleanup-fort-myers",
-    "cost-insurance-fm": "water-damage-cost-insurance-fort-myers",
     "mold-remediation-fm": "mold-remediation-fort-myers",
     "flood-storm-fm": "flood-storm-damage-fort-myers",
-    "about-contact-fm": "about-contact",
+    "cost-insurance-fm": "water-damage-cost-insurance-fort-myers",
     "service-areas-fm": "service-areas",
+    "about-contact-fm": "about-contact",
+    "emergency-guide": "water-damage-emergency-guide",
 }
 
 

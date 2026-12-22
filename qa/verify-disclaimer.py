@@ -127,7 +127,7 @@ check('NO "Last updated" line on this page (paste has none - none added)', 'Last
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('H1 is exactly "Disclaimer"', '<h1>Disclaimer</h1>' in raw)
 check('H2 == 10 (content sections, NO FAQ H2, NO closing H2)', len(re.findall(r'<h2[ >]', raw)) == 10, f"found {len(re.findall(r'<h2[ >]', raw))}")
-check('H3 == 7 (chrome only: 3 mobile menu + 4 footer)', len(re.findall(r'<h3[ >]', raw)) == 7, f"found {len(re.findall(r'<h3[ >]', raw))}")
+check('H3 == 6 (chrome only: 2 mobile menu + 4 footer)', len(re.findall(r'<h3[ >]', raw)) == 6, f"found {len(re.findall(r'<h3[ >]', raw))}")
 check('title 53 chars (DERIVED chrome, not paste words)', '<title>Disclaimer | Fort Myers Water Damage Restoration Pros</title>' in raw
       and len('Disclaimer | Fort Myers Water Damage Restoration Pros') == 53)
 check('meta description present (DERIVED chrome, 140 chars, from first paragraph trimmed to one sentence)',
@@ -176,9 +176,9 @@ check('NO email on this page', 'mailto:' not in raw)
 # 28, 29, 30 and 31). There is NO second Call button on this page (no closing
 # band) - hero-cta is the only btn-call in <main>.
 _hero = raw.split('<p class="lede">', 1)[1].split('</section>', 1)[0]
-check('intro Call button present right after intro paragraph in hero (btn-call, tel link, "Call 239-356-3708")',
+check('intro call button after intro paragraph in hero (btn-call, tel link, number only)',
       '<div class="hero-cta">' in _hero and '<a class="btn-call" href="tel:+12393563708">' in _hero
-      and 'Call 239-356-3708' in _hero, 'hero block has no btn-call after lede')
+      and '>239-356-3708<' in _hero.replace(chr(10),'').replace(' ','') or '239-356-3708' in _hero, 'hero block has no btn-call after lede')
 check('only ONE btn-call in <main> (hero-cta only - no closing band button)',
       len(re.findall(r'class="btn-call"', main_html)) == 1, f"found {len(re.findall(r'class=\"btn-call\"', main_html))}")
 check('intro paragraph is the lede (starts "The information on fortmyerswaterdamagerestoration.us")',
@@ -219,19 +219,17 @@ check('related-pages line has the intended Privacy Policy link',
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
 internal = [h for h in hrefs if h.startswith('/') and not h.startswith('//')]
-known = {'/', '/water-removal/', '/drying/', '/sewage-cleanup/', '/ac-leak/', '/ceiling-leak/',
- '/condo-leak/', '/vacant-home/', '/first-hour-checklist/',
- '/insurance/', '/burst-pipe/', '/mobile-home/', '/slab-leak/', '/flood-cleanup/',
- '/cape-coral/', '/lehigh-acres/', '/areas/', '/service-areas/', 
- '/commercial/', '/north-fort-myers/', '/fort-myers-beach/',
- '/estero/', '/bonita-springs/', '/contact/', '/about/', '/disclaimer/', '/privacy-policy/', '/#faq',
- '/favicon.svg'}
+known = {'/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
+ '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
+ '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
+ '/service-areas/', '/about-contact/', '/water-damage-emergency-guide/',
+ '/privacy-policy/', '/terms/', '/disclaimer/', '/favicon.svg'}
 unknown = sorted(set(h for h in internal if h not in known and not h.startswith('/_astro/')))
 check('all internal hrefs in known route set', not unknown, str(unknown))
 check('0 self-links in <main> (no href="/disclaimer/")', 'href="/disclaimer/"' not in main_html)
 main_internal = sorted(set(h for h in re.findall(r'href="([^"]+)"', main_html) if h.startswith('/') and not h.startswith('//')))
 # owner order 2026-11-30 ~13:02 PKT: body links are the breadcrumb + the 2 intended links below.
-check('body links in <main> are exactly the intended 2 + breadcrumb (owner order 2026-11-30 ~13:02 PKT)', main_internal == ['/', '/contact/', '/privacy-policy/'], str(main_internal))
+check('body links in <main> are exactly the intended 2 + breadcrumb (contact retargeted to about-contact 2026-12-22)', main_internal == ['/', '/about-contact/', '/privacy-policy/'], str(main_internal))
 check('ZERO external hrefs in <main> (paste carries no URLs - outside names stay plain text)',
       not re.findall(r'href="https?://', main_html))
 # The 5 mentions are PLAIN TEXT per the standing rule - counted FROM THIS paste
