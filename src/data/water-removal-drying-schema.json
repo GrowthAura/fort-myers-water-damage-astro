@@ -54,59 +54,6 @@
           "name": "Water Removal and Drying"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Who do I call to remove water from my house in Fort Myers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call a water damage restoration company. We bring the pumps and drying equipment and answer 24 hours a day at 239-356-3708. If the water is still coming in, call a plumber too."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I use a shop vac before you get here?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, if the water is clean, it isn’t near any outlets, and you can plug in somewhere dry. It helps. Don’t use your regular vacuum cleaner on water."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you know when the house is dry?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We test a part of the house that never got wet and use that as the target. When the wet areas match it, we’re done."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long before mold starts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The EPA says to dry wet materials within 24 to 48 hours to keep mold from growing. If it has been longer than that, or you can smell it, see how we handle mold after water damage."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I do while I wait for you?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Turn the water off if you can, take photos, and pick up anything that’s still dry. There’s a full list in our water damage emergency guide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will you give me records for my insurance claim?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You get photos, the daily readings and a list of what we removed. Our page on water damage cost and insurance explains how to use them."
-          }
-        }
-      ]
     }
   ]
 }
