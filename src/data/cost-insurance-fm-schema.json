@@ -4,30 +4,30 @@
     {
       "@type": "Article",
       "headline": "Water Damage Insurance Claims and Costs in Fort Myers, FL",
-      "mainEntityOfPage": "https://fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/",
-      "image": "https://fortmyerswaterdamagerestoration.us/images/cost-insurance-fm-hero.jpg",
+      "mainEntityOfPage": "https://www.fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/",
+      "image": "https://www.fortmyerswaterdamagerestoration.us/images/cost-insurance-fm-hero.jpg",
       "dateModified": "2026-12-22",
       "author": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "publisher": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "description": "Water damage in your Fort Myers home? What to do before you call insurance, Florida claim deadlines, what to ask, and what changes the price of the job."
     },
     {
       "@type": "WebPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/#webpage",
-      "url": "https://fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/water-damage-cost-insurance-fort-myers/",
       "name": "Water Damage Insurance Claims Fort Myers, FL | What to Ask",
       "headline": "Water Damage Insurance Claims and Costs in Fort Myers, FL",
       "description": "Water damage in your Fort Myers home? What to do before you call insurance, Florida claim deadlines, what to ask, and what changes the price of the job.",
       "inLanguage": "en-US",
       "isPartOf": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
       },
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22"
     },
@@ -38,7 +38,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",

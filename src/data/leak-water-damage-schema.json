@@ -5,9 +5,9 @@
       "@type": "Service",
       "name": "Burst Pipe Water Damage Cleanup",
       "serviceType": "Water damage restoration",
-      "url": "https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
       "provider": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "areaServed": [
         "Fort Myers",
@@ -25,17 +25,17 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/#webpage",
-      "url": "https://fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/leak-water-damage-fort-myers/",
       "name": "Burst Pipe Water Damage Cleanup Fort Myers, FL | Open 24/7",
       "headline": "Burst Pipe Water Damage Cleanup in Fort Myers, FL",
       "description": "Burst pipe, slab leak or water heater leak in Fort Myers? We remove the water, dry the walls and floors, and repair the damage. Call 239-356-3708, 24 hours a day.",
       "inLanguage": "en-US",
       "isPartOf": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
       },
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22"
     },
@@ -46,7 +46,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",

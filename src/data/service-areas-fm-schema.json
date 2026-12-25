@@ -5,9 +5,9 @@
       "@type": "Service",
       "name": "Water Damage Restoration",
       "serviceType": "Water damage restoration",
-      "url": "https://fortmyerswaterdamagerestoration.us/service-areas/",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/service-areas/",
       "provider": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "areaServed": [
         "Fort Myers",
@@ -25,17 +25,17 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/service-areas/#webpage",
-      "url": "https://fortmyerswaterdamagerestoration.us/service-areas/",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/service-areas/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/service-areas/",
       "name": "Water Damage Restoration Near Fort Myers | Areas We Serve",
       "headline": "Water Damage Restoration in Fort Myers and Nearby Communities",
       "description": "Water damage help in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Call 239-356-3708.",
       "inLanguage": "en-US",
       "isPartOf": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
       },
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22"
     },
@@ -46,7 +46,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",

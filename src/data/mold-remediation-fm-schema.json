@@ -5,9 +5,9 @@
       "@type": "Service",
       "name": "Mold Remediation",
       "serviceType": "Mold removal and remediation",
-      "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
       "provider": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "areaServed": [
         "Fort Myers",
@@ -25,17 +25,17 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/#webpage",
-      "url": "https://fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/mold-remediation-fort-myers/",
       "name": "Mold Remediation Fort Myers, FL | Mold Removal & Repairs",
       "headline": "Mold Remediation in Fort Myers, FL",
       "description": "Found mold or a musty smell in your Fort Myers home? We fix the moisture, seal off the area, remove the mold and rebuild. Call 239-356-3708, 24 hours a day.",
       "inLanguage": "en-US",
       "isPartOf": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
       },
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22"
     },
@@ -46,7 +46,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",

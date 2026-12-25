@@ -133,7 +133,7 @@ check('title 53 chars (DERIVED chrome, not paste words)', '<title>Disclaimer | F
 check('meta description present (DERIVED chrome, 140 chars, from first paragraph trimmed to one sentence)',
       'The information on fortmyerswaterdamagerestoration.us is published by Fort Myers Water Damage Restoration Pros for general information only.' in raw
       and len('The information on fortmyerswaterdamagerestoration.us is published by Fort Myers Water Damage Restoration Pros for general information only.') == 140)
-check('canonical /disclaimer/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/disclaimer/"' in raw)
+check('canonical /disclaimer/', '<link rel="canonical" href="https://www.fortmyerswaterdamagerestoration.us/disclaimer/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
 check('robots noindex, follow present', '<meta name="robots" content="noindex, follow">' in raw)
 # A-to-Z fix 2026-11-30 (m5): owner ordered a section-split sitemapindex

@@ -124,7 +124,7 @@ check('title 57 chars (derived chrome)', '<title>Privacy Policy | Fort Myers Wat
 check('meta description present (141 chars, derived from first paragraph)',
       'This Privacy Policy explains what information Fort Myers Water Damage Restoration Pros collects when you visit the Site or call 239-356-3708.' in raw
       and len('This Privacy Policy explains what information Fort Myers Water Damage Restoration Pros collects when you visit the Site or call 239-356-3708.') == 141)
-check('canonical /privacy-policy/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/privacy-policy/"' in raw)
+check('canonical /privacy-policy/', '<link rel="canonical" href="https://www.fortmyerswaterdamagerestoration.us/privacy-policy/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
 check('robots meta is exactly "noindex, follow"', '<meta name="robots" content="noindex, follow"' in raw)
 check('exactly ONE robots meta', len(re.findall(r'<meta name="robots"', raw)) == 1)

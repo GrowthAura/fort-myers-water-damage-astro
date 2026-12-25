@@ -4,13 +4,13 @@
     {
       "@type": "Article",
       "headline": "Water in Your House? What to Do First in Fort Myers",
-      "mainEntityOfPage": "https://fortmyerswaterdamagerestoration.us/water-damage-emergency-guide/",
+      "mainEntityOfPage": "https://www.fortmyerswaterdamagerestoration.us/water-damage-emergency-guide/",
       "about": "Water damage emergency steps for homeowners in Fort Myers, Florida",
       "author": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "publisher": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "dateModified": "2026-12-22"
     },
@@ -21,7 +21,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",

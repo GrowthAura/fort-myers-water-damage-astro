@@ -10,7 +10,7 @@
 //    preserved.
 // 2. One-source host rule: any host that is not the canonical apex
 //    (pages.dev production/preview URLs, www if it ever resolves) 301s to
-//    https://fortmyerswaterdamagerestoration.us/ with path + query kept.
+//    https://www.fortmyerswaterdamagerestoration.us/ with path + query kept.
 //    The canonical apex passes through untouched to the static asset.
 //
 // Placement: this file lives in the main repo at functions/_middleware.js.
@@ -63,7 +63,7 @@ const RETIRED_PAGES = {
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
-  const CANONICAL_HOST = 'fortmyerswaterdamagerestoration.us';
+  const CANONICAL_HOST = 'www.fortmyerswaterdamagerestoration.us';
   const path = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') : url.pathname;
   const target = RETIRED_PAGES[path];
   if (target) {

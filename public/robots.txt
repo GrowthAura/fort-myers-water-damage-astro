@@ -44,4 +44,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://fortmyerswaterdamagerestoration.us/sitemap.xml
+Sitemap: https://www.fortmyerswaterdamagerestoration.us/sitemap.xml

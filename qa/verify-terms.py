@@ -178,7 +178,7 @@ check('title 55 chars (DERIVED chrome, not paste words)',
 _desc = 'These Terms of Use ("Terms") apply to your use of fortmyerswaterdamagerestoration.us (the "Site"), operated by Fort Myers Water Damage Restoration Pros'
 check('meta description present (151 chars, DERIVED chrome: verbatim prefix of the first paragraph, cut at a word boundary)',
       _desc in H.unescape(raw) and len(_desc) == 151)
-check('canonical /terms/', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/terms/"' in raw)
+check('canonical /terms/', '<link rel="canonical" href="https://www.fortmyerswaterdamagerestoration.us/terms/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
 check('tables == 0 (none in paste)', len(re.findall(r'<table>', raw)) == 0, f"found {len(re.findall(r'<table>', raw))}")
 check('numbered lists == 0 (none in paste)', len(re.findall(r'<ol', raw)) == 0, f"found {len(re.findall(r'<ol', raw))}")

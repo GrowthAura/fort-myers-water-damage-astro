@@ -8,7 +8,7 @@ from collections import Counter
 from html.parser import HTMLParser
 
 ROOT = __file__.rsplit('/qa/', 1)[0]
-PASTE = f'{ROOT}/paste-homepage-new-2026-12-22.md'
+PASTE = f'{ROOT}/paste-home-v3-2026-12-26.md'
 DIST = f'{ROOT}/dist/index.html'
 failures, notes = [], []
 
@@ -32,11 +32,10 @@ def tokens(text):
 
 # ---------- expected words from paste (2026-12-22 owner paste) ----------
 paste = open(PASTE, encoding='utf-8').read()
-content = paste.split('H1\tWater Damage Restoration in Fort Myers, FL',1)[1]
-content = content.split('  "@context"',1)[0]
+content = '\n'.join(paste.splitlines()[4:])  # v3: skip URL/Title/Meta/Note lines
 content = content.replace('[PHONE]','239-356-3708')
 content = re.sub(r'\[Button: Call 239-356-3708\]','239-356-3708',content)
-content = re.sub(r' \[LINK: [^\]]+\]','',content)
+content = re.sub(r' \[https://[^\]]+\]','',content)
 content = re.sub(r'(?m)^\d+\.\s+','',content)  # ol markers render via CSS, not text
 expected = Counter(tokens(content))
 expected_minus_condos = expected
@@ -84,10 +83,10 @@ check('0 em/en dashes in dist html', '\u2014' not in raw and '\u2013' not in raw
 # ---------- structure ----------
 check('H1 == 1', len(re.findall(r'<h1[ >]', raw)) == 1, f"found {len(re.findall(r'<h1[ >]', raw))}")
 check('title new paste', '<title>Water Damage Restoration Fort Myers, FL | Open 24/7</title>' in raw)
-check('meta description present (new paste)', 'Wet floor or ceiling in Fort Myers? We pump out the water, dry the walls and put the drywall and floors back. Call 239-356-3708, 24 hours a day.' in raw)
-check('canonical apex', '<link rel="canonical" href="https://fortmyerswaterdamagerestoration.us/"' in raw)
+check('meta description present (new paste)', 'Burst pipe, slab leak, condo leak or sewage backup in Fort Myers? Get the water out, the slab and walls dried, and the rooms put back. 239-356-3708.' in raw)
+check('canonical www', '<link rel="canonical" href="https://www.fortmyerswaterdamagerestoration.us/"' in raw)
 check('lang en-US', '<html lang="en-US">' in raw)
-check('FAQ items visible == 10 (new paste)', len(re.findall(r'class="faq-item"', raw)) == 10)
+check('FAQ items visible == 7 (v3 paste)', len(re.findall(r'class="faq-item"', raw)) == 7)
 check('no <details> accordion anywhere', '<details' not in raw)
 check('address exactly once', raw.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1,
       f"found {raw.count('3560 Work Dr, Fort Myers, FL 33916, USA')}")
@@ -118,7 +117,7 @@ for q, a in zip(schema['@graph'][4]['mainEntity'], faq_html):
     ah = norm(re.sub(r'<[^>]+>', '', a[1]))
     if qh != norm(q['name']) or ah != norm(q['acceptedAnswer']['text']):
         faq_ok = False; print('  FAQ mismatch:', q['name'][:40], '|', qh[:40], '|', ah[:60], '|', norm(q['acceptedAnswer']['text'])[:60])
-check('visible FAQ text == schema text (10/10)', faq_ok and len(faq_html) == 10, f'{len(faq_html)} items')
+check('visible FAQ text == schema text (7/7)', faq_ok and len(faq_html) == 7, f'{len(faq_html)} items')
 
 # ---------- links ----------
 hrefs = re.findall(r'href="([^"]+)"', raw)
@@ -134,8 +133,8 @@ check('all internal hrefs in known route set', not unknown, str(unknown))
 main_html = raw.split('<main', 1)[1].split('</main>', 1)[0]
 check('0 self-links in <main> (no href="/")', 'href="/"' not in main_html)
 # every paste-annotated slug present in main
-missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/water-damage-emergency-guide/','/water-damage-cost-insurance-fort-myers/','/service-areas/','/about/'] if f'href="{s}"' not in main_html]
-check('all 9 retargeted paste slugs linked in <main>', not missing, str(missing))
+missing = [s for s in ['/water-removal-drying-fort-myers/','/leak-water-damage-fort-myers/','/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/','/flood-storm-damage-fort-myers/','/service-areas/'] if f'href="{s}"' not in main_html]
+check('all 6 live paste slugs linked in <main> (slab/condo/vacant plain per owner note)', not missing, str(missing))
 
 # ---------- contrast (WCAG relative luminance) ----------
 def lum(hexs):

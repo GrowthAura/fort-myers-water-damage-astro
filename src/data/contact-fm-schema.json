@@ -3,18 +3,18 @@
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/contact/#webpage",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/contact/#webpage",
       "name": "Contact Our Fort Myers Water Damage Company",
-      "url": "https://fortmyerswaterdamagerestoration.us/contact/",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/contact/",
       "description": "Call 239-356-3708 day or night for water damage in Fort Myers, FL. See what to have ready, what we’ll ask you and what happens after you call.",
       "about": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "mainEntity": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#business"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
       },
       "isPartOf": {
-        "@id": "https://fortmyerswaterdamagerestoration.us/#website"
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
       },
       "inLanguage": "en-US",
       "dateModified": "2026-12-22"
@@ -26,19 +26,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://fortmyerswaterdamagerestoration.us/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Contact",
-          "item": "https://fortmyerswaterdamagerestoration.us/contact/"
+          "item": "https://www.fortmyerswaterdamagerestoration.us/contact/"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://fortmyerswaterdamagerestoration.us/contact/#faq",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/contact/#faq",
       "mainEntity": [
         {
           "@type": "Question",

@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://fortmyerswaterdamagerestoration.us',
+  site: 'https://www.fortmyerswaterdamagerestoration.us',
   trailingSlash: 'always',
 });
