@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Ceiling Water Damage Repair",
+      "serviceType": "Slab leak water damage restoration and concrete slab drying",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/ceiling-water-damage-fort-myers/",
+      "provider": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Plumber done, floor still wet? Get the slab, tile and block walls dried and tested in Fort Myers before new flooring goes down. Call 239-356-3708."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/ceiling-water-damage-fort-myers/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/ceiling-water-damage-fort-myers/",
+      "name": "Ceiling Water Damage Fort Myers, FL | Floor Drying",
+      "headline": "Ceiling Water Damage Repair in Fort Myers, FL",
+      "description": "Plumber done, floor still wet? Get the slab, tile and block walls dried and tested in Fort Myers before new flooring goes down. Call 239-356-3708.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ceiling Water Damage"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who do I call for a ceiling leak: a plumber, a roofer or a restoration company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A roofer if it only leaks in the rain, and a plumber if it drips in dry weather. For the water, the ceiling and the room below, call 239-356-3708 either way. If you can’t tell which it is, start there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Water is coming through a light fixture. What do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leave the switch and the fixture alone. Turn that room off at the breaker box if the way there is dry, and keep everyone out until someone has looked at it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to sleep under a water stain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the ceiling is flat, firm and dry, usually yes, until it can be checked. If it sags, drips or feels soft, use another room."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I paint over a water stain on the ceiling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after the leak is fixed and the drywall reads dry, and with a sealing primer under the paint. Otherwise the stain comes back, and the leak keeps going behind it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the whole ceiling have to come down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. A wet section can be cut back to the nearest framing and replaced. The whole ceiling goes when it sags across the room or the insulation above it is soaked from wall to wall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the repair take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drying usually takes several days. The drywall, texture and paint take a few more, because each coat has to dry before the next one."
+          }
+        }
+      ]
+    }
+  ]
+}

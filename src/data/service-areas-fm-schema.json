@@ -60,50 +60,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is there a water damage company near me that’s open now?",
+          "name": "My mailing address says Fort Myers, but I’m outside the city. Does it matter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you’re in one of the nine places on this page, yes. We’re open 24 hours a day. Call 239-356-3708."
+            "text": "No. Many homes with a Fort Myers address are in the county. The crew works by street address."
           }
         },
         {
           "@type": "Question",
-          "name": "How fast can you get to my house?",
+          "name": "How does the crew get into a gated community?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on where you are, the time of day and what we’re already working on. Call and we’ll give you an honest time. Shut off the water while you wait. Our emergency checklist shows you how."
+            "text": "Call the gate or use the community’s app to add the visit, then give the crew the code or the name on the list. Do it while the truck is on the way."
           }
         },
         {
           "@type": "Question",
-          "name": "Can you work on my house if I’m not in Florida?",
+          "name": "Does the crew come out at night?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We need someone who can let us in and your go-ahead. We’ll send photos and talk through each step by phone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you work with condo associations and property managers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Tell us who should get the photos and reports, and who can approve the work."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a permit for water damage repairs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on the work. Replacing pipes, wiring or large sections of wall may need one. The city, Lee County, Estero and Fort Myers Beach each have their own building office, so check with the one for your address."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who pays for the damage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It may be your insurance, a neighbor’s, the association’s or you, depending on where the water started. Our cost and coverage page explains what to ask."
+            "text": "Yes, the line is open 24 hours, and water that’s still running doesn’t wait for morning. Leave the porch light on and the driveway clear."
           }
         }
       ]

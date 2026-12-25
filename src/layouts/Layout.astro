@@ -4,8 +4,9 @@ import '@fontsource/inter/latin-400.css';
 import '@fontsource/inter/latin-600.css';
 import '@fontsource/inter/latin-700.css';
 import '@fontsource/inter/latin-800.css';
-import '@fontsource/barlow-semi-condensed/latin-600.css';
-import '@fontsource/barlow-semi-condensed/latin-700.css';
+import '@fontsource/fraunces/latin-600.css';
+import '@fontsource/fraunces/latin-700.css';
+import '@fontsource/fraunces/latin-600-italic.css';
 
 export interface Props {
   title: string;
@@ -36,19 +37,15 @@ const SERVICES = [
   ['/vacant-home-water-damage-fort-myers/', 'Vacant & Seasonal Homes'],
   ['/slab-leak-water-damage-fort-myers/', 'Slab Leak Water Damage'],
   ['/condo-water-damage-fort-myers/', 'Condo Water Damage'],
+  ['/ceiling-water-damage-fort-myers/', 'Ceiling Water Damage'],
 ];
 
 // The mobile header call button sits beside the hamburger, digits only,
 // so the number fits at 320px; CSS hides it at desktop widths.
 const COMPANY = [
-  ['/about/', 'About'],
-  ['/contact/', 'Contact'],
   ['/service-areas/', 'Service Areas'],
-  ['/water-damage-emergency-guide/', 'Emergency Guide'],
-  ['/water-damage-cost-insurance-fort-myers/', 'Cost & Insurance'],
-  ['/privacy-policy/', 'Privacy Policy'],
-  ['/terms/', 'Terms of Use'],
-  ['/disclaimer/', 'Disclaimer'],
+  ['/contact/', 'Contact'],
+  ['/privacy-policy/', 'Privacy Policy & Terms'],
 ];
 ---
 
@@ -72,7 +69,7 @@ const COMPANY = [
   <meta property="og:image:alt" content="Fort Myers Water Damage Restoration Pros van, open 24 hours, 239-356-3708" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.fortmyerswaterdamagerestoration.us/og-image.jpg" />
-  <meta name="theme-color" content="#0B2A4A" />
+  <meta name="theme-color" content="#0C3B2E" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -89,7 +86,7 @@ const COMPANY = [
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="Fort Myers Water Damage Restoration Pros, home">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B2A4A"/><path d="M13 29 32 13l19 16" fill="none" stroke="#E86A4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#7FE3D4"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0C3B2E"/><path d="M13 29 32 13l19 16" fill="none" stroke="#C63D1B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#E8D5A8"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
         <span>
           <span class="brand-name">Fort Myers</span><br />
           <span class="brand-sub">Water Damage Pros</span>
@@ -105,8 +102,6 @@ const COMPANY = [
             </ul>
           </li>
           <li><a href="/service-areas/">Service Areas</a></li>
-          <li><a href="/water-damage-emergency-guide/">Emergency Guide</a></li>
-          <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </nav>
@@ -143,7 +138,7 @@ const COMPANY = [
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <svg class="footer-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 29 32 13l19 16" fill="none" stroke="#E86A4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#7FE3D4"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <svg class="footer-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 29 32 13l19 16" fill="none" stroke="#C63D1B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#E8D5A8"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
         <h3>Fort Myers Water Damage Restoration Pros</h3>
         <p>Water damage restoration in Fort Myers, FL, answered 24 hours a day.</p>
         <p class="footer-address">{ADDRESS}</p>
@@ -179,7 +174,7 @@ const COMPANY = [
   <div class="call-popup-backdrop" id="call-popup-backdrop"></div>
   <div class="call-popup" id="call-popup" role="dialog" aria-modal="true" aria-labelledby="call-popup-title" hidden>
     <button class="popup-close" id="call-popup-close" aria-label="Close">&times;</button>
-    <svg class="popup-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B2A4A"/><path d="M13 29 32 13l19 16" fill="none" stroke="#E86A4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#7FE3D4"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <svg class="popup-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0C3B2E"/><path d="M13 29 32 13l19 16" fill="none" stroke="#C63D1B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#E8D5A8"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
     <p class="popup-title" id="call-popup-title">Water in your home?</p>
     <p>We answer day and night, 7 days a week. Tap the number and tell us what you see.</p>
     <a class="btn-call" href={PHONE_HREF}>{PHONE_DISPLAY}</a>

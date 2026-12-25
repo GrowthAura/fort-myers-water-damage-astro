@@ -26,7 +26,7 @@ const RETIRED_PAGES = {
   // page that speaks to businesses and empty seasonal houses.
   '/burst-pipe': '/leak-water-damage-fort-myers/',
   '/ac-leak': '/leak-water-damage-fort-myers/',
-  '/ceiling-leak': '/leak-water-damage-fort-myers/',
+  '/ceiling-leak': '/ceiling-water-damage-fort-myers/',
   '/slab-leak': '/slab-leak-water-damage-fort-myers/',
   '/condo-leak': '/condo-water-damage-fort-myers/',
   '/mobile-home': '/leak-water-damage-fort-myers/',
@@ -44,9 +44,9 @@ const RETIRED_PAGES = {
   '/sewage-cleanup': '/sewage-cleanup-fort-myers/',
   '/cast-iron-pipe': '/sewage-cleanup-fort-myers/',
   '/flood-cleanup': '/flood-storm-damage-fort-myers/',
-  '/insurance': '/water-damage-cost-insurance-fort-myers/',
-  '/cost': '/water-damage-cost-insurance-fort-myers/',
-  '/first-hour-checklist': '/water-damage-emergency-guide/',
+  '/insurance': '/',
+  '/cost': '/',
+  '/first-hour-checklist': '/',
   // Area pages folded into the single service-areas page.
   '/areas': '/service-areas/',
   '/cape-coral': '/service-areas/',
@@ -58,7 +58,13 @@ const RETIRED_PAGES = {
   // About and contact split back into their own pages 2026-12-22; the
   // merged URL lands on contact, how-it-works on about.
   '/about-contact': '/contact/',
-  '/how-it-works': '/about/',
+  // v4 2026-12-26: only owner-given pages exist. Removed pages 301 home/contact/privacy.
+  '/about': '/contact/',
+  '/water-damage-emergency-guide': '/',
+  '/water-damage-cost-insurance-fort-myers': '/',
+  '/terms': '/privacy-policy/',
+  '/disclaimer': '/privacy-policy/',
+  '/how-it-works': '/contact/',
 };
 
 export async function onRequest(context) {

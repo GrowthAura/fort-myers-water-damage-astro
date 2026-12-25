@@ -63,7 +63,7 @@
           "name": "The owner upstairs isn’t answering. Can someone still shut off the water?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Call the manager or the after-hours line. Florida law lets a condo association go into a unit when that’s needed to prevent damage to the building or to another unit."
+            "text": "Yes. Call the manager or the after-hours line. The building can usually open a unit in an emergency, and if it can’t, it can close the valve for the whole stack."
           }
         },
         {

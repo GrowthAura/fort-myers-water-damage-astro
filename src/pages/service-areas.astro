@@ -1,164 +1,77 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/service-areas-fm-schema.json?raw';
-import { existsSync } from 'node:fs';
-
-// Service areas, owner paste paste-service-areas-2026-12-22.md verbatim,
-// [PHONE] = 239-356-3708. The retired area pages 301 here.
-const title = 'Water Damage Restoration Near Fort Myers | Areas We Serve';
-const description = 'Water damage help in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Call 239-356-3708.';
+// v4 owner paste paste-service-areas-v2-2026-12-26.md verbatim (2026-12-26).
+const title = "Water Damage Estero, Fort Myers Beach, San Carlos Park";
+const description = "Water damage help in Estero, Fort Myers Beach, San Carlos Park, McGregor, Iona and Gateway. See what to have ready, then call 239-356-3708, 24 hours.";
 const canonical = 'https://www.fortmyerswaterdamagerestoration.us/service-areas/';
-const hasHero = existsSync('public/images/service-areas-hero.jpg');
-const hasBody = existsSync('public/images/service-areas-canal.jpg');
 ---
-
 <Layout title={title} description={description} canonical={canonical}>
-  <Fragment slot="head">
-    <script type="application/ld+json" set:html={schemaRaw}></script>
-  </Fragment>
+  <Fragment slot="head"><script type="application/ld+json" set:html={schemaRaw}></script></Fragment>
 
   <section class="hero hero--inner-page">
     <div class="container hero-inner">
       <div>
         <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Service Areas</span></p>
-        <h1>Water Damage Restoration in Fort Myers <span class="accent">and Nearby Communities</span></h1>
-        <p class="lede">We’re a <a href="/">water damage restoration company</a> working in Fort Myers and eight communities around it. Find yours below. If you’re close by and don’t see your street or subdivision, call and ask.</p>
-        <div class="hero-cta">
-          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-        </div>
+        <h1>Water Damage Service Areas <span class="accent">Around Fort Myers, FL</span></h1>
+        <p class="lede">One number covers the city, the beach and the neighborhoods in between, at any hour. The same burst pipe is a different job in a gated villa, a raised beach house and a ranch home on septic, so here is what changes from place to place and what to have ready.</p>
+        <p class="hero-call-line">Call 239-356-3708, day or night</p>
+        <div class="hero-cta"><a class="btn-call" href="tel:+12393563708">239-356-3708</a></div>
       </div>
-      <figure class="hero-photo">
-        {hasHero && <img src="/images/service-areas-hero.jpg" alt="Palm-lined residential street with coastal Florida homes and white picket fences" width="960" height="720" fetchpriority="high" />}
-      </figure>
+      <figure class="hero-photo"><img src="/images/service-areas-hero.jpg" alt="Palm-lined residential street with coastal Florida homes and white picket fences" width="960" height="720" fetchpriority="high" /></figure>
     </div>
   </section>
 
-  <section class="trust-strip" aria-label="What you get">
-    <div class="container">
-      <div class="trust-item"><strong>Open 24 hours, 7 days a week</strong></div>
-      <div class="trust-item"><strong>Water removal, drying, mold work and repairs</strong></div>
-      <div class="trust-item"><strong>Houses, condos, rentals and businesses</strong></div>
-      <div class="trust-item"><strong>We can work with your home watch or property manager</strong></div>
-    </div>
-  </section>
+  <section class="trust-strip" aria-label="What you get"><div class="container"><div class="trust-item"><strong>Houses, condos, villas, mobile homes, shops and offices</strong></div><div class="trust-item"><strong>Water removal, drying, mold cleanup and repairs</strong></div><div class="trust-item"><strong>Seasonal homes, with the owner away or in town</strong></div></div></section>
 
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Do You Come to My Area?</h2></div>
-      <p>Yes, if you live in one of these:</p>
-      <ul>
-        <li>Fort Myers</li>
-        <li>McGregor</li>
-        <li>Whiskey Creek</li>
-        <li>Cypress Lake</li>
-        <li>Iona</li>
-        <li>San Carlos Park</li>
-        <li>Gateway</li>
-        <li>Estero</li>
-        <li>Fort Myers Beach</li>
-      </ul>
-      <p>Have the address, the gate code and the name of the building or subdivision ready when you call.</p>
-      <div class="section-head"><h2>Water Damage Restoration in Fort Myers</h2></div>
-      <p>Downtown condos, older houses on small lots and newer homes in gated communities can all have the same leak, and each one takes different work. In a tower, the elevator, the shared pipes and the neighbors below come into it. In an older house, there may be plaster, wood floors or two layers of flooring under what you see.</p>
-      <p>Tell us about how old the house is. It helps us bring the right equipment.</p>
-      <p>Call us for: burst pipes, water heaters, wet ceilings and <a href="/water-removal-drying-fort-myers/">getting water out of the house</a>.</p>
-      <div class="section-head"><h2>Water Damage Restoration in McGregor</h2></div>
-      <p>The McGregor area has some of the older homes in Fort Myers, along with newer waterfront houses on the river and canals. Old pipes, old window seals and additions built at different times can make a leak hard to trace. The wet spot may be a room away from the pipe.</p>
-      <p>If you have original wood floors or trim, tell us before we start. We’d rather dry it than tear it out, and we’ll say so if it can’t be saved.</p>
-      <p>Good to know: near the water, keep photos of your floors and walls while they’re dry. They help if you ever have a flood claim.</p>
-    </div>
-  </section>
-
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head"><h2>Water Damage Restoration in Whiskey Creek</h2></div>
-      <p>Whiskey Creek has a lot of ranch homes, and on one floor water has nowhere to go but sideways. A washer hose in the laundry can wet the hall, the closets and the bedroom next to it before anyone sees a puddle.</p>
-      <p>Many ranch homes have pipes that run under the slab. A warm spot on the tile, or a water bill that jumps for no reason, is worth a call to a plumber. See <a href="/leak-water-damage-fort-myers/">slab leaks and burst pipes</a>.</p>
-      <div class="section-head"><h2>Water Damage Restoration in Cypress Lake</h2></div>
-      <p>There are plenty of condos and villas around the golf courses and lakes here. When water comes through a condo ceiling, there are usually three people to call: the neighbor upstairs, the association and us.</p>
-      <p>Before we open a wall, we’ll ask who is responsible for it. Your association’s documents should say which parts belong to the building and which belong to you.</p>
-      <p>Good to know: save the association’s after-hours number in your phone now. You’ll want it if the shutoff is locked.</p>
-      <div class="section-head"><h2>Water Damage Restoration in Iona</h2></div>
-      <p>Iona sits between town and the beach, with canals, condos and many homes that are empty for part of the year. If you’ve just come back for the winter, run every faucet, flush every toilet and look under the sinks on the first day.</p>
-      <p>A closed house can hide a small leak for months. If it smells musty when you open the door, look at our page on <a href="/mold-remediation-fort-myers/">mold in closed-up homes</a> before you unpack.</p>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Water Damage Restoration in San Carlos Park</h2></div>
-      <p>San Carlos Park is mostly single-family houses, and a lot of them are lived in all year. Here it’s the busy parts of the house that leak: the washer, the dishwasher, the ice maker line and the kids’ bathroom.</p>
-      <p>If you rent, shut off the water, take photos and tell the landlord in writing. If you’re the landlord, call us with the tenant’s number and we’ll arrange the visit with them.</p>
-      <div class="section-head"><h2>Water Damage Restoration in Gateway</h2></div>
-      <p>Gateway is a planned community with a mix of houses, villas and townhomes. In a two-story home, the laundry room or a bathroom is often upstairs, so one broken supply line can soak the ceiling, the walls and the floor below.</p>
-      <p>In a townhome, water can cross into the unit next door through the shared wall. Knock on the neighbor’s door early. It’s better for both of you.</p>
+  <section class="section section--paper"><div class="container">
       <div class="section-head"><h2>Water Damage Restoration in Estero</h2></div>
-      <p>Many Estero homes are in gated communities with their own rules for contractors. Call the gate or your manager to put us on the list, and ask if there are set hours for noisy work. We can start pumping and drying first and plan the demolition around those hours.</p>
-      <p>If you’re only here for the season, tell us when you’re leaving. We’ll plan the repairs around the date and send you photos after you’ve gone.</p>
-      <p>Good to know: Estero is its own village, so building permits go through the Village of Estero. The county office handles San Carlos Park.</p>
-    </div>
-  </section>
-
-  <section class="section section--white">
-    <div class="container">
+      <p>Water damage restoration in Estero usually starts at a gate, so put the crew on the visitor list before the truck leaves. Many of the homes are villas and coach homes that share a wall, which means the unit next door has to be checked too, and the association has its own hours for noisy work.</p>
+      <p>A lot of owners here are away for part of the year. If the call came from a neighbor or a home watch company, start <a href="/vacant-home-water-damage-fort-myers/">with vacant home water damage</a>.</p>
+    </div></section>
+  <section class="section section--white"><div class="container split"><div>
       <div class="section-head"><h2>Water Damage Restoration in Fort Myers Beach</h2></div>
-      <p>On the beach, the first question is where the water came from. A broken pipe is clean water. Water that came in off the street or the Gulf is dirty and salty, and more has to come out.</p>
-      <p>If your home was repaired after Hurricane Ian in 2022, keep those permits and photos where you can find them. They show what was replaced and when. For rentals, send us the booking calendar so we know which days the unit is empty.</p>
-      <p>See <a href="/flood-storm-damage-fort-myers/">storm and flood damage repair</a> for salt water, permits and the 50% rule.</p>
-      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-      {hasBody && (
-        <figure class="figure">
-          <img src="/images/service-areas-canal.jpg" alt="Canal-side Florida homes with palm trees, a dock and a boat on a lift" width="1200" height="650" loading="lazy" />
-        </figure>
-      )}
-      <div class="map-wrap" data-chrome="true">
-        <iframe title="Map: 3560 Work Dr, Fort Myers, FL 33916" src="https://www.google.com/maps?q=3560+Work+Dr,+Fort+Myers,+FL+33916&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        <a class="map-link" href="https://www.google.com/maps?q=3560+Work+Dr,+Fort+Myers,+FL+33916" target="_blank" rel="noopener">Open in Google Maps</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>What We Do in Every Area</h2></div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Service</th><th>Call us when</th></tr></thead>
-          <tbody>
-            <tr><td><a href="/water-removal-drying-fort-myers/">Water removal</a></td><td>There’s water on the floor or in the carpet</td></tr>
-            <tr><td><a href="/leak-water-damage-fort-myers/">Leak damage repair</a></td><td>A pipe, hose, heater or toilet has leaked</td></tr>
-            <tr><td><a href="/sewage-cleanup-fort-myers/">Sewage cleanup</a></td><td>Dirty water came up from a drain or toilet</td></tr>
-            <tr><td><a href="/mold-remediation-fort-myers/">Mold remediation</a></td><td>You see mold or smell something musty</td></tr>
-            <tr><td><a href="/flood-storm-damage-fort-myers/">Storm damage cleanup</a></td><td>Rain or floodwater got into the house</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--white" id="faq">
-    <div class="container">
-      <div class="section-head"><h2>Questions About Our Service Area</h2></div>
+      <p>Water damage restoration in Fort Myers Beach depends on whether the water was salty or clean, because salt has to be rinsed out before anything is dried. Surge and street water <a href="/flood-storm-damage-fort-myers/">go under flood damage restoration</a>.</p>
+      <p>Many of the newer houses stand on pilings, with the living floor above the parking. A leak in one of those drips through the floor instead of spreading across a slab, so look up from underneath as well. For a rental, say when the next guests are due.</p>
+    </div><figure class="figure"><img src="/images/service-areas-canal.jpg" alt="Canal-side Florida homes with palm trees, a dock and a boat on a lift" width="1200" height="650" loading="lazy" /></figure></div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Water Damage Cleanup in San Carlos Park</h2></div>
+      <p>Water damage cleanup in San Carlos Park is mostly family houses, where the washer, the dishwasher and the kids’ bathroom do the damage. Garages here often hold the water heater and years of boxes, so clear a path if you can.</p>
+      <p>Some of the homes are on septic tanks. If water is coming up out of a drain, stop using the taps <a href="/sewage-cleanup-fort-myers/">and go to sewage cleanup</a>.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>McGregor and Whiskey Creek</h2></div>
+      <p>The ranch homes along McGregor Boulevard and in Whiskey Creek often have older pipe under the slab, so a warm tile or a jump in the water bill comes first on the list. <a href="/slab-leak-water-damage-fort-myers/">That’s slab leak water damage</a>, and matching the old tile matters as much as drying it.</p>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Downtown, Edison Park and Dean Park</h2></div>
+      <p>The older houses near downtown can have wood floors over a crawl space and plaster on the walls, and both are worth saving. They need slow, <a href="/water-removal-drying-fort-myers/">careful water removal and drying</a> from above and below. In the downtown towers, the first question is which floors the water reached.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>Iona and Cypress Lake</h2></div>
+      <p>Condos and villas fill up here from November to April, and that’s when leaks from an empty unit upstairs get noticed. Have the building’s after-hours number ready. The rest is <a href="/condo-water-damage-fort-myers/">under condo water damage restoration</a>.</p>
+      <p>Gateway</p>
+      <p>Gateway has a lot of two-story homes with the laundry upstairs, so a split washer hose ends up in the ceiling of the room below. Close the valves behind the washer, stay out from under a sagging ceiling, and see burst <a href="/leak-water-damage-fort-myers/">pipe and appliance leak cleanup</a>.</p>
+      <p>Not on the List?</p>
+      <p>Call 239-356-3708 with the street address, and you’ll get a straight yes or no before you spend time on anything else. Plenty of homes just outside these neighborhoods are close enough for the crew to reach.</p>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>What to Have Ready When You Call</h2></div>
+      <p>Five details save the most time, wherever the house is.</p>
+      <ul class="check-list"><li>The street address and the nearest cross street</li><li>The gate code, or the name of the community for the guard</li><li>Who will open the door, with a phone number</li><li>Where a truck can park</li><li>Whether the water is off</li></ul>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>Service Area Questions</h2></div>
+      <p>The street address matters more than the name of the town, so start with that.</p>
       <div class="faq-list">
-        <div class="faq-item"><h3>Is there a water damage company near me that’s open now?</h3><p>If you’re in one of the nine places on this page, yes. We’re open 24 hours a day. Call 239-356-3708.</p></div>
-        <div class="faq-item"><h3>How fast can you get to my house?</h3><p>It depends on where you are, the time of day and what we’re already working on. Call and we’ll give you an honest time. Shut off the water while you wait. Our <a href="/water-damage-emergency-guide/">emergency checklist</a> shows you how.</p></div>
-        <div class="faq-item"><h3>Can you work on my house if I’m not in Florida?</h3><p>Yes. We need someone who can let us in and your go-ahead. We’ll send photos and talk through each step by phone.</p></div>
-        <div class="faq-item"><h3>Do you work with condo associations and property managers?</h3><p>Yes. Tell us who should get the photos and reports, and who can approve the work.</p></div>
-        <div class="faq-item"><h3>Do I need a permit for water damage repairs?</h3><p>It depends on the work. Replacing pipes, wiring or large sections of wall may need one. The city, Lee County, Estero and Fort Myers Beach each have their own building office, so check with the one for your address.</p></div>
-        <div class="faq-item"><h3>Who pays for the damage?</h3><p>It may be your insurance, a neighbor’s, the association’s or you, depending on where the water started. Our <a href="/water-damage-cost-insurance-fort-myers/">cost and coverage page</a> explains what to ask.</p></div>
+      <div class="faq-item"><h3>My mailing address says Fort Myers, but I’m outside the city. Does it matter?</h3><p>No. Many homes with a Fort Myers address are in the county. The crew works by street address.</p></div>
+      <div class="faq-item"><h3>How does the crew get into a gated community?</h3><p>Call the gate or use the community’s app to add the visit, then give the crew the code or the name on the list. Do it while the truck is on the way.</p></div>
+      <div class="faq-item"><h3>Does the crew come out at night?</h3><p>Yes, the line is open 24 hours, and water that’s still running doesn’t wait for morning. Leave the porch light on and the driveway clear.</p></div>
       </div>
-    </div>
-  </section>
-
-  <section class="section section--dark closing">
-    <div class="container">
-      <div class="section-head section-head--center"><h2>Call for Water Damage Help in Your Neighborhood</h2></div>
-      <p>Give us your address and tell us what’s wet.</p>
-      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-      <p>Phone: 239-356-3708</p>
-      <p>Hours: Open 24 hours, 7 days a week</p>
-      <p>Service area: Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach</p>
-      <p><a href="/contact/">Contact us</a></p>
-    </div>
-  </section>
+    </div></section>
+  <section class="section section--dark closing"><div class="container">
+    <div class="section-head section-head--center"><h2>Call 239-356-3708 With Your Address</h2></div>
+    <p>Give the address, say what’s wet and ask how soon someone can be there. For the full list of what the crew does, <a href="/">see all water damage services</a>.</p>
+    <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+  </div></section>
 </Layout>

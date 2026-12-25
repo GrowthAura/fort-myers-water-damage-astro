@@ -1,137 +1,112 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import schemaRaw from '../data/water-removal-drying-schema.json?raw';
-import { existsSync } from 'node:fs';
-
-// Water removal and drying, owner paste v2
-// paste-water-removal-drying-v2-2026-12-22.md verbatim, [PHONE] = 239-356-3708.
-// No FAQ section in v2, so no FAQPage schema. Retired /water-removal/ and
-// /drying/ URLs 301 here.
-const title = 'Water Removal Fort Myers, FL | 24/7 Extraction & Drying';
-const description = 'Standing water in your Fort Myers home? We pump it out, find the water you can’t see, and dry the walls and floors. Call 239-356-3708, 24 hours a day.';
+// v4 owner paste paste-water-removal-drying-v3-2026-12-26.md verbatim (2026-12-26).
+const title = "Water Removal Fort Myers, FL | Extraction & Drying";
+const description = "Standing water in a Fort Myers home or shop? Water pumped out, carpet extracted, walls and slab dried, readings every day. Call 239-356-3708.";
 const canonical = 'https://www.fortmyerswaterdamagerestoration.us/water-removal-drying-fort-myers/';
-const hasHero = existsSync('public/images/water-removal-drying-hero.jpg');
-const hasBody = existsSync('public/images/water-removal-drying-bathroom.jpg');
 ---
-
 <Layout title={title} description={description} canonical={canonical}>
-  <Fragment slot="head">
-    <script type="application/ld+json" set:html={schemaRaw}></script>
-  </Fragment>
+  <Fragment slot="head"><script type="application/ld+json" set:html={schemaRaw}></script></Fragment>
 
   <section class="hero hero--inner-page">
     <div class="container hero-inner">
       <div>
-        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Removal and Drying</span></p>
-        <h1>Water Removal and Drying <span class="accent">in Fort Myers, FL</span></h1>
-        <p class="lede">You can mop a floor in an hour. The water that got under the tile and behind the baseboard is the part that ruins a house, and you can’t reach it with a mop.</p>
-        <p class="lede">We pump out standing water in Fort Myers homes, find where the rest of it went, and dry the house until the meter says it’s done.</p>
-        <div class="hero-cta">
-          <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-        </div>
+        <p class="breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">›</span><span class="crumb-current">Water Removal &amp; Drying</span></p>
+        <h1>Water Removal <span class="accent">in Fort Myers, FL: 24-Hour Extraction and Drying</span></h1>
+        <p class="lede">Water removal in Fort Myers has to beat the drywall, because a wall keeps pulling water up from the floor for as long as the floor stays wet. The crew pumps out the standing water, extracts the carpet, pulls the soaked pad and sets the fans and dehumidifiers on the same visit. After that, a moisture meter shows every day how close the floors, walls and cabinets are to dry.</p>
+        <p class="hero-call-line">Call 239-356-3708, day or night</p>
+        <div class="hero-cta"><a class="btn-call" href="tel:+12393563708">239-356-3708</a></div>
       </div>
-      <figure class="hero-photo">
-        {hasHero && <img src="/images/water-removal-drying-hero.jpg" alt="Drying mats with yellow hoses pulling moisture from a hard floor" width="960" height="720" fetchpriority="high" />}
-      </figure>
+      <figure class="hero-photo"><img src="/images/water-removal-drying-hero.jpg" alt="Drying mats with yellow hoses pulling moisture from a hard floor" width="960" height="720" fetchpriority="high" /></figure>
     </div>
   </section>
 
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>Who Does Emergency Water Removal in Fort Myers, FL?</h2></div>
-      <p>We do, 24 hours a day. We’re a Fort Myers water damage company with pumps, extractors, fans and dehumidifiers. We take out the water, dry the house and make the repairs in houses, condos and businesses. Call 239-356-3708.</p>
-      <div class="section-head"><h2>Our Water Removal and Drying Services in Fort Myers</h2></div>
-      <h3>Standing Water Removal</h3>
-      <p>We pump water out of living rooms, kitchens, garages and lanais. Fort Myers homes rarely have a basement, so the water spreads across the whole floor. We start in the deepest spot and work toward the walls.</p>
-      <h3>Carpet Water Extraction</h3>
-      <p>Our extractors pull far more water out of carpet than a shop vac can. We lift the carpet, take out the wet pad and dry the slab underneath before new pad goes down.</p>
-      <h3>Tile Floor and Slab Drying</h3>
-      <p>Many homes in Fort Myers have tile laid on a concrete slab. We check for loose tiles and test the slab around the edges, then dry it with as much of the floor left in place as we can.</p>
-      <h3>Wood Floor Drying</h3>
-      <p>Older homes near downtown and along McGregor often have real wood floors. If we get to them early, we may be able to dry the boards where they are. We wait until they’ve settled before anyone sands or replaces them.</p>
-      <h3>Wall and Cabinet Drying</h3>
-      <p>We take off the baseboard or the strip under the cabinets and move dry air into the space behind. That can save a kitchen that looks finished.</p>
-      <h3>Condo Water Removal</h3>
-      <p>We dry your unit and check the shared walls. In Iona, Cypress Lake and Fort Myers Beach buildings, we’ll need the manager to tell us about elevator and parking rules before we bring the equipment up.</p>
-      <h3>Water Removal for Businesses</h3>
-      <p>Tell us when you open and which room you need first. We can run the loud equipment after closing and keep the wet area blocked off from customers.</p>
-    </div>
-  </section>
+  <section class="trust-strip" aria-label="What you get"><div class="container"><div class="trust-item"><strong>Standing water, wet carpet and soaked floors</strong></div><div class="trust-item"><strong>Houses, garages, condos, shops and offices</strong></div><div class="trust-item"><strong>Fans and dehumidifiers set on the first visit</strong></div><div class="trust-item"><strong>Meter readings every day until the job is dry</strong></div></div></section>
 
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head"><h2>What Happens in the First Hour?</h2></div>
-      <p>We check that the power is safe and the water has stopped. Then the pumps and extractors go on, because every gallon we pull out is one we don’t have to dry out of your walls.</p>
-      <p>While that’s running, one of us walks the house with a moisture meter. We check the wet room, the rooms on either side, inside the closets, and the floor below if there is one. We mark the edge of the wet area on the wall so you can see it for yourself.</p>
-      <p>Before we set up any drying machines, we sit down with you and go over what’s wet, what we think can be saved and what can’t.</p>
-      {hasBody && (
-        <figure class="figure">
-          <img src="/images/water-removal-drying-bathroom.jpg" alt="Air mover drying a bathroom floor beside a vanity with its drawers removed" width="1200" height="675" loading="lazy" />
-        </figure>
-      )}
-      <div class="section-head"><h2>Where Does Water Hide in a Fort Myers House?</h2></div>
-      <ul>
-        <li>Under the tile. It goes down through the grout and spreads across the slab.</li>
-        <li>Behind the kitchen cabinets. Pull off the strip at floor level and it’s often wet back there.</li>
-        <li>In the block walls. The paint feels dry and the block behind it doesn’t.</li>
-        <li>In the closet on the other side of the wall. Nobody checks it until it smells.</li>
-        <li>Under wood floors. The edges of the boards start to rise.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section section--paper">
-    <div class="container">
-      <div class="section-head"><h2>How Long Does It Take to Dry a House in Fort Myers?</h2></div>
-      <p>Usually several days. Here’s what you’ll see:</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>When</th><th>What happens</th></tr></thead>
-          <tbody>
-            <tr><td>Day 1</td><td>Water out, wet pad and ruined materials out, fans and dehumidifiers on</td></tr>
-            <tr><td>Every day after</td><td>We take new readings, move the machines and tell you how it’s going</td></tr>
-            <tr><td>As rooms dry</td><td>Machines leave those rooms, so the house gets quieter</td></tr>
-            <tr><td>Last day</td><td>Wet walls match a dry wall in the same house, and everything goes back on the truck</td></tr>
-            <tr><td>After that</td><td>Drywall, baseboard, paint and floors, if you’d like us to do them</td></tr>
-          </tbody>
-        </table>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Emergency Water Removal, Day or Night</h2></div>
+      <p>Keep everyone out of standing water until the power to those rooms is off, then call 239-356-3708. If the electrical panel is wet or you’d have to walk through water to reach it, leave it alone and say so on the call.</p>
+      <p>Say how deep the water is, how many rooms it’s in, how long it has been there and whether it has stopped. Those four answers decide which pumps, extractors and how many fans go on the truck.</p>
+    </div></section>
+  <section class="section section--white"><div class="container split"><div>
+      <div class="section-head"><h2>Water Extraction in Fort Myers Homes, Garages and Businesses</h2></div>
+      <p>Water extraction in Fort Myers starts where the water is deepest, because a concrete slab gives it nowhere to drain. Every floor lets go of it differently.</p>
+      <h3>Carpet and Pad</h3>
+      <p>Good carpet can often stay. The pad under it holds water like a sponge, so it usually goes, and the slab gets dried before new pad goes down.</p>
+      <h3>Tile and Grout</h3>
+      <p>Tile looks dry within the hour. The grout and the bed under it take much longer. If the same spot keeps coming back wet, the water may be rising from a pipe below, <a href="/slab-leak-water-damage-fort-myers/">and that’s a slab leak</a>.</p>
+      <h3>Wood Floors in Older Homes</h3>
+      <p>Some of the older houses near downtown have wood floors over a crawl space, and water can sit under the boards long after the top feels dry. Both sides get dried, slowly, so the boards have a chance to lie flat again.</p>
+      <h3>Garages and Lanais</h3>
+      <p>In a garage, the wall shared with the house is the part to check. On a lanai, water slips under the slider track and into the carpet on the other side, so the crew lifts that edge first.</p>
+      <h3>Shops, Offices and Restaurants</h3>
+      <p>The room you need open first gets cleared first. Loud work can wait until after closing.</p>
+      <h3>Mobile and Manufactured Homes</h3>
+      <p>The water you can’t see is under the floor, caught in the insulation and the plastic sheet beneath the house. The crew drains that first, then checks the subfloor. Many of these floors are particleboard, which swells and goes soft if it stays wet.</p>
+    </div><figure class="figure"><img src="/images/water-removal-drying-bathroom.jpg" alt="Air mover drying a bathroom floor beside a vanity with its drawers removed" width="1200" height="675" loading="lazy" /></figure></div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Clean Water, Dirty Water and Flood Water</h2></div>
+      <p>Where the water came from decides what can be saved, so it’s the first thing the crew asks. Clean water from a supply line leaves the most to save, and that job is burst <a href="/leak-water-damage-fort-myers/">pipe and appliance leak cleanup</a>. Anything that came up through a drain <a href="/sewage-cleanup-fort-myers/">or toilet needs sewage cleanup</a> before a single fan is switched on. Water from the street, a canal or a <a href="/flood-storm-damage-fort-myers/">storm needs flood damage restoration</a>, and most soft materials it touched have to go.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>Structural Drying in Fort Myers: Walls, Slab and Cabinets</h2></div>
+      <p>Structural drying in Fort Myers works best with the house closed up, because the air outside usually carries more moisture than the air inside. Fans push the water out of the walls and floor. Dehumidifiers take it out of the air, so it doesn’t settle in the next room.</p>
+      <p>Walls that are still firm can often be dried through small holes behind the baseboard, and the new baseboard covers them. Cabinets get dried through the toe kick, so the countertop doesn’t have to move. Concrete block and slab take the longest, and they get their own readings.</p>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Should You Open the Windows to Dry the House?</h2></div>
+      <p>In Southwest Florida, usually not. Most guides online say to open everything up, and that works in a dry climate. Here it lets more damp in. Keep the windows shut, leave the AC running if it’s working, and let the dehumidifiers do the job.</p>
+      <p>The exception is a cool, dry winter day. The crew checks the air inside and out, and opens the house for a few hours when the numbers say it helps.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>How Long Does It Take to Dry Out a House?</h2></div>
+      <p>Three to five days is common when the water was clean and came out the same day. Block walls, wood floors and water that sat overnight take longer. A usual job goes like this:</p>
+      <ol class="steps"><li>Day one, the water and wet pad go out, the baseboard comes off the wet walls and the machines go on.</li><li>Day two, the first readings show which spots are slow, and the fans get moved to them.</li><li>Days three to five, rooms that reach dry lose their machines, and the rest keep going.</li><li>On the last day, every wet spot is checked against a dry room in the same house and photographed.</li><li>Then the repairs start, with drywall, baseboard, paint and flooring.</li></ol>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Living With the Fans On</h2></div>
+      <p>The machines have to run all night, and most families stay in the house while they do. Expect a steady roar, a warmer house and a few cords across the floor. Sleep in the room farthest from the wet one with the door shut.</p>
+      <p>Don’t unplug or move anything, even for one night. Every hour off gives the walls time to soak the moisture back up. If one machine is unbearable, call and have it moved.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>When a Shop Vac Is Enough</h2></div>
+      <p>A shop vac can handle a small, clean spill on tile that you caught right away. Call 239-356-3708 when any of these is true:</p>
+      <ul class="check-list"><li>The carpet squelches, or the pad under it is wet</li><li>Water touched drywall, baseboard or cabinets</li><li>It reached a second room or a closet</li><li>It came from a toilet, a drain or outside</li><li>It sat overnight before anyone found it</li></ul>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Furniture, Rugs and Electronics</h2></div>
+      <p>Get furniture legs up off wet carpet first, because wood stain and rust can mark it within hours. Foil or a jar lid under each leg works until help arrives.</p>
+      <p>Roll up loose rugs, take books and papers off the bottom shelves, and leave wet electronics unplugged. The crew moves the heavy pieces to a dry room and brings them back when the floor is done.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>Water Damage Repairs After Another Company Dried the House</h2></div>
+      <p>If the drying company has left and the walls are still open, the repairs can start from where they stopped. Have their last moisture readings ready. If there aren’t any, the walls get checked again before new drywall goes up.</p>
+      <p>After that, the drywall, texture, baseboard, paint, cabinets and flooring are one job.</p>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Water Damage Insurance Claims</h2></div>
+      <p>The drying record is what an adjuster looks for, and it starts on day one. Your file gets photos taken before anything moves, the readings for each day and a room-by-room record of everything removed. The insurer decides what’s covered.</p>
+    </div></section>
+  <section class="section section--white"><div class="container">
+      <div class="section-head"><h2>Water That Sat for Days</h2></div>
+      <p>If the water has been there for more than two days, have the walls checked for mold before any fans go on, because moving air can carry it into clean rooms. <a href="/mold-remediation-fort-myers/">Mold remediation</a> closes off the bad area first, and the drying happens inside it.</p>
+    </div></section>
+  <section class="section section--paper"><div class="container">
+      <div class="section-head"><h2>Water Removal and Drying Questions</h2></div>
+      <p>Get the water off the floor first, because nothing above it can dry until that’s done.</p>
+      <div class="faq-list">
+      <div class="faq-item"><h3>Can I turn the drying fans off at night?</h3><p>No, leave them on. The drying depends on steady airflow, and a night off can add a day to the job.</p></div>
+      <div class="faq-item"><h3>Can wet carpet be saved?</h3><p>Often, if the water was clean and it’s extracted within a day or so. Carpet soaked by sewage or flood water goes out.</p></div>
+      <div class="faq-item"><h3>My carpet is wet and I can’t find a leak. Where do I look?</h3><p>Check what’s on the other side of the nearest wall: a shower, the washer, the AC closet or a sliding door. If all of those are dry, close the main and mark the edge of the wet spot with tape. If it stops growing, a pipe is leaking.</p></div>
+      <div class="faq-item"><h3>The floor is dry now, but the house smells musty. Why?</h3><p>Something under or behind it is still wet, usually the carpet pad, the back of the baseboard or the space under the cabinets. A meter finds it without tearing the room apart.</p></div>
+      <div class="faq-item"><h3>There’s a soft spot in my mobile home floor. Is that water damage?</h3><p>Usually, yes, especially near a tub, a toilet or the water heater. Stop the leak, keep your weight off the spot and have the insulation underneath checked. It can stay soaked long after the top feels dry.</p></div>
+      <div class="faq-item"><h3>Do I have to move out while the house dries?</h3><p>Usually not. It makes sense if the wet area is your only bathroom or bedroom, if the water was sewage, or if someone at home has trouble breathing.</p></div>
       </div>
-      <p>Slabs, block and wood floors take the longest.</p>
-      <div class="section-head"><h2>Can I Sleep in the House While the Fans Are On?</h2></div>
-      <p>Most people can if the water was clean and only a room or two got wet. It’s about as loud as a box fan on high in each room, and it gets warm.</p>
-      <p>Keep the windows shut and leave the machines on all night. We know it’s tempting to switch them off at bedtime, but the wall starts taking the moisture back. If you have a baby or you work from home, tell us and we’ll plan the setup around the room you need most.</p>
-      <p>If the water came from a drain, or it got near the electrical panel, sleep somewhere else.</p>
-    </div>
-  </section>
-
-  <section class="section section--white">
-    <div class="container">
-      <div class="section-head"><h2>Can’t I Just Use My Own Fans?</h2></div>
-      <p>For a little clean water on tile that you caught right away, yes. Mop it up, run a fan and check the baseboard over the next two days.</p>
-      <p>If carpet, drywall or cabinets got wet, house fans dry the outside and leave the inside damp. They also blow wet air into the next room. That’s why we use dehumidifiers, which pull the water out of the air and send it down a drain.</p>
-      <div class="section-head"><h2>Will My Carpet, Floors and Cabinets Make It?</h2></div>
-      <p>Carpet often does if the water was clean and we get to it early. The pad under it usually doesn’t.</p>
-      <p>Tile usually stays. We tap it to check for loose pieces and dry the slab from the edges.</p>
-      <p>Wood floors sometimes flatten out again as they dry. We’d wait and see before replacing them.</p>
-      <p>Laminate swells and doesn’t go back.</p>
-      <p>Cabinets depend on what they’re made of. Plywood has a good chance. Particleboard that’s already swollen doesn’t.</p>
-      <p>If the water came from a drain or from outside, the rules change. Start with <a href="/sewage-cleanup-fort-myers/">sewage cleanup</a> or <a href="/flood-storm-damage-fort-myers/">flood cleanup</a> instead.</p>
-      <div class="section-head"><h2>What if I’m Not in Florida?</h2></div>
-      <p>Give us the name of the person with your key. We’ll meet them at the house, call you while we’re standing in it, and send you photos and readings while it dries. You don’t have to book a flight tonight.</p>
-      <div class="section-head"><h2>Water Removal Near You</h2></div>
-      <p>We remove water and dry homes in Fort Myers, McGregor, Whiskey Creek, Cypress Lake, Iona, San Carlos Park, Gateway, Estero and Fort Myers Beach. Find yours on our <a href="/service-areas/">service areas</a> page.</p>
-    </div>
-  </section>
-
-  <section class="section section--dark closing">
-    <div class="container">
-      <div class="section-head section-head--center"><h2>Water on the Floor? Call Us</h2></div>
-      <p>Tell us where it came from, if it has stopped and which rooms are wet. The sooner it’s out, the more of your house you keep.</p>
-      <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
-      <p>Phone: 239-356-3708</p>
-      <p>Hours: Open 24 hours, 7 days a week</p>
-      <p>Service area: Fort Myers, Florida and nearby communities</p>
-      <p><a href="/contact/">Contact us</a></p>
-    </div>
-  </section>
+    </div></section>
+  <section class="section section--dark closing"><div class="container">
+    <div class="section-head section-head--center"><h2>Call 239-356-3708 for Water Removal</h2></div>
+    <p>Say how deep, how many rooms and whether it has stopped. The number is the same at 3 a.m. and on holidays. <a href="/service-areas/">Check the service areas</a>, or <a href="/">see all water damage services</a>.</p>
+    <a class="btn-call" href="tel:+12393563708">239-356-3708</a>
+  </div></section>
 </Layout>

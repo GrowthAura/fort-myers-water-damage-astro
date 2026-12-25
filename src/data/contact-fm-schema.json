@@ -42,34 +42,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are you open right now?",
+          "name": "Is the line open right now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We’re open 24 hours, including nights, weekends and holidays."
+            "text": "Yes. It’s open 24 hours a day, every day, including holidays."
           }
         },
         {
           "@type": "Question",
-          "name": "Should I call you or my insurance company first?",
+          "name": "Should I call my insurance company first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Shut off the water, take photos and call us. Then call your insurance company the same day."
+            "text": "Get the water stopped and the crew on the way first. Then report the claim the same day, while you wait."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I have to decide while I’m on the phone?",
+          "name": "Do I have to decide on the phone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Ask your questions and think about it. If it sounds like something you can dry yourself, we’ll tell you."
+            "text": "No. Ask when someone can come and what the first visit covers, and decide after that."
           }
         },
         {
           "@type": "Question",
-          "name": "I don’t see my neighborhood. Should I still call?",
+          "name": "I don’t see my neighborhood on the site. Should I still call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. If you’re near Fort Myers, give us the address and we’ll tell you if we can come."
+            "text": "Yes, or check the service areas first. With a street address, you’ll get a yes or no right away."
           }
         }
       ]
