@@ -688,3 +688,110 @@ html.js-reveal .reveal.in {
   .btn-call, .faq-item, .group-card, .steps li, .figure img, .hero-photo img { transition: none; }
   html.js-reveal .reveal { opacity: 1; transform: none; }
 }
+
+/* ============================================================
+   50X UI/UX ROUND 2026-12-25 (owner order): attractive colour
+   harmony, 3D animations everywhere tasteful, micro-interactions.
+   Copy untouched. Navy/teal/emerald/coral/sand. No yellow/black.
+   ============================================================ */
+:root{--coral:#e86a4a;--coral-deep:#c24e2e;--aqua:#7fe3d4;--sand:#faf6ee;--ease:cubic-bezier(.2,.9,.25,1)}
+html{scroll-padding-top:96px}
+body{background:linear-gradient(180deg,#fdfaf3,#faf6ee 340px,#f7f1e3)}
+::-webkit-scrollbar{width:12px}::-webkit-scrollbar-track{background:#efe7d6}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#0e5a6d,#046a4a);border-radius:8px;border:3px solid #efe7d6}
+
+/* header: shrinks + deepens on scroll, nav underline sweep */
+.site-header{transition:box-shadow .3s var(--ease),background .3s}
+.site-header.scrolled{box-shadow:0 18px 44px rgb(11 42 74/.26),0 3px 0 rgb(232 106 74/.65);background:rgb(255 255 255/.96)}
+.header-inner{transition:min-height .3s var(--ease)}
+.site-header.scrolled .header-inner{min-height:64px}
+.main-nav a,.main-nav .nav-top{position:relative;overflow:hidden}
+.main-nav a::after,.main-nav .nav-top::after{content:"";position:absolute;left:10px;right:10px;bottom:6px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--mint),var(--coral));transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+.main-nav a:hover::after,.main-nav .nav-top:hover::after{transform:scaleX(1)}
+.brand-name{background:linear-gradient(92deg,#0b2a4a 55%,#0e5a6d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mobile-menu.open{animation:menu-in .32s var(--ease)}
+@keyframes menu-in{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+.mobile-menu a{border-radius:10px;transition:background .15s,transform .15s}
+.mobile-menu a:hover{background:#f3ede0;transform:translateX(4px)}
+
+/* hero entrance choreography */
+@keyframes hero-rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes hero-photo-in{from{opacity:0;transform:translateY(44px) rotate(2deg) scale(.96)}to{opacity:1;transform:none}}
+.hero .breadcrumb{animation:hero-rise .7s var(--ease) both}
+.hero h1{animation:hero-rise .8s .08s var(--ease) both}
+.hero .lede{animation:hero-rise .8s .2s var(--ease) both}
+.hero-cta{animation:hero-rise .8s .34s var(--ease) both}
+.hero-photo{animation:hero-photo-in .95s .25s var(--ease) both}
+.hero::before{content:"";position:absolute;inset:auto -10% -62% -10%;height:70%;background:radial-gradient(50% 100% at 50% 0%,rgb(127 227 212/.16),transparent 70%);pointer-events:none;animation:hero-glow 7s ease-in-out infinite alternate}
+@keyframes hero-glow{from{opacity:.55;transform:translateX(-2%)}to{opacity:1;transform:translateX(2%)}}
+.hero .lede a{background-image:linear-gradient(90deg,var(--aqua),var(--aqua));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .3s var(--ease);text-decoration:none}
+.hero .lede a:hover{background-size:100% 2px;color:var(--aqua)}
+
+/* buttons: richer emerald, coral ring on focus, icon nudge */
+.btn-call svg{transition:transform .25s var(--ease)}
+.btn-call:hover svg{transform:rotate(-10deg) scale(1.14)}
+.btn-call:focus-visible,.btn-send:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.hero .btn-call,.closing .btn-call{font-size:22px;padding:18px 34px}
+
+/* trust strip: items rise on hover, check pops */
+.trust-item{transition:transform .25s var(--ease)}
+.trust-item:hover{transform:translateY(-4px)}
+.trust-item strong::before{transition:transform .25s var(--ease)}
+.trust-item:hover strong::before{transform:scale(1.22) rotate(-6deg)}
+
+/* headings + links micro-interactions */
+h2{letter-spacing:.005em}
+.section-head h2::before{transition:width .45s var(--ease)}
+.section-head:hover h2::before{width:92px}
+main p a:not([href^="tel:"]),main li a{background-image:linear-gradient(90deg,var(--coral),var(--coral));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .3s var(--ease),color .2s}
+main p a:not([href^="tel:"]):hover,main li a:hover{background-size:100% 2px;color:var(--coral-deep)}
+li::marker{color:var(--coral-deep)}
+
+/* cards/steps/faq: gradient top edge + deeper 3D */
+.faq-item,.group-card,.steps li{position:relative;overflow:hidden}
+.faq-item::after,.group-card::after{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--mint),var(--aqua) 55%,var(--coral));opacity:0;transition:opacity .3s}
+.faq-item:hover::after,.group-card:hover::after{opacity:1}
+.steps li{border-left:5px solid var(--mint)}
+.steps li:hover{border-left-color:var(--coral)}
+.dont-list{border-left-color:var(--coral);box-shadow:0 16px 36px rgb(11 42 74/.12)}
+.group-card h3,.faq-item h3{transition:color .2s,transform .25s var(--ease)}
+.group-card:hover h3,.faq-item:hover h3{color:var(--coral-deep);transform:translateX(3px)}
+
+/* tables: row slide + head sheen */
+thead th{background:linear-gradient(180deg,#123a63,#0b2a4a)}
+tbody tr{transition:background .18s,transform .18s}
+tbody tr:hover{transform:translateX(3px)}
+
+/* images + map: frame glow on hover */
+.figure img:hover{box-shadow:14px 18px 0 rgb(232 106 74/.28),28px 40px 56px rgb(11 42 74/.26)}
+.map-wrap{transition:transform .35s var(--ease),box-shadow .35s}
+.map-wrap:hover{transform:translateY(-4px);box-shadow:0 30px 60px rgb(11 42 74/.3)}
+.areas-grid li{transition:padding-left .2s var(--ease),background .2s;border-radius:8px}
+.areas-grid li:hover{padding-left:10px;background:#fff}
+
+/* form: floating depth */
+.contact-form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 22px 48px rgb(11 42 74/.14),0 4px 0 rgb(4 106 74/.16)}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--mint);transform:translateY(-1px)}
+
+/* closing band + footer grand */
+.closing h2{text-shadow:0 3px 0 rgb(0 0 0/.22),0 14px 34px rgb(0 0 0/.35)}
+.site-footer .btn-call{animation:call-pulse 2.8s ease-in-out infinite}
+.footer-bottom p{letter-spacing:.02em}
+
+/* reveal: staggered, softer 3D */
+html.js-reveal .reveal{transform:translateY(30px) rotateX(4deg);transform-origin:top center}
+html.js-reveal .reveal.in{transition-delay:var(--reveal-delay,0ms)}
+
+/* popup: coral accent + mark float */
+.call-popup{border-top-color:var(--coral)}
+.call-popup .popup-mark{animation:pill-bob 2.6s ease-in-out infinite}
+
+@media (max-width:640px){
+  .hero .btn-call,.closing .btn-call{font-size:20px;padding:16px 26px;width:100%;justify-content:center}
+  .contact-form{padding:22px 18px}
+  .site-header.scrolled .header-inner{min-height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero .breadcrumb,.hero h1,.hero .lede,.hero-cta,.hero-photo,.hero::before,.mobile-menu.open,.call-popup .popup-mark,.site-footer .btn-call{animation:none}
+  *{transition-duration:.01ms!important}
+}

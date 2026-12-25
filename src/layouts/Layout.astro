@@ -204,6 +204,11 @@ const COMPANY = [
         card.addEventListener('mouseleave', () => { card.style.transform = ''; });
       });
     }
+    // 50x round: header depth on scroll + staggered reveals.
+    const hdr=document.querySelector('.site-header');
+    const onScroll=()=>hdr?.classList.toggle('scrolled',window.scrollY>24);
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+    revealEls.forEach((el,i)=>el.style.setProperty('--reveal-delay',((i%4)*70)+'ms'));
     // Call popup: once per session, after 55% scroll or 45s, never over the
     // open mobile menu, close on button/backdrop/Escape.
     const popup = document.getElementById('call-popup');
