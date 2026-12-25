@@ -31,6 +31,7 @@ SERVICES = [
     ('/sewage-cleanup-fort-myers/', 'Sewage Cleanup'),
     ('/mold-remediation-fort-myers/', 'Mold Remediation'),
     ('/flood-storm-damage-fort-myers/', 'Flood &amp; Storm Cleanup'),
+    ('/vacant-home-water-damage-fort-myers/', 'Vacant &amp; Seasonal Homes'),
 ]
 COMPANY = [
     ('/about/', 'About'),
@@ -44,7 +45,8 @@ COMPANY = [
 ]
 PAGES = ['/', '/leak-water-damage-fort-myers/', '/water-removal-drying-fort-myers/',
          '/sewage-cleanup-fort-myers/', '/mold-remediation-fort-myers/',
-         '/flood-storm-damage-fort-myers/', '/water-damage-cost-insurance-fort-myers/',
+         '/flood-storm-damage-fort-myers/', '/vacant-home-water-damage-fort-myers/',
+         '/water-damage-cost-insurance-fort-myers/',
          '/service-areas/', '/about/', '/contact/', '/water-damage-emergency-guide/',
          '/privacy-policy/', '/terms/', '/disclaimer/']
 RETIRED = ['/about-contact/', '/areas/', '/insurance/', '/first-hour-checklist/',
@@ -68,17 +70,17 @@ for path in PAGES:
     mobile = header.split('mobile-menu', 1)[1]
 
     drop = re.search(r'<ul class="nav-drop">(.*?)</ul>', desktop, re.S).group(1)
-    check(f'{path} header Services dropdown = 5 in order',
+    check(f'{path} header Services dropdown = 6 in order',
           links(drop) == SERVICES, str(links(drop)))
     top = [h for h, _ in links(desktop) if h in
            ('/service-areas/', '/water-damage-emergency-guide/', '/about/', '/contact/')]
     check(f'{path} header top links Areas/Guide/About/Contact in order',
           top == ['/service-areas/', '/water-damage-emergency-guide/', '/about/', '/contact/'],
           str(top))
-    check(f'{path} mobile menu Services = 5, Company = 8',
-          links(mobile)[:5] == SERVICES and links(mobile)[5:13] == COMPANY,
+    check(f'{path} mobile menu Services = 6, Company = 8',
+          links(mobile)[:6] == SERVICES and links(mobile)[6:14] == COMPANY,
           str(links(mobile)))
-    check(f'{path} footer Services = 5, Company = 8',
+    check(f'{path} footer Services = 6, Company = 8',
           links(footer) == SERVICES + COMPANY, str(links(footer)))
     check(f'{path} footer address once',
           footer.count('3560 Work Dr, Fort Myers, FL 33916, USA') == 1)

@@ -33,7 +33,7 @@ const RETIRED_PAGES = {
   '/appliance-leak': '/leak-water-damage-fort-myers/',
   '/water-heater-leak': '/leak-water-damage-fort-myers/',
   '/commercial': '/',
-  '/vacant-home': '/',
+  '/vacant-home': '/vacant-home-water-damage-fort-myers/',
   // Removal and drying merged into one page; floors/cabinets were merged
   // into drying in the earlier consolidation, so they land there too.
   '/water-removal': '/water-removal-drying-fort-myers/',
