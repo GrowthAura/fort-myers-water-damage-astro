@@ -184,7 +184,7 @@ check('"Related pages" line has the intended Terms + Disclaimer links',
       and 'href="/contact/"' not in main_html)
 check('NO form on this page', '<form' not in raw)
 check('NO email on this page', 'mailto:' not in raw)
-check('NO FAQ section on this page (none in paste)', 'faq-item' not in raw and '<h2>FAQ</h2>' not in raw)
+check('NO FAQ section on this page (none in paste)', 'class="faq-item"' not in raw and '<h2>FAQ</h2>' not in raw)
 
 # ---------- schema: NONE ----------
 check('ZERO JSON-LD blocks on this page (legal page, noindex by design)',

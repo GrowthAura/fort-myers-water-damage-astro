@@ -205,7 +205,13 @@
             "name": "Water Damage Repair"
           }
         }
-      ]
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 26.62038,
+        "longitude": -81.84318
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=3560+Work+Dr%2C+Fort+Myers%2C+FL+33916"
     },
     {
       "@type": "WebSite",
@@ -231,7 +237,7 @@
       "about": {
         "@id": "https://fortmyerswaterdamagerestoration.us/#business"
       },
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "primaryImageOfPage": "https://fortmyerswaterdamagerestoration.us/images/hero.jpg"
     },
     {

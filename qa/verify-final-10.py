@@ -10,7 +10,7 @@ nothing else); title/meta/canonical match the paste; internal links all
 resolve, no retired URL linked anywhere, no body self-links, no orphans;
 JSON-LD parses, FAQ schema equals visible FAQ, homepage catalog = the 5
 services, emergency guide carries Article; sitemap hierarchy = 11 locs
-with lastmod 2026-12-22; llms.txt = 14 entries; robots allows all and
+with lastmod 2026-12-25; llms.txt = 14 entries; robots allows all and
 names the sitemap; middleware redirects unit-tested in Node (29 retired
 URLs, slash + no-slash, query preserved, host rule, passthrough); one H1
 per page; every image has alt text and the domain in EXIF; call buttons
@@ -245,8 +245,8 @@ locs = []
 for name in ('sitemap-pages.xml', 'sitemap-services.xml', 'sitemap-guides.xml'):
     xml = open(f'{DIST}/{name}', encoding='utf-8').read()
     locs += re.findall(r'<loc>(.*?)</loc>', xml)
-    check(f'{name} lastmod all 2026-12-22',
-          set(re.findall(r'<lastmod>(.*?)</lastmod>', xml)) == {'2026-12-22'})
+    check(f'{name} lastmod all 2026-12-25',
+          set(re.findall(r'<lastmod>(.*?)</lastmod>', xml)) == {'2026-12-25'})
 check('sitemap hierarchy = 11 indexed locs',
       sorted(locs) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES[:11]),
       f'locs={len(locs)}')

@@ -173,7 +173,69 @@ const COMPANY = [
     {PHONE_DISPLAY} <span class="pill-247">24/7</span>
   </a>
 
+  <div class="call-popup-backdrop" id="call-popup-backdrop"></div>
+  <div class="call-popup" id="call-popup" role="dialog" aria-modal="true" aria-labelledby="call-popup-title" hidden>
+    <button class="popup-close" id="call-popup-close" aria-label="Close">&times;</button>
+    <svg class="popup-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B2A4A"/><path d="M13 29 32 13l19 16" fill="none" stroke="#E86A4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 25c5.2 6.6 8 10.4 8 14.6a8 8 0 1 1-16 0C24 35.4 26.8 31.6 32 25z" fill="#7FE3D4"/><path d="M17 53c5-4 10-4 15 0s10 4 15 0" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <p class="popup-title" id="call-popup-title">Water in your home?</p>
+    <p>We answer day and night, 7 days a week. Tap the number and tell us what you see.</p>
+    <a class="btn-call" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+  </div>
+
   <script>
+    // Killer 3D round 2026-12-25: scroll reveal (JS-gated so no-JS stays
+    // fully visible), card tilt on fine pointers, once-per-session call popup.
+    document.documentElement.classList.add('js-reveal');
+    const revealEls = document.querySelectorAll('.section-head, .faq-item, .group-card, .steps li, .figure, .table-wrap, .trust-item');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach((el) => { el.classList.add('reveal'); io.observe(el); });
+    }
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('.group-card, .faq-item').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(800px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg) translateY(-5px)`;
+        });
+        card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+      });
+    }
+    // Call popup: once per session, after 55% scroll or 45s, never over the
+    // open mobile menu, close on button/backdrop/Escape.
+    const popup = document.getElementById('call-popup');
+    const backdrop = document.getElementById('call-popup-backdrop');
+    const popupClose = document.getElementById('call-popup-close');
+    let popupShown = false;
+    try { popupShown = sessionStorage.getItem('fm-call-popup') === '1'; } catch (e) { /* private mode */ }
+    const showPopup = () => {
+      if (popupShown || !popup || !backdrop) return;
+      if (document.getElementById('mobile-menu')?.classList.contains('open')) return;
+      popupShown = true;
+      try { sessionStorage.setItem('fm-call-popup', '1'); } catch (e) { /* ignore */ }
+      popup.hidden = false;
+      requestAnimationFrame(() => { popup.classList.add('open'); backdrop.classList.add('open'); });
+      popupClose?.focus();
+    };
+    const hidePopup = () => {
+      popup?.classList.remove('open');
+      backdrop?.classList.remove('open');
+      setTimeout(() => { if (popup) popup.hidden = true; }, 300);
+    };
+    popupClose?.addEventListener('click', hidePopup);
+    backdrop?.addEventListener('click', hidePopup);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hidePopup(); });
+    if (!popupShown) {
+      setTimeout(showPopup, 45000);
+      window.addEventListener('scroll', () => {
+        const h = document.documentElement;
+        if (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) > 0.55) showPopup();
+      }, { passive: true });
+    }
+
     // Mobile menu toggle + dropdown aria state (progressive enhancement only).
     const toggle = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
