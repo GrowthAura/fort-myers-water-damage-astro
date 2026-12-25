@@ -25,6 +25,7 @@ SLUG2DIST = {
     "contact-fm": "contact",
     "emergency-guide": "water-damage-emergency-guide",
     "vacant-home-fm": "vacant-home-water-damage-fort-myers",
+    "condo-fm": "condo-water-damage-fort-myers",
 }
 
 

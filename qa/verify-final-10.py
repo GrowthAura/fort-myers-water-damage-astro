@@ -47,6 +47,7 @@ PAGES = [  # (path, paste file or None for legal)
     ('/mold-remediation-fort-myers/', 'paste-mold-remediation-v2-2026-12-22.md'),
     ('/flood-storm-damage-fort-myers/', 'paste-flood-storm-v2-2026-12-22.md'),
     ('/vacant-home-water-damage-fort-myers/', 'paste-vacant-home-2026-12-26.md'),
+    ('/condo-water-damage-fort-myers/', 'paste-condo-2026-12-26.md'),
     ('/water-damage-cost-insurance-fort-myers/', 'paste-cost-insurance-2026-12-22.md'),
     ('/service-areas/', 'paste-service-areas-2026-12-22.md'),
     ('/about/', 'paste-about-2026-12-22.md'),
@@ -72,7 +73,7 @@ def dist_file(path):
 # ---------- dist shape ----------
 built = sorted('/' + os.path.relpath(os.path.join(dp, f), DIST).replace('index.html', '')
                for dp, _, fs in os.walk(DIST) for f in fs if f == 'index.html')
-check('dist pages == 15 (12 owner + 3 legal)',
+check('dist pages == 16 (13 owner + 3 legal)',
       built == sorted(p for p, _ in PAGES), f'built={len(built)}')
 
 raw = {p: open(dist_file(p), encoding='utf-8').read() for p, _ in PAGES}
@@ -155,7 +156,7 @@ for path, paste_name in PAGES:
     body = body.replace('[Form]', '')
     body = re.sub(r' \[LINK: [^\]]+\]', '', body)
     body = re.sub(r' \[https://[^\]]+\]', '', body)
-    if 'vacant-home' in paste_name:
+    if 'vacant-home' in paste_name or 'condo' in paste_name:
         body = re.sub(r'(?m)^Call ' + PHONE + r', day or night$', PHONE, body)
     body = re.sub(r'(?m)^\d+\.\s+', '', body)   # ol markers are CSS counters
     expected = Counter(tokens(body))
@@ -164,7 +165,7 @@ for path, paste_name in PAGES:
     page = Counter(tokens(' '.join(parser.out)))
     inserted = page - expected
     removed = expected - page
-    _btn_ok = path in ('/', '/vacant-home-water-damage-fort-myers/') and set(inserted) == {PHONE}  # number-only call buttons
+    _btn_ok = path in ('/', '/vacant-home-water-damage-fort-myers/', '/condo-water-damage-fort-myers/') and set(inserted) == {PHONE}  # number-only call buttons
     check(f'{path} word-diff vs paste (0 inserted / 0 removed)',
           (not inserted or _btn_ok) and not removed,
           f'inserted={dict(list(inserted.items())[:8])} removed={dict(list(removed.items())[:8])}')
@@ -253,16 +254,16 @@ for name in ('sitemap-pages.xml', 'sitemap-services.xml', 'sitemap-guides.xml'):
     locs += re.findall(r'<loc>(.*?)</loc>', xml)
     check(f'{name} lastmod all 2026-12-26',
           set(re.findall(r'<lastmod>(.*?)</lastmod>', xml)) == {'2026-12-26'})
-check('sitemap hierarchy = 12 indexed locs',
-      sorted(locs) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES[:12]),
+check('sitemap hierarchy = 13 indexed locs',
+      sorted(locs) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES[:13]),
       f'locs={len(locs)}')
 index_xml = open(f'{DIST}/sitemap.xml', encoding='utf-8').read()
 check('sitemap index lists the 3 sub-sitemaps',
       index_xml.count('<sitemap>') == 3 and 'sitemap-areas' not in index_xml)
 llms = open(f'{DIST}/llms.txt', encoding='utf-8').read()
-check('llms.txt = 15 entries', llms.count('- [') == 15, f"count={llms.count('- [')}")
+check('llms.txt = 16 entries', llms.count('- [') == 16, f"count={llms.count('- [')}")
 llms_urls = re.findall(r'\((https://[^)]+)\)', llms)
-check('llms.txt URLs == 15 pages',
+check('llms.txt URLs == 16 pages',
       sorted(llms_urls) == sorted(f'https://{DOMAIN}{p}' for p, _ in PAGES))
 robots = open(f'{DIST}/robots.txt', encoding='utf-8').read()
 check('robots allows all + sitemap line',

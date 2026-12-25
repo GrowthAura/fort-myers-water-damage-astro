@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Condo Water Damage Restoration",
+      "serviceType": "Condo water damage restoration",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/condo-water-damage-fort-myers/",
+      "provider": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
+      },
+      "areaServed": [
+        "Fort Myers",
+        "McGregor",
+        "Whiskey Creek",
+        "Cypress Lake",
+        "Iona",
+        "San Carlos Park",
+        "Gateway",
+        "Estero",
+        "Fort Myers Beach"
+      ],
+      "telephone": "+1-239-356-3708",
+      "description": "Leak from the unit above, or the one below says it’s yours? Every wet unit in your Fort Myers building gets dried and documented. Call 239-356-3708."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.fortmyerswaterdamagerestoration.us/condo-water-damage-fort-myers/#webpage",
+      "url": "https://www.fortmyerswaterdamagerestoration.us/condo-water-damage-fort-myers/",
+      "name": "Condo Water Damage Restoration Fort Myers, FL | 24/7",
+      "headline": "Condo Water Damage Restoration in Fort Myers, FL",
+      "description": "Leak from the unit above, or the one below says it’s yours? Every wet unit in your Fort Myers building gets dried and documented. Call 239-356-3708.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#website"
+      },
+      "about": {
+        "@id": "https://www.fortmyerswaterdamagerestoration.us/#business"
+      },
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fortmyerswaterdamagerestoration.us/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Condo Water Damage"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The owner upstairs isn’t answering. Can someone still shut off the water?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Call the manager or the after-hours line. Florida law lets a condo association go into a unit when that’s needed to prevent damage to the building or to another unit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My condo association isn’t responding to a water leak. What do I do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email the manager and the board with photos, the date and the time, then call your own insurer the same day. Getting the water out of your own unit doesn’t have to wait for their reply. The rebuild does."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you find out which unit the leak is coming from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start right above the stain and follow the stack of bathrooms up. Closing one unit’s valve at a time and watching the drip narrows it down. A plumber then finds the pipe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does my condo policy cover a leak from upstairs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It often covers your side, meaning the paint, floors, cabinets and belongings, while the association’s policy covers the drywall. Deductibles and limits differ, so call your agent before you throw anything out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I rent the condo. Can I call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Anyone can report water. The owner or the association has to approve the work, so have your landlord’s number ready, and take photos of your own things for your renters policy."
+          }
+        }
+      ]
+    }
+  ]
+}
