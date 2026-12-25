@@ -27,7 +27,7 @@ const RETIRED_PAGES = {
   '/burst-pipe': '/leak-water-damage-fort-myers/',
   '/ac-leak': '/leak-water-damage-fort-myers/',
   '/ceiling-leak': '/leak-water-damage-fort-myers/',
-  '/slab-leak': '/leak-water-damage-fort-myers/',
+  '/slab-leak': '/slab-leak-water-damage-fort-myers/',
   '/condo-leak': '/condo-water-damage-fort-myers/',
   '/mobile-home': '/leak-water-damage-fort-myers/',
   '/appliance-leak': '/leak-water-damage-fort-myers/',
